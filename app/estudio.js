@@ -269,7 +269,9 @@
       }).join("") + "</ol></div>";
       var ctxTxt = parte.contexto ? '<div class="qz-contexto">' + esc(parte.contexto).replace(/\{(\d+)\}/g, function (m, d) { return '<span class="qz-hueco' + (+d === q.hueco ? " actual" : "") + '">(' + d + ")" + (+d === q.hueco ? " ____" : "") + "</span>"; }) + "</div>" : "";
       var how = parte.how ? '<details class="qz-how"' + (/<blockquote|Caso/.test(parte.how) ? " open" : "") + "><summary>" + esc(Q.plano((parte.k ? parte.k + " · " : "") + parte.t)) + '</summary><div class="rico">' + r(q, parte.how) + "</div></details>" : "";
-      var enun = q.hueco ? "Hueco (" + q.hueco + ")" : q.tipo === "esquema" ? r(q, q.texto) + (q.diapositiva ? ' <span class="qz-n">diap. ' + esc(String(q.diapositiva)) + "</span>" : "") : r(q, q.variante === "selgap" || q.variante === "gap" ? q.texto.replace("{}", "_____") : q.texto);
+      /* en cualquier tipo de pregunta, si se sabe, en qué diapositiva mirarlo */
+      var enun = (q.hueco ? "Hueco (" + q.hueco + ")" : q.tipo === "esquema" ? r(q, q.texto) : r(q, q.variante === "selgap" || q.variante === "gap" ? q.texto.replace("{}", "_____") : q.texto)) +
+        (q.diapositiva != null && String(q.diapositiva) ? ' <span class="qz-n">' + esc(window.CorteLogica.diapositiva(q.diapositiva)) + "</span>" : "");
       var html = barra + indice + '<article class="qz-hoja" aria-labelledby="qzEnun">' + how + ctxTxt +
         '<div class="qz-num mano" aria-hidden="true">' + esc(q.n ? q.n : String(i + 1)) + '.</div><h1 id="titulo" tabindex="-1" class="qz-enun' + (q.variante === "fix" ? " qz-tachado" : "") + '"><span class="sr">Pregunta ' + (i + 1) + " de " + total + ". </span><span id=\"qzEnun\" class=\"rico\">" + enun + "</span>" + (q.pista ? ' <span class="qz-pista">(' + esc(q.pista) + ")</span>" : "") + "</h1>" +
         respuestaHTML(q, act, vista, ex) + "</article>";

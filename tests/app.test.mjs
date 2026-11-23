@@ -151,3 +151,12 @@ test("un solo nombre por unidad: «IPE · Tema N»", () => {
   ["ipe2", "ipe-tema4", "ipe-tema5"].forEach((id) => assert.match(D.unidad(id).codigo, /^IPE · Tema \d$/));
   assert.equal(D.ASIGNATURAS.ipe.nombre, "IPE");
 });
+
+test("diapositiva: número de diapositiva listo para enseñar; lo que no es número va tal cual", () => {
+  assert.equal(L.diapositiva(8), "diap. 8");
+  assert.equal(L.diapositiva("10 y 11", true), "diapositivas 10 y 11");
+  assert.equal(L.diapositiva("3 (imagen)", true), "diapositiva 3 (imagen)");
+  assert.equal(L.diapositiva("bloque 1", true), "bloque 1");
+  assert.equal(L.diapositiva("U1, diapositiva 3"), "U1, diapositiva 3");
+  assert.equal(L.diapositiva(null), "");
+});

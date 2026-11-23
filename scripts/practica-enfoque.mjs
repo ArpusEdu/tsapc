@@ -91,7 +91,8 @@ function vf(ps, semilla) {
   return out;
 }
 
-const diap = (f) => /^Diapositivas?\s/i.test(String(f || "")) ? String(f).replace(/^Diapositivas?\s*/i, "") : "";
+/* «Diapositiva 8» → «8»; «U1, diapositiva 3» va entero; «Bloque 1 · …» no es una diapositiva → "" */
+const diap = (f) => { const t = String(f || ""); return /^Diapositivas?\s/i.test(t) ? t.replace(/^Diapositivas?\s*/i, "") : /diapositiva/i.test(t) ? t : ""; };
 
 export function bancoEnfoque(u) {
   const f = path.join(RAIZ, u, "repaso", "contenido.json");
@@ -105,14 +106,14 @@ export function bancoEnfoque(u) {
     (b.conceptos || []).forEach((c) => {
       n++;
       if (!c.prof) return;
-      const base = u + ".e.c" + n + ".", ps = pares(c.prof), tit = c.titulo;
+      const base = u + ".e.c" + n + ".", ps = pares(c.prof), tit = c.titulo, dd = diap(c.fuente) ? { diapositiva: diap(c.fuente) } : {};
       huecos(c).forEach((h, k) => {
-        preguntas.push(Object.assign({ id: base + "h" + (k + 1), parte, tipo: "esquema", variante: "hueco", texto: h.texto, respuestas: [h.respuesta] }, diap(c.fuente) ? { diapositiva: diap(c.fuente) } : {}, { concepto: tit }));
+        preguntas.push(Object.assign({ id: base + "h" + (k + 1), parte, tipo: "esquema", variante: "hueco", texto: h.texto, respuestas: [h.respuesta] }, dd, { concepto: tit }));
       });
       const r = relacionar(ps);
-      if (r) preguntas.push({ id: base + "r", parte, tipo: "relacionar", texto: "<strong>Relaciona.</strong> " + tit, opciones: r.opciones, filas: r.filas, concepto: tit });
+      if (r) preguntas.push(Object.assign({ id: base + "r", parte, tipo: "relacionar", texto: "<strong>Relaciona.</strong> " + tit, opciones: r.opciones, filas: r.filas }, dd, { concepto: tit }));
       vf(ps, n).forEach((v, k) => {
-        preguntas.push(Object.assign({ id: base + "v" + (k + 1), parte, tipo: "vf", texto: v.texto, correcta: v.correcta, concepto: tit }, v.explicacion ? { explicacion: v.explicacion } : {}));
+        preguntas.push(Object.assign({ id: base + "v" + (k + 1), parte, tipo: "vf", texto: v.texto, correcta: v.correcta }, dd, { concepto: tit }, v.explicacion ? { explicacion: v.explicacion } : {}));
       });
       alguna = alguna || preguntas.some((q) => q.parte === parte);
     });

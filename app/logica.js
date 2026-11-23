@@ -7,6 +7,14 @@
   var pad = function (n) { return (n < 10 ? "0" : "") + n; };
   var may = function (s) { return s.charAt(0).toUpperCase() + s.slice(1); };
 
+  /* en qué diapositiva está algo, listo para enseñar: «8» → «diap. 8»; largo: «diapositiva 8», «10 y 11» → «diapositivas 10 y 11».
+     Lo que no empieza por número («bloque 1», «U1, diapositiva 3») va tal cual: no es un número de diapositiva. Sin dato, "". */
+  function diapositiva(v, largo) {
+    var s = String(v == null ? "" : v).trim();
+    if (!/^\d/.test(s)) return s;
+    return (largo ? (/\d\D+\d/.test(s) ? "diapositivas " : "diapositiva ") : "diap. ") + s;
+  }
+
   function escapar(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; });
   }
@@ -219,5 +227,5 @@
     ahoraDesde: ahoraDesde, reloj: reloj, inicioClase: inicioClase, prepararEventos: prepararEventos, pendientes: pendientes, proximoExamen: proximoExamen,
     cuentaAtras: cuentaAtras, partes: partes, faltan: faltan, h12: h12, h12r: h12r, hora: hora, rango: rango, formatoValido: formatoValido, diaRelativo: diaRelativo, fechaLarga: fechaLarga,
     semana: semana, infoDia: infoDia, progreso: progreso, planta: planta, formaPlanta: formaPlanta, resumenHoy: resumenHoy, examenDeHoy: examenDeHoy, notaVisible: notaVisible,
-    coleccionLimpia: coleccionLimpia, estampar: estampar, refrescar: refrescar, marcarVistas: marcarVistas, palidez: palidez };
+    coleccionLimpia: coleccionLimpia, estampar: estampar, refrescar: refrescar, marcarVistas: marcarVistas, palidez: palidez, diapositiva: diapositiva };
 });

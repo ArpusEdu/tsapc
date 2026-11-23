@@ -475,7 +475,7 @@
       '<li class="ex-paso"><span class="ex-ico" aria-hidden="true">' + ico("siguiente") + '</span><div><a href="../' + esc(repasoU) + "/repaso/#" + esc(d.bloques[0] ? d.bloques[0].id : "") + '"><b>Lo de la profe, tal cual</b></a><small>repaso de ' + (d.bloques.length === 1 ? "su bloque" : "sus " + d.bloques.length + " bloques") + " · " + minRep + "\u00a0min</small></div></li>" +
       '<li class="ex-paso"><span class="ex-ico" aria-hidden="true">' + ico("siguiente") + '</span><div><a href="#ex-tarjetas"><b>Las tarjetas del examen</b></a><small>' + d.tarjetas.length + " tarjetas, solo de lo que entra · " + minTj + "\u00a0min</small></div></li>";
     var conceptos = d.sesiones.map(function (s) {
-      return s.conceptos.map(function (c) { return '<li><a href="../' + esc(s.unidad) + "/repaso/#c" + c.n + '"><span class="num">' + c.n + "</span> " + esc(c.titulo) + '</a><small>diap. ' + esc(c.diapositivas) + "</small></li>"; }).join("");
+      return s.conceptos.map(function (c) { return '<li><a href="../' + esc(s.unidad) + "/repaso/#c" + c.n + '"><span class="num">' + c.n + "</span> " + esc(c.titulo) + '</a>' + (c.diapositivas ? "<small>" + esc(L.diapositiva(c.diapositivas)) + "</small>" : "") + "</li>"; }).join("");
     }).join("");
     var tarjetas = d.tarjetas.map(function (o) {
       return '<details class="ex-tj"><summary>' + esc(o.t.frente) + '</summary><div class="rico">' + E.rico(o.t.dorso, o.t.formato, "../" + o.u + "/repaso/") + "</div>" + (o.t.fuente ? '<p class="tj-fuente">' + esc(o.t.fuente) + "</p>" : "") + "</details>";

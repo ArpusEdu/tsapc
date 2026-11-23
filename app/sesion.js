@@ -218,7 +218,7 @@
     /* ---------- 2 · descubre ---------- */
     function vDescubre(S, e) {
       var c = S.conceptos[e.i], v = e.vistos[c.id] || {}, n = S.conceptos.length;
-      var h = '<p class="ss-cuenta num">Concepto ' + (e.i + 1) + " de " + n + " · diapositiva " + esc(c.diapositivas) + "</p>" +
+      var h = '<p class="ss-cuenta num">Concepto ' + (e.i + 1) + " de " + n + (c.diapositivas ? " · " + esc(window.CorteLogica.diapositiva(c.diapositivas, true)) : "") + "</p>" +
         '<article class="ss-concepto" aria-labelledby="ssC"><h2 id="ssC">' + esc(c.titulo) + "</h2>" +
         '<div class="ss-gancho">' + DE_CORTE + '<p class="mano">' + esc(c.gancho) + "</p>" +
         (v.profe ? (v.gan ? '<p class="ss-tuya"><span>Tu idea</span> ' + esc(v.gan) + "</p>" : "")
@@ -630,7 +630,8 @@
         var a = +r[0], b = +(r[1] || r[0]), falta = false;
         mias.forEach(function (x) {
           var S = sesionDe(x.id); if (!S) { falta = true; return; }
-          if (S.conceptos.some(function (c) { return (String(c.diapositivas || "").match(/\d+/g) || []).some(function (d) { return +d >= a && +d <= b; }); })) out[x.bloque] = 1;
+          /* solo cuentan los números de diapositiva («8», «10 y 11»), no un «bloque 6» */
+          if (S.conceptos.some(function (c) { var t = String(c.diapositivas || ""); return (/^\d/.test(t) ? t.match(/\d+/g) : []).some(function (d) { return +d >= a && +d <= b; }); })) out[x.bloque] = 1;
         });
         if (falta) return null;
       }
