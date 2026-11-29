@@ -59,3 +59,4 @@ Se mantiene la regla: lo de la profe es literal; lo generado usa solo hechos del
 ## Hecho en el paso 2
 - 2026-11-19 · Escuchar el repaso en voz alta (`assets/repaso.js`).
 - 2026-11-20 · «Práctica de Enfoque» en todas las unidades: huecos, relacionar y verdadero/falso con las frases de la profe tal cual (`scripts/practica-enfoque.mjs`). Arregla la práctica de Fisio 4 e IPE tema 4, que no tenían simulacro.
+- 2026-11-29 · Mapa visual del tema (`app/mapa.js`, ruta `#/mapa/<u>`, nota «Mapa del tema» en cada unidad): bloques → conceptos dibujados en SVG propio desde `<u>/repaso/contenido.json`; cada concepto enseña su diapositiva y, al tocarlo, lo que dice la profe tal cual con enlace a su sitio en el repaso. Debajo, las «trampas» del repaso como tabla comparativa. Sin conexiones `conecta`: ningún `contenido.json` las trae aún. Funciona sin conexión (los `contenido.json` van en el SHELL).

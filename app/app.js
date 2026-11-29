@@ -826,6 +826,7 @@
     var notas = '<a class="nota-boton" href="../' + esc(u.repaso.web) + '"><b>Repaso</b><span class="mano">' + (u.porEntregas ? "entrega a entrega" : "bloque a bloque") + '</span><span class="ext">Abrir el repaso' + ico("siguiente") + "</span></a>" +
       (u.simulacro && u.simulacro.web ? '<a class="nota-boton amarilla" href="../' + esc(u.simulacro.web) + '"><b>Simulacro</b><span class="mano">' + esc(u.simulacro.webt || "como el examen") + '</span><span class="ext">Abrir el simulacro' + ico("siguiente") + "</span></a>" : "") +
       E.unidadNotas(u) +
+      (MP ? '<a class="nota-boton" href="#/mapa/' + esc(u.id) + '"><b>Mapa del tema</b><span class="mano">bloques y conceptos de un vistazo</span><span class="ext">Ver el mapa' + ico("siguiente") + "</span></a>" : "") +
       (function () { var pp = preguntasProfe(u.id); return pp && pp.length ? '<button type="button" class="nota-boton lila" data-ir="hPp"><b>Para preguntar en clase</b><span class="mano">' + pp.length + ' preguntas para la profe</span></button>' : ""; })() +
       (u.id === "bio3" ? '<a class="nota-boton" data-subject="bio" href="#/lectura/franklin"><b>Lectura</b><span class="mano">La historia de Rosalind Franklin</span></a>' : "");
     var mat = [];
@@ -1051,11 +1052,14 @@
     if (p) { p.sec = ""; p.html = ruta([["Hoy", "#/hoy"], ["Pomodoro"]]) + p.html; }
     return p;
   }
+  /* mapa del tema (app/mapa.js): #/mapa/<u>, sacado de <u>/repaso/contenido.json */
+  var MP = window.EnfoqueMapa ? window.EnfoqueMapa.crear({ D: D, A: A, esc: esc, ico: ico, SPR: SPR, ruta: ruta, titulo: titulo, cargando: cargando, rico: E.rico, diapositiva: L.diapositiva, pintar: function (q) { pintar(q); } }) : null;
+  function pMapa(id) { return (MP && MP.pantalla(id)) || pNada(); }
   function pPractica(id, a2) { return E.practica(id, a2) || pNada(); }
   function pTarjetas(id) { return E.tarjetas(id) || pNada(); }
 
   /* ================= rutas y pintado ================= */
-  var PANT = { hoy: pHoy, agenda: pAgenda, asignaturas: pAsignaturas, asignatura: pAsignatura, unidad: pUnidad, lectura: pLectura, errores: pErrores, mesa: pMesa, practica: pPractica, tarjetas: pTarjetas, sesion: pSesionE, guia: pGuia, llegada: pLlegada, examen: pExamen, pomodoro: pPomodoro };
+  var PANT = { hoy: pHoy, agenda: pAgenda, asignaturas: pAsignaturas, asignatura: pAsignatura, unidad: pUnidad, lectura: pLectura, errores: pErrores, mesa: pMesa, practica: pPractica, tarjetas: pTarjetas, sesion: pSesionE, guia: pGuia, llegada: pLlegada, examen: pExamen, pomodoro: pPomodoro, mapa: pMapa };
   function leerRuta() {
     var h = location.hash.replace(/^#\/?/, ""), p = h.split("/");
     var arg = null, arg2 = null; try { arg = p[1] ? decodeURIComponent(p[1]) : null; arg2 = p[2] ? decodeURIComponent(p[2]) : null; } catch (_) {}

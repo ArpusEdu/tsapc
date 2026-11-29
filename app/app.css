@@ -984,3 +984,28 @@ html.ss-foco .pomo-mini{bottom:max(16px,env(safe-area-inset-bottom))}
 .bloques .entra-ex{margin-left:var(--e-2);min-height:28px;padding:3px 10px;font-size:var(--t-xs);vertical-align:middle}
 .bl-nota{display:flex;gap:var(--e-2);align-items:flex-start;margin:0 0 var(--e-3);color:var(--c-tinta)}
 .bl-nota .ico{flex:none;width:18px;height:18px;margin-top:3px}
+
+/* ---------- mapa del tema (app/mapa.js): los tamaños de letra son los de mapa.js › T ---------- */
+.mp-lienzo{min-width:0;min-height:120px;margin-bottom:var(--e-6)}
+.mp-svg{display:block;max-width:100%;height:auto;overflow:visible;font-family:var(--f-texto)}
+.mp-lazos path{fill:none;stroke:var(--asig-borde);stroke-width:1.5}
+.mp-svg rect{stroke-width:1.5}
+.mp-r rect{fill:var(--asig-relleno);stroke:var(--asig-relleno)}
+.mp-r text{fill:var(--c-sobre-tinta);font-size:17px;font-weight:700}
+.mp-b rect{fill:var(--asig-suave);stroke:var(--asig-borde)}
+.mp-b text{fill:var(--c-tinta);font-size:15px;font-weight:700}
+.mp-c{cursor:pointer;outline:none}
+.mp-c rect{fill:var(--c-tarjeta);stroke:var(--c-linea)}
+.mp-c text{fill:var(--c-tinta);font-size:14px}
+.mp-c .mp-diap{fill:var(--c-tinta-2);font-size:12px;font-family:var(--f-mono)}
+.mp-c:focus-visible rect{stroke:var(--c-foco);stroke-width:3}
+@media (hover:hover){ .mp-c:hover rect{fill:var(--asig-suave);stroke:var(--asig-texto)} }
+.mp-trampas{margin-bottom:var(--e-6)}
+.mp-ficha{width:min(100% - 24px,40rem);max-height:min(85dvh,46rem);padding:0;border:1.5px solid var(--c-linea);border-radius:var(--r-3);box-shadow:var(--sombra-flota);background:var(--c-hoja);color:var(--c-tinta)}
+.mp-ficha::backdrop{background:rgba(20,18,30,.45)}
+.mp-ficha-in{display:grid;gap:var(--e-3);padding:var(--e-5) var(--e-4)}
+.mp-ficha h2{font-size:var(--t-xl)}
+.mp-ficha-bl,.mp-ficha-diap{color:var(--c-tinta-2);font-size:var(--t-sm)}
+.mp-ficha-diap{font-family:var(--f-mono)}
+.mp-ficha .acciones{display:flex;flex-wrap:wrap;gap:var(--e-3)}
+@media (max-width:599px){ .mp-ficha{margin:auto auto 0;width:100%;max-width:100%;border-radius:var(--r-3) var(--r-3) 0 0} }
