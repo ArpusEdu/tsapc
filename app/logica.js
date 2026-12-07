@@ -72,9 +72,9 @@
     }).filter(Boolean);
   }
 
-  /* sigue por delante: un examen u oral, hasta que acaba su día (el mismo día aún es «próximo»); una entrega, hasta su hora de cierre */
+  /* sigue por delante: un examen, un oral o un recordatorio tuyo, hasta que acaba su día (el mismo día aún es «próximo»); una entrega, hasta su hora de cierre */
   function sigue(e, n) {
-    return e.tipo === "examen" || e.tipo === "oral" ? clave(e.date) >= clave(n) : e.due > n;
+    return e.tipo === "examen" || e.tipo === "oral" || e.tipo === "recordatorio" ? clave(e.date) >= clave(n) : e.due > n;
   }
   /* lo urgente: entregas, exámenes y orales que no han vencido y no están tachados, del más cercano al más lejano */
   function pendientes(evs, hechas, n) {
@@ -256,10 +256,69 @@
     return agendaValida(g) ? { agenda: g, origen: "copia", guardar: null } : { agenda: null, origen: null, guardar: null };
   }
 
+  /* ---------- lo tuyo: fechas corregidas y recordatorios (tsapc:v2 › personal.fechas y personal.recordatorios) ----------
+     Solo en este dispositivo. Una fecha corregida sustituye a la de la agenda para ese id; quitarla devuelve la de la agenda. */
+  var ID_OK = /^[a-z0-9][a-z0-9-]{0,59}$/;
+  function fechasLimpias(o) {
+    var out = {}; if (!o || typeof o !== "object" || Array.isArray(o)) return out;
+    for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k) && ID_OK.test(k) && diaValido(o[k])) out[k] = o[k];
+    return out;
+  }
+  /* la agenda con tus fechas puestas (no toca la recibida). El evento corregido lleva fechaAgenda (la original);
+     si tenía cierre («hasta las 00:00 del día siguiente»), se mueve los mismos días. */
+  function conFechas(agenda, fechas) {
+    var f = fechasLimpias(fechas), o = {}, k;
+    if (!agenda || typeof agenda !== "object") return agenda;
+    for (k in agenda) if (Object.prototype.hasOwnProperty.call(agenda, k)) o[k] = agenda[k];
+    o.eventos = (agenda.eventos || []).map(function (e) {
+      if (!e || !Object.prototype.hasOwnProperty.call(f, e.id) || f[e.id] === e.fecha) return e;
+      var c = {}; for (var x in e) if (Object.prototype.hasOwnProperty.call(e, x)) c[x] = e[x];
+      c.fechaAgenda = e.fecha; c.fecha = f[e.id];
+      if (typeof e.cierre === "string") {
+        var p = e.cierre.split("T"), d = parseDia(p[0]);
+        if (d) { d.setDate(d.getDate() + difDias(parseDia(c.fecha), parseDia(e.fecha))); c.cierre = clave(d) + "T" + p[1]; }
+      }
+      return c;
+    });
+    return o;
+  }
+  function recordatoriosLimpios(l) {
+    var ids = {};
+    return (Array.isArray(l) ? l : []).filter(function (r) {
+      var ok = r && typeof r === "object" && typeof r.id === "string" && ID_OK.test(r.id) && !ids[r.id] && typeof r.titulo === "string" && r.titulo.trim() && diaValido(r.fecha) &&
+        (r.asig == null || ID_OK.test(r.asig)) && (r.unidad == null || ID_OK.test(r.unidad));
+      if (ok) ids[r.id] = 1;
+      return ok;
+    });
+  }
+  /* un recordatorio nuevo a partir de lo escrito: { titulo, fecha, asig?, unidad? }. null si falta el título o la fecha no vale. */
+  function nuevoRecordatorio(d, id) {
+    d = d || {};
+    var t = String(d.titulo || "").replace(/\s+/g, " ").trim().slice(0, 80);
+    if (!t || !diaValido(d.fecha)) return null;
+    var r = { id: id, titulo: t, fecha: d.fecha };
+    if (d.asig && ID_OK.test(d.asig)) r.asig = d.asig;
+    if (d.unidad && ID_OK.test(d.unidad)) r.unidad = d.unidad;
+    return recordatoriosLimpios([r]).length ? r : null;
+  }
+  /* los recordatorios con la misma forma que un evento: duran todo su día, como un examen */
+  function prepararRecordatorios(l) {
+    return recordatoriosLimpios(l).map(function (r) {
+      var d = parseDia(r.fecha);
+      return { id: r.id, tipo: "recordatorio", mio: true, titulo: r.titulo, fecha: r.fecha, date: d, due: new Date(d.getFullYear(), d.getMonth(), d.getDate(), 23, 59), s: r.asig ? sid(r.asig) : null, unidad: r.unidad || null };
+    });
+  }
+  /* lo que viene: exámenes, orales, entregas y tus recordatorios que siguen por delante, por fecha */
+  function proximas(evs, recs, n) {
+    return (evs || []).concat(prepararRecordatorios(recs)).filter(function (e) { return sigue(e, n); })
+      .sort(function (a, b) { return a.fecha < b.fecha ? -1 : a.fecha > b.fecha ? 1 : a.due - b.due; });
+  }
+
   return { DIAS: DIAS, MESES: MESES, TIPO: TIPO, pad: pad, may: may, escapar: escapar, sid: sid, clave: clave, parseDia: parseDia, hm: hm, difDias: difDias,
     ahoraDesde: ahoraDesde, reloj: reloj, inicioClase: inicioClase, prepararEventos: prepararEventos, pendientes: pendientes, sigue: sigue, proximoExamen: proximoExamen,
     cuentaAtras: cuentaAtras, partes: partes, faltan: faltan, h12: h12, h12r: h12r, hora: hora, rango: rango, formatoValido: formatoValido, diaRelativo: diaRelativo, fechaLarga: fechaLarga,
     semana: semana, infoDia: infoDia, progreso: progreso, planta: planta, formaPlanta: formaPlanta, resumenHoy: resumenHoy, examenDeHoy: examenDeHoy, notaVisible: notaVisible,
     coleccionLimpia: coleccionLimpia, estampar: estampar, refrescar: refrescar, marcarVistas: marcarVistas, palidez: palidez, diapositiva: diapositiva,
-    AGENDA_KEY: AGENDA_KEY, diaValido: diaValido, agendaValida: agendaValida, elegirAgenda: elegirAgenda };
+    AGENDA_KEY: AGENDA_KEY, diaValido: diaValido, agendaValida: agendaValida, elegirAgenda: elegirAgenda,
+    fechasLimpias: fechasLimpias, conFechas: conFechas, recordatoriosLimpios: recordatoriosLimpios, nuevoRecordatorio: nuevoRecordatorio, prepararRecordatorios: prepararRecordatorios, proximas: proximas };
 });

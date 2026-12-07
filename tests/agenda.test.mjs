@@ -49,3 +49,79 @@ test("la última agenda buena no va en la copia de seguridad", () => {
   const C = req("../assets/copia.js");
   assert.ok(C.RUIDO.has(L.AGENDA_KEY));
 });
+
+test("los JS de la app se pueden analizar (un error de comillas tira la app entera)", async () => {
+  const vm = await import("node:vm");
+  for (const f of ["app.js", "logica.js", "plan.js", "estudio.js", "sesion.js", "quiz.js"]) {
+    assert.doesNotThrow(() => new vm.Script(readFileSync(new URL("../app/" + f, import.meta.url), "utf8")), f);
+  }
+});
+
+test("fechas corregidas: solo ids y días válidos; la agenda recibida no cambia", () => {
+  assert.deepEqual(L.fechasLimpias({ "lab-examen-u2": "2026-12-10", "x y": "2026-12-10", malo: "2026-02-30", otro: 5 }), { "lab-examen-u2": "2026-12-10" });
+  assert.deepEqual(L.fechasLimpias(null), {}); assert.deepEqual(L.fechasLimpias([]), {});
+  const antes = JSON.stringify(AG);
+  const ent = AG.eventos.find((e) => e.cierre), ex = AG.eventos.find((e) => e.tipo === "examen");
+  const g = L.conFechas(AG, { [ent.id]: "2026-12-14", [ex.id]: "2026-12-15", "no-existe": "2026-12-16" });
+  assert.equal(JSON.stringify(AG), antes, "no muta");
+  const e2 = g.eventos.find((e) => e.id === ent.id), x2 = g.eventos.find((e) => e.id === ex.id);
+  assert.equal(e2.fecha, "2026-12-14"); assert.equal(e2.fechaAgenda, ent.fecha);
+  /* el cierre se mueve los mismos días (de 3 nov 23:59 con cierre el 4 a las 00:00 → 15 dic 00:00) */
+  assert.equal(e2.cierre, "2026-12-15T" + ent.cierre.split("T")[1]);
+  assert.equal(x2.fecha, "2026-12-15"); assert.equal(g.eventos.length, AG.eventos.length);
+  assert.equal(L.agendaValida(g), true);
+  const sin = L.conFechas(AG, { [ex.id]: ex.fecha });
+  assert.equal(sin.eventos.find((e) => e.id === ex.id), ex, "la misma fecha no cuenta como corregida");
+  const evs = L.prepararEventos(g), p = evs.find((e) => e.id === ex.id);
+  assert.equal(L.clave(p.date), "2026-12-15");
+});
+
+test("recordatorios: se crean, se limpian y duran todo su día, como un examen", () => {
+  assert.equal(L.nuevoRecordatorio({ titulo: "  ", fecha: "2026-12-10" }, "r1"), null);
+  assert.equal(L.nuevoRecordatorio({ titulo: "Bata", fecha: "10/12/2026" }, "r1"), null);
+  assert.equal(L.nuevoRecordatorio({ titulo: "Bata", fecha: "2026-12-10" }, "R mal"), null);
+  const r = L.nuevoRecordatorio({ titulo: "  Llevar   la bata ", fecha: "2026-12-10", asig: "lab", unidad: "lab2" }, "r1");
+  assert.deepEqual(r, { id: "r1", titulo: "Llevar la bata", fecha: "2026-12-10", asig: "lab", unidad: "lab2" });
+  assert.equal(L.nuevoRecordatorio({ titulo: "x".repeat(200), fecha: "2026-12-10" }, "r2").titulo.length, 80);
+  assert.deepEqual(L.recordatoriosLimpios([r, r, null, { id: "r3", titulo: "x", fecha: "mal" }, "z"]), [r], "fuera repetidos y rotos");
+  assert.deepEqual(L.recordatoriosLimpios("no"), []);
+  const [p] = L.prepararRecordatorios([r]);
+  assert.equal(p.tipo, "recordatorio"); assert.equal(p.mio, true); assert.equal(p.s, "lab");
+  assert.equal(L.sigue(p, new Date(2026, 11, 10, 23, 30)), true, "sigue todo el día");
+  assert.equal(L.sigue(p, new Date(2026, 11, 11, 0, 1)), false, "al día siguiente ya no");
+  assert.equal(L.prepararRecordatorios([{ id: "r9", titulo: "Ing", fecha: "2026-12-10", asig: "ingles" }])[0].s, "ing");
+});
+
+test("lo que viene: agenda con tus fechas y tus recordatorios, nada pasado, por fecha", () => {
+  const n = new Date(2026, 11, 8, 18, 0);
+  const evs = L.prepararEventos(AG);
+  const recs = [
+    { id: "r-ayer", titulo: "Ayer", fecha: "2026-12-07" },
+    { id: "r-hoy", titulo: "Hoy", fecha: "2026-12-08" },
+    { id: "r-luego", titulo: "Luego", fecha: "2027-01-20" },
+  ];
+  const l = L.proximas(evs, recs, n);
+  assert.ok(l.every((e) => L.sigue(e, n)), "nada pasado");
+  assert.ok(!l.some((e) => e.id === "r-ayer"));
+  assert.ok(l.some((e) => e.id === "r-hoy") && l.some((e) => e.id === "r-luego"));
+  assert.ok(!l.some((e) => e.fecha < "2026-12-08"));
+  for (let i = 1; i < l.length; i++) assert.ok(l[i - 1].fecha <= l[i].fecha, "ordenado");
+  /* un examen de hoy sigue en la lista aunque ya haya pasado su hora */
+  const ex = AG.eventos.find((e) => e.tipo === "examen");
+  const hoy = L.prepararEventos(L.conFechas(AG, { [ex.id]: "2026-12-08" }));
+  assert.ok(L.proximas(hoy, [], new Date(2026, 11, 8, 23, 0)).some((e) => e.id === ex.id));
+});
+
+test("tus fechas y recordatorios van en la copia de seguridad (tsapc:v2)", () => {
+  const S = req("../assets/store.js"), C = req("../assets/copia.js");
+  const m = new Map(), storage = { get length() { return m.size; }, key: (i) => [...m.keys()][i] ?? null, getItem: (k) => (m.has(k) ? m.get(k) : null), setItem: (k, v) => m.set(k, String(v)), removeItem: (k) => m.delete(k) };
+  const s = S.crear({ storage });
+  assert.ok(s.set("personal.fechas", { "lab-examen-u2": "2026-12-10" }));
+  assert.ok(s.set("personal.recordatorios", [{ id: "r1", titulo: "Bata", fecha: "2026-12-10" }]));
+  storage.setItem(L.AGENDA_KEY, JSON.stringify(AG));
+  const copia = C.construirCopia(storage, "x");
+  const v2 = JSON.parse(copia.claves[S.CLAVE]);
+  assert.deepEqual(v2.personal.fechas, { "lab-examen-u2": "2026-12-10" });
+  assert.equal(v2.personal.recordatorios[0].titulo, "Bata");
+  assert.ok(!(L.AGENDA_KEY in copia.claves));
+});

@@ -59,10 +59,14 @@
       .then(function (j) {
         var g = crudo(L.AGENDA_KEY), e = L.elegirAgenda(j, g);
         if (e.guardar && e.guardar !== g) { try { localStorage.setItem(L.AGENDA_KEY, e.guardar); } catch (_) {} }
-        if (e.agenda) { AG = e.agenda; EVS = L.prepararEventos(AG); } else if (!AG) agError = true;
+        if (e.agenda) { AG = e.agenda; rehacerEventos(); } else if (!AG) agError = true;
       })
       .then(function () { pintar(true); });
   }
+  /* lo tuyo en la agenda, solo en este móvil (y en la copia, porque va en tsapc:v2): fechas corregidas por id y recordatorios */
+  function misFechas() { return L.fechasLimpias(leer("personal.fechas", {})); }
+  function misRecs() { return L.recordatoriosLimpios(leer("personal.recordatorios", [])); }
+  function rehacerEventos() { EVS = AG ? L.prepararEventos(L.conFechas(AG, misFechas())) : []; }
   function prof(s) {
     if (!AG) return "";
     var a = (AG.asignaturas || []).filter(function (x) { return L.sid(x.id) === s; })[0];
@@ -644,7 +648,8 @@
   function itemsClave(cal, filtro) {
     var it = [];
     AG.calendario.forEach(function (c) { it.push({ k: c.fecha || c.desde, fin: c.hasta, txt: c.nota || L.TIPO[c.tipo] || c.tipo }); });
-    EVS.forEach(function (e) { it.push({ k: e.fecha, txt: A[e.s].nombre + " · " + e.titulo + (e.hora ? " · " + L.hora(e.hora, fmtHora()) : " · en clase"), s: e.s, ev: e }); });
+    EVS.forEach(function (e) { it.push({ k: e.fecha, txt: A[e.s].nombre + " · " + e.titulo + (e.hora ? " · " + L.hora(e.hora, fmtHora()) : " · en clase") + (e.fechaAgenda ? " · fecha corregida por ti" : ""), s: e.s, ev: e }); });
+    L.prepararRecordatorios(misRecs()).forEach(function (r) { it.push({ k: r.fecha, txt: (A[r.s] ? A[r.s].nombre + " · " : "") + r.titulo + " · tu recordatorio", s: A[r.s] ? r.s : null }); });
     it.sort(function (a, b) { return a.k < b.k ? -1 : a.k > b.k ? 1 : 0; });
     if (filtro) {
       var y = filtro.getFullYear() * 12 + filtro.getMonth();
@@ -707,7 +712,7 @@
         out += '<div class="mini"><h3>' + L.MESES[mo] + (mo === 0 || i === 0 ? " " + y : "") + '</h3><div class="mini-g" aria-hidden="true">' + g + "</div></div>";
       }
       return cab + '<div class="curso">' + out + "</div>" + LEYENDA_CAL.replace("</ul>", '<li><i class="l-ev"></i>Examen o entrega</li></ul>') +
-        '<section class="bloque-claves" aria-labelledby="hFc"><div class="sec-cab"><h2 id="hFc">Fechas clave</h2><span class="mano">lo pasado, en gris</span></div>' + itemsClave(AG.calendario, null) + "</section>";
+        '<section class="bloque-claves" aria-labelledby="hFc"><div class="sec-cab"><h2 id="hFc">Fechas clave</h2><span class="mano">lo pasado, en gris</span></div>' + itemsClave(AG.calendario, null) + "</section>" + tusFechas();
     }
     var y2 = calMes.getFullYear(), mo2 = calMes.getMonth(), off2 = (new Date(y2, mo2, 1).getDay() + 6) % 7, nd2 = new Date(y2, mo2 + 1, 0).getDate(), celdas = "";
     ["L", "M", "X", "J", "V", "S", "D"].forEach(function (x) { celdas += '<div class="dds" aria-hidden="true">' + x + "</div>"; });
@@ -724,7 +729,34 @@
       '<div class="mes-nav"><button class="boton icono secundario" type="button" data-mes="-1" aria-label="Mes anterior"' + (calMes <= MIN_M ? " disabled" : "") + ">" + ico("volver") + '</button><h2 aria-live="polite">' + L.may(L.MESES[mo2]) + " " + y2 + '</h2><button class="boton icono secundario" type="button" data-mes="1" aria-label="Mes siguiente"' + (calMes >= MAX_M ? " disabled" : "") + ">" + ico("siguiente") + "</button></div>" +
       '<div class="mes" role="list" aria-label="' + L.MESES[mo2] + " de " + y2 + '">' + celdas + "</div>" + LEYENDA_CAL +
       '<div class="rejilla"><section aria-labelledby="hEm"><div class="sec-cab"><h2 id="hEm">Este mes</h2><span class="mano">fechas que importan</span></div>' + itemsClave(AG.calendario, calMes) + "</section>" +
-      '<section aria-label="Nota del mes"><div class="nota"><span class="mano">' + esc(notaMes(calMes)) + "</span></div></section></div>";
+      '<section aria-label="Nota del mes"><div class="nota"><span class="mano">' + esc(notaMes(calMes)) + "</span></div></section></div>" + tusFechas();
+  }
+
+  /* lo que viene, con tus cambios: corregir la fecha de un examen o entrega, apuntar recordatorios y llevártelo al calendario del móvil */
+  var REC_ABIERTO = false;
+  function diaCorto(f) { var d = L.parseDia(f); return d.getDate() + " " + L.MESES[d.getMonth()].slice(0, 3); }
+  function tusFechas() {
+    var n = ahora(), hoyK = L.clave(n), lista = L.proximas(EVS, misRecs(), n);
+    var li = lista.map(function (e) {
+      var id = esc(e.id), quien = e.mio ? "Tu recordatorio" + (A[e.s] ? " · " + A[e.s].nombre : "") : A[e.s] ? A[e.s].nombre : "";
+      var extra = e.mio
+        ? '<button type="button" class="boton secundario" data-rec-borrar="' + id + '">Borrar<span class="sr"> el recordatorio ' + esc(e.titulo) + "</span></button>"
+        : '<details class="intencion-p"><summary>' + ico("siguiente", "pl-ico") + 'Corregir la fecha<span class="sr"> de ' + esc(e.titulo) + "</span></summary>" +
+          '<form class="intencion-f" data-fecha-form="' + id + '"><label for="fx-' + id + '">Fecha nueva</label><input id="fx-' + id + '" name="fecha" type="date" required min="' + hoyK + '" value="' + esc(e.fecha) + '"><button type="submit" class="boton secundario">Guardar fecha</button></form>' +
+          (e.fechaAgenda ? '<button type="button" class="boton secundario" data-fecha-quitar="' + id + '">Volver a la de la agenda (' + diaCorto(e.fechaAgenda) + ")</button>" : "") + "</details>";
+      return "<li" + (A[e.s] ? ' data-subject="' + esc(e.s) + '"' : "") + '><span class="t">' + L.may(L.fechaLarga(e.date)) + "</span><span><b>" + esc(e.titulo) + "</b>" +
+        (quien ? '<span class="ev-nota">' + esc(quien) + (e.fechaAgenda ? " · fecha corregida por ti" : "") + "</span>" : "") + extra + "</span></li>";
+    }).join("");
+    var opts = '<option value="">Nada en concreto</option><optgroup label="Asignaturas">' + D.ORDEN_ASIG.map(function (s) { return '<option value="s:' + s + '">' + esc(A[s].nombre) + "</option>"; }).join("") +
+      '</optgroup><optgroup label="Unidades">' + D.UNIDADES.map(function (u) { return '<option value="u:' + esc(u.id) + '">' + esc(u.codigo + " · " + u.tema) + "</option>"; }).join("") + "</optgroup>";
+    var nuevo = '<details class="intencion-p" id="recNuevo"' + (REC_ABIERTO ? " open" : "") + "><summary>" + ico("siguiente", "pl-ico") + "Añadir un recordatorio</summary>" +
+      '<form class="rec-f" data-rec-form><label for="recTit">Qué</label><input id="recTit" name="titulo" type="text" maxlength="80" required autocomplete="off">' +
+      '<label for="recDia">Día</label><input id="recDia" name="fecha" type="date" required min="' + hoyK + '">' +
+      '<label for="recDe">De qué asignatura o unidad (si quieres)</label><select id="recDe" name="de">' + opts + "</select>" +
+      '<button type="submit" class="boton">Apuntar recordatorio</button></form></details>';
+    return '<section class="tus-fechas" aria-labelledby="hTf"><div class="sec-cab"><h2 id="hTf" tabindex="-1">Lo que viene</h2><span class="mano">con tus cambios</span></div>' +
+      '<p class="sub">¿Ha cambiado una fecha en clase? Corrígela aquí. Tus cambios y recordatorios se quedan en este móvil y van en tu copia de seguridad.</p>' +
+      (li ? '<ul class="lista-dia">' + li + "</ul>" : '<p class="vacio-linea">' + ico("calendario") + "<span>Nada apuntado por delante.</span></p>") + nuevo + "</section>";
   }
 
   /* ================= ASIGNATURAS ================= */
@@ -1153,6 +1185,16 @@
     if (t.hasAttribute("data-pp")) return profeMarcar(t.getAttribute("data-pp"));
     if (t.hasAttribute("data-tengo")) { TANDA_MIN = +t.getAttribute("data-tengo"); repintarConFoco('[data-tengo="' + TANDA_MIN + '"]'); return decir(tandaAnuncio()); }
     if (t.hasAttribute("data-estima-borrar")) { var eb = t.getAttribute("data-estima-borrar"); if (ponerEstimacion(eb, null)) repintarConFoco('[data-estima="' + eb + '"] input'); return; }
+    if (t.hasAttribute("data-fecha-quitar")) {
+      var fq = misFechas(); delete fq[t.getAttribute("data-fecha-quitar")];
+      if (!guardar("personal.fechas", fq)) { aviso("No se ha podido guardar. Tus fechas siguen como estaban.", "error"); return; }
+      rehacerEventos(); repintarConFoco("#hTf"); return decir("Vuelve la fecha de la agenda.");
+    }
+    if (t.hasAttribute("data-rec-borrar")) {
+      var rb = t.getAttribute("data-rec-borrar"), rl = misRecs().filter(function (r) { return r.id !== rb; });
+      if (!guardar("personal.recordatorios", rl)) { aviso("No se ha podido guardar. Tus recordatorios siguen como estaban.", "error"); return; }
+      repintarConFoco("#hTf"); return decir("Recordatorio borrado.");
+    }
     if (t.getAttribute("data-accion") === "reintentar") { vista.innerHTML = cargando("Cargando la agenda"); return cargarAgenda(); }
     if (t.hasAttribute("data-ir")) { var d = document.getElementById(t.getAttribute("data-ir")); if (d) { abrirHasta(d); d.scrollIntoView({ block: "center", behavior: M.modo() === "completo" ? "smooth" : "auto" }); var c = d.querySelector(".casilla"); if (c) c.focus({ preventScroll: true }); } return; }
     if (t.hasAttribute("data-hora")) {
@@ -1186,6 +1228,23 @@
       if (!cu) { f.elements.cuando.focus(); return; }
       if (!ponerPref("cuando", cu)) { aviso("No se pudo guardar.", "error"); return; }
       repintarConFoco("[data-cuando-borrar]"); decir("Tu plan: " + cu + ", un rato.");
+    } else if (f.hasAttribute("data-fecha-form")) {
+      ev.preventDefault();
+      var fid = f.getAttribute("data-fecha-form"), fv = String(f.elements.fecha.value || ""), fo = misFechas();
+      if (!L.diaValido(fv) || fv < L.clave(ahora())) { aviso("Elige un día de hoy en adelante."); f.elements.fecha.focus(); return; }
+      var orig = ((AG && AG.eventos) || []).filter(function (e) { return e.id === fid; })[0];
+      if (orig && orig.fecha === fv) delete fo[fid]; else fo[fid] = fv;
+      if (!guardar("personal.fechas", fo)) { aviso("No se ha podido guardar. Tus fechas siguen como estaban.", "error"); return; }
+      rehacerEventos(); repintarConFoco('[data-fecha-quitar="' + fid + '"]', "#hTf"); decir("Fecha cambiada: " + L.fechaLarga(L.parseDia(fv)) + ".");
+    } else if (f.hasAttribute("data-rec-form")) {
+      ev.preventDefault();
+      var de = String(f.elements.de.value || ""), uu = de.indexOf("u:") === 0 ? D.UNIDADES.filter(function (u) { return u.id === de.slice(2); })[0] : null;
+      var r = L.nuevoRecordatorio({ titulo: f.elements.titulo.value, fecha: f.elements.fecha.value, asig: uu ? uu.s : de.indexOf("s:") === 0 ? de.slice(2) : null, unidad: uu ? uu.id : null }, "r" + Date.now().toString(36));
+      if (!r) { aviso("Pon qué es y el día."); (String(f.elements.titulo.value).trim() ? f.elements.fecha : f.elements.titulo).focus(); return; }
+      if (r.fecha < L.clave(ahora())) { aviso("Elige un día de hoy en adelante."); f.elements.fecha.focus(); return; }
+      var rs = misRecs(); rs.push(r);
+      if (!guardar("personal.recordatorios", rs)) { aviso("No se ha podido guardar. Prueba otra vez.", "error"); return; }
+      repintarConFoco("#recTit"); decir("Apuntado: " + r.titulo + ", " + L.fechaLarga(L.parseDia(r.fecha)) + ".");
     } else if (f.hasAttribute("data-tengo-form")) {
       ev.preventDefault();
       var m = Math.round(+f.elements.min.value);
@@ -1197,7 +1256,7 @@
   function abrirHasta(el) { for (var p = el; p && p !== vista; p = p.parentElement) if (p.tagName === "DETAILS" && !p.open) p.open = true; }
   document.addEventListener("toggle", function (ev) {
     var d = ev.target; if (!d || !d.id) return;
-    if (d.id === "masHoy") MAS_ABIERTO = d.open; else if (d.id === "ptPlegado") PT_ABIERTO = d.open;
+    if (d.id === "masHoy") MAS_ABIERTO = d.open; else if (d.id === "ptPlegado") PT_ABIERTO = d.open; else if (d.id === "recNuevo") REC_ABIERTO = d.open;
   }, true);
   function repintarConFoco(sel, alt) { pintar(true); var b = $(sel, vista) || (alt && $(alt, vista)); if (b) { abrirHasta(b); b.focus({ preventScroll: true }); } }
 
