@@ -31,6 +31,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { createRequire } from "node:module";
+import { conSeguridad } from "./csp.mjs";
 import { esc, pintaConcepto, pintaSeccion, pintaCajon, pintaToc, extrasPorDefecto, etiquetas, medidaJpeg } from "./html-a-contenido.mjs";
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -124,7 +125,7 @@ if (P.repaso) cambia(/const REVIEW=(\[[\s\S]*?\}\s*\]);/, () => "const REVIEW=" 
 if (P.unDia) cambia(/(else if\(N===1\)msg\.innerHTML=`<p class="note warn">)[\s\S]*?(<\/p>`)/, (m, a, b) => a + P.unDia + b, "aviso de 1 día");
 if (P.ultimoDia) cambia(/\(rng\?rng\+"[^"]*":"[^"]*"\):rng/, () => '(rng?rng+"' + P.ultimoDia[0] + '":"' + P.ultimoDia[1] + '"):rng', "último día");
 
-h = enfoque(h);
+h = conSeguridad(enfoque(h));
 
 /* ---------- los emojis de las piezas fijas: fuera de la vista, dentro del texto ----------
    Solo en las piezas de la página (etiquetas, títulos de sección, índice, nivel, fuente, «Cómo usar»), nunca en lo de la

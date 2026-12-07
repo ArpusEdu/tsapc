@@ -4,6 +4,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { conSeguridad } from "./csp.mjs";
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const u = process.argv[2];
@@ -30,13 +31,13 @@ let h = fs.readFileSync(ip, "utf8");
 const re = new RegExp('"' + u + '": \\{"key": "[^"]*", "total": \\d+\\}');
 if (re.test(h)) h = h.replace(re, '"' + u + '": {"key": "' + D.clave + '", "total": ' + total + "}");
 else h = h.replace("const PROG={", 'const PROG={"' + u + '": {"key": "' + D.clave + '", "total": ' + total + "}, ");
-fs.writeFileSync(ip, h);
+fs.writeFileSync(ip, conSeguridad(h));
 
 /* centro/index.html: blocks:[…] de la unidad */
 const cp = path.join(RAIZ, "centro", "index.html");
 let c = fs.readFileSync(cp, "utf8");
 const rc = new RegExp("(\\n  " + u.replace("-", "\\-") + ":\\{[^\\n]*?blocks:)\\[[^\\]]*\\]");
-if (rc.test(c)) { c = c.replace(rc, (m, a) => a + "[" + titulos.map((t) => "'" + t.replace(/'/g, "\\'") + "'").join(",") + "]"); fs.writeFileSync(cp, c); }
+if (rc.test(c)) { c = c.replace(rc, (m, a) => a + "[" + titulos.map((t) => "'" + t.replace(/'/g, "\\'") + "'").join(",") + "]"); fs.writeFileSync(cp, conSeguridad(c)); }
 else console.log("aviso: la unidad no está en centro/index.html");
 
 console.log(u, "·", total, "conceptos ·", titulos.length, "bloques · clave", D.clave);

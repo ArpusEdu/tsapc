@@ -2,6 +2,8 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-TpXaDEUrS3kf+1knW1jrpX8nF7Kq1JGOKLxE4kC9BRg=' 'sha256-Bn40j8H4tRttiFO1BDKNPb63DTdryllgx9sexAofJ0g=' 'sha256-RVZMbPo9HstLxg/GoV4sOTEn3AEtWuC5yfwfW9ol4MA='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="no-referrer">
 <script>/* La entrada es la app (Hoy, con la guía la primera vez). La portada antigua sigue en ?portada. Un enlace viejo a una unidad (#fisio2) lleva a esa unidad. */
 if(!/[?&]portada\b/.test(location.search)){var h=location.hash.slice(1);location.replace("app/"+(/^[a-z0-9-]+$/.test(h)?"#/unidad/"+h:""));}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">

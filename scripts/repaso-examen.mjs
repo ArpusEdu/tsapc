@@ -4,7 +4,7 @@
    - Lo de la profe sale tal cual de <unidad>/repaso/contenido.json (conceptos del rango «conceptos»).
    - El test de la profe sale de «impres» (rango «test»); las tarjetas, de app/preguntas/<unidad>.json (bloques de esos conceptos).
    - Mapa, casos con respuesta modelo, chuleta y plan son de Enfoque y van en datos.json. */
-import fs from "node:fs"; import path from "node:path"; import { fileURLToPath } from "node:url";
+import fs from "node:fs"; import path from "node:path"; import { fileURLToPath } from "node:url"; import { conSeguridad } from "./csp.mjs";
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const u = process.argv[2];
 if (!u || !/^[a-z0-9-]+$/.test(u)) { console.error("Uso: node scripts/repaso-examen.mjs <unidad>"); process.exit(1); }
@@ -129,5 +129,5 @@ ${tarjetas.map((t) => "<details><summary>" + esc(t.frente) + "</summary><div>" +
 </body>
 </html>
 `;
-fs.writeFileSync(path.join(RAIZ, u, "examen", "index.html"), html);
+fs.writeFileSync(path.join(RAIZ, u, "examen", "index.html"), conSeguridad(html));
 console.log(u + "/examen/index.html · " + cs.length + " conceptos, " + test.length + " del test, " + D.casos.length + " casos, " + tarjetas.length + " tarjetas");
