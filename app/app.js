@@ -529,9 +529,9 @@
     var flor = forma === "boton" ? '<g class="flor-p"><path class="tallo" d="M59 18 C59 12 60 8 59 4"/><ellipse class="flor-boton" cx="59" cy="5" rx="5" ry="7"/></g>'
       : forma === "flor" ? '<g class="flor-p" transform="translate(59 8)">' + [0, 72, 144, 216, 288].map(function (g) { return '<ellipse class="flor-petalo" cx="0" cy="-7" rx="4.5" ry="7" transform="rotate(' + g + ')"/>'; }).join("") + '<circle class="flor-centro" r="4"/></g>' : "";
     var desc = forma === "flor" ? "Planta en flor" : forma === "boton" ? "Planta con un botón a punto de abrirse" : "Planta dibujada con " + nd + (nd === 1 ? " hoja" : " hojas");
-    return '<div class="planta" id="planta" data-subject="sost" data-forma="' + forma + '"><svg viewBox="0 0 118 150" role="img" aria-labelledby="plT"><title id="plT">' + desc + ": " + nd + (nd === 1 ? " día con algo hecho" : " días con algo hecho") + ", crece con cada uno</title>' +
+    return '<div class="planta" id="planta" data-subject="sost" data-forma="' + forma + '"><svg viewBox="0 0 118 150" role="img" aria-labelledby="plT"><title id="plT">' + desc + ": " + nd + (nd === 1 ? " día con algo hecho" : " días con algo hecho") + ", crece con cada uno</title>" +
       '<path class="tallo" d="M59 118 C57 98 63 84 58 66 C54 50 62 36 59 18"/><g>' + hojas + "</g>" + flor + '<path class="maceta" d="M30 112 H88 L80 146 H38 Z"/><rect class="maceta-borde" x="26" y="106" width="66" height="12" rx="3"/></svg>' +
-      '<div><p>Crece con cualquier estudio: una sesión, el repaso, tarjetas, práctica o un bloque de Pomodoro, y al tachar una entrega. Un mal día no la seca: la planta espera a que vuelvas.</p></div></div>";
+      '<div><p>Crece con cualquier estudio: una sesión, el repaso, tarjetas, práctica o un bloque de Pomodoro, y al tachar una entrega. Un mal día no la seca: la planta espera a que vuelvas.</p></div></div>';
   }
 
   function tachar(btn) {
