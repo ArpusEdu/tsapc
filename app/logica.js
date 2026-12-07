@@ -227,9 +227,39 @@
     return d >= 30 ? 3 : d >= 14 ? 2 : d >= 7 ? 1 : 0;
   }
 
+  /* ---------- la agenda que llega: se comprueba antes de usarla ----------
+     Si llega bien, se guarda como «última buena» (AGENDA_KEY); si no (sin red, JSON roto o eventos mal hechos), se usa esa copia. */
+  var AGENDA_KEY = "tsapc:agenda-valida";
+  /* «2026-02-30» no es una fecha: se comprueba que el día existe */
+  function diaValido(s) { var d = parseDia(s); return !!d && clave(d) === s; }
+  function horaValida(s) { var m = /^(\d\d):(\d\d)$/.exec(String(s)); return !!m && +m[1] < 24 && +m[2] < 60; }
+  function agendaValida(j) {
+    if (!j || typeof j !== "object" || Array.isArray(j)) return false;
+    if (!j.curso || typeof j.curso !== "object" || !diaValido(j.curso.inicio) || !diaValido(j.curso.fin)) return false;
+    if (!Array.isArray(j.franjas) || !Array.isArray(j.horario) || !Array.isArray(j.calendario) || !Array.isArray(j.eventos)) return false;
+    if (!j.calendario.every(function (c) { return c && typeof c.tipo === "string" && (c.fecha ? diaValido(c.fecha) : diaValido(c.desde) && diaValido(c.hasta)); })) return false;
+    var ids = {};
+    return j.eventos.every(function (e) {
+      var ok = e && typeof e === "object" && typeof e.id === "string" && e.id && !ids[e.id] && typeof e.tipo === "string" && e.tipo &&
+        typeof e.asig === "string" && e.asig && typeof e.titulo === "string" && e.titulo && diaValido(e.fecha) &&
+        (e.hora == null || horaValida(e.hora)) &&
+        (e.cierre == null || (typeof e.cierre === "string" && diaValido(e.cierre.split("T")[0]) && horaValida(e.cierre.split("T")[1])));
+      if (ok) ids[e.id] = 1;
+      return ok;
+    });
+  }
+  /* red = lo que llegó (o null), guardada = el texto de la última buena (o null).
+     Devuelve { agenda, origen: "red" | "copia" | null, guardar: texto a guardar o null } */
+  function elegirAgenda(red, guardada) {
+    if (agendaValida(red)) return { agenda: red, origen: "red", guardar: JSON.stringify(red) };
+    var g = null; try { g = JSON.parse(guardada); } catch (_) {}
+    return agendaValida(g) ? { agenda: g, origen: "copia", guardar: null } : { agenda: null, origen: null, guardar: null };
+  }
+
   return { DIAS: DIAS, MESES: MESES, TIPO: TIPO, pad: pad, may: may, escapar: escapar, sid: sid, clave: clave, parseDia: parseDia, hm: hm, difDias: difDias,
     ahoraDesde: ahoraDesde, reloj: reloj, inicioClase: inicioClase, prepararEventos: prepararEventos, pendientes: pendientes, sigue: sigue, proximoExamen: proximoExamen,
     cuentaAtras: cuentaAtras, partes: partes, faltan: faltan, h12: h12, h12r: h12r, hora: hora, rango: rango, formatoValido: formatoValido, diaRelativo: diaRelativo, fechaLarga: fechaLarga,
     semana: semana, infoDia: infoDia, progreso: progreso, planta: planta, formaPlanta: formaPlanta, resumenHoy: resumenHoy, examenDeHoy: examenDeHoy, notaVisible: notaVisible,
-    coleccionLimpia: coleccionLimpia, estampar: estampar, refrescar: refrescar, marcarVistas: marcarVistas, palidez: palidez, diapositiva: diapositiva };
+    coleccionLimpia: coleccionLimpia, estampar: estampar, refrescar: refrescar, marcarVistas: marcarVistas, palidez: palidez, diapositiva: diapositiva,
+    AGENDA_KEY: AGENDA_KEY, diaValido: diaValido, agendaValida: agendaValida, elegirAgenda: elegirAgenda };
 });

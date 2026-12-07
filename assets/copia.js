@@ -11,8 +11,8 @@
   const MAX_BYTES = 5 * 1024 * 1024;   /* 5 MB: hay copias reales de más de 1 MB; bajar el límite podría impedir restaurarlas */
   const MAX_CLAVES = 5000, MAX_LARGO_CLAVE = 200;
   /* Ruido: solo la copia automática que crea el propio importador (evita copias dentro de copias). */
-  /* tsapc:backup-v1 y tsapc:v2-corrupto duplican claves que ya van en la copia */
-  const RUIDO = new Set([BACKUP_KEY, "tsapc:backup-v1", "tsapc:v2-corrupto"]);
+  /* tsapc:backup-v1 y tsapc:v2-corrupto duplican claves que ya van en la copia; tsapc:agenda-valida es la última agenda buena, se rehace sola */
+  const RUIDO = new Set([BACKUP_KEY, "tsapc:backup-v1", "tsapc:v2-corrupto", "tsapc:agenda-valida"]);
   const PELIGROSAS = new Set(["__proto__", "constructor", "prototype"]);
   /* Solo claves de tsapc. Añadir aquí cualquier prefijo nuevo que usen las páginas. */
   const PERMITIDAS = [

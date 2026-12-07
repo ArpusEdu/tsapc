@@ -50,12 +50,17 @@
 
   /* ---------- agenda (fetch) ---------- */
   var AG = null, EVS = [], agError = false;
+  /* lo que llega se comprueba (L.elegirAgenda): si está bien se guarda como última buena; si no, se usa esa copia sin avisar de nada */
   function cargarAgenda() {
     agError = false;
     return fetch(D.AGENDA_URL, { credentials: "same-origin" })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (j) { AG = j; EVS = L.prepararEventos(j); })
-      .catch(function () { agError = true; })
+      .catch(function () { return null; })
+      .then(function (j) {
+        var g = crudo(L.AGENDA_KEY), e = L.elegirAgenda(j, g);
+        if (e.guardar && e.guardar !== g) { try { localStorage.setItem(L.AGENDA_KEY, e.guardar); } catch (_) {} }
+        if (e.agenda) { AG = e.agenda; EVS = L.prepararEventos(AG); } else if (!AG) agError = true;
+      })
       .then(function () { pintar(true); });
   }
   function prof(s) {

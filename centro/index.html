@@ -649,6 +649,7 @@ html.flat.in-room .fhall{display:none}
 <div id="veil" aria-hidden="true"></div>
 <div id="wipe" aria-hidden="true"></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="../app/logica.js" defer></script>
 <script src="../assets/store.js" defer></script>
 <script>
 /* =========================================================
@@ -661,7 +662,14 @@ window.MCready = Promise.all([
   new Promise(function (res) { if (document.readyState !== 'loading') res(); else document.addEventListener('DOMContentLoaded', res, { once: true }); })
 ]).then(function (R) {
 'use strict';
-var AGJ = R[0];
+/* la agenda se comprueba (app/logica.js): si llega mal o no llega, la última buena guardada; si tampoco hay, la de aquí abajo */
+var AGJ = (function (L) {
+  if (!L) return R[0];
+  var g = null; try { g = localStorage.getItem(L.AGENDA_KEY); } catch (_) {}
+  var e = L.elegirAgenda(R[0], g);
+  if (e.guardar && e.guardar !== g) { try { localStorage.setItem(L.AGENDA_KEY, e.guardar); } catch (_) {} }
+  return e.agenda;
+})(window.CorteLogica);
 /* GSAP llega después de la primera pintura; hasta entonces los adornos se saltan
    (en equipos lentos las transiciones terminan a su hora: lagSmoothing(0) en cargarGsap) */
 var G = window.gsap || null;
