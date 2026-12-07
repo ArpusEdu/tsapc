@@ -1,0 +1,680 @@
+=== Diapositiva 1
+Tema 5 Extracción y purificación de ácidos nucleicos
+
+=== Diapositiva 2
+Contenidos
+1. Pretratamiento de las muestras biológicas. 2. Extracción de ácidos nucleicos. 3. Purificación de los ácidos nucleicos extraídos. 4. Sistemas automáticos de extracción y
+purificación de ácidos nucleicos. 5. Calidad y concentración de los ácidos
+nucleicos purificados. 6. Almacenamiento de los ácidos nucleicos
+purificados.
+
+=== Diapositiva 3
+¿Dónde podemos encontrar ácidos nucleicos?
+
+=== Diapositiva 4
+• Las membranas celulares son las estructuras que limitan las células y los orgánulos.
+• Estructura principal: bicapa lipídica.
+• Pared celular → existe en bacterias, hongos y células vegetales.
+
+=== Diapositiva 5
+• Para poder analizar ácidos nucleicos mediante técnicas de biología molecular, es necesario extraerlos del interior de las células.
+• Extracción y purificación de ácidos nucleicos:
+– Extracción → Conseguimos obtener los ácidos nucleicos para realizar diferentes técnicas de análisis..
+– Purificación → Eliminamos las sustancias y elementos que pueden interferir o afectar a los ácidos nucleicos extraídos.
+• La obtención de ácidos nucleicos purificados se desarrolla mediante un protocolo que consta de 3 fases:
+– I. Pretratamiento de la muestra – II. Extracción de ácidos nucleicos – III. Purificación de ácidos nucleicos.
+
+=== Diapositiva 6
+1. Pretratamiento de las muestras biológicas
+• Objetivo: obtener una suspensión celular de la muestra sobre la que se realizará la extracción y purificación.
+– Suspensión celular → Disoluciones formadas por células libres y agregados celulares que flotan dispersos en un medio líquido.
+• Muestras con las que se trabaja en biología molecular:
+– Sangre – Cultivos celulares – Tejidos animales o vegetales frescos – Tejidos fijados en formol e incluidos en parafina – Otras muestras como esputo, células de la mucosa oral o nasal,
+bacterias, etc.
+
+=== Diapositiva 7
+1.1. Sangre
+• La sangre es una de las muestras biológicas más habituales para estudiar los ácidos nucleicos de un individuo.
+• Para este estudio se tienden a purificar los leucocitos → células encargadas de la defensa del organismo.
+¿Por qué no se purifican glóbulos rojos (eritrocitos)?
+• No tienen material genético.
+• El grupo hemo de la hemoglobina (Hb) interfiere en técnicas de biología molecular (PCR) → Es
+Glóbulos rojos, eritrocitos o hematíes
+necesario eliminar la Hb mediante la lisis de los hematíes.
+
+=== Diapositiva 8
+Consideraciones sobre la obtención y conservación de la muestra de sangre:
+1. Para la obtención de ácidos nucleicos en una muestra de sangre, lo ideal es partir de sangre total anticoagulada con EDTA. La heparina y el citrato sódico también se pueden usar.
+1. La extracción de los ácidos nucleicos es conveniente realizarla en las 24 horas siguientes a la obtención de la muestra. Si no se realiza se puede conservar en refrigeración a 4 ºC durante 5 días.
+1. Si se van a aplicar técnicas que requieren moléculas de ADN intactas sin fragmentar la sangre no puede almacenarse en nevera más de 3 días → El ADN se degrada y se fragmenta.
+
+=== Diapositiva 9
+El pretratamiento más habitual en muestras de sangre consiste en:
+1. Lisis de los hematíes (hemólisis) → Consiste en romper los
+eritrocitos mediante un choque osmótico .
+Choque hipotónico para que las células se hinchen de agua y se rompan.
+II. Centrifugado de la muestra
+Se centrifuga la muestra y se obtiene un sedimento o pellet y un sobrenadante.
+
+=== Diapositiva 10
+III. Eliminación del sobrenadante → Consiste en eliminar la
+fracción líquida sobrenadante (plasma sanguíneo con Hb).
+IV. Conservación del pellet → En el sedimento habrán
+quedado los leucocitos. Con estos se continuará el proceso de extracción de ácidos nucleicos.
+centrifugar
+Sangre anticoagulada
+Pasar la muestra a los tubos de
+ensayo
+Añadir la solución para la
+lisis de los hematíes
+Eliminar el sobrenadante
+Conservar el pellet
+(leucocitos) nucleicos
+
+=== Diapositiva 11
+1.2. Cultivos celulares
+• Adecuados para realizar estudios genómicos y de expresión génica en determinadas condiciones y bajo ciertos estímulos.
+• Pretratamiento: recolección de las células, antes de seguir con la extracción de los ácidos nucleicos.
+
+=== Diapositiva 12
+En cultivos celulares se dan principalmente 2 situaciones:
+A.Cultivos en suspensión → Las células se encuentran dispersas en el medio de cultivo.
+Pretratamiento:
+• Recolectar en un tubo
+• Centrifugar
+• Eliminar el sobrenadante
+(medio de cultivo)
+• Lavar las células con tampón o suero
+fisiológico antes de iniciar la extracción y purificación de ADN o ARN.
+
+=== Diapositiva 13
+En cultivos celulares se dan principalmente 2 situaciones:
+B.Cultivos en monocapa → Las células crecen adheridas sobre un soporte sólido (plástico o vidrio).
+2 opciones de pretratamiento:
+1. Utilizar el propio frasco para la extracción
+• Retirar el medio de cultivo.
+• Lavar la monocapa de células con tampón o solución salina.
+• Iniciar in situ el procedimiento de extracción.
+
+=== Diapositiva 14
+2. Pasar la monocapa a un tubo
+• Despegar la monocapa de células de la base del frasco (2 técnicas):
+–De forma mecánica con raspador.
+–Por métodos enzimáticos → tras retirar el medio de
+cultivo y lavar la monocapa con tampón o solución salina, se incuban las células con una solución de tripsina.
+• Recolectar las células en un tubo
+• Lavar las células antes de continuar con la extracción (para eliminar la tripsina y otros elementos).
+
+=== Diapositiva 15
+1.3. Tejidos animales o vegetales frescos
+• La obtención de ácidos nucleicos a partir de tejidos frescos animales o vegetales requiere un pretratamiento previo de homogeneización.
+Tratamiento mecánico y/o químico que se realiza sobre un tejido fresco para liberar y disgregar sus células.
+• Tipos de homogeneización: – Mecánica ˙ Manual ˙ Automatizada – Química
+
+=== Diapositiva 16
+A.HOMOGENEIZACI Ó N MECÁNICA
+Consiste en triturar el tejido para pulverizarlo y liberar las células.
+A1. MANUAL:
+• Se realiza con mortero.
+• Se colocan los fragmentos de tejido en el mortero y se añade nitrógeno líquido.
+• Pulverizar los fragmentos congelados hasta conseguir un polvo fino.
+• Se deja evaporar el nitrógeno líquido.
+• El polvo obtenido se transfiere a un tubo para iniciar el proceso de extracción.
+
+=== Diapositiva 17
+A.HOMOGENEIZACI Ó N MECÁNICA Consiste en triturar el tejido para pulverizarlo y liberar las células. A2. AUTOMATIZADA:
+• Se realiza con máquinas o elementos mecánicos.
+• Esferas de vidrio o metal
+• Trituradores
+https://www.youtube.com/watch?v=olwyI7_EFNE
+
+=== Diapositiva 18
+B.HOMOGENEIZACIÓN QUÍMICA Consiste en disgregar el tejido mediante el uso de proteasas y detergentes para que las células se separen → se aplica sobre todo en muestras pequeñas.
+Proteasas Proteínas que rompen y degradan otras proteínas
+Detergentes Tienen una estructura similar a los lípidos. Por ello, en presencia de detergente, las membranas lipídicas se degradan y sus lípidos se combinan con el detergente.
+
+=== Diapositiva 19
+1.4. Tejidos fijados en formol e incluidos en parafina
+• El tejido fijado en formol e incluido en parafina es un material muy útil para la realización de estudios retrospectivos (aquellos de los que podemos sacar información de un tiempo pasado).
+• La calidad de los ácidos nucleicos recuperados suele ser peor que la de aquellos purificados a partir de tejidos frescos → El
+ADN se fragmenta durante el proceso de fijación.
+
+=== Diapositiva 20
+1.4. Tejidos fijados en formol e incluidos en parafina
+• Procedimiento:
+a. Cortar el tejido con el microtomo. b. Desparafinar (con xilol). c. Rehidratar (etanol → agua).
+d. El tejido desparafinado y rehidratado se somete a una homogeneización química similar a la descrita para tejidos frescos (proteasas y detergente).
+
+=== Diapositiva 21
+1.5. Otras muestras
+Cultivos de bacterias y levaduras
+• Cultivos en medio líquido: 1. Se centrifuga el tubo para eliminar el medio de cultivo sobrenadante. 2. El pellet se resuspende en el tampón de suspensión.
+• Colonias aisladas sobre un medio sólido: 1. Se recoge una colonia de la superficie de la placa con un asa de siembra estéril. 2. Se resuspende la colonia en el tampón de suspensión.
+
+=== Diapositiva 22
+1.5. Otras muestras
+Células de la mucosa oral
+En el mercado se encuentran soluciones y kits comerciales para la recogida y conservación de este tipo de células. Existen diversos sistemas de obtención:
+• Mediante raspado de la mucosa oral con cepillo. Directamente se sumerge el cepillo en una solución conservante para que las células se desprendan.
+• Mediante enjuague con una solución conservante.
+• Recolectando directamente saliva.
+
+=== Diapositiva 23
+1.5. Otras muestras
+Esputo
+• El esputo puede usarse como material de partida para detectar o confirmar la presencia de microorganismos patógenos causantes de infecciones respiratorias.
+• El pretratamiento consiste en la fluidificación con un agente mucolítico (NALC) → para disminuir la viscosidad.
+ESPUTO → mucosidad que proviene de las vías respiratorias inferiores y que puede ser expulsado mediante la tos.
+
+=== Diapositiva 24
+2. Extracción de ácidos nucleicos
+• Partimos de la suspensión celular obtenida en el pretratamiento.
+• Objetivo de la extracción: conseguir una solución en la que los ácidos nucleicos se encuentran libres.
+• El proceso de extracción implica 2 procesos: – La lisis celular para liberar los ácidos nucleicos. – La inactivación de nucleasas celulares (ADNasa y ARNasa) para evitar la degradación.
+• Ambos procesos se consiguen mediante la incubación de la suspensión celular con una solución de lisis.
+
+=== Diapositiva 25
+2.1. La solución de lisis
+• La composición de la solución de lisis depende del tipo de célula que se va a lisar. Puede incluir: – Detergentes – EDTA – Proteasas – Agentes caotrópicos.
+Detergentes
+• Desestructuran la bicapa lipídica de las membranas y desnaturalizan las proteínas que hay en ella.
+• El detergente más utilizado es el dodecil-sulfato-sódico (SDS).
+
+=== Diapositiva 26
+2.1. La solución de lisis
+EDTA
+• El EDTA es un agente quelante de cationes divalentes como el calcio (Ca2+) y el magnesio (Mg2+).
+• El Mg2+ es fundamental para la actividad de muchas enzimas.
+• En consecuencia, al atrapar los cationes de Mg2+ que hay en el
+medio, el EDTA inhibe (impide) la actividad de las ADNasas evitando así la degradación del ADN.
+
+=== Diapositiva 27
+2.1. La solución de lisis
+Proteasas
+• Proteínas que rompen y degradan otras proteínas.
+• Se emplean para:
+– Degradar las proteínas de la membrana celular, facilitando la rotura y disolución de las membranas.
+– Eliminar las nucleasas.
+
+=== Diapositiva 28
+2.1. La solución de lisis
+Agentes caotrópicos
+• Son agentes que desnaturalizan las macromoléculas rompiendo las interacciones intramoleculares (p.e. puentes de hidrógeno). Esto hace que esas moléculas pierdan su actividad.
+• En este caso se usan para inactivar las nucleasas.
+
+=== Diapositiva 29
+2.1. La solución de lisis
+Agentes caotrópicos
+• Son agentes que desnaturalizan las macromoléculas rompiendo las interacciones intramoleculares (p.e. puentes de hidrógeno). Esto hace que esas moléculas pierdan su actividad.
+• En este caso se usan para inactivar las nucleasas.
+
+=== Diapositiva 30
+2.2. Tratamiento en células con pared celular
+• La presencia de pared celular en bacterias, levaduras, hongos y células vegetales dificulta la lisis celular.
+• Para degradar esta pared son necesarios otros procesos o tratamientos: – Tratamientos enzimáticos – Tratamientos mecánicos – Tratamientos químicos (CTAB).
+
+=== Diapositiva 31
+2.2. Tratamiento en células con pared celular
+Tratamiento enzimático
+• Para degradar la pared se suelen emplear enzimas específicas que digieren los componentes de la pared: – Lisozima → Degrada la pared de bacterias (está presente en saliva, lágrimas, moco, etc.) – Liticasa → Degrada la pared de las células vegetales, levaduras y hongos.
+
+=== Diapositiva 32
+2.2. Tratamiento en células con pared celular
+Tratamiento mecánico
+• La pared se rompe mediante procesos mecánicos:
+– Sonicación → consiste en
+usar la energía del sonido (ultrasonidos) para agitar las partículas de una muestra, en este caso de la pared celular, y así romperla.
+– Ciclos de congelación descongelación
+
+=== Diapositiva 33
+2.2. Tratamiento en células con pared celular
+Tratamiento químico (CTAB)
+• El CTAB es una molécula que facilita la eliminación de polisacáridos abundantes en la pared celular (por ejemplo, la celulosa de las paredes vegetales).
+CTA B
+
+=== Diapositiva 34
+2.3. Verificación del resultado de la lisis
+• Es importante asegurarse de que se ha conseguido una solución homogénea que indique que el proceso ha sido eficiente. – Solución homogénea: que no tenga grumos, cuerpos celulares, etc.
+• Si la lisis no es eficiente → Prolongar el protocolo hasta conseguir una homogeneización completa.
+2.4. Importante en la extracción de ADN:
+• Importante eliminar el ARN de la muestra extraída porque puede interferir en estudios posteriores. – Uso de ARNasas → incubar a 37ºC durante 15-45 minutos.
+
+=== Diapositiva 35
+Contenidos
+1. Pretratamiento de las muestras biológicas. 2. Extracción de ácidos nucleicos. 3. Purificación de los ácidos nucleicos extraídos. 4. Sistemas automáticos de extracción y
+purificación de ácidos nucleicos. 5. Calidad y concentración de los ácidos
+nucleicos purificados. 6. Almacenamiento de los ácidos nucleicos
+purificados.
+
+=== Diapositiva 36
+3. Purificación de los ácidos nucleicos extraídos
+• Finalizada la lisis celular, los ácidos nucleicos se encuentran libres pero no solos → proteínas, sales minerales, componentes celulares solubles, reactivos de la extracción, etc. → Por ello, es necesario purificar los ácidos nucleicos.
+• Objetivo de la purificación: separar los ácidos nucleicos de los demás componentes del lisado celular.
+• Existen diversas técnicas de purificación:
+
+=== Diapositiva 37
+3.1. Purificación con solventes orgánicos
+• Fundamentación → la purificación con solventes orgánicos se basa en la distinta solubilidad (capacidad de una sustancia para disolverse en un líquido) de los componentes del lisado obtenido en la extracción.
+• Procedimiento → se divide en 4 fases:
+– I. Eliminación de compuestos solubles en solventes orgánicos. – II. Precipitación del ADN. – III. Lavado del ADN. – IV. Resuspensión del ADN.
+
+=== Diapositiva 38
+I. Eliminación de compuestos solubles en solventes orgánicos
+• El protocolo más habitual utiliza una combinación de fenol, cloroformo y alcohol isoamílico (25:24:1).
+• Se mezclan volúmenes iguales de lisado y reactivo y se agita con un vórtex.
+• El cloroformo disuelve los lípidos presentes en el lisado.
+• El fenol desnaturaliza y disuelve las proteínas presentes en el lisado.
+• Centrifugación:
+Fase orgánica
+Fase acuosa
+Fase orgánica
+
+=== Diapositiva 39
+II. Precipitación del ADN
+• La fase acuosa se transfiere a un tubo limpio y el ADN se precipita
+añadiendo un alcohol → p.e. etanol en frío.
+¿Por qué el ADN se precipita añadiendo un alcohol?
+El ADN tiene una carga negativa (-). En un medio acuoso, esta carga neta (-) hace que las moléculas de ADN se repelan entre sí y se rodeen de una capa hidratante de moléculas de agua que las estabilizan.
+El alcohol (agente deshidratante) elimina la capa hidratante que rodea las moléculas de ADN.
+
+=== Diapositiva 40
+Molécula de ADN rodeada por
+moléculas de agua.
+Interacción entre el grupo fosfato y las moléculas de agua.
+
+=== Diapositiva 41
+II. Precipitación del ADN
+• La fase acuosa se transfiere a un tubo limpio y el ADN se precipita
+añadiendo un alcohol y sal → p.e. isopropanol o etanol en frío.
+• Centrifugar
+• Tras centrifugar, el ADN sedimenta en el fondo del tubo y en el
+sobrenadante quedan todos los contaminantes del lisado de partida.
+• Eliminar el sobrenadante.
+Fase acuosa
+
+=== Diapositiva 42
+III. Lavado del ADN con etanol y secado
+• Una vez eliminado el sobrenadante en el paso anterior, el pellet de ADN se lava con etanol 70-95% y se vuelve a centrifugar x3
+• El ADN permanecerá en el pellet pero el resto de sales y posibles contaminantes son solubles en etanol, por lo que se eliminan con el sobrenadante.
+• Como el etanol interfiere en muchas técnicas de biología molecular, es necesario eliminar el sobrenadante.
+• El pellet de ADN se deja secar a temperatura ambiente.
+
+=== Diapositiva 43
+IV. Resuspensión del ADN
+• Una vez seco, es necesario rehidratar el ADN.
+• Para ello, se resuspende con agua milli-Q o un tampón de baja fuerza
+iónica a pH neutro. Como tampón se utiliza Tris-EDTA (TE).
+
+=== Diapositiva 44
+Resumiendo…
+Purificación con solventes orgánicos
+
+=== Diapositiva 45
+3.2. Precipitación con sales (saltingout)
+• Fundamentación → la precipitación con sales se basa en la precipitación de proteínas en presencia de altas concentraciones salinas. Las elevadas concentraciones de sales provocan que las proteínas formen agregados entre ellas y precipiten.
+• Procedimiento → se divide en 4 fases:
+– I. Precipitación de proteínas – II. Precipitación del ADN. – III. Lavado del ADN. – IV. Resuspensión del ADN.
+
+=== Diapositiva 46
+I. Precipitación de proteínas
+• Mezclar el lisado con una solución salina concentrada y centrifugar → Sedimentación de proteínas
+• En el sobrenadante quedan los ácidos nucleicos, sales y componentes hidrosolubles de lisado.
+Azul → Aminoácidos polares (hidrofílicos) Blanco → Aminoácidos apolares (hidrofóbicos)
+Proteínas plegadas
+Proteínas agregada s
+Sedimentan
+
+=== Diapositiva 47
+II. Precipitación del ADN
+• El sobrenadante del paso anterior se transfiere a un tubo limpio.
+• Añadir un volumen igual de isopropanol o etanol y mezclar suavemente
+para que precipite el ADN.
+ADN precipitado
+• Centrifugar
+• Tras centrifugar, el ADN sedimenta en el fondo del tubo.
+• Eliminar el sobrenadante.
+
+=== Diapositiva 48
+III. Lavado del ADN
+(*Igual que en la purificación con solventes orgánicos)
+• Una vez eliminado el sobrenadante, el pellet de ADN se lava con etanol 70-95% y se vuelve a centrifugar.
+• El ADN permanecerá en el pellet pero el resto de sales y contaminantes son solubles en etanol, por lo que se eliminan con el sobrenadante.
+• Como el etanol interfiere en muchas técnicas de biología molecular, es necesario eliminar el sobrenadante.
+• El pellet de ADN se deja secar a temperatura ambiente.
+IV. Resuspensión del ADN
+(*Igual que en la purificación con solventes orgánicos)
+• Una vez seco, es necesario rehidratar el ADN.
+• Para ello, se resuspende en agua milli-Q o tampón Tris-EDTA (TE).
+
+=== Diapositiva 49
+Resumiendo…
+Solución salina concentrada
+Precipitación con sales (saltingout)
+
+=== Diapositiva 50
+3.3. Cromatografía
+• Fundamentación → la cromatografía es un método físico de separación, por lo que permite la separación de los componentes (líquidos o gases) de una mezcla.
+• Elementos de una cromatografía: ○ Muestra o analito ○ Fase móvil: fase que se mueve en una dirección definida y que contiene la muestra. ○ Fase estacionaria: sustancia fija por la que se mueve la fase móvil, y provoca la separación de los componentes de la muestra.
+• Tipos de cromatografía: ○ A) Cromatografía de intercambio iónico ○ B) Cromatografía de adsorción
+Fase móvil Fase estacionaria
+
+=== Diapositiva 51
+A) Cromatografía de intercambio iónico
+Fase
+• Fundamentación → unión electrostática
+estacionaria
+reversible de iones en solución a grupos funcionales cargados que están unidos covalentemente a una fase estacionaria.
+Fase móvil
+https://www.youtube.com/watch?v=i4U4ndf2ayg
+– Si los grupos funcionales de la fase estacionaria tienen carga (+), se unen iones (-) (aniones).
+– Si los grupos funcionales tienen carga (-), se unen iones (+) (cationes).
+• Para la purificación de ácidos nucleicos se usa un intercambiador aniónico (con cargas +).
+– El ADN tiene carga negativa!
+– Al poner cargas positivas en la fase estacionaria el ADN se unirá.
+
+=== Diapositiva 52
+A) Cromatografía de intercambio iónico
+• En la cromatografía de intercambio iónico, la unión entre el intercambiador fijado en la fase estacionaria y la molécula de interés es reversible.
+• Esta unión dependerá del tipo de molécula que sea, de la concentración salina y el pH del medio.
+
+=== Diapositiva 53
+A) Cromatografía de intercambio iónico
+• Procedimiento: 1. La columna de cromatografía se carga con nuestra muestra, diluida en un tampón de baja salinidad (hasta paso 7)
+➔ En estas condiciones, los ácidos nucleicos tienen carga neta (-) y se unen a los grupos funcionales del intercambiador (tienen carga +).
+➔ Las proteínas, los polisacáridos y otros contaminantes del lisado con carga (+) no se unen al intercambiador y eluyen de la columna.
+Fase móvil
+Fase estacionari
+a
+
+=== Diapositiva 54
+A) Cromatografía de intercambio iónico
+• Procedimiento: 1I. La columna se lava con tampones de concentración salina creciente, con lo que se van eliminando aquellas moléculas que están unidas a la fase estacionaria, pero que tienen una carga neta (-) débil. (Paso 8)
+Tampón con mayor concentración salina
+Fase móvil
+Fase estacionari
+a
+
+=== Diapositiva 55
+A) Cromatografía de intercambio iónico
+Fase estacionaria
+Fase móvil
+ADN
+
+=== Diapositiva 56
+A) Cromatografía de intercambio iónico
+• Procedimiento:
+1II. El ADN se eluye de la columna con un tampón de máxima salinidad y alto pH. (Paso 9)
+IV. Precipitación y lavado de los ácidos nucleicos con isopropanol o
+etanol para eliminar las sales del tampón de elución. Se resuspenden en agua
+milli-Q o tampón TE.
+Tampón de máxima salinidad
+Fase móvil
+Fase estacionari
+a
+
+=== Diapositiva 57
+Resumiendo…
+Cromatografía de intercambio iónico
+Tampón de salinidad creciente
+Tampón de máxima salinidad
+ADN
+
+=== Diapositiva 58
+B) Cromatografía de adsorción
+• Fundamentación → consiste en la capacidad de pegarse (adsorción) de los ácidos nucleicos al vidrio y a la sílice (fase estacionaria) en presencia de sales caotrópicas. – Sales caotrópicas → Son sustancias que desorganizan las moléculas del agua, y por tanto, sus interacciones con otras moléculas disueltas. Ej.: urea, tiourea, cloruro de guanidinio.
+• En contacto con el agua, – La fase estacionaria (vidrio o sílice) se hidrata, de forma que se recubre de una capa de agua. – La muestra de ADN se hidrata, de forma que se recubre de una capa de agua.
+→ Las capas hidratantes de ambos elementos impiden la interacción entre ellas.
+
+=== Diapositiva 59
+B) Cromatografía de adsorción
+ADN
+H2 O
+Fase móvil
+Fase estacionaria (Sílice)
+
+=== Diapositiva 60
+B) Cromatografía de adsorción
+• Cuando al medio se añade una sal caotrópica, – La sal caotrópica atrae las moléculas de agua y retira las capas hidratantes de ambas estructuras. – De esta manera, se da la interacción entre ADN y fase estacionaria.
+AD N
+Sal caotrópic
+a
+H2 O
+
+=== Diapositiva 61
+B) Cromatografía de adsorción
+• Procedimiento: 1. La columna de cromatografía se carga con nuestra muestra, diluida en un tampón que tenga un agente caotrópico y se eluye Los ácidos nucleicos quedan unidos a la columna (adsorción)
+➔ Las proteínas y otros contaminantes del lisado se eluyen de la columna y se eliminan.
+1I. Lavar la columna de cromatografía con etanol 70%: para eliminar restos de contaminantes
+➔ Cargar la columna con etanol → centrifugar → eliminar lo eluido.
+➔ Para evitar que queden restos de alcohol, la columna vacía se somete a una nueva centrifugación y el tubo recolector se desecha.
+
+=== Diapositiva 62
+B) Cromatografía de adsorción
+• Procedimiento: 1II. Cargar columna con agua miliQ o tampón TE. De esta manera, las moléculas de ADN y la fase estacionaria se hidratan y se separan.
+➔ Dejar un periodo corto de incubación para que se produzca la hidratación.
+➔ Centrifugar ➔ En el tubo eppendorf se recolecta el ácido nucleico purificado.
+
+=== Diapositiva 63
+B) Cromatografía de adsorción
+
+=== Diapositiva 64
+Resumiendo…
++ sal caotrópica
+Cromatografía de adsorción
+Sal caotrópica
+Etanol
+Agua milli-Q/TE
+
+=== Diapositiva 65
+3.4. Purificación con esferas magnéticas
+• Fundamentación → la purificación mediante esferas magnéticas se basa
+en la unión de los ácidos nucleicos a microesferas magnéticas que pueden ser retenidas mediante un imán.
+○ Las microesferas suelen estar constituidas por nanopartículas de magnetita.
+Antes
+Después
+• Adsorción de ácidos nucleicos a esferas magnéticas:
+Las microesferas se recubren de grupos funcionales con alta afinidad por los ácidos nucleicos (p.e. sílice)
+
+=== Diapositiva 66
+3.4. Purificación con esferas magnéticas
+• Procedimiento:
+1. Las esferas se añaden al lisado junto con un agente caotrópico. ➔ De esta manera, los ácidos nucleicos se unen a la superficie de las esferas.
+II. El tubo que contiene la mezcla se coloca en un soporte con un imán.
+➔ Las esferas son atraídas por el imán y se agrupan en la zona de la pared del tubo.
+III. El resto del lisado, proteínas y componentes celulares
+contaminantes se eliminan mediante pipeteo. → lavar con etanol y retirarlo.
+IV. Añadir a las microesferes agua milli-Q o tampón TE. ➔ Así, los ácidos nucleicos se separan de las microseferas.
+
+=== Diapositiva 67
+Resumiendo…
+Purificación mediante microesferas magnéticas
+
+=== Diapositiva 68
+Resumiendo…
+Purificación mediante microesferas magnéticas
+Sal caotrópica
+Agua milli-Q TE
+
+=== Diapositiva 69
+Contenidos
+1. Pretratamiento de las muestras biológicas. 2. Extracción de ácidos nucleicos. 3. Purificación de los ácidos nucleicos extraídos. 4. Sistemas automáticos de extracción y
+purificación de ácidos nucleicos. 5. Calidad y concentración de los ácidos
+nucleicos purificados. 6. Almacenamiento de los ácidos nucleicos
+purificados.
+
+=== Diapositiva 70
+4. Automatización del proceso extracción y purificación
+• Ventajas:
+– Garantiza la obtención de ácidos nucleicos purificados.
+– Minimiza la contaminación por proteínas. – Evita la contaminación cruzada entre muestras. – Aporta rapidez.
+altamente
+Por todas estas razones, muchas de las metodologías descritas anteriormente se han automatizado.
+
+=== Diapositiva 71
+• Kits comerciales:
+https://www.qiagen.com/us/shop/sample-technologies/dna/genomic-dna/dneasy-blood-and-tissue-kit/ #orderinginformation https://www.thermofisher.com/es/es/home/life-science/dna-rna-purification-analysis/dnaextraction.html#
+
+=== Diapositiva 72
+Contenidos
+1. Pretratamiento de las muestras biológicas. 2. Extracción de ácidos nucleicos. 3. Purificación de los ácidos nucleicos extraídos. 4. Sistemas automáticos de extracción y
+purificación de ácidos nucleicos. 5. Calidad y concentración de los ácidos
+nucleicos purificados. 6. Almacenamiento de los ácidos nucleicos
+purificados.
+
+=== Diapositiva 73
+6. Calidad de los ácidos nucleicos purificados
+• Tras finalizar la purificación, es fundamental comprobar su calidad para experimentos posteriores.
+• La calidad de los ácidos nucleicos viene determinada por 3 parámetros: – Integridad. – Pureza. – Concentración.
+
+=== Diapositiva 74
+6.1 Integridad de los ácidos nucleicos
+• Def.: parámetro que determina si un ácido nucleico conserva
+su tamaño original o no.
+La mejor manera de valorar la integridad es realizar una
+electroforesis en gel de agarosa.
+• Dependiendo del tipo de ácido nucleico que hayamos
+purificado, el resultado de la electroforesis variará.
+https://www.youtube.com/watch?v=i4l-rVZ3--8
+https://www.youtube.com/watch?v=lCnge-2yPi0
+https://www.youtube.com/watch?v=NL1usCc0n38 Electroforesis en gel de agarosa | | UPV - YouTube
+
+=== Diapositiva 75
+• ADN genómico
+– En las muestras en las que el ADN haya mantenido su integridad, se obtendrá una banda única de ADN perfectamente definida.
+– Si el ADN se fragmenta o degrada, aparecerá una estela fluorescente o smear a lo largo de la calle de electroforesis.
+
+=== Diapositiva 76
+¿Qué ves aquí?
+ARN r 28S ARN r 18S ARNt, ARNr 5S
+🡨 🡨 🡨
+
+=== Diapositiva 77
+¿Qué ves aquí?
+🡨 🡨 🡪 🡪
+ADN FRAGMENTADO
+ADN FRAGMENTADO
+
+=== Diapositiva 78
+6.2 Pureza de los ácidos nucleicos
+• Definición: parámetro que determina la ausencia de posibles contaminantes.
+– La medida del grado de pureza se basa en la propiedad de los compuestos de absorber luz UV a diferentes longitudes de onda (nm).
+– Se mide gracias al ESPECTROFOTÓMETRO DE ABSORCIÓN
+Fuente constante de Luz
+(rango de longitudes de onda 10-400 nm)
+Dispersa el haz de luz en
+diferentes longitudes de
+onda
+Atraviesa la muestra ( absorbe una longitud de
+onda )
+Detector mide la radiación no absorbida por la muestra
+Espectros de absorción de las moléculas de la muestra
+
+=== Diapositiva 79
+6.2 Pureza de los ácidos nucleicos
+• ESPECTRO DE ABSORCIÓN:
+– Gráfico representado por el analizador del espectrofotómetro de absorción – Absorción de luz de una muestra medida a diferentes longitudes de onda. ○ Cada molécula de la muestra tendrá un espectro característico – Sirve para analizar cualitativamente las muestras
+
+=== Diapositiva 80
+Absorbancia máxima luz UV (nm)
+• Ácidos nucleicos: 260 nm.
+https://www.youtube.com/watch?v=gEAFnDFScZs
+• Contaminantes: – Carbohidratos o sales (230 nm) – ARN (260 nm, absorbe más que el ADN) – Proteínas o fenoles (280 nm) – Partículas en suspensión (320 nm) → TURBIDEZ
+Cálculo del grado de pureza de la muestra purificada:
+El cociente entre ambas absorbancias da una idea del grado de contaminación de la muestra
+Carbohidratos: A260/A230 A280
+Proteínas: A260/
+
+=== Diapositiva 81
+• Cociente A260 (adn) /A230 (carbohidratos o sales)
+• A260/A230= <1,5 →Contaminación sales o carbohidratos
+• A260/A230 = 1,5-2 → Pureza adecuada
+• Coc•ieAn2t60e/AA22806=0 >(a2dn→) C/Aon2c8e0nt(rparcoiótneíenleavoadfaedneolAeRs)N
+• A260/A280 = < 1,6 → Contaminación proteínas o fenoles
+• A260/A280 = 1.7 – 2 → Pureza adecuada
+• A260/A280 = > 2 → Concentración elevada de ARN
+Valores del cociente A260/A280 en el ARN En el caso de ARN se considera que tiene un grado de pureza
+adecuado cuando el valor del cociente está entre 1.8 y 2.1
+
+=== Diapositiva 82
+Si se requiere que el cálculo sea lo más exacto posible, hay que corregir el valor de absorbancia producido por las
+partículas en suspensión, TURBIDEZ de la muestra (restando el valor de 320 nm)
+(A260-A320 ) / (A230-A320 ) =
+• Analiza la pureza de las siguientes muestras:
+En las muestras en las que consideres que hay contaminación, explica cuáles pueden ser los posibles contaminantes y propón soluciones para
+eliminarlos.
+
+=== Diapositiva 83
+• Analiza la pureza de las siguientes muestras:
+
+=== Diapositiva 84
+6.3 Concentración de ácidos nucleicos
+• Definición: cantidad de ácido nucleico por unidad de volumen de solución final
+• Para el cálculo de los cocientes de pureza y concentración, la medida de la absorbancia se realiza sobre una dilución de la muestra.
+• Los métodos más utilizados para medir la concentración de una solución de ácidos nucleicos son la espectrofotometría de absorción y de fluorescencia.
+
+=== Diapositiva 85
+Espectrofotometría de absorción
+• Automático: Nanodrop →
+(Absorbancias y concentración ng/µl o µg/ml )
+• Manual → C = (A260 -A320) X Factor de Dilución X Factor de Conversión
+Más concentrada = Más absorbe
+Factor de conversión o Equivalencias de absorbancia
+(en cubetas de 1 cm de espesor de paso óptico)
+➔ 1 unidad de absorbancia o densidad óptica(OD) equivale a:
+– 50 ng/µl (µg/ml) de ADNds (ADN bicatenario). – 33 ng/µl (µg/ml )de ADNss (ADN monocatenario). – 40 ng/µl (µg/ml) de ARN.
+
+=== Diapositiva 86
+Espectrofotometría de absorción
+Ley de Lambert-Beer: Determina la concentración de una molécula
+en disolución, midiendo su absorbancia y conociendo su coeficiente de extinción molar a una determinada longitud de onda.
+Ɛ → Coeficiente de extinción molar, CONSTANTE PARA CADA SUSTANCIA
+(depende del nº dobles enlaces conjugados de una sustancia,, indica su Abs a una concentración de 1M para cubeta de 1cm ,varía según la longitud de onda)
+l → Longitud de la cubeta de medida (1cm) CONSTANTE
+A→ Absorbancia (directamente proporcional a la concentración de soluto)
+C→ Concentración de soluto
+https://www.youtube.com/watch?v=fXjP10sdmQU
+
+=== Diapositiva 87
+• EJERCICIO 1:
+En un tubo eppendorf tenemos 50 µl de una solución de
+ADN genómico humano. Para calcular su concentración se diluyen 5 µl de la solución con 195 µl de tampón TE y se mide la absorbancia de la dilución a 260 nm, 280 nm y 320 nm. Los valores obtenidos son los siguientes:
+A260 = 0,469 0,019
+A280 = 0,265
+A320 =
+Calcula: - La concentración de la solución original en ng/µl. - La pureza del ADN. - La cantidad total de ADN en µg en la solución original.
+
+=== Diapositiva 88
+• EJERCICIO 2:
+Para realizar una técnica de biología molecular necesitamos añadir a una mezcla de reacción 600 ng de ARN. En un tubo tenemos 10 µl de una solución de ARN cuya concentración no es desconocida. Se diluyen 4 µl de la solución con 196 µl de agua destilada y se mide su absorbancia a 260 nm, dando un valor de 0,125.
+• ¿Qué volumen de la solución original de ARN habrá que añadir a la mezcla de reacción?
+
+=== Diapositiva 89
+• EJERCICIO 1:
+• EJERCICIO 2:
+
+=== Diapositiva 90
+Contenidos
+1. Pretratamiento de las muestras biológicas. 2. Extracción de ácidos nucleicos. 3. Purificación de los ácidos nucleicos extraídos. 4. Sistemas automáticos de extracción y
+purificación de ácidos nucleicos. 5. Calidad y concentración de los ácidos
+nucleicos purificados. 6. Almacenamiento de los ácidos nucleicos
+purificados.
+
+=== Diapositiva 91
+7. Almacenamiento de los ácidos nucleicos
+• Condiciones para la integridad de las muestras
+– Uso de tubos tipo eppendorf o criotubos con cierre hermético y libres de nucleasas.
+– Se almacenan en frío:
+- Si las muestras se van a utilizar en 4-5 días, nevera de 4ºC. - Para tiempos mayores, congeladores -20 ºC y -80 ºC.
+– Conviene que los congeladores tengan sistemas de seguridad:
+- Sistema de monitorización y alarma por mal funcionamiento de CO2 y Tª. - Sistema de seguridad CO2 y temperatura que permita conservarlos en caso de avería.
+
+=== Diapositiva 92
+• Trazabilidad de las muestras
+La trazabilidad requiere un sistema de identificación adecuado de cada muestra:
+– Rotulación directa de los tubos (tintas indelebles, resistentes a solventes orgánicos).
+– Uso de etiquetas con codificación alfanumérica (deben aguantar temperaturas -80 ºC).
+– Uso de etiquetado con código de barras o de puntos. – Uso de tubos con codificación grabada en el propio tubo. – Las cajas de almacenamiento deben estar correctamente
+identificadas.
+
+=== Diapositiva 93
+

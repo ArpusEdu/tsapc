@@ -1,0 +1,1049 @@
+<!doctype html>
+<html lang="es" data-unit="gest3" data-subject="gest">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>/* tema elegido en «Mi mesa» de la app, antes de pintar (sin parpadeo). Solo lee. */try{var v=JSON.parse(localStorage.getItem("tsapc:v2")),t=v&&v.personal&&v.personal.prefs&&v.personal.prefs.tema;if(t==="papel"||t==="noche")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/corte/tokens.css">
+<link rel="stylesheet" href="../../assets/corte/base.css">
+<link rel="stylesheet" href="../../assets/corte/componentes.css">
+<link rel="stylesheet" href="../../assets/repaso-enfoque.css">
+<script>document.addEventListener("DOMContentLoaded",function(){var MCU=(location.pathname.replace(/index\.html$/,"").split("/").filter(Boolean).slice(-2)[0]||"");function mk(c){var a=document.createElement("a");a.className=c;a.href="../../app/#/unidad/"+encodeURIComponent(MCU);a.innerHTML='<svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-volver"/></svg>Volver a la unidad';return a}
+document.querySelectorAll('a.dt.big[href="../../"]').forEach(function(x){x.href="../../app/#/unidad/"+encodeURIComponent(MCU);x.textContent="\u2190 Volver a la unidad"});var top=document.querySelector(".mc-back");if(!top){top=mk("mc-back");document.body.insertBefore(top,document.body.firstChild)}
+var f=mk("mc-back mc-float");f.setAttribute("aria-label","Volver a la unidad en la app");(document.querySelector("main")||document.body).appendChild(f);
+function u(){f.classList.toggle("on",top.getBoundingClientRect().bottom<0)}addEventListener("scroll",u,{passive:true});u();});
+(function(){var PK="pos:"+location.pathname,tm;function sv(){try{localStorage.setItem(PK,String(Math.round(scrollY)))}catch(e){}}addEventListener("scroll",function(){clearTimeout(tm);tm=setTimeout(sv,250)},{passive:true});addEventListener("pagehide",sv);addEventListener("load",function(){if(location.hash)return;var y=0;try{y=+localStorage.getItem(PK)||0}catch(e){}if(y<300)return;setTimeout(function(){scrollTo(0,y);var d=document.createElement("div");d.className="aviso-pos";d.setAttribute("role","status");d.textContent="Seguimos donde lo dejaste";(document.querySelector("main")||document.body).appendChild(d);setTimeout(function(){d.classList.add("fuera")},2600);setTimeout(function(){d.remove()},3200)},60)});})();</script>
+<title>Gest 3 · La documentación en el laboratorio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="icon" href="../../assets/enfoque/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/enfoque/apple-touch-icon-180.png">
+<meta name="theme-color" content="#fbf8f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14132a" media="(prefers-color-scheme: dark)">
+</head>
+<body>
+
+<main class="wrap" id="principal">
+<header class="top"><div class="top-barra"><a class="mc-back" href="../../app/#/unidad/gest3"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-volver"/></svg>Volver a la unidad</a><a class="top-marca" href="../../app/#/hoy" aria-label="Enfoque: ir a Hoy"><img class="logo-papel" src="../../assets/enfoque/logo.svg" width="120" height="32" alt=""><img class="logo-noche" src="../../assets/enfoque/logo-noche.svg" width="120" height="32" alt=""></a></div>
+<div class="spec porta"><div class="porta-etq" aria-hidden="true"><span class="porta-cod">GEST 3</span><span class="porta-diap">Tema 3 · 3er examen</span></div><div class="porta-muestra"><p class="eyebrow"><i hidden>🧾 </i>Gestión de muestras · Tema 3</p>
+<h1>Repaso: identificación de la documentación en el laboratorio</h1>
+<p class="sub">Las diapositivas de la profe, tal cual y en orden · 8 bloques · 66 conceptos</p></div></div>
+<div class="legend"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE · 66</span></div></header><details class="how"><summary><i hidden>🧭 </i>Cómo usar este repaso</summary><div class="how-b"><p><b>Cada concepto tiene las mismas partes:</b> <i hidden>📍 </i>de dónde sale · <i hidden>📘 </i>qué significa cada palabra · <i hidden>📋 </i>lo que dice la profe · <i hidden>💡 </i>entiéndelo · <i hidden>🧠 </i>truco · <i hidden>❓ </i>ponte a prueba (si te sale, marca <b>Lo domino</b>).</p>
+<p><b>Colores:</b> los he puesto según lo que resaltan las diapositivas: <i class="nv nv1" role="img" aria-label="imprescindible"><i hidden>🔴</i></i> lo más destacado · <i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> el resto.</p><p><b>Botones:</b> ☰ <b>Índice</b> (abajo a la izquierda) · <i hidden>💡 </i><b>Tapar</b> (tapa las respuestas) · <i hidden>🃏 </i><b>Tarjetas</b> · <i hidden>🔎 </i><b>Buscar</b> · <b>Ponte a prueba</b> · <i hidden>📅 </i><b>Mi plan</b>.</p></div></details>
+<div class="bar">
+  <div class="row">
+    <select id="toc" aria-label="Ir a un bloque"><option value="">Ir a…</option><option value="b0">Bloque 1 · Recepción, registro y clasificación: la fase preanalítica</option><option value="b1">Bloque 2 · Las fases analítica y postanalítica</option><option value="b2">Bloque 3 · Sistemas informáticos y tipos de documentación</option><option value="b3">Bloque 4 · Los principios de la bioética</option><option value="b4">Bloque 5 · La legislación bioética</option><option value="b5">Bloque 6 · Protección de datos y autonomía del paciente</option><option value="b6">Bloque 7 · Historia clínica, registro y control en Anatomía Patológica</option><option value="b7">Bloque 8 · Presupuestos, suministros y almacén</option></select>
+    <div class="mode" role="group" aria-label="Modo"><button type="button" id="mRead" aria-pressed="true">Leer</button><button type="button" id="mTest" aria-pressed="false">Ponte a prueba</button></div>
+  </div>
+  <div class="row srow"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-buscar"/></svg><input type="search" id="q" placeholder="Buscar cualquier palabra" aria-label="Buscar en el repaso" autocomplete="off"></div>
+  <div class="res" id="res" hidden></div>
+  <div class="chips" role="group" aria-label="Filtrar por importancia">
+    <button type="button" class="chip" data-f="0" aria-pressed="true">Todos</button>
+    <button type="button" class="chip c1" data-f="1" aria-pressed="false"><i class="nv nv1" aria-hidden="true"></i>Imprescindibles</button>
+    <button type="button" class="chip c2" data-f="2" aria-pressed="false"><i class="nv nv2" aria-hidden="true"></i>Importantes</button>
+    <button type="button" class="chip c3" data-f="3" aria-pressed="false"><i class="nv nv3" aria-hidden="true"></i>Leer una vez</button>
+    <button type="button" class="chip" data-f="pend" aria-pressed="false">Me faltan</button>
+  </div>
+  <div class="prog"><span id="pText">Dominas 0</span><span id="pHint"></span></div>
+  <div class="pbar"><i id="pBar"></i></div>
+</div>
+<button type="button" class="planlink" id="planOpen"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-calendario"/></svg><span><b>Mi plan de estudio</b> · <span id="planToday">reparte el temario en los días que te quedan</span></span><svg class="ico flecha" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-siguiente"/></svg></button>
+
+
+<section class="blk" id="b0" data-min="58"><h2 class="blk-h"><span class="bn">BLOQUE 1</span><span class="bt">Recepción, registro y clasificación: la fase preanalítica</span><span class="bc"><i hidden>⏱ </i><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-reloj"/></svg>58 min · Conceptos 1–9 · 0 <i class="nv nv1" role="img" aria-label="imprescindible"><i hidden>🔴</i></i> · <b class="bd">0</b>/9 dominados</span></h2><article class="cpt lv2" id="c1" data-lv="2">
+<header class="c-h"><span class="c-n">1</span><h3>OBJETIVOS DEL TEMA</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 2</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>OBJETIVOS DEL TEMA</p><p>Conocer los sistemas de registro, recepción y clasificación de muestras</p><p>Saber aplicar los programas informáticos para la gestión de un laboratorio</p><p>Apoyarse en los estudios bioéticos para tomar decisiones</p><p>Averiguar la opinión de los expertos en bioética</p><p>Conocer las leyes de protección de datos</p><p>Conocer los protocolos establecidos para archivar la documentación y tramitarla</p></div>
+<figure><img src="img/d002-1.jpg" width="900" height="713" loading="lazy" decoding="async" alt="Imagen de la diapositiva 2"><figcaption>Imagen de la diapositiva 2</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 2 (OBJETIVOS DEL TEMA)?</p><label class="dom"><input type="checkbox" data-n="1"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c2" data-lv="2">
+<header class="c-h"><span class="c-n">2</span><h3>RECEPCIÓN, REGISTRO Y CLASIFICACIÓN DE LAS MUESTRAS</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 3</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><ul><li>RECEPCIÓN, REGISTRO Y CLASIFICACIÓN DE LAS MUESTRAS</li></ul><p>Las muestras analizadas llevan un proceso concreto para evitar pérdidas y procurar que la información llegue bien al personal sanitario y en último término al paciente.</p><p>Este proceso puede dividirse en 3 etapas:</p><ul><li>FASE PREANALÍTICA: abarca desde la solicitud de análisis hasta la recepción en el laboratorio</li><li>FASE ANALÍTICA: en esta etapa se analizará la muestra</li><li>FASE POSTANALÍTICA: interpretación y validación por los expertos de los resultados</li></ul></div>
+<figure><img src="img/d003-1.jpg" width="768" height="1024" loading="lazy" decoding="async" alt="Imagen de la diapositiva 3"><figcaption>Imagen de la diapositiva 3</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 3 (RECEPCIÓN, REGISTRO Y CLASIFICACIÓN DE LAS MUESTRAS)?</p><label class="dom"><input type="checkbox" data-n="2"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c3" data-lv="2">
+<header class="c-h"><span class="c-n">3</span><h3>1.1 FASE PREANALÍTICA</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 4</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>1.1 FASE PREANALÍTICA</p><p>Es la fase del análisis que más está sometida a error, aunque se intente automatizarlo todo y reducir el tiempo que ocupa el proceso.</p><p>Desde la solicitud hasta el análisis, la muestra pasa por varias etapas:</p><p>SOLICITUD DE ANÁLISIS</p><p>OBTENCIÓN DE MUESTRA O MUESTREO</p><p>TRANSPORTE Y CONSERVACIÓN</p><p>RECEPCIÓN EN LABORATORIO</p><p>TRATAMIENTO ANALÍTICO</p></div>
+<figure><img src="img/d004-1.jpg" width="315" height="387" loading="lazy" decoding="async" alt="Imagen de la diapositiva 4"><figcaption>Imagen de la diapositiva 4</figcaption></figure>
+<figure><img src="img/d004-2.jpg" width="270" height="316" loading="lazy" decoding="async" alt="Imagen de la diapositiva 4"><figcaption>Imagen de la diapositiva 4</figcaption></figure>
+<figure><img src="img/d004-3.jpg" width="270" height="262" loading="lazy" decoding="async" alt="Imagen de la diapositiva 4"><figcaption>Imagen de la diapositiva 4</figcaption></figure>
+<figure><img src="img/d004-4.jpg" width="361" height="305" loading="lazy" decoding="async" alt="Imagen de la diapositiva 4"><figcaption>Imagen de la diapositiva 4</figcaption></figure>
+<figure><img src="img/d004-5.jpg" width="317" height="315" loading="lazy" decoding="async" alt="Imagen de la diapositiva 4"><figcaption>Imagen de la diapositiva 4</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 4 (1.1 FASE PREANALÍTICA)?</p><label class="dom"><input type="checkbox" data-n="3"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c4" data-lv="2">
+<header class="c-h"><span class="c-n">4</span><h3>1.1.1 Solicitud</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 5</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>1.1.1 Solicitud</p><p>La solicitud de una prueba analítica implica varios servicios y departamentos</p><p>Es muy importante un sistema informatizado que gestione las solicitudes</p><p>Es el personal médico el que decide qué prueba o análisis se debe llevar a cabo para realizar el diagnóstico o seguimiento de una enfermedad</p><p>Después de su decisión se realiza un volante marcado con el número de HCL</p><p>Con la gestión electrónica de solicitudes podemos comprobar el estado de la misma</p><p>Los comandos cambian según el programa utilizado pero la estructura es semejante y más o menos será parecida a:</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 5 (1.1.1 Solicitud)?</p><label class="dom"><input type="checkbox" data-n="4"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c5" data-lv="2">
+<header class="c-h"><span class="c-n">5</span><h3>1.1.2 Obtención de la muestra</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 6</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>1.1.2 Obtención de la muestra</p><p>Una vez que el médico solicita el análisis, el personal de enfermería será el encargado de tomar la muestra</p><p>Según el tipo de muestra que se quiera analizar, la forma de obtenerla se realiza de una manera determinada:</p><ul><li>Muestras de sangre</li><li>Muestras de orina</li><li>Muestras destinadas a estudios microbiológicos</li><li>Otros tipos de fluidos biológicos: líquido sinovial, pulmonar, amniótico, esputo, heces, etc.</li><li>Muestras de tejidos</li><li>Otras muestras como piel, pelo, uñas, etc.</li></ul></div>
+<figure><img src="img/d006-1.jpg" width="644" height="769" loading="lazy" decoding="async" alt="Imagen de la diapositiva 6"><figcaption>Imagen de la diapositiva 6</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 6 (1.1.2 Obtención de la muestra)?</p><label class="dom"><input type="checkbox" data-n="5"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c6" data-lv="2">
+<header class="c-h"><span class="c-n">6</span><h3>Diapositiva 7</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 7</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><ul><li>La muestra se toma y se registra informáticamente mediante un código de solicitud relacionado con el Número de Historia Clínica (NHC)</li><li>Normalmente, el sistema lo registra mediante un código de barras para su fácil lectura e introducción en el sistema mediante un escáner</li><li>Con ello también se persigue reducir el número de errores</li></ul></div>
+<figure><img src="img/d007-1.jpg" width="891" height="749" loading="lazy" decoding="async" alt="Imagen de la diapositiva 7"><figcaption>Imagen de la diapositiva 7</figcaption></figure>
+<figure><img src="img/d007-2.jpg" width="439" height="455" loading="lazy" decoding="async" alt="Imagen de la diapositiva 7"><figcaption>Imagen de la diapositiva 7</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 7 (Diapositiva 7)?</p><label class="dom"><input type="checkbox" data-n="6"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c7" data-lv="2">
+<header class="c-h"><span class="c-n">7</span><h3>1.1.3. Transporte y conservación</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 8</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>1.1.3. Transporte y conservación</p><p>Otra subetapa crítica del proceso corresponde al transporte y conservación de la muestra durante el mismo</p><p>Lo ideal para la mayor parte de las muestras es obtenerla e inmediatamente procesarla</p><p>Dificultades:</p><ul><li>Los servicios esperan a acumular muestras para analizar, salvo que esta sea urgente</li><li>No todos los centros donde se recogen muestras disponen de servicios de análisis</li><li>Para poder trasportar las muestras son necesarios métodos que las conserven en perfecto estado</li><li>No todas las muestras se conservan ni tratan de la misma manera</li><li>La degradación biológica en muchas ocasiones compromete el análisis</li></ul></div>
+<figure><img src="img/d008-1.jpg" width="678" height="452" loading="lazy" decoding="async" alt="Imagen de la diapositiva 8"><figcaption>Imagen de la diapositiva 8</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 8 (1.1.3. Transporte y conservación)?</p><label class="dom"><input type="checkbox" data-n="7"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c8" data-lv="2">
+<header class="c-h"><span class="c-n">8</span><h3>1.1.4. Recepción en el laboratorio</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 9</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>1.1.4. Recepción en el laboratorio</p><p>En prácticamente todos los laboratorios de análisis hay un habitáculo previo en el que se reciben las muestras, se ordenan y se envían al laboratorio específico de análisis.</p><p>El esquema de la recepción de muestras es:</p><p>CLASIFICACIÓN DE LA MUESTRA</p><ul><li>En la recepción se vuelve a registrar y se actualiza el estado del programa de gestión.</li><li>Se clasifica el tipo de muestra y el tipo de análisis.</li></ul><p>FORMACIÓN DE ALÍCUOTAS</p><p>(porción representativa de la muestra)</p><p>Las muestras se fraccionan con varias finalidades.</p><p>Los objetivos son:</p><ul><li>Repartir la muestra para varios análisis.</li><li>Conservar una alícuota para un análisis posterior, por si hubiera que repetirlo.</li><li>Verificar el resultado.</li><li>Servir para una futura investigación, una vez firmado el consentimiento informado.</li></ul><p>DISTRIBUCIÓN AL ÁREA ESPECÍFICA DE ANÁLISIS</p><ul><li>Se recoge en el mismo lugar en el que se analiza.</li><li>Se sitúa en la cadena de montaje de análisis.</li><li>Se lleva debidamente conservada y etiquetada.</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 9 (1.1.4. Recepción en el laboratorio)?</p><label class="dom"><input type="checkbox" data-n="8"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c9" data-lv="2">
+<header class="c-h"><span class="c-n">9</span><h3>1.1.5. Tratamiento de la muestra</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 10</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>1.1.5. Tratamiento de la muestra</p><p>Lo importante es intentar que el tratamiento previo al análisis de la muestra sea mínimo o ninguno, en el caso de que pudiera darse el análisis directo.</p><p>Si se tuviese que tratar la muestra se recurre a los métodos clásicos</p></div>
+<figure><img src="img/d010-1.jpg" width="703" height="370" loading="lazy" decoding="async" alt="Imagen de la diapositiva 10"><figcaption>Imagen de la diapositiva 10</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 10 (1.1.5. Tratamiento de la muestra)?</p><label class="dom"><input type="checkbox" data-n="9"> Lo domino</label></div>
+</div></article>
+</section>
+<section class="blk" id="b1" data-min="46"><h2 class="blk-h"><span class="bn">BLOQUE 2</span><span class="bt">Las fases analítica y postanalítica</span><span class="bc"><i hidden>⏱ </i><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-reloj"/></svg>46 min · Conceptos 10–16 · 0 <i class="nv nv1" role="img" aria-label="imprescindible"><i hidden>🔴</i></i> · <b class="bd">0</b>/7 dominados</span></h2><article class="cpt lv2" id="c10" data-lv="2">
+<header class="c-h"><span class="c-n">10</span><h3>1.2. FASE ANALÍTICA</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 11</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>1.2. FASE ANALÍTICA</p><p>Una vez que tenemos la muestra alicuotada y tratada, se procede al análisis</p><p>La mayor parte de los análisis de laboratorio se realiza en robots automatizados y conectados al sistema electrónico mediante un código para que el envío de datos sea rápido</p><p>Hay ciertos procedimientos analíticos que necesitan personal especializado para su análisis y equipos especiales</p><p>EJEMPLO: Las muestras que van destinadas al servicio de anatomía patológica necesitan también ser tratadas y preparadas para su análisis por microscopio, por parte del patólogo</p><p>En los laboratorios existen protocolos establecidos para el análisis de puesta a punto que se realiza de forma rutinaria</p></div>
+<figure><img src="img/d011-1.jpg" width="320" height="240" loading="lazy" decoding="async" alt="Imagen de la diapositiva 11"><figcaption>Imagen de la diapositiva 11</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 11 (1.2. FASE ANALÍTICA)?</p><label class="dom"><input type="checkbox" data-n="10"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c11" data-lv="2">
+<header class="c-h"><span class="c-n">11</span><h3>Los procedimientos normalizados de trabajo (PNT) recogen</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 12</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>Los procedimientos normalizados de trabajo (PNT) recogen:</p><p>La metodología del trabajo</p><p>La técnica</p><p>Equipos instrumentales…</p><p>Un PNT consta de:</p><p>Título</p><p>Descripción: descripción del equipo</p><p>Fundamento físico en el que se apoya</p><p>Normas de buen funcionamiento</p><p>Aplicaciones concretas</p><p>Documentos que acompañan al equipo, como datos del fabricante y garantía de calidad</p><p>Pueden llevar un anexo con el registro de los controles de calidad.</p><p>Los PNT de los laboratorios son parte de la propiedad intelectual de los laboratorios, se trabaja con ellos para intentar cometer el mínimo error posible. Es obligatorio leer bien estos PNT y tenerlos siempre presentes a la hora de trabajar</p><p>En el caso de que se modifique algo del PNT, debería comunicarse al comité que lo autorizó.</p><p>Si se ha modificado mucho, lo mejor es hacer una versión nueva del PNT</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 12 (Los procedimientos normalizados de trabajo (PNT) recogen)?</p><label class="dom"><input type="checkbox" data-n="11"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c12" data-lv="2">
+<header class="c-h"><span class="c-n">12</span><h3>Diapositiva 13</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 13</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>PNT: Uso del Microscopio Óptico en el Laboratorio de Anatomía Patológica</p><p>EJEMPLO</p><p>1. Título: Uso, manejo y mantenimiento básico del microscopio óptico.</p><p>2. Descripción: Este procedimiento describe el modo correcto de utilización, limpieza y conservación del microscopio óptico empleado para la observación de preparaciones histológicas en el laboratorio de Anatomía Patológica. Su aplicación garantiza la calidad de la observación y la durabilidad del equipo.</p><p>3. Fundamento físico: El microscopio óptico se basa en la amplificación de la imagen mediante lentes convergentes y en el principio de refracción de la luz. La luz atraviesa la muestra y las lentes del objetivo y ocular amplifican la imagen, permitiendo observar estructuras celulares y tisulares invisibles al ojo humano.</p><p>4. Normas de buen funcionamiento: Encender la fuente de luz y ajustar la intensidad antes de colocar la muestra. Usar siempre el objetivo de menor aumento para enfocar inicialmente. Ajustar el condensador y el diafragma para optimizar la iluminación. No tocar las lentes con los dedos; usar papel especial o gamuza para limpieza óptica. Después de usar, bajar la platina, colocar el objetivo de menor aumento y cubrir el microscopio con su funda. Verificar periódicamente el estado de las lámparas y el cableado eléctrico.</p><p>5. Aplicaciones concretas: Observación de cortes histológicos teñidos (Hematoxilina-Eosina, PAS, etc.). Identificación de alteraciones celulares (displasias, neoplasias, inflamaciones). Revisión de extensiones citológicas. Control de calidad de tinciones antes de diagnóstico.</p><p>6. Documentos que acompañan al equipo: Manual del fabricante. Certificado de calibración y garantía. Registro de mantenimiento preventivo. Ficha de control de limpieza y uso.</p></div>
+<figure><img src="img/d013-1.jpg" width="393" height="508" loading="lazy" decoding="async" alt="Imagen de la diapositiva 13"><figcaption>Imagen de la diapositiva 13</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 13 (Diapositiva 13)?</p><label class="dom"><input type="checkbox" data-n="12"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c13" data-lv="2">
+<header class="c-h"><span class="c-n">13</span><h3>Diapositiva 14</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 14</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"></div>
+<figure><img src="img/d014-1.jpg" width="900" height="206" loading="lazy" decoding="async" alt="Imagen de la diapositiva 14"><figcaption>Imagen de la diapositiva 14</figcaption></figure>
+<figure><img src="img/d014-2.jpg" width="861" height="450" loading="lazy" decoding="async" alt="Imagen de la diapositiva 14"><figcaption>Imagen de la diapositiva 14</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 14 (Diapositiva 14)?</p><label class="dom"><input type="checkbox" data-n="13"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c14" data-lv="2">
+<header class="c-h"><span class="c-n">14</span><h3>Diapositiva 15</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 15</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><div class="tw"><table><tbody><tr><td>CONCEPTOS</td><td>DEFINICIÓN</td><td>EJEMPLO</td></tr><tr><td>EXACTITUD</td><td>Indica lo cerca que está el resultado del valor real.</td><td>Si la concentración real de glucosa es 100 mg/dL y el resultado del laboratorio es 99 mg/dL, el análisis es muy exacto.</td></tr><tr><td>PRECISIÓN</td><td>Es la repetibilidad de los resultados cuando se analiza la misma muestra varias veces.</td><td>Si se mide la misma muestra tres veces y da 98, 99 y 100 mg/dL, el método es preciso.</td></tr><tr><td>SENSIBILIDAD</td><td>Es la capacidad del método para detectar pequeñas cantidades del analito (la sustancia que se quiere medir).</td><td>Un test de orina casero (tira reactiva) puede detectar hCG a partir de 20-25 mUI/mL: sensibilidad BAJA. Un análisis de sangre en laboratorio puede detectar hCG desde 5 mUI/mL: sensibilidad ALTA.</td></tr><tr><td>SELECTIVIDAD</td><td>Es la capacidad del método para medir únicamente el analito de interés, sin que otras sustancias interfieran.</td><td>Un test que mide glucosa sin verse afectado por la presencia de fructosa o ácido úrico es selectivo.</td></tr><tr><td>ROBUSTEZ</td><td>Es la capacidad del método para resistir pequeñas variaciones en las condiciones experimentales (como temperatura, pH, tiempo, operador, etc.) sin afectar significativamente a los resultados.</td><td>Si un método sigue dando resultados correctos aunque cambie ligeramente la temperatura del equipo, es robusto.</td></tr><tr><td>CALIBRACIÓN</td><td>Es el ajuste y verificación de los instrumentos o equipos de medición utilizando patrones conocidos, para asegurar que den resultados correctos.</td><td>Calibrar un espectrofotómetro con soluciones patrón antes de analizar las muestras.</td></tr></tbody></table></div></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 15 (Diapositiva 15)?</p><label class="dom"><input type="checkbox" data-n="14"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c15" data-lv="2">
+<header class="c-h"><span class="c-n">15</span><h3>1.3 FASE POSTANALÍTICA</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 16</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>1.3 FASE POSTANALÍTICA</p><p>Para que el resultado tenga validez tiene que pasar y superar esta etapa</p><p>Una vez completado el análisis, un experto o conjunto de expertos hace una revisión y validación</p><p>Validación por parte del experto analista y su interpretación desde el punto de vista químico, bioquímico, microbiológico y citológico</p><p>Validación por parte del equipo médico: una vez que el experto en análisis otorga validez el médico lo valida, interpreta clínicamente junto con un conjunto de datos y exploraciones de interés del paciente.</p><p>En el caso de anatomía patológica es el PATÓLOGO el que directamente, después de analizar la muestra, le da validez e interpretación clínica.</p></div>
+<figure><img src="img/d016-1.jpg" width="447" height="447" loading="lazy" decoding="async" alt="Imagen de la diapositiva 16"><figcaption>Imagen de la diapositiva 16</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 16 (1.3 FASE POSTANALÍTICA)?</p><label class="dom"><input type="checkbox" data-n="15"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c16" data-lv="2">
+<header class="c-h"><span class="c-n">16</span><h3>VALIDACIÓN EN LA FASE POSTANALÍTICA</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 17</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>VALIDACIÓN EN LA FASE POSTANALÍTICA</p><p>ANALISTA</p><p>EQUIPO MÉDICO</p><p>Químico</p><p>Bioquímico</p><p>Microbiológico</p><p>Citológico</p><p>Clínicamente</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 17 (VALIDACIÓN EN LA FASE POSTANALÍTICA)?</p><label class="dom"><input type="checkbox" data-n="16"> Lo domino</label></div>
+</div></article>
+</section>
+<section class="blk" id="b2" data-min="22"><h2 class="blk-h"><span class="bn">BLOQUE 3</span><span class="bt">Sistemas informáticos y tipos de documentación</span><span class="bc"><i hidden>⏱ </i><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-reloj"/></svg>22 min · Conceptos 17–19 · 0 <i class="nv nv1" role="img" aria-label="imprescindible"><i hidden>🔴</i></i> · <b class="bd">0</b>/3 dominados</span></h2><article class="cpt lv2" id="c17" data-lv="2">
+<header class="c-h"><span class="c-n">17</span><h3>2- SISTEMAS INFORMÁTICOS DE GESTIÓN DE LA DOCUMENTACIÓN</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 18</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>2- SISTEMAS INFORMÁTICOS DE GESTIÓN DE LA DOCUMENTACIÓN</p><p>La aparición de las nuevas tecnologías ha facilitado la vida de las personas en muchos aspectos y la clínica no deja de ser uno de ellos</p><p>En cuanto a la gestión de muestras de laboratorio, su análisis y posterior transferencia de resultados, la gestión de la información es fundamental</p><p>Entre las muchas ventajas que ofrece la rapidez en la comunicación están:</p><ul><li>La rápida interacción entre departamentos y servicios</li><li>La comodidad en la compra de productos</li><li>Presentar los resultados para que puedan ser consultados en cualquier parte y momento</li></ul></div>
+<figure><img src="img/d018-1.jpg" width="900" height="540" loading="lazy" decoding="async" alt="Imagen de la diapositiva 18"><figcaption>Imagen de la diapositiva 18</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 18 (2- SISTEMAS INFORMÁTICOS DE GESTIÓN DE LA DOCUMENTACIÓN)?</p><label class="dom"><input type="checkbox" data-n="17"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c18" data-lv="2">
+<header class="c-h"><span class="c-n">18</span><h3>TIPOS DE DOCUMENTACIÓN</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 19</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>TIPOS DE DOCUMENTACIÓN</p></div>
+<figure><img src="img/d019-1.jpg" width="855" height="618" loading="lazy" decoding="async" alt="Imagen de la diapositiva 19"><figcaption>Imagen de la diapositiva 19</figcaption></figure>
+<figure><img src="img/d019-2.jpg" width="874" height="719" loading="lazy" decoding="async" alt="Imagen de la diapositiva 19"><figcaption>Imagen de la diapositiva 19</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 19 (TIPOS DE DOCUMENTACIÓN)?</p><label class="dom"><input type="checkbox" data-n="18"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c19" data-lv="2">
+<header class="c-h"><span class="c-n">19</span><h3>Diapositiva 20</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 20</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>En el ámbito de la gestión de muestras biológicas, los aspectos técnicos son solo una parte del trabajo.</p><p>Tan importante como preservar la calidad de las muestras es comprender el marco ético y legal que respalda su obtención, uso y almacenamiento.</p><p>En este sentido, los Derechos Humanos —consagrados en la Declaración Universal de 1948— constituyen la base fundamental sobre la cual se construyen las normativas actuales relacionadas con la protección de la vida, la dignidad y la integridad de las personas</p><p>Estos principios universales nos recuerdan que detrás de cada muestra existe un individuo con derechos inalienables: derecho a la privacidad, a la autonomía, al consentimiento informado y a la protección frente a usos indebidos de su información o material</p></div>
+<figure><img src="img/d020-1.jpg" width="900" height="72" loading="lazy" decoding="async" alt="Imagen de la diapositiva 20"><figcaption>Imagen de la diapositiva 20</figcaption></figure>
+<figure><img src="img/d020-2.jpg" width="512" height="241" loading="lazy" decoding="async" alt="Imagen de la diapositiva 20"><figcaption>Imagen de la diapositiva 20</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 20 (Diapositiva 20)?</p><label class="dom"><input type="checkbox" data-n="19"> Lo domino</label></div>
+</div></article>
+</section>
+<section class="blk" id="b3" data-min="70"><h2 class="blk-h"><span class="bn">BLOQUE 4</span><span class="bt">Los principios de la bioética</span><span class="bc"><i hidden>⏱ </i><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-reloj"/></svg>70 min · Conceptos 20–30 · 0 <i class="nv nv1" role="img" aria-label="imprescindible"><i hidden>🔴</i></i> · <b class="bd">0</b>/11 dominados</span></h2><article class="cpt lv2" id="c20" data-lv="2">
+<header class="c-h"><span class="c-n">20</span><h3>Prioridad de la persona</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 21</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>Prioridad de la persona</p><p>Investigación biomédica como derecho</p><p>Evaluación beneficio-riesgo de la experimentación</p><p>Participación voluntaria</p><p>Derecho a la intimidad</p><p>Respeto a la dignidad de la persona</p><p>Protección de las personas vulnerables</p><p>Competencia y responsabilidad del equipo que realiza el ensayo</p><p>Prohibición del uso de partes del ser humano, muestras biológicas extraídas o la propia persona para fines lucrativos, fraudulentos o delictivos</p><p>Protección del material genético humano</p></div>
+<figure><img src="img/d021-1.jpg" width="900" height="100" loading="lazy" decoding="async" alt="Imagen de la diapositiva 21"><figcaption>Imagen de la diapositiva 21</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 21 (Prioridad de la persona)?</p><label class="dom"><input type="checkbox" data-n="20"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c21" data-lv="2">
+<header class="c-h"><span class="c-n">21</span><h3>Diapositiva 22</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 22</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>a. Prioridad de la persona sobre la investigaciónDefender la integridad y dignidad de la persona</p><p>Los intereses científicos o clínicos no deben ponerse por encima de la integridad física, moral y psicológica</p><p>Ejemplo: Un grupo de investigadores quiere probar un nuevo medicamento.</p><p>Invitan a varios pacientes a participar, pero uno de ellos no se siente seguro y decide no hacerlo.</p><p>Los médicos respetan su decisión y no lo presionan, porque la salud, la voluntad y la dignidad de la persona están por encima del interés científico.</p><p>De esta forma, se cumple el principio de que la investigación nunca debe poner en riesgo la integridad física, moral o psicológica de nadie.</p></div>
+<figure><img src="img/d022-1.jpg" width="391" height="645" loading="lazy" decoding="async" alt="Imagen de la diapositiva 22"><figcaption>Imagen de la diapositiva 22</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 22 (Diapositiva 22)?</p><label class="dom"><input type="checkbox" data-n="21"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c22" data-lv="2">
+<header class="c-h"><span class="c-n">22</span><h3>b. Investigación biomédica como derecho</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 23</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>b. Investigación biomédica como derecho</p><p>No debemos olvidar que la investigación es un derecho que tenemos como comunidad de personas que nos ayuda a progresar, a curar enfermedades, a retrasarlas, o a mejorar las condiciones de vida y el bienestar</p><p>Por ejemplo, durante la pandemia de COVID-19, los científicos investigaron rápidamente para crear vacunas seguras y efectivas. Esa investigación permitió proteger la salud pública y salvar muchas vidas, demostrando que investigar es un derecho y una necesidad social que impulsa el bienestar común.</p></div>
+<figure><img src="img/d023-1.jpg" width="900" height="506" loading="lazy" decoding="async" alt="Imagen de la diapositiva 23"><figcaption>Imagen de la diapositiva 23</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 23 (b. Investigación biomédica como derecho)?</p><label class="dom"><input type="checkbox" data-n="22"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c23" data-lv="2">
+<header class="c-h"><span class="c-n">23</span><h3>c. Evaluación beneficio-riesgo de la experimentación</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 24</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>c. Evaluación beneficio-riesgo de la experimentación</p><p>Partimos de la base de que el beneficio de la experimentación tiene que ser mayor que el riesgo</p><p>En este principio también se contempla el uso de tratamientos, la experimentación o el uso de técnicas diagnósticas que, aun con riesgo, se apliquen cuando no queda otra alternativa para el paciente</p><p>Ejemplo:</p><p>Un servicio de Anatomía Patológica quiere probar una nueva técnica de biopsia por punción que obtiene mayor cantidad de tejido para diagnóstico.</p><p>Sin embargo, esta técnica implica mayor riesgo de sangrado o infección en el paciente. Beneficio: permite detectar el tipo exacto de tumor y elegir el tratamiento más adecuado. Riesgo: puede provocar una complicación médica durante o después del procedimiento</p></div>
+<figure><img src="img/d024-1.jpg" width="900" height="514" loading="lazy" decoding="async" alt="Imagen de la diapositiva 24"><figcaption>Imagen de la diapositiva 24</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 24 (c. Evaluación beneficio-riesgo de la experimentación)?</p><label class="dom"><input type="checkbox" data-n="23"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c24" data-lv="2">
+<header class="c-h"><span class="c-n">24</span><h3>d. Participación voluntaria</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 25</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>d. Participación voluntaria</p><p>La participación en un estudio de investigación deberá ser libre después de informar al paciente debidamente de los riesgos, complicaciones o anomalías que pudieran surgir</p><p>El paciente debe ser informado de la finalidad del ensayo o estudio</p><p>Una vez informado el paciente debidamente, y para poder así participar en el estudio, debe firmar un consentimiento informado</p><p>Si se recibe retribución económica por ello, no debe ser una cantidad grande, de tal forma que la persona pudiera rechazarlo con libertad sin verse afectada por el dinero</p><p>Ejemplo:</p><p>Un hospital quiere estudiar un nuevo marcador molecular en pacientes con cáncer de colon.</p><p>Para ello, se solicita permiso a los pacientes para usar parte del tejido sobrante de su biopsia.</p><p>Se les explica el propósito del estudio, los posibles riesgos (por ejemplo, uso de datos personales o muestras biológicas), y se les entrega un consentimiento informado para firmar.</p><p>A algunos se les ofrece una pequeña compensación para cubrir gastos de transporte, pero no una suma grande que los motive a participar solo por el dinero</p></div>
+<figure><img src="img/d025-1.jpg" width="386" height="279" loading="lazy" decoding="async" alt="Imagen de la diapositiva 25"><figcaption>Imagen de la diapositiva 25</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 25 (d. Participación voluntaria)?</p><label class="dom"><input type="checkbox" data-n="24"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c25" data-lv="2">
+<header class="c-h"><span class="c-n">25</span><h3>e. Derecho a la intimidad</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 26</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>e. Derecho a la intimidad</p><p>Se requiere confidencialidad por parte de todos los sujetos que ejecutan un estudio, ya sea de investigación o análisis de rutina, de las personas que participan en el estudio</p><p>La manera de gestionar datos, hoy en día informatizados, no deberá nunca comprometer esa intimidad.</p><p>No se debe permitir el acceso a los datos de personas no autorizadas en el estudio y para ello se dispondrá de las medidas de gestión adecuadas</p><p>Ejemplo: En el servicio de Anatomía Patológica, se realiza un estudio genético con muestras de pacientes para investigar mutaciones relacionadas con cáncer hereditario.</p><p>Los resultados se guardan en una base de datos protegida con contraseña y acceso restringido solo al personal autorizado.</p><p>Al publicar los resultados, los investigadores usan códigos en lugar de nombres para que nadie pueda identificar a los pacientes.</p><p>Si una persona ajena al estudio pide ver los datos, no se le permite el acceso sin autorización formal.</p></div>
+<figure><img src="img/d026-1.jpg" width="553" height="779" loading="lazy" decoding="async" alt="Imagen de la diapositiva 26"><figcaption>Imagen de la diapositiva 26</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 26 (e. Derecho a la intimidad)?</p><label class="dom"><input type="checkbox" data-n="25"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c26" data-lv="2">
+<header class="c-h"><span class="c-n">26</span><h3>f. Respeto a la dignidad de la persona</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 27</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>f. Respeto a la dignidad de la persona:</p><p>Dentro de la intimidad se impondrá el derecho a preservar la dignidad, independientemente del origen cultural, sexo o cualquier otra convicción.</p><p>Ejemplo:</p><p>En una autopsia médico-legal o clínica, el personal del laboratorio debe tratar el cuerpo con respeto en todo momento, sin hacer comentarios inapropiados ni tomar fotos fuera del ámbito profesional.</p><p>No importa si el fallecido es una persona sin recursos, de otra cultura o con enfermedades estigmatizadas, su dignidad debe ser siempre preservada.</p><p>Del mismo modo, al trabajar con muestras o imágenes de pacientes, se evita cualquier identificación o trato diferente por motivos personales o culturales.</p></div>
+<figure><img src="img/d027-1.jpg" width="900" height="505" loading="lazy" decoding="async" alt="Imagen de la diapositiva 27"><figcaption>Imagen de la diapositiva 27</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 27 (f. Respeto a la dignidad de la persona)?</p><label class="dom"><input type="checkbox" data-n="26"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c27" data-lv="2">
+<header class="c-h"><span class="c-n">27</span><h3>g. Protección de las personas vulnerables</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 28</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>g. Protección de las personas vulnerables</p><p>Se debe prestar especial atención a las personas que no pueden dar su consentimiento a la participación en un ensayo de forma libre. A este grupo de personas pertenecen: menores, ancianos, incapacitados, personas que sufren trastornos mentales, accidentados, enfermos, presos, o en situaciones especiales.</p><p>Ejemplo:</p><p>En un hospital se quiere estudiar un nuevo marcador para diagnosticar Alzheimer usando muestras de sangre de pacientes mayores con demencia.</p><p>Como muchos de estos pacientes no pueden comprender ni firmar el consentimiento informado, el permiso lo otorgan sus familiares o tutores legales.</p><p>Además, el estudio solo se autoriza si no pone en riesgo la salud del paciente y si puede aportar beneficios directos (como mejorar su diagnóstico o tratamiento).</p></div>
+<figure><img src="img/d028-1.jpg" width="600" height="400" loading="lazy" decoding="async" alt="Imagen de la diapositiva 28"><figcaption>Imagen de la diapositiva 28</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 28 (g. Protección de las personas vulnerables)?</p><label class="dom"><input type="checkbox" data-n="27"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c28" data-lv="2">
+<header class="c-h"><span class="c-n">28</span><h3>h. Competencia y responsabilidad del equipo que realiza el ensayo</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 29</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>h. Competencia y responsabilidad del equipo que realiza el ensayo</p><p>Cada persona que realiza el estudio, desde el jefe de servicio, investigador principal, personal facultativo cualificado, investigadores, técnicos, etc., debe estar suficientemente preparada para la labor que realiza y conocer los problemas éticos derivados para poder evitarlos y solventarlos en el caso de que aparezcan.</p><p>Cada uno de los miembros del equipo es responsable de la actividad que ejerce sobre el sujeto que participa en el estudio y debe constar, como investigador, su nombre e identificación.</p><p>La responsabilidad de la investigación nunca caerá sobre personas que no ejecuten el estudio llevado a cabo.</p></div>
+<figure><img src="img/d029-1.jpg" width="387" height="516" loading="lazy" decoding="async" alt="Imagen de la diapositiva 29"><figcaption>Imagen de la diapositiva 29</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 29 (h. Competencia y responsabilidad del equipo que realiza el ensayo)?</p><label class="dom"><input type="checkbox" data-n="28"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c29" data-lv="2">
+<header class="c-h"><span class="c-n">29</span><h3>Diapositiva 30</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 30</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>i. Prohibición del uso de partes del ser humano, muestras biológicas extraídas o la propia persona para fines lucrativos, fraudulentos o delictivos</p><p>En los consentimientos informados firmados por la persona que se ofrece a estudio, o paciente que se somete a tratamiento u otro tipo de estudio, deberá establecerse el fin específico para el que se requiere la muestra, no pudiendo derivar para otro estudio.</p><p>Si se quisiera realizar otro tipo de estudio diferente al especificado, deberá reflejarse en el consentimiento informado o en una ampliación del mismo. El uso para otros fines o un uso fraudulento de las muestras o personas está perseguido por la ley.</p><p>Ejemplo:</p><p>Un paciente autoriza el uso de su biopsia para confirmar un diagnóstico de cáncer. Posteriormente, un grupo de investigadores del hospital desea usar parte de esa muestra para un estudio genético experimental.</p><p>Como ese nuevo uso no estaba especificado en el consentimiento original, no pueden hacerlo sin pedir nuevamente el consentimiento del paciente o de su representante legal.</p><p>Si lo hicieran sin permiso, sería un uso fraudulento de la muestra, sancionado ética y legalmente.</p></div>
+<figure><img src="img/d030-1.jpg" width="700" height="1003" loading="lazy" decoding="async" alt="Imagen de la diapositiva 30"><figcaption>Imagen de la diapositiva 30</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 30 (Diapositiva 30)?</p><label class="dom"><input type="checkbox" data-n="29"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c30" data-lv="2">
+<header class="c-h"><span class="c-n">30</span><h3>j. Protección del material genético humano</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 31</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>j. Protección del material genético humano</p><p>En primer lugar, se prohíbe discriminar a una persona por su material genético.</p><p>Las pruebas genéticas están destinadas al diagnóstico o estudio de enfermedades.</p><p>En ningún caso se podrá utilizar la modificación del genoma con el fin de alterar el patrimonio genético de los descendientes</p><p>Ejemplo</p><p>Un laboratorio detecta, mediante una prueba genética, que una persona tiene una mutación hereditaria que aumenta el riesgo de cáncer de mama.</p><p>Esa información solo puede utilizarse para su diagnóstico o tratamiento médico.</p><p>No puede ser usada por una empresa de seguros o un empleador para negarle cobertura o trabajo.</p><p>Tampoco se permite modificar el ADN de sus óvulos o espermatozoides para “eliminar” esa mutación en sus futuros hijos, ya que esto alteraría el patrimonio genético humano, lo cual está prohibido por ley y ética médica.</p></div>
+<figure><img src="img/d031-1.jpg" width="665" height="846" loading="lazy" decoding="async" alt="Imagen de la diapositiva 31"><figcaption>Imagen de la diapositiva 31</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 31 (j. Protección del material genético humano)?</p><label class="dom"><input type="checkbox" data-n="30"> Lo domino</label></div>
+</div></article>
+</section>
+<section class="blk" id="b4" data-min="58"><h2 class="blk-h"><span class="bn">BLOQUE 5</span><span class="bt">La legislación bioética</span><span class="bc"><i hidden>⏱ </i><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-reloj"/></svg>58 min · Conceptos 31–39 · 0 <i class="nv nv1" role="img" aria-label="imprescindible"><i hidden>🔴</i></i> · <b class="bd">0</b>/9 dominados</span></h2><article class="cpt lv2" id="c31" data-lv="2">
+<header class="c-h"><span class="c-n">31</span><h3>LEGISLACIÓN BIOÉTICA</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 32</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>LEGISLACIÓN BIOÉTICA</p><p>1- Legislación a nivel internacional</p><p>1.a. Declaración Universal sobre el Genoma Humano y los Derechos Humanos 1997:</p><p>Basándose en el principio de la dignidad humana la declaración recoge:</p><ul><li>Prohibida la discriminación por material genético</li><li>Prohibida la alteración y manipulación del material genético</li><li>Precaución en el procedimiento, intervención y diagnóstico a la hora de manipular e interpretar los datos extraídos del material genético</li><li>Consentimiento previo, libre e informado a los fines de investigación, el tratamiento o el diagnóstico con el genoma humano</li><li>Prohibido el uso fraudulento de la información genética extraída</li><li>Prohibición de prácticas contra la dignidad humana de la información o material genético</li><li>Permitir el progreso de los estudios genéticos y la medicina en materia de genoma humano, respetando la dignidad y los derechos de la persona</li></ul></div>
+<figure><img src="img/d032-1.jpg" width="400" height="663" loading="lazy" decoding="async" alt="Imagen de la diapositiva 32"><figcaption>Imagen de la diapositiva 32</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 32 (LEGISLACIÓN BIOÉTICA)?</p><label class="dom"><input type="checkbox" data-n="31"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c32" data-lv="2">
+<header class="c-h"><span class="c-n">32</span><h3>Diapositiva 33</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 33</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>1.b. Declaración internacional sobre los Datos Genéticos Humanos de 2003</p><p>Según el documento elaborado por la UNESCO se protegen principios como la dignidad de la persona; y dentro de los derechos humanos, la libertad de la persona, la autonomía y la igualdad, así como la protección de la vida privada, asegurando la confidencialidad.</p><p>1.c. Declaración Universal sobre Bioética y Derechos Humanos de 2005</p><p>Debemos tener en cuenta que los principios recogidos y descritos no pretenden solucionar problemas éticos sino marcar los límites de actuación. Es la legislación interna de cada país la que deberá decidir cómo proceder en cada caso.</p><p>En la declaración se recogen:</p><ul><li>El marco para el desarrollo de los derechos humanos</li><li>Los límites de actuación después de llegar a ellos mediante un consenso global</li></ul></div>
+<figure><img src="img/d033-1.jpg" width="299" height="168" loading="lazy" decoding="async" alt="Imagen de la diapositiva 33"><figcaption>Imagen de la diapositiva 33</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 33 (Diapositiva 33)?</p><label class="dom"><input type="checkbox" data-n="32"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c33" data-lv="2">
+<header class="c-h"><span class="c-n">33</span><h3>1.d. Declaración de Helsinki de 1964</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 34</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>1.d. Declaración de Helsinki de 1964</p><p>Esta declaración está más enfocada a la regulación de la investigación.</p><p>En ella se especifican:</p><ul><li>El establecimiento de un comité de bioética formado por distintos expertos en diferentes disciplinas</li><li>El establecimiento de un protocolo sobre investigación que será sometido a la evaluación crítica por parte del comité de bioética. Después de deliberar sobre el protocolo de actuación del estudio será aprobado o no antes de su ejecución</li><li>Es obligado que el investigador proporcione la información apropiada al comité para la evaluación del proyecto. En el caso de que suceda un incidente adverso o circunstancia anómala, incluso durante la ejecución del mismo, se deberá informar al comité como expertos en la actuación en lo que se refiere a bioética</li></ul></div>
+<figure><img src="img/d034-1.jpg" width="399" height="501" loading="lazy" decoding="async" alt="Imagen de la diapositiva 34"><figcaption>Imagen de la diapositiva 34</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 34 (1.d. Declaración de Helsinki de 1964)?</p><label class="dom"><input type="checkbox" data-n="33"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c34" data-lv="2">
+<header class="c-h"><span class="c-n">34</span><h3>Diapositiva 35</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 35</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>1.e. Guías Éticas Internacionales para la Investigación Biomédica en Seres Humanos (CIOMS, 2016)</p><p>Se elaboran unas guías éticas a nivel internacional donde se recoge lo siguiente:</p><ul><li>Justificación ética de la investigación biomédica en personas, o muestras de personas</li><li>Validez científica de la investigación biomédica en personas o muestras de personas</li><li>Formación de los comités de evaluación ética de estudios</li><li>Elaboración de los llamados “consentimientos informados”</li><li>Incentivos para participar en investigación</li><li>Posibles beneficios y riesgos de participar en un estudio</li><li>Limitaciones especiales del riesgo con personas que no poseen todas las capacidades para firmar el consentimiento informado</li><li>Limitaciones para la participación en estudios de las personas vulnerables, niños e individuos con trastornos mentales o conductuales</li><li>Protección de la mujer</li><li>Protección de la confidencialidad</li><li>Derecho a tratamiento y compensación de sujetos que pudieran verse perjudicados tras participar en un estudio</li><li>Capacidad de evaluación ética y científica de la investigación biomédica</li></ul></div>
+<figure><img src="img/d035-1.jpg" width="700" height="1050" loading="lazy" decoding="async" alt="Imagen de la diapositiva 35"><figcaption>Imagen de la diapositiva 35</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 35 (Diapositiva 35)?</p><label class="dom"><input type="checkbox" data-n="34"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c35" data-lv="2">
+<header class="c-h"><span class="c-n">35</span><h3>Diapositiva 36</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 36</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>1.f. Código de Núremberg de 1947, “Normas éticas acerca de la experimentación en seres humanos”</p><p>Fue redactado después de la Segunda Guerra Mundial y en él se recogen los siguientes principios básicos:</p><ul><li>Protección de la integridad de las personas que se someten a estudio</li><li>Establecimiento de las condiciones necesarias para la práctica en investigación con personas</li><li>Consentimiento informado para la persona que recibe el estudio</li></ul></div>
+<figure><img src="img/d036-1.jpg" width="547" height="365" loading="lazy" decoding="async" alt="Imagen de la diapositiva 36"><figcaption>Imagen de la diapositiva 36</figcaption></figure>
+<figure><img src="img/d036-2.jpg" width="515" height="388" loading="lazy" decoding="async" alt="Imagen de la diapositiva 36"><figcaption>Imagen de la diapositiva 36</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 36 (Diapositiva 36)?</p><label class="dom"><input type="checkbox" data-n="35"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c36" data-lv="2">
+<header class="c-h"><span class="c-n">36</span><h3>Diapositiva 37</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 37</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><div class="tw"><table><tbody><tr><td>Declaración / Código</td><td>Año</td><td>Aspectos más relevantes</td></tr><tr><td>Declaración Universal sobre el Genoma Humano y los Derechos Humanos</td><td>1997</td><td>Basada en la dignidad humana Prohibición de la discriminación por material genético Prohibición de la alteración y manipulación genética sin control Precaución en procedimientos, intervenciones y diagnósticos Consentimiento previo, libre e informado para investigación</td></tr><tr><td>Guías Éticas Internacionales para la Investigación Biomédica en Seres Humanos (CIOMS)</td><td>2016</td><td>Justificación ética y validez científica de la investigación Formación de comités de evaluación ética Elaboración de consentimientos informados Consideración de beneficios y riesgos Protección de las personas vulnerables, niños… Protección de la mujer y confidencialidad Derecho al tratamiento y compensación por daños Evaluación ética y científica de los estudios</td></tr><tr><td>Declaración Internacional sobre los Datos Genéticos Humanos</td><td>2003</td><td>Documento elaborado por la UNESCO Se protegen principios como la dignidad de la persona Dentro de los derechos humanos, la libertad de la persona, la autonomía y la igualdad, así como la protección de la vida privada, asegurando la confidencialidad</td></tr><tr><td>Declaración Universal sobre Bioética y Derechos Humanos</td><td>2005</td><td>Define el marco para el desarrollo de los derechos humanos en bioética Marca límites de actuación mediante consenso global La legislación interna de cada país decide la aplicación concreta</td></tr><tr><td>Declaración de Helsinki</td><td>1964</td><td>Regulación de la investigación biomédica Establecimiento de comités de bioética multidisciplinares Evaluación crítica y aprobación de protocolos de investigación Información obligatoria de incidentes adversos</td></tr><tr><td>Código de Núremberg</td><td>1947</td><td>Protección de la integridad de los sujetos de investigación Condiciones necesarias para la investigación ética Consentimiento informado obligatorio</td></tr></tbody></table></div></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 37 (Diapositiva 37)?</p><label class="dom"><input type="checkbox" data-n="36"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c37" data-lv="2">
+<header class="c-h"><span class="c-n">37</span><h3>2. Legislación a nivel europeo</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 38</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>2. Legislación a nivel europeo</p><p>Abarca no solo lo competente a investigación, sino también contempla lo relativo a las buenas prácticas clínicas:</p><p>2.a. Convenio Europeo sobre Derechos Humanos y Biomedicina</p><ul><li>El documento tiene carácter vinculante para todos los Estados miembros</li><li>Fue aprobado definitivamente el 4 de abril de 1997</li><li>Fundamento: Investigación en medicina</li></ul><p>2.b. Directiva 2001/20/CE, sobre aplicación de buenas prácticas clínicas en la realización de ensayos clínicos de medicamentos de uso humano</p><p>Especialmente diseñada para la realización de ensayos clínicos de fármacos en cuatro fases sometidos a un comité ético</p></div>
+<figure><img src="img/d038-1.jpg" width="900" height="675" loading="lazy" decoding="async" alt="Imagen de la diapositiva 38"><figcaption>Imagen de la diapositiva 38</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 38 (2. Legislación a nivel europeo)?</p><label class="dom"><input type="checkbox" data-n="37"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c38" data-lv="2">
+<header class="c-h"><span class="c-n">38</span><h3>3- Legislación a nivel nacional</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 39</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>3- Legislación a nivel nacional</p><p>3.a. Ley 14/2007, de Investigación Biomédica</p><p>Competencias:</p><ul><li>Investigaciones relacionadas con la salud de las personas que puedan implicar procedimientos invasivos</li><li>La donación, el uso de ovocitos, espermatozoides, preembriones, embriones y fetos humanos o de sus células, tejidos u órganos con fines de investigación y sus posibles aplicaciones clínicas</li><li>El tratamiento de muestras biológicas</li><li>Los biobancos</li></ul></div>
+<figure><img src="img/d039-1.jpg" width="500" height="192" loading="lazy" decoding="async" alt="Imagen de la diapositiva 39"><figcaption>Imagen de la diapositiva 39</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 39 (3- Legislación a nivel nacional)?</p><label class="dom"><input type="checkbox" data-n="38"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c39" data-lv="2">
+<header class="c-h"><span class="c-n">39</span><h3>3.b. Real Decreto Legislativo 1/2015, de 24 de julio</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 40</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>3.b. Real Decreto Legislativo 1/2015, de 24 de julio</p><p>Recoge:</p><ul><li>La protección de las personas que participan en el ensayo</li><li>La regulación de la figura de los Comités éticos de Investigación Clínica (CEIC), con el fin de facilitar el dictamen único que prevé la norma comunitaria</li><li>Las normas de buenas prácticas clínicas y acentúa su cumplimiento</li><li>La protección de los datos obtenidos de los ensayos clínicos y su uso</li></ul></div>
+<figure><img src="img/d040-1.jpg" width="900" height="506" loading="lazy" decoding="async" alt="Imagen de la diapositiva 40"><figcaption>Imagen de la diapositiva 40</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 40 (3.b. Real Decreto Legislativo 1/2015, de 24 de julio)?</p><label class="dom"><input type="checkbox" data-n="39"> Lo domino</label></div>
+</div></article>
+</section>
+<section class="blk" id="b5" data-min="64"><h2 class="blk-h"><span class="bn">BLOQUE 6</span><span class="bt">Protección de datos y autonomía del paciente</span><span class="bc"><i hidden>⏱ </i><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-reloj"/></svg>64 min · Conceptos 40–49 · 0 <i class="nv nv1" role="img" aria-label="imprescindible"><i hidden>🔴</i></i> · <b class="bd">0</b>/10 dominados</span></h2><article class="cpt lv2" id="c40" data-lv="2">
+<header class="c-h"><span class="c-n">40</span><h3>PROTECCIÓN DE DATOS</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 41</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>PROTECCIÓN DE DATOS</p><p>1. Ley Orgánica de Protección de Datos</p><p>Garantiza la protección de los datos personales</p><p>Están recogidos en:</p><ul><li>Ley General de Sanidad de 25 de abril de 1986</li><li>Ley 41/2002 de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica</li><li>Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.</li></ul></div>
+<figure><img src="img/d041-1.jpg" width="900" height="627" loading="lazy" decoding="async" alt="Imagen de la diapositiva 41"><figcaption>Imagen de la diapositiva 41</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 41 (PROTECCIÓN DE DATOS)?</p><label class="dom"><input type="checkbox" data-n="40"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c41" data-lv="2">
+<header class="c-h"><span class="c-n">41</span><h3>Un resumen de lo que tratan estas leyes es</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 42</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>Un resumen de lo que tratan estas leyes es:</p><p>Los derechos fundamentales de la persona</p><p>Los datos pertenecen al titular de los mismos</p><p>No se prohíbe su manejo, solo su manipulación</p><p>Todo debe llevar la firma de consentimiento</p><p>El titular debe estar informado</p><p>No se pueden ceder los datos</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 42 (Un resumen de lo que tratan estas leyes es)?</p><label class="dom"><input type="checkbox" data-n="41"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c42" data-lv="2">
+<header class="c-h"><span class="c-n">42</span><h3>2- Ley 41/2002 de autonomía del paciente</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 43</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>2- Ley 41/2002 de autonomía del paciente</p><p>Objeto de la Ley: regulación de los derechos y obligaciones de los pacientes, usuarios, profesionales, centros y servicios sanitarios, públicos y privados, en relación con: la autonomía del paciente, la información y la documentación clínica.</p><p>Principios básicos:</p><ul><li>Derecho al consentimiento informado</li><li>Derecho a recibir la información adecuada</li><li>Derecho a decidir libremente (opciones clínicas disponibles)</li><li>Deber de los pacientes de facilitar datos veraces sobre su estado físico o sobre su salud</li><li>Deber del profesional de cumplir con los deberes de información y documentación clínica</li><li>Deber de confidencialidad</li></ul></div>
+<figure><img src="img/d043-1.jpg" width="900" height="506" loading="lazy" decoding="async" alt="Imagen de la diapositiva 43"><figcaption>Imagen de la diapositiva 43</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 43 (2- Ley 41/2002 de autonomía del paciente)?</p><label class="dom"><input type="checkbox" data-n="42"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c43" data-lv="2">
+<header class="c-h"><span class="c-n">43</span><h3>A- DERECHO A LA INFORMACIÓN SANITARIA (CAPÍTULO III)</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 44</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>A- DERECHO A LA INFORMACIÓN SANITARIA (CAPÍTULO III)</p><p>I. Derecho a la información asistencial:</p><ul><li>Comprende el derecho del paciente a conocer toda la información disponible sobre su salud como resultado de una actuación sanitaria, que se recogerá en su Historia Clínica</li><li>Generalmente será ORAL, e incluirá la intervención a realizar, su naturaleza, sus riesgos por circunstancias personales o profesionales (subjetivos) y los probables de la intervención (riesgos objetivos), las consecuencias y sus contraindicaciones.</li><li>Incluye también el derecho a que se respete la voluntad del paciente de no ser informado y el derecho a que la información clínica sea verdadera, comprensible para el paciente y adecuada para que le ayude a tomar decisiones de acuerdo a su voluntad.</li><li>El médico responsable del paciente debe garantizarle el cumplimiento de este derecho a la información.</li><li>El titular del derecho a la información es el paciente: Las personas vinculadas a él, ya sea por un vínculo familiar o, de hecho, serán informadas en función de lo que permita el paciente de forma expresa o tácita, salvo que a criterio del médico el paciente carezca de capacidad para entender la información a causa de su estado físico o psíquico.</li></ul></div>
+<figure><img src="img/d044-1.jpg" width="900" height="506" loading="lazy" decoding="async" alt="Imagen de la diapositiva 44"><figcaption>Imagen de la diapositiva 44</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 44 (A- DERECHO A LA INFORMACIÓN SANITARIA (CAPÍTULO III))?</p><label class="dom"><input type="checkbox" data-n="43"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c44" data-lv="2">
+<header class="c-h"><span class="c-n">44</span><h3>II. Como excepción a este derecho de información</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 45</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>II. Como excepción a este derecho de información:</p><p>La existencia acreditada de un estado de necesidad terapéutica</p><p>Se entiende por necesidad terapéutica la facultad del médico para actuar profesionalmente sin informar de forma previa al paciente, cuando por razones objetivas el conocimiento de su propia situación pueda perjudicar su salud de forma grave</p><p>En este caso el médico dejará constancia razonada en historia clínica</p><p>Conspiración del silencio: acuerdo implícito o explícito, por parte de familiares, amigos y/o profesionales, de alterar la información que se le da al paciente con el fin de ocultarle el diagnóstico y/o gravedad de la situación</p><p>Generalmente surge en dos situaciones:</p><p>1. Deseo de los familiares de proteger al paciente</p><p>2. Los profesionales no son capaces de trasmitir al paciente la gravedad de su enfermedad o sus consecuencias</p><p>La conspiración del silencio es una conducta contraria a la legalidad y conlleva perjuicios para el paciente:</p><ul><li>El paciente puede sentirse incomunicado o engañado, y sufrir miedo, ira, depresión y ansiedad</li><li>Disminuye el umbral de percepción del dolor y de otros síntomas</li><li>Se inhabilita al paciente para resolver asuntos importantes y elaborar el duelo</li></ul></div>
+<figure><img src="img/d045-1.jpg" width="567" height="320" loading="lazy" decoding="async" alt="Imagen de la diapositiva 45"><figcaption>Imagen de la diapositiva 45</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 45 (II. Como excepción a este derecho de información)?</p><label class="dom"><input type="checkbox" data-n="44"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c45" data-lv="2">
+<header class="c-h"><span class="c-n">45</span><h3>B- DERECHO A LA INFORMACIÓN EPIDEMIOLÓGICA</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 46</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>B- DERECHO A LA INFORMACIÓN EPIDEMIOLÓGICA</p><p>Los ciudadanos tienen derecho a conocer la veracidad de los problemas sanitarios de la colectividad, cuando implican un riesgo para la salud pública o individual, y el derecho a que esta información se difunda en términos verdaderos, comprensibles y adecuados para la protección de la salud</p><p>C- DERECHO A LA INTIMIDAD</p><p>Se reconoce el derecho a la intimidad en los datos de salud, la confidencialidad y el no acceso a estos datos sin previa autorización.</p><p>Los garantes de estos derechos o encargados de velar por este cumplimiento serán los centros sanitarios.</p><p>Además, elaborarán, cuando proceda, las normas y los procedimientos protocolizados que garanticen el acceso legal a los datos del paciente</p></div>
+<figure><img src="img/d046-1.jpg" width="640" height="905" loading="lazy" decoding="async" alt="Imagen de la diapositiva 46"><figcaption>Imagen de la diapositiva 46</figcaption></figure>
+<figure><img src="img/d046-2.jpg" width="650" height="433" loading="lazy" decoding="async" alt="Imagen de la diapositiva 46"><figcaption>Imagen de la diapositiva 46</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 46 (B- DERECHO A LA INFORMACIÓN EPIDEMIOLÓGICA)?</p><label class="dom"><input type="checkbox" data-n="45"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c46" data-lv="2">
+<header class="c-h"><span class="c-n">46</span><h3>D- EL RESPETO A LA AUTONOMÍA DEL PACIENTE (CAPÍTULO IV)</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 47</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>D- EL RESPETO A LA AUTONOMÍA DEL PACIENTE (CAPÍTULO IV)</p><p>Este derecho está expresado en:</p><p>En el DERECHO A LA INFORMACIÓN: donde además de lo dispuesto anteriormente se encuentra la renuncia al mismo, que debe constar documentalmente y que no exime de obtener el consentimiento informado.</p><p>La posibilidad de renuncia a recibir información está limitada por:</p><ul><li>El interés de su propia salud, la de terceros y la de la colectividad</li><li>Exigencias terapéuticas del caso</li><li>En el DERECHO A SER ADVERTIDO SOBRE LA POSIBILIDAD DE FORMAR PARTE DE PROYECTOS DOCENTES O DE INVESTIGACIÓN</li><li>En el DERECHO A DECIDIR LIBREMENTE ENTRE LAS OPCIONES CLÍNICAS DISPONIBLES</li><li>EN EL CONSENTIMIENTO INFORMADO</li></ul></div>
+<figure><img src="img/d047-1.jpg" width="900" height="506" loading="lazy" decoding="async" alt="Imagen de la diapositiva 47"><figcaption>Imagen de la diapositiva 47</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 47 (D- EL RESPETO A LA AUTONOMÍA DEL PACIENTE (CAPÍTULO IV))?</p><label class="dom"><input type="checkbox" data-n="46"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c47" data-lv="2">
+<header class="c-h"><span class="c-n">47</span><h3>CONSENTIMIENTO INFORMADO</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 48</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>CONSENTIMIENTO INFORMADO:</p><p>Es la conformidad libre, voluntaria y consciente de un paciente, manifestada en el pleno uso de sus facultades después de recibir la información adecuada, para que tenga lugar una actuación que afecta a su salud.</p><p>Este consentimiento por regla general será ORAL, salvo excepciones como:</p><ul><li>Intervención quirúrgica</li><li>Procedimientos diagnósticos y terapéuticos invasores</li><li>Procedimientos que impliquen riesgos notorios o con previsible repercusión negativa sobre el paciente</li><li>Debe incluir toda la información suficiente sobre el procedimiento de aplicación y sobre sus riesgos</li><li>El paciente puede revocar libremente por escrito su consentimiento en cualquier momento</li></ul></div>
+<figure><img src="img/d048-1.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Imagen de la diapositiva 48"><figcaption>Imagen de la diapositiva 48</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 48 (CONSENTIMIENTO INFORMADO)?</p><label class="dom"><input type="checkbox" data-n="47"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c48" data-lv="2">
+<header class="c-h"><span class="c-n">48</span><h3>Excepciones al consentimiento</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 49</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>Excepciones al consentimiento:</p><ul><li>Cuando exista riesgo para la salud pública.</li><li>Cuando exista un riesgo inmediato grave para la integridad física o psíquica del paciente y no se pueda obtener su autorización, consultando cuando las circunstancias lo permitan, a sus familiares o las personas vinculadas de hecho a él.</li></ul><p>Se otorgará por representación en los siguientes supuestos:</p><ul><li>Cuando el paciente no sea capaz de tomar decisiones</li><li>Cuando el paciente tenga la capacidad modificada judicialmente y así conste en sentencia</li><li>Cuando el paciente sea menor de edad. En este caso, el consentimiento lo dará el representante legal después de haber escuchado su opinión</li><li>Cuando se trate de menores emancipados o mayores de 16, no cabe prestar el consentimiento por representación</li></ul></div>
+<figure><img src="img/d049-1.jpg" width="900" height="509" loading="lazy" decoding="async" alt="Imagen de la diapositiva 49"><figcaption>Imagen de la diapositiva 49</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 49 (Excepciones al consentimiento)?</p><label class="dom"><input type="checkbox" data-n="48"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c49" data-lv="2">
+<header class="c-h"><span class="c-n">49</span><h3>DOCUMENTO DE INSTRUCCIONES PREVIAS</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 50</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>DOCUMENTO DE INSTRUCCIONES PREVIAS</p><ul><li>Conocido como testamento vital</li><li>Se trata de un documento que siempre debe ser por escrito</li><li>Se manifiesta anticipadamente la voluntad del paciente acerca de cuidados, tratamientos, o incluso el destino de su cuerpo o de los órganos, para hacer frente a situaciones en las que el otorgante ya no pueda expresarla.</li><li>Se exige la mayoría de edad, ser capaz y libre a la hora de otorgarlo</li><li>Quedará constancia en Historia clínica</li><li>Cabe nombrar en el documento a un representante que vele por que se cumpla lo recogido en el mismo</li><li>Las instrucciones previas pueden revocarse libremente y por escrito en cualquier momento</li></ul></div>
+<figure><img src="img/d050-1.jpg" width="900" height="1281" loading="lazy" decoding="async" alt="Imagen de la diapositiva 50"><figcaption>Imagen de la diapositiva 50</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 50 (DOCUMENTO DE INSTRUCCIONES PREVIAS)?</p><label class="dom"><input type="checkbox" data-n="49"> Lo domino</label></div>
+</div></article>
+</section>
+<section class="blk" id="b6" data-min="34"><h2 class="blk-h"><span class="bn">BLOQUE 7</span><span class="bt">Historia clínica, registro y control en Anatomía Patológica</span><span class="bc"><i hidden>⏱ </i><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-reloj"/></svg>34 min · Conceptos 50–54 · 0 <i class="nv nv1" role="img" aria-label="imprescindible"><i hidden>🔴</i></i> · <b class="bd">0</b>/5 dominados</span></h2><article class="cpt lv2" id="c50" data-lv="2">
+<header class="c-h"><span class="c-n">50</span><h3>HISTORIA CLÍNICA</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 51</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>HISTORIA CLÍNICA</p><ul><li>Es el conjunto de documentos relativos a los procesos asistenciales de cada paciente realizados por el Servicio de salud tanto en atención primaria como en atención especializada.</li><li>Incorpora cualquier información necesaria para conocer, de forma veraz y actual el estado de salud del paciente</li><li>La cumplimentación de la misma será responsabilidad de los profesionales que intervengan en la asistencia directa al paciente y debe ser de forma ordenada y secuencial</li><li>Los centros sanitarios tienen la obligación de conservar la documentación clínica y guardar los datos de cada proceso asistencial 5 años mínimo</li><li>Los datos relativos al nacimiento no se eliminan</li></ul></div>
+<figure><img src="img/d051-1.jpg" width="527" height="379" loading="lazy" decoding="async" alt="Imagen de la diapositiva 51"><figcaption>Imagen de la diapositiva 51</figcaption></figure>
+<figure><img src="img/d051-2.jpg" width="708" height="432" loading="lazy" decoding="async" alt="Imagen de la diapositiva 51"><figcaption>Imagen de la diapositiva 51</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 51 (HISTORIA CLÍNICA)?</p><label class="dom"><input type="checkbox" data-n="50"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c51" data-lv="2">
+<header class="c-h"><span class="c-n">51</span><h3>Diapositiva 52</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 52</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>La asignación del número de historia del usuario en AP se hace mediante la configuración de una clave compuesta de varios caracteres:</p><ul><li>4 caracteres alfabéticos: corresponden a las dos primeras consonantes de cada apellido del usuario</li><li>6 caracteres numéricos: correspondientes a las dos últimas cifras del año, dos dígitos del mes, y dos dígitos del día de nacimiento del usuario.</li></ul><p>En el caso de las mujeres se va a sumar 40 al día de nacimiento</p><p>Lo referente tanto a analíticas, cultivos y transfusiones se encuentra en el apartado pruebas complementarias</p></div>
+<figure><img src="img/d052-1.jpg" width="900" height="237" loading="lazy" decoding="async" alt="Imagen de la diapositiva 52"><figcaption>Imagen de la diapositiva 52</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 52 (Diapositiva 52)?</p><label class="dom"><input type="checkbox" data-n="51"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c52" data-lv="2">
+<header class="c-h"><span class="c-n">52</span><h3>Registro y archivo de documentación gráfica</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 53</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>Registro y archivo de documentación gráfica</p><p>En el laboratorio de Anatomía Patológica se generan archivos gráficos (imágenes) que sirven como pruebas diagnósticas y de seguimiento de enfermedades.</p><p>Estas imágenes permiten establecer diagnósticos precisos mediante la observación de tejidos y células.</p><p>Los archivos se guardan en los sistemas informáticos de los servicios de Anatomía Patológica o del servicio hospitalario correspondiente.</p><p>Acceso a las imágenes del paciente:</p><ul><li>Con los sistemas de historia clínica informatizada, los pacientes pueden consultar sus pruebas a través del portal del paciente.</li><li>Este servicio ha supuesto una gran mejora en la información y transparencia hacia el paciente.</li></ul></div>
+<figure><img src="img/d053-1.jpg" width="568" height="645" loading="lazy" decoding="async" alt="Imagen de la diapositiva 53"><figcaption>Imagen de la diapositiva 53</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 53 (Registro y archivo de documentación gráfica)?</p><label class="dom"><input type="checkbox" data-n="52"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c53" data-lv="2">
+<header class="c-h"><span class="c-n">53</span><h3>Control y validación en el servicio de Anatomía Patológica</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 54</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>Control y validación en el servicio de Anatomía Patológica</p><p>El control de calidad de los sistemas gráficos incluye:</p><ul><li>Calidad de los portaobjetos.</li><li>Calidad de las tinciones.</li><li>Exploración microscópica precisa.</li></ul><p>La exploración macroscópica se documenta con etiquetas y fotografías del tejido a analizar.</p><p>Sin embargo, el estudio microscópico sigue siendo el más importante en el diagnóstico anatomopatológico.</p><p>Nuevas tecnologías:</p><p>La espectrometría de masas permite obtener el perfil molecular del tejido, aportando información clave para el diagnóstico.</p><p>Estas técnicas complementan la microscopia tradicional y mejoran la precisión diagnóstica.</p></div>
+<figure><img src="img/d054-1.jpg" width="708" height="692" loading="lazy" decoding="async" alt="Imagen de la diapositiva 54"><figcaption>Imagen de la diapositiva 54</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 54 (Control y validación en el servicio de Anatomía Patológica)?</p><label class="dom"><input type="checkbox" data-n="53"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c54" data-lv="2">
+<header class="c-h"><span class="c-n">54</span><h3>Pasos para realizar una microscopia</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 55</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>Pasos para realizar una microscopia</p><ul><li>Inclusión en parafina: el tejido se embebe en parafina, lo que permite obtener cortes homogéneos.</li><li>Corte con micrótomo: se obtienen secciones delgadas que se etiquetan correctamente.</li><li>Tinción: se aplica la tinción adecuada según el tipo de muestra.</li><li>Visualización inicial: se realiza una primera observación al microscopio para comprobar la calidad.</li><li>Registro: se documentan los tiempos, incidencias y observaciones en el registro del laboratorio.</li></ul></div>
+<figure><img src="img/d055-1.jpg" width="785" height="371" loading="lazy" decoding="async" alt="Imagen de la diapositiva 55"><figcaption>Imagen de la diapositiva 55</figcaption></figure>
+<figure><img src="img/d055-2.jpg" width="771" height="405" loading="lazy" decoding="async" alt="Imagen de la diapositiva 55"><figcaption>Imagen de la diapositiva 55</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 55 (Pasos para realizar una microscopia)?</p><label class="dom"><input type="checkbox" data-n="54"> Lo domino</label></div>
+</div></article>
+</section>
+<section class="blk" id="b7" data-min="76"><h2 class="blk-h"><span class="bn">BLOQUE 8</span><span class="bt">Presupuestos, suministros y almacén</span><span class="bc"><i hidden>⏱ </i><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-reloj"/></svg>76 min · Conceptos 55–66 · 0 <i class="nv nv1" role="img" aria-label="imprescindible"><i hidden>🔴</i></i> · <b class="bd">0</b>/12 dominados</span></h2><article class="cpt lv2" id="c55" data-lv="2">
+<header class="c-h"><span class="c-n">55</span><h3>Diapositiva 56</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 56</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>PRESUPUESTOS, CONTRATACIÓN Y ADMINISTRACIÓN DE SUMINISTROS Y CONTROL DE ALMACÉN</p><ul><li>El personal técnico tiene que velar por el mantenimiento del lugar de trabajo: el LABORATORIO</li><li>El suministro de reactivos, material y utensilios que pertenecen al inventario de almacén debe regularse para mantener un orden</li><li>La gestión del almacén supone un control que ayuda en la actividad del laboratorio y en la prevención de riesgos</li><li>La gestión de presupuestos para la obtención de material normalmente está regulada por el servicio o departamento de compras del hospital, sin embargo, el control de gastos e ingresos depende de la administración local del técnico</li><li>Un buen funcionamiento requiere de una buena gestión y trabajo en equipo para que todo marche con facilidad</li></ul></div>
+<figure><img src="img/d056-1.jpg" width="900" height="675" loading="lazy" decoding="async" alt="Imagen de la diapositiva 56"><figcaption>Imagen de la diapositiva 56</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 56 (Diapositiva 56)?</p><label class="dom"><input type="checkbox" data-n="55"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c56" data-lv="2">
+<header class="c-h"><span class="c-n">56</span><h3>Diapositiva 57</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 57</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>En los hospitales, el departamento o servicio de compras es el que normalmente:</p><ul><li>Pide presupuestos a proveedores.</li><li>Compara precios y condiciones.</li><li>Realiza los pedidos de material.</li><li>Tramita contratos o licitaciones.</li></ul><p>Se asegura de que todo se haga según la normativa del hospital.</p><p>Es decir: el técnico NO compra directamente el material, sino que solicita lo que necesita y compras lo gestiona.</p><p>¿QUIÉN CONTROLA LOS GASTOS E INGRESOS? (ADMINISTRACIÓN LOCAL DEL TÉCNICO)</p></div>
+<figure><img src="img/d057-1.jpg" width="900" height="145" loading="lazy" decoding="async" alt="Imagen de la diapositiva 57"><figcaption>Imagen de la diapositiva 57</figcaption></figure>
+<figure><img src="img/d057-2.jpg" width="895" height="712" loading="lazy" decoding="async" alt="Imagen de la diapositiva 57"><figcaption>Imagen de la diapositiva 57</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 57 (Diapositiva 57)?</p><label class="dom"><input type="checkbox" data-n="56"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c57" data-lv="2">
+<header class="c-h"><span class="c-n">57</span><h3>Material utilizado en el laboratorio</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 58</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>Material utilizado en el laboratorio</p><ul><li>Corresponde al material de desecho</li><li>Agujas, pipetas, jeringuillas, guantes, etc.</li><li>Es el material que tiene varios usos y un determinado precio de coste (se considera material de larga duración).</li><li>Corresponde a equipos de laboratorio (del área o generales).</li><li>Requiere Protocolos Normalizados de Trabajo (PNT), donde se describen su funcionamiento básico regulado y las revisiones técnicas frecuentes.</li></ul></div>
+<figure><img src="img/d058-1.jpg" width="512" height="471" loading="lazy" decoding="async" alt="Imagen de la diapositiva 58"><figcaption>Imagen de la diapositiva 58</figcaption></figure>
+<figure><img src="img/d058-2.jpg" width="431" height="376" loading="lazy" decoding="async" alt="Imagen de la diapositiva 58"><figcaption>Imagen de la diapositiva 58</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 58 (Material utilizado en el laboratorio)?</p><label class="dom"><input type="checkbox" data-n="57"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c58" data-lv="2">
+<header class="c-h"><span class="c-n">58</span><h3>Diapositiva 59</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 59</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><ul><li>Con respecto al material de almacén y su control, hay que diferenciar entre el tamaño del almacén para conocer la gestión de los reactivos y el material.</li><li>Lo habitual es tener un registro (listado) tanto de material inventariable como fungible, así como de los reactivos.</li><li>En cuanto al material fungible y reactivo se procede de la siguiente manera:</li><li>Identificar el producto o reactivo con un nombre específico por si existieran posibles variaciones que estén o no presentes en el laboratorio. En el caso de los reactivos puede ser muy confuso si no se especifica</li><li>Fecha de llegada</li><li>Fecha de apertura en el caso de un reactivo y control del gasto</li><li>Número de pedido, para poder recurrir a la factura. En el listado puede aparecer el precio, la casa comercial y/o distribuidor del pedido y el número de pedido interno</li><li>Número de lote, si procede</li><li>Número de existencias</li></ul></div>
+<figure><img src="img/d059-1.jpg" width="440" height="299" loading="lazy" decoding="async" alt="Imagen de la diapositiva 59"><figcaption>Imagen de la diapositiva 59</figcaption></figure>
+<figure><img src="img/d059-2.jpg" width="678" height="452" loading="lazy" decoding="async" alt="Imagen de la diapositiva 59"><figcaption>Imagen de la diapositiva 59</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 59 (Diapositiva 59)?</p><label class="dom"><input type="checkbox" data-n="58"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c59" data-lv="2">
+<header class="c-h"><span class="c-n">59</span><h3>Diapositiva 60</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 60</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>Esta información debe constar en una etiqueta en el propio material o reactivo</p><p>En el registro o listado deben aparecer:</p><p>Las condiciones de almacenaje (frigorífico ºC, almacén a 25ºC, congelador a -20ºC, congelador a –80ºC o tanque de nitrógeno)</p><p>Se requiere ser exhaustivos en el mantenimiento del almacén, llevar un registro y actualizarlo de vez en cuando.</p><p>Una de las labores de los técnicos es la realización de pedidos cuando se tengan existencias mínimas o cuando se requieran nuevos reactivos o materiales</p></div>
+<figure><img src="img/d060-1.jpg" width="489" height="517" loading="lazy" decoding="async" alt="Imagen de la diapositiva 60"><figcaption>Imagen de la diapositiva 60</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 60 (Diapositiva 60)?</p><label class="dom"><input type="checkbox" data-n="59"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c60" data-lv="2">
+<header class="c-h"><span class="c-n">60</span><h3>PROCESO DE REALIZACIÓN DEL PEDIDO DE ALMACÉN POR UN TÉCNICO</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 61</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>PROCESO DE REALIZACIÓN DEL PEDIDO DE ALMACÉN POR UN TÉCNICO</p><p>1. Revisar las existencias</p><ul><li>Comprobar cuánto material queda de cada producto.</li><li>Revisar los productos almacenados y su estado.</li><li>Detectar materiales próximos a agotarse o caducar.</li></ul><p>2. Comprobar el stock mínimo</p><ul><li>Comparar las existencias con el stock mínimo establecido.</li><li>Si la cantidad está por debajo del nivel mínimo, será necesario solicitar reposición.</li></ul></div>
+<figure><img src="img/d061-1.jpg" width="679" height="1024" loading="lazy" decoding="async" alt="Imagen de la diapositiva 61"><figcaption>Imagen de la diapositiva 61</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 61 (PROCESO DE REALIZACIÓN DEL PEDIDO DE ALMACÉN POR UN TÉCNICO)?</p><label class="dom"><input type="checkbox" data-n="60"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c61" data-lv="2">
+<header class="c-h"><span class="c-n">61</span><h3>3. Identificar las necesidades</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 62</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>3. Identificar las necesidades</p><ul><li>Determinar qué productos hacen falta.</li><li>Por ejemplo: casetes, portaobjetos, cubreobjetos, formol, alcohol, reactivos, guantes, EPI, material fungible, etc.</li></ul><p>4. Calcular la cantidad necesaria</p><ul><li>Revisar el consumo habitual del laboratorio.</li><li>Tener en cuenta el número de muestras o el volumen de trabajo previsto.</li><li>Evitar pedir cantidades excesivas que puedan caducar.</li></ul><p>5. Comprobar el catálogo o sistema de pedidos</p><ul><li>Localizar el producto en el catálogo o programa informático.</li><li>Comprobar nombre, referencia, formato y unidad de pedido.</li><li>Verificar que el producto solicitado es el correcto.</li></ul></div>
+<figure><img src="img/d062-1.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Imagen de la diapositiva 62"><figcaption>Imagen de la diapositiva 62</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 62 (3. Identificar las necesidades)?</p><label class="dom"><input type="checkbox" data-n="61"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c62" data-lv="2">
+<header class="c-h"><span class="c-n">62</span><h3>6. Realizar el pedido</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 63</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>6. Realizar el pedido</p><p>Registrar la solicitud indicando:</p><ul><li>Producto.</li><li>Referencia.</li><li>Cantidad.</li><li>Unidad o formato.</li><li>Fecha de solicitud.</li><li>Servicio o área solicitante.</li></ul><p>7. Revisar y validar el pedido</p><ul><li>Comprobar que no existen errores.</li><li>Confirmar que las cantidades son adecuadas.</li><li>La responsable correspondiente valida o autoriza el pedido, según el protocolo del laboratorio.</li></ul></div>
+<figure><img src="img/d063-1.jpg" width="900" height="531" loading="lazy" decoding="async" alt="Imagen de la diapositiva 63"><figcaption>Imagen de la diapositiva 63</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 63 (6. Realizar el pedido)?</p><label class="dom"><input type="checkbox" data-n="62"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c63" data-lv="2">
+<header class="c-h"><span class="c-n">63</span><h3>8. Recibir el material</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 64</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>8. Recibir el material</p><p>Cuando llega el pedido:</p><ul><li>Comprobar que coincide con lo solicitado.</li><li>Revisar cantidad, referencia y estado del envase.</li><li>Comprobar fechas de caducidad cuando corresponda.</li></ul><p>9. Registrar la entrada</p><ul><li>Registrar el material recibido en el sistema de almacén.</li><li>Actualizar las existencias.</li></ul><p>10. Almacenar correctamente</p><ul><li>Colocar cada producto en la zona correspondiente.</li><li>Respetar las condiciones de temperatura, luz y seguridad.</li><li>Aplicar el sistema FEFO: First Expired, First Out → utilizar primero los productos que caducan antes.</li></ul></div>
+<figure><img src="img/d064-1.jpg" width="678" height="452" loading="lazy" decoding="async" alt="Imagen de la diapositiva 64"><figcaption>Imagen de la diapositiva 64</figcaption></figure>
+<figure><img src="img/d064-2.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Imagen de la diapositiva 64"><figcaption>Imagen de la diapositiva 64</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 64 (8. Recibir el material)?</p><label class="dom"><input type="checkbox" data-n="63"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c64" data-lv="2">
+<header class="c-h"><span class="c-n">64</span><h3>Diapositiva 65</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 65</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>En un laboratorio de Anatomía Patológica no solo es importante analizar bien las muestras, sino también saber cómo se almacenan, organizan y utilizan correctamente.</p><p>Una mala gestión del almacén puede provocar errores graves, como el deterioro de las muestras, confusiones en los diagnósticos o incluso problemas legales.</p><p>Por eso, hoy vamos a hablar de los sistemas de organización del almacén, centrándonos especialmente en los métodos de rotación como FIFO, LIFO y FEFO, que nos permiten usar las muestras y los materiales de forma segura, ordenada y eficiente.</p></div>
+<figure><img src="img/d065-1.jpg" width="640" height="567" loading="lazy" decoding="async" alt="Imagen de la diapositiva 65"><figcaption>Imagen de la diapositiva 65</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 65 (Diapositiva 65)?</p><label class="dom"><input type="checkbox" data-n="64"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c65" data-lv="2">
+<header class="c-h"><span class="c-n">65</span><h3>Diapositiva 66</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 66</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><div class="tw"><table><tbody><tr><td>Sistema</td><td>Significado</td><td>¿Se usa en muestras?</td><td>¿Es seguro?</td></tr><tr><td>FIFO Primero en entrar, primero en salir</td><td>La primera muestra que entra en el almacén es la primera que debe salir o procesarse.</td><td>SÍ Ejemplo en Anatomía Patológica: Una biopsia llega el lunes. Otra llega el martes. Se debe procesar primero la del lunes.</td><td>Evita que las muestras se deterioren Reduce errores Mantiene la trazabilidad correcta Garantiza diagnósticos fiables Es el sistema recomendado para muestras biológicas.</td></tr><tr><td>LIFO Último en entrar, primero en salir</td><td>La última muestra que entra es la primera que se utiliza.</td><td>NO Ejemplo: Entran 3 muestras. Se empieza a usar la última que llegó.</td><td>Puede provocar: Caducidad de muestras antiguas Pérdida de valor diagnóstico Errores graves No es recomendable para muestras biológicas.</td></tr><tr><td>FEFO El primero que caduca es el primero que sale</td><td>El material que antes caduca es el primero que se usa, aunque no sea el más antiguo.</td><td>NO En Anatomía Patológica se usa mucho para productos químicos y consumibles. Ejemplo: Dos reactivos: uno caduca en marzo y otro en junio. Se usa primero el de marzo.</td><td>Muy usado en: Reactivos Tintes Formol Material de laboratorio No es seguro para muestras biológicas.</td></tr></tbody></table></div></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 66 (Diapositiva 66)?</p><label class="dom"><input type="checkbox" data-n="65"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c66" data-lv="2">
+<header class="c-h"><span class="c-n">66</span><h3>Diapositiva 67</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 67</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"></div>
+<figure><img src="img/d067-1.jpg" width="557" height="359" loading="lazy" decoding="async" alt="Imagen de la diapositiva 67"><figcaption>Imagen de la diapositiva 67</figcaption></figure>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 67 (Diapositiva 67)?</p><label class="dom"><input type="checkbox" data-n="66"> Lo domino</label></div>
+</div></article>
+</section>
+<p class="empty" id="empty" hidden>No hay conceptos con ese filtro o esa búsqueda.</p><section class="xs" id="chequeo"><h2 class="xs-h"><i hidden>✅ </i><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>Chequeo final (contesta sin mirar; si fallas una, vuelve a su bloque)</h2><ol><li>Sin mirar: ¿qué dice la diapositiva 2 (OBJETIVOS DEL TEMA)? (Bloque 1)</li><li>Sin mirar: ¿qué dice la diapositiva 11 (1.2. FASE ANALÍTICA)? (Bloque 2)</li><li>Sin mirar: ¿qué dice la diapositiva 18 (2- SISTEMAS INFORMÁTICOS DE GESTIÓN DE LA DOCUMENTACIÓN)? (Bloque 3)</li><li>Sin mirar: ¿qué dice la diapositiva 21 (Prioridad de la persona)? (Bloque 4)</li><li>Sin mirar: ¿qué dice la diapositiva 32 (LEGISLACIÓN BIOÉTICA)? (Bloque 5)</li><li>Sin mirar: ¿qué dice la diapositiva 41 (PROTECCIÓN DE DATOS)? (Bloque 6)</li><li>Sin mirar: ¿qué dice la diapositiva 51 (HISTORIA CLÍNICA)? (Bloque 7)</li><li>Sin mirar: ¿qué dice la diapositiva 56 (Diapositiva 56)? (Bloque 8)</li></ol></section>
+</main>
+<div class="tpill" id="tpill" hidden role="timer" aria-live="off"><span class="tp-txt"><span class="tp-b" id="tpB"></span><span class="tp-t" id="tpT">00:00</span></span><button type="button" id="tpPause">Pausa</button><button type="button" class="fin" id="tpFin">✓ Terminé</button><button type="button" class="x" id="tpX" aria-label="Cancelar temporizador"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-cerrar"/></svg></button><span class="tp-bar"><i id="tpBar"></i></span></div>
+<aside class="drw" id="drw" aria-label="Índice"><div class="drw-h"><b>Índice</b><button type="button" class="drw-x" id="drwClose" aria-label="Cerrar índice"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-cerrar"/></svg></button></div>
+<div class="drw-tools"><a class="dt big" href="../../app/#/unidad/gest3"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-volver"/></svg>Volver a la unidad</a><button type="button" class="dt big" id="fcOpen2">Tarjetas</button><button type="button" class="dt" id="planOpen2"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-calendario"/></svg>Mi plan</button><button type="button" class="dt" id="openAll">Abrir todo</button><button type="button" class="dt" id="closeAll">Cerrar todo</button></div><div class="drw-l">
+<details class="db"><summary><span class="dn">1</span><span class="dt2">Recepción, registro y clasificación: la fase preanalítica</span><span class="dc" data-b="b0">0/9</span></summary><a class="dbk" href="#b0">Ir al inicio del bloque</a><a class="dl i2" href="#c1"><i></i>1. OBJETIVOS DEL TEMA</a><a class="dl i2" href="#c2"><i></i>2. RECEPCIÓN, REGISTRO Y CLASIFICACIÓN DE LAS MUESTRAS</a><a class="dl i2" href="#c3"><i></i>3. 1.1 FASE PREANALÍTICA</a><a class="dl i2" href="#c4"><i></i>4. 1.1.1 Solicitud</a><a class="dl i2" href="#c5"><i></i>5. 1.1.2 Obtención de la muestra</a><a class="dl i2" href="#c6"><i></i>6. Diapositiva 7</a><a class="dl i2" href="#c7"><i></i>7. 1.1.3. Transporte y conservación</a><a class="dl i2" href="#c8"><i></i>8. 1.1.4. Recepción en el laboratorio</a><a class="dl i2" href="#c9"><i></i>9. 1.1.5. Tratamiento de la muestra</a></details>
+<details class="db"><summary><span class="dn">2</span><span class="dt2">Las fases analítica y postanalítica</span><span class="dc" data-b="b1">0/7</span></summary><a class="dbk" href="#b1">Ir al inicio del bloque</a><a class="dl i2" href="#c10"><i></i>10. 1.2. FASE ANALÍTICA</a><a class="dl i2" href="#c11"><i></i>11. Los procedimientos normalizados de trabajo (PNT) recogen</a><a class="dl i2" href="#c12"><i></i>12. Diapositiva 13</a><a class="dl i2" href="#c13"><i></i>13. Diapositiva 14</a><a class="dl i2" href="#c14"><i></i>14. Diapositiva 15</a><a class="dl i2" href="#c15"><i></i>15. 1.3 FASE POSTANALÍTICA</a><a class="dl i2" href="#c16"><i></i>16. VALIDACIÓN EN LA FASE POSTANALÍTICA</a></details>
+<details class="db"><summary><span class="dn">3</span><span class="dt2">Sistemas informáticos y tipos de documentación</span><span class="dc" data-b="b2">0/3</span></summary><a class="dbk" href="#b2">Ir al inicio del bloque</a><a class="dl i2" href="#c17"><i></i>17. 2- SISTEMAS INFORMÁTICOS DE GESTIÓN DE LA DOCUMENTACIÓN</a><a class="dl i2" href="#c18"><i></i>18. TIPOS DE DOCUMENTACIÓN</a><a class="dl i2" href="#c19"><i></i>19. Diapositiva 20</a></details>
+<details class="db"><summary><span class="dn">4</span><span class="dt2">Los principios de la bioética</span><span class="dc" data-b="b3">0/11</span></summary><a class="dbk" href="#b3">Ir al inicio del bloque</a><a class="dl i2" href="#c20"><i></i>20. Prioridad de la persona</a><a class="dl i2" href="#c21"><i></i>21. Diapositiva 22</a><a class="dl i2" href="#c22"><i></i>22. b. Investigación biomédica como derecho</a><a class="dl i2" href="#c23"><i></i>23. c. Evaluación beneficio-riesgo de la experimentación</a><a class="dl i2" href="#c24"><i></i>24. d. Participación voluntaria</a><a class="dl i2" href="#c25"><i></i>25. e. Derecho a la intimidad</a><a class="dl i2" href="#c26"><i></i>26. f. Respeto a la dignidad de la persona</a><a class="dl i2" href="#c27"><i></i>27. g. Protección de las personas vulnerables</a><a class="dl i2" href="#c28"><i></i>28. h. Competencia y responsabilidad del equipo que realiza el ensayo</a><a class="dl i2" href="#c29"><i></i>29. Diapositiva 30</a><a class="dl i2" href="#c30"><i></i>30. j. Protección del material genético humano</a></details>
+<details class="db"><summary><span class="dn">5</span><span class="dt2">La legislación bioética</span><span class="dc" data-b="b4">0/9</span></summary><a class="dbk" href="#b4">Ir al inicio del bloque</a><a class="dl i2" href="#c31"><i></i>31. LEGISLACIÓN BIOÉTICA</a><a class="dl i2" href="#c32"><i></i>32. Diapositiva 33</a><a class="dl i2" href="#c33"><i></i>33. 1.d. Declaración de Helsinki de 1964</a><a class="dl i2" href="#c34"><i></i>34. Diapositiva 35</a><a class="dl i2" href="#c35"><i></i>35. Diapositiva 36</a><a class="dl i2" href="#c36"><i></i>36. Diapositiva 37</a><a class="dl i2" href="#c37"><i></i>37. 2. Legislación a nivel europeo</a><a class="dl i2" href="#c38"><i></i>38. 3- Legislación a nivel nacional</a><a class="dl i2" href="#c39"><i></i>39. 3.b. Real Decreto Legislativo 1/2015, de 24 de julio</a></details>
+<details class="db"><summary><span class="dn">6</span><span class="dt2">Protección de datos y autonomía del paciente</span><span class="dc" data-b="b5">0/10</span></summary><a class="dbk" href="#b5">Ir al inicio del bloque</a><a class="dl i2" href="#c40"><i></i>40. PROTECCIÓN DE DATOS</a><a class="dl i2" href="#c41"><i></i>41. Un resumen de lo que tratan estas leyes es</a><a class="dl i2" href="#c42"><i></i>42. 2- Ley 41/2002 de autonomía del paciente</a><a class="dl i2" href="#c43"><i></i>43. A- DERECHO A LA INFORMACIÓN SANITARIA (CAPÍTULO III)</a><a class="dl i2" href="#c44"><i></i>44. II. Como excepción a este derecho de información</a><a class="dl i2" href="#c45"><i></i>45. B- DERECHO A LA INFORMACIÓN EPIDEMIOLÓGICA</a><a class="dl i2" href="#c46"><i></i>46. D- EL RESPETO A LA AUTONOMÍA DEL PACIENTE (CAPÍTULO IV)</a><a class="dl i2" href="#c47"><i></i>47. CONSENTIMIENTO INFORMADO</a><a class="dl i2" href="#c48"><i></i>48. Excepciones al consentimiento</a><a class="dl i2" href="#c49"><i></i>49. DOCUMENTO DE INSTRUCCIONES PREVIAS</a></details>
+<details class="db"><summary><span class="dn">7</span><span class="dt2">Historia clínica, registro y control en Anatomía Patológica</span><span class="dc" data-b="b6">0/5</span></summary><a class="dbk" href="#b6">Ir al inicio del bloque</a><a class="dl i2" href="#c50"><i></i>50. HISTORIA CLÍNICA</a><a class="dl i2" href="#c51"><i></i>51. Diapositiva 52</a><a class="dl i2" href="#c52"><i></i>52. Registro y archivo de documentación gráfica</a><a class="dl i2" href="#c53"><i></i>53. Control y validación en el servicio de Anatomía Patológica</a><a class="dl i2" href="#c54"><i></i>54. Pasos para realizar una microscopia</a></details>
+<details class="db"><summary><span class="dn">8</span><span class="dt2">Presupuestos, suministros y almacén</span><span class="dc" data-b="b7">0/12</span></summary><a class="dbk" href="#b7">Ir al inicio del bloque</a><a class="dl i2" href="#c55"><i></i>55. Diapositiva 56</a><a class="dl i2" href="#c56"><i></i>56. Diapositiva 57</a><a class="dl i2" href="#c57"><i></i>57. Material utilizado en el laboratorio</a><a class="dl i2" href="#c58"><i></i>58. Diapositiva 59</a><a class="dl i2" href="#c59"><i></i>59. Diapositiva 60</a><a class="dl i2" href="#c60"><i></i>60. PROCESO DE REALIZACIÓN DEL PEDIDO DE ALMACÉN POR UN TÉCNICO</a><a class="dl i2" href="#c61"><i></i>61. 3. Identificar las necesidades</a><a class="dl i2" href="#c62"><i></i>62. 6. Realizar el pedido</a><a class="dl i2" href="#c63"><i></i>63. 8. Recibir el material</a><a class="dl i2" href="#c64"><i></i>64. Diapositiva 65</a><a class="dl i2" href="#c65"><i></i>65. Diapositiva 66</a><a class="dl i2" href="#c66"><i></i>66. Diapositiva 67</a></details>
+
+<p class="dx">Extras</p><a class="dl" href="#chequeo"><i hidden>✅ </i><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>Chequeo final (contesta sin mirar; si fallas una, vuelve a su bloque)</a></div></aside><div id="planOv" hidden role="dialog" aria-modal="true" aria-label="Mi plan de estudio"><div class="pwrap">
+<div class="ptop"><header><p class="eyebrow" id="pl_eb"></p><h1>Mi plan de estudio</h1><p class="sub" id="pl_sub"></p></header><button type="button" class="px" id="planClose" aria-label="Cerrar plan"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-cerrar"/></svg></button></div>
+<section class="count" id="pl_count"></section>
+<section class="cfg">
+  <div><label class="k" for="pl_fecha" style="display:block;margin:0 0 6px">Fecha del examen</label><input type="date" id="pl_fecha"></div>
+  <div><p class="k" style="margin:0 0 6px">1 · ¿Cuántos días vas a estudiar?</p><div class="days" id="pl_days"></div></div>
+  <div><p class="k" style="margin:0 0 6px">2 · ¿Cuándo empiezas?</p><div class="seg" id="pl_startSeg"></div></div>
+  <p class="foot" style="margin:0">Cambia la hora de inicio y fin de cada día si hace falta: el plan se reparte solo según el tiempo que tengas.</p>
+</section>
+<div id="pl_msg"></div>
+<div id="pl_plan" style="display:flex;flex-direction:column;gap:14px"></div>
+<p class="foot">Toca <b>Ir →</b> para saltar a esa parte del repaso. Marca la casilla cuando termines cada tarea. Se guarda en este móvil.</p>
+</div></div>
+<div class="scrim" id="scrim" hidden></div><button type="button" class="fab hf" id="hideFab" aria-pressed="false"><span class="sw" aria-hidden="true"><i></i></span><span id="hideFabTxt">Tapar</span></button><button type="button" class="fab" id="fcOpen">Tarjetas</button><button type="button" class="fab idx" id="drwOpen" aria-label="Abrir índice"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-menu"/></svg>Índice</button><button type="button" class="fab up" id="upBtn" aria-label="Volver arriba" hidden><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-subir"/></svg></button>
+<div class="fc" id="fc" hidden role="dialog" aria-modal="true" aria-labelledby="fcTitle"><div class="fc-in">
+ <div class="fc-top"><h2 id="fcTitle">Tarjetas de preguntas</h2><button type="button" class="fc-x" id="fcClose" aria-label="Cerrar"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-cerrar"/></svg></button></div>
+ <div class="fc-setup" id="fcSetup">
+  <p class="meta" style="margin:0">Pregunta por delante, respuesta por detrás. Toca la tarjeta para <b>encender la luz</b> y darle la vuelta. Luego di si te la sabías.</p>
+  <p class="lbl">1 · ¿Qué bloque?</p><div class="opts" id="oBlk"></div>
+  <p class="lbl">2 · ¿Qué preguntas?</p><div class="opts" id="oKind"></div>
+  <p class="lbl">3 · ¿Cuáles?</p><div class="opts" id="oLv"></div>
+  <button type="button" class="go" id="fcGo">Empezar</button>
+ </div>
+ <div id="fcPlay" hidden style="display:contents">
+  <div class="fc-prog"><span id="fcN"></span><span id="fcS"></span></div>
+  <div class="fc-bar"><i class="g" id="fcG"></i><i class="r" id="fcR"></i></div>
+  <div class="stage"><div class="card3" id="card3" tabindex="0" role="button" aria-label="Dar la vuelta a la tarjeta">
+   <div class="face front" id="ffront"></div><div class="face back" id="fback"></div></div></div>
+  <button type="button" class="flipb" id="fcFlip">Ver respuesta</button>
+  <div class="btns" id="fcBtns" hidden><button type="button" class="b-no" id="fcNo"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-cerrar"/></svg>No me la sé</button><button type="button" class="b-si" id="fcSi"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>Me la sé</button></div>
+ </div>
+ <div class="fc-end" id="fcEnd" hidden></div>
+</div></div>
+<script>
+const KEY="gest3-repaso-v1";
+/* Enfoque: los emojis de los textos que se pintan con JS se esconden (siguen en el texto, con hidden); los de nivel pasan a su marca.
+   No toca lo de la profe (.prof-t, .ans) ni los datos: solo nodos de texto ya pintados. */
+const SUAVE=matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth";
+const EMO=/(?:\p{Extended_Pictographic}|\p{Regional_Indicator}{2})(?:\uFE0F|\u200D\p{Extended_Pictographic})*\s?/gu,NIVEL={"🔴":[1,"imprescindible"],"🟠":[2,"importante"],"🔵":[3,"leer una vez"]};
+function sinEmo(root){if(!root)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:t=>t.parentNode.closest(".ans,.prof-t,i[hidden],.nv,script,style,textarea,option")?2:1}),ns=[];while(w.nextNode())ns.push(w.currentNode);
+  ns.forEach(t=>{const s=t.nodeValue;EMO.lastIndex=0;if(!EMO.test(s))return;EMO.lastIndex=0;const f=document.createDocumentFragment();let last=0,m;
+    while((m=EMO.exec(s))){f.append(s.slice(last,m.index));const e=m[0].trim(),k=NIVEL[e],x=document.createElement("i");x.hidden=true;
+      if(k){x.textContent=e;const nv=document.createElement("i");nv.className="nv nv"+k[0];nv.setAttribute("role","img");nv.setAttribute("aria-label",k[1]);nv.append(x);f.append(nv);if(m[0]!==e)f.append(" ")}else{x.textContent=m[0];f.append(x)}
+      last=m.index+m[0].length}
+    f.append(s.slice(last));t.replaceWith(f)})}
+let st={done:{},f:"0",mode:"read",open:{}};
+try{const s=JSON.parse(localStorage.getItem(KEY)||"null");if(s&&s.done)st=Object.assign(st,s)}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const bar=document.querySelector(".bar");
+const setBar=()=>document.documentElement.style.setProperty("--bar","8px");setBar();addEventListener("resize",setBar);
+const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+const cpts=[...document.querySelectorAll(".cpt")];
+const blks=[...document.querySelectorAll(".blk")];
+cpts.forEach(c=>{c._t=norm(c.textContent);const cb=c.querySelector(".dom input");const n=cb.dataset.n;cb.checked=!!st.done[n];c.classList.toggle("done",cb.checked);
+  cb.addEventListener("change",()=>{if(cb.checked)st.done[n]=1;else delete st.done[n];c.classList.toggle("done",cb.checked);save();prog();if(st.f==="pend")apply()});
+  const b=document.createElement("button");b.type="button";b.className="show";b.textContent="Ver respuesta";
+  const q=c.querySelector(".box.q");q.insertBefore(b,q.querySelector(".dom"));
+  b.addEventListener("click",()=>{c.classList.toggle("reveal");b.textContent=c.classList.contains("reveal")?"Ocultar respuesta":"Ver respuesta"})});
+function setOpen(b,v){b.classList.toggle("open",v);(b.querySelector(".blk-btn")||b.querySelector(".blk-h")).setAttribute("aria-expanded",String(v));if(v)st.open[b.id]=1;else delete st.open[b.id]}
+{const vistos={};document.querySelectorAll("main pre").forEach((p,i)=>{p.tabIndex=0;p.setAttribute("role","region");p.setAttribute("aria-label","Esquema "+(i+1)+", desliza para ver más")});document.querySelectorAll(".tw").forEach(w=>{w.tabIndex=0;w.setAttribute("role","region");w.querySelectorAll("th").forEach(t=>{if(!t.textContent.trim())t.setAttribute("role","cell")});const d=w.closest(".cpt,.xs"),t=d?(d.querySelector("h3,.xs-h")||{}).textContent||"":"",k=(t.trim().slice(0,60)||"Tabla");vistos[k]=(vistos[k]||0)+1;w.setAttribute("aria-label","Tabla"+(t?" de «"+k+"»":"")+(vistos[k]>1?" ("+vistos[k]+")":"")+", desliza para ver más")})}blks.forEach(b=>{const h=b.querySelector(".blk-h");const bt=document.createElement("button");bt.type="button";bt.className="blk-btn";while(h.firstChild)bt.appendChild(h.firstChild);h.appendChild(bt);setOpen(b,!!st.open[b.id]);
+  const t=()=>{setOpen(b,!b.classList.contains("open"));save()};h.addEventListener("click",t);h.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();t()}})});
+document.getElementById("openAll").onclick=()=>{blks.forEach(b=>setOpen(b,true));save()};
+document.getElementById("closeAll").onclick=()=>{blks.forEach(b=>setOpen(b,false));save()};
+function go(id){const el=document.getElementById(id);if(!el)return;const b=el.closest(".blk");if(b){setOpen(b,true);save()}
+  requestAnimationFrame(()=>{const y=el.getBoundingClientRect().top+scrollY-8;scrollTo({top:y,behavior:SUAVE})})}
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener("click",e=>{e.preventDefault();go(a.getAttribute("href").slice(1))}));
+document.getElementById("toc").addEventListener("change",e=>{if(e.target.value)go(e.target.value);e.target.value=""});
+function prog(){blks.forEach(b=>{const cs=[...b.querySelectorAll(".dom input")];const k=cs.filter(x=>st.done[x.dataset.n]).length;const el=b.querySelector(".bd");if(el)el.textContent=k;const dc=document.querySelector('.dc[data-b="'+b.id+'"]');if(dc){dc.textContent=(k===cs.length?"✓ ":"")+k+"/"+cs.length;dc.classList.toggle("full",k===cs.length)}});
+  const n=Object.keys(st.done).length;document.getElementById("pText").textContent="Dominas "+n+" de "+cpts.length;document.getElementById("pBar").style.width=(n/cpts.length*100)+"%";
+  const p1=cpts.filter(c=>c.dataset.lv==="1"&&!st.done[c.id.slice(1)]).length;document.getElementById("pHint").textContent=p1?"Te faltan "+p1+(p1===1?" imprescindible":" imprescindibles"):"Todos los imprescindibles dominados"}
+function apply(){const q="";let shown=0;const filt=st.f!=="0";
+  cpts.forEach(c=>{const n=c.id.slice(1);let ok=true;if(st.f==="pend")ok=!st.done[n];else if(st.f!=="0")ok=c.dataset.lv===st.f;if(q)ok=ok&&c._t.includes(q);c.hidden=!ok;if(ok)shown++});
+  blks.forEach(b=>{const any=[...b.querySelectorAll(".cpt")].some(c=>!c.hidden);b.hidden=!any;if(any&&filt)b.classList.add("open")});
+  if(!filt)blks.forEach(b=>b.classList.toggle("open",!!st.open[b.id]));
+  document.getElementById("empty").hidden=shown>0;
+  document.querySelectorAll(".chips .chip").forEach(ch=>ch.setAttribute("aria-pressed",String(ch.dataset.f===st.f)))}
+document.querySelectorAll(".chips .chip").forEach(ch=>ch.addEventListener("click",()=>{st.f=ch.dataset.f;save();apply()}));
+
+function setMode(m){st.mode=m;save();document.body.classList.toggle("test",m==="test");
+  document.getElementById("mRead").setAttribute("aria-pressed",String(m==="read"));document.getElementById("mTest").setAttribute("aria-pressed",String(m==="test"));
+  cpts.forEach(c=>{c.classList.remove("reveal");c.querySelector(".show").textContent="Ver respuesta"})}
+document.getElementById("mRead").onclick=()=>setMode("read");document.getElementById("mTest").onclick=()=>setMode("test");
+function setHide(v){st.hide=v;save();document.body.classList.toggle("hidedefs",v);
+  document.querySelectorAll(".fd.peek").forEach(x=>x.classList.remove("peek"));setBar();
+  const hf=document.getElementById("hideFab");hf.setAttribute("aria-pressed",String(v));document.getElementById("hideFabTxt").textContent=v?"Tapadas":"Tapar"}
+document.getElementById("hideFab").addEventListener("click",()=>setHide(!st.hide));
+document.addEventListener("click",e=>{const f=e.target.closest(".fd.easy,.fd.ok");if(f&&document.body.classList.contains("hidedefs"))f.classList.toggle("peek")});
+setHide(!!st.hide);
+setMode(st.mode);apply();prog();
+if(/^#[\w-]+$/.test(location.hash)){const h=location.hash.slice(1);setTimeout(()=>go(h),300)}
+const drw=document.getElementById("drw"),scrim=document.getElementById("scrim");
+const wide=()=>matchMedia("(min-width:1100px)").matches;
+function drwSet(v){drw.classList.toggle("on",v);scrim.hidden=!v;document.body.style.overflow=v&&!wide()?"hidden":""}
+document.getElementById("drwOpen").onclick=()=>drwSet(true);document.getElementById("drwClose").onclick=()=>drwSet(false);scrim.onclick=()=>drwSet(false);
+drw.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{if(!wide())drwSet(false)}));
+document.getElementById("fcOpen2").addEventListener("click",()=>{if(!wide())drwSet(false)});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&drw.classList.contains("on"))drwSet(false)});
+const upB=document.getElementById("upBtn");addEventListener("scroll",()=>{upB.hidden=scrollY<600},{passive:true});upB.onclick=()=>scrollTo({top:0,behavior:SUAVE});
+
+/* ===== Buscador ===== */
+(function(){
+const qi=document.getElementById("q"),res=document.getElementById("res");
+const U=[];
+const txt=el=>{const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);const out=[];while(w.nextNode()){const t=w.currentNode;if(t.parentNode.closest(".fl,.lbl,.tag,.show,.dom,.srcl,figcaption"))continue;const v=t.nodeValue.trim();if(v)out.push(v)}return out.join(" ")};
+const add=(el,kind,title,text)=>U.push({el,kind,title,text,n:norm(text),nt:norm(title)});
+cpts.forEach(c=>{const t=c.querySelector("h3").childNodes[0].textContent.trim();add(c,"Concepto "+c.id.slice(1)+" · "+c.closest(".blk").querySelector(".bt").textContent,t,txt(c))});
+document.querySelectorAll("#hoja .pq").forEach(d=>add(d,"20 preguntas de la hoja",d.querySelector("summary").textContent,txt(d)));
+document.querySelectorAll("#llave .pq").forEach(d=>add(d,"🔑 Preguntas llave",d.querySelector("summary").textContent,txt(d)));document.querySelectorAll("#impres .pq").forEach(d=>add(d,"Lo imprescindible",d.querySelector("summary").textContent,txt(d)));
+[["glosario","Glosario"],["trampas","Trampas"],["numeros","Números clave"]].forEach(([id,k])=>document.querySelectorAll("#"+id+" tbody tr").forEach(r=>add(r,k,r.cells[0].textContent,txt(r))));
+document.querySelectorAll("#chequeo li").forEach(li=>add(li,"Chequeo final",li.textContent,li.textContent));
+const escH=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function snip(text,q){const n=norm(text);const i=n.indexOf(q);if(i<0)return escH(text.slice(0,110))+"…";
+  const a=Math.max(0,i-50),b=Math.min(text.length,i+q.length+70);
+  return (a?"…":"")+escH(text.slice(a,i))+"<mark>"+escH(text.slice(i,i+q.length))+"</mark>"+escH(text.slice(i+q.length,b))+(b<text.length?"…":"")}
+function markT(t,q){const n=norm(t);const i=n.indexOf(q);return i<0?escH(t):escH(t.slice(0,i))+"<mark>"+escH(t.slice(i,i+q.length))+"</mark>"+escH(t.slice(i+q.length))}
+let found=[];
+function run(){const raw=qi.value.trim();const q=norm(raw);if(q.length<2){res.hidden=true;return}
+  found=U.filter(u=>u.n.includes(q)).sort((a,b)=>(b.nt.includes(q)-a.nt.includes(q)));
+  res.hidden=false;
+  if(!found.length){res.innerHTML=`<div class="none">No aparece «${escH(raw)}» en el repaso. Prueba con otra palabra o sin la última letra.</div>`;return}
+  res.innerHTML=`<div class="rh"><span>${found.length} resultado${found.length>1?"s":""} para «${escH(raw)}»</span><button type="button" id="resX">Cerrar</button></div>`+
+   found.slice(0,60).map((u,k)=>`<button type="button" class="ri" data-k="${k}"><span class="rk">${escH(u.kind)}</span><span class="rt">${markT(u.title.slice(0,120),q)}</span><span class="rs">${snip(u.text.replace(/\s+/g," "),q)}</span></button>`).join("");
+  document.getElementById("resX").onclick=()=>{qi.value="";res.hidden=true};
+  res.querySelectorAll(".ri").forEach(b=>b.onclick=()=>jump(found[+b.dataset.k],q));res.querySelectorAll(".rk").forEach(sinEmo)}
+function jump(u,q){const el=u.el;const b=el.closest(".blk");if(b){setOpen(b,true);save()}if(b&&b.hidden){st.f="0";save();apply()}
+  if(el.tagName==="DETAILS")el.open=true;const d=el.closest("details");if(d)d.open=true;
+  if(el.closest(".cpt")&&document.body.classList.contains("test")){const c=el.closest(".cpt");c.classList.add("reveal")}
+  highlight(el,q);
+  requestAnimationFrame(()=>{const tgt=firstMark(el)||el;const y=tgt.getBoundingClientRect().top+scrollY-90;scrollTo({top:y,behavior:SUAVE});
+    el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash")})}
+function clearHL(){document.querySelectorAll("mark.sh").forEach(m=>{const t=document.createTextNode(m.textContent);m.replaceWith(t);t.parentNode&&t.parentNode.normalize()})}
+function highlight(root,q){clearHL();const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
+  nodes.forEach(t=>{const n=norm(t.nodeValue);let i=n.indexOf(q);if(i<0||t.parentNode.closest("script,style,.res"))return;
+    const frag=document.createDocumentFragment();let last=0;const s=t.nodeValue;
+    while(i>=0){frag.append(s.slice(last,i));const m=document.createElement("mark");m.className="sh";m.textContent=s.slice(i,i+q.length);frag.append(m);last=i+q.length;i=n.indexOf(q,last)}
+    frag.append(s.slice(last));t.replaceWith(frag)})}
+function firstMark(el){return el.querySelector("mark.sh")}
+qi.addEventListener("input",run);qi.addEventListener("focus",run);
+qi.addEventListener("keydown",e=>{if(e.key==="Enter"&&found.length){e.preventDefault();jump(found[0],norm(qi.value.trim()))}if(e.key==="Escape"){res.hidden=true}});
+})();
+/* ===== Mi plan ===== */
+(function(){
+
+const EXAM={id:"gest3",em:"🧾",asig:"Gestión de muestras",examen:"Tema 3",fecha:null,horario:["8:00","13:25"],repaso:"#",simulacro:null,
+  blocks:blks.map(b=>({id:b.id,n:b.querySelector(".bn").textContent.replace(/\D+/g,""),t:b.querySelector(".bt").textContent,m:+b.dataset.min||0,c:[...b.querySelectorAll(".cpt")].map(c=>({n:+c.id.slice(1),lv:+c.dataset.lv}))}))};
+const PKEY="plan-estudio-v1-"+EXAM.id;
+let ps={n:null,start:"hoy",times:{},done:{}};
+try{const s=JSON.parse(localStorage.getItem(PKEY)||"null");if(s)ps=Object.assign(ps,s)}catch(e){}
+const psave=()=>{try{localStorage.setItem(PKEY,JSON.stringify(ps))}catch(e){}};
+const $=id=>document.getElementById("pl_"+id);
+const DIAS=["domingo","lunes","martes","miércoles","jueves","viernes","sábado"],MES=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
+const today=new Date();today.setHours(0,0,0,0);
+const fmtD=d=>DIAS[d.getDay()]+" "+d.getDate()+" "+MES[d.getMonth()];
+const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+let exam,left;const maxN=10;
+function setExam(){const f=ps.fecha||EXAM.fecha||iso(new Date(today.getTime()+7*864e5));exam=new Date(f+"T00:00:00");left=Math.round((exam-today)/864e5);
+  $("fecha").value=f;
+  $("eb").textContent=EXAM.em+" "+EXAM.asig+" · "+EXAM.examen;sinEmo($("eb"));
+  $("sub").textContent="Examen: "+fmtD(exam)+(ps.fecha||EXAM.fecha?"":" (fecha de ejemplo: pon la tuya arriba)")+". El plan reparte los "+EXAM.blocks.length+" bloques del Repaso y deja el último día para repasar.";
+  $("count").innerHTML=left>0?`<span class="n">${left}</span><div><p class="k">${left===1?"día para el examen":"días para el examen"}</p><p><b>${fmtD(exam)}</b>. Puedes estudiar hasta ${left===1?"hoy":"el "+fmtD(new Date(exam-864e5))}.</p></div>`:left===0?`<span class="n">0</span><div><p><b>¡Hoy es el examen!</b> Mira solo "Lo imprescindible".</p></div>`:`<span class="n">✓</span><div><p>El examen ya pasó.</p></div>`}
+setExam();
+if(!ps.n)ps.n=Math.min(maxN,Math.max(1,left));
+$("fecha").addEventListener("change",e=>{if(!e.target.value)return;ps.fecha=e.target.value;setExam();ps.n=Math.min(maxN,Math.max(1,left));psave();
+  $("days").querySelectorAll(".dchip").forEach(x=>x.setAttribute("aria-pressed",String(+x.dataset.n===ps.n)));prender()});
+$("days").innerHTML=Array.from({length:maxN},(_,i)=>`<button type="button" class="dchip" data-n="${i+1}" aria-pressed="${ps.n===i+1}" aria-label="${i+1} días">${i+1}</button>`).join("");
+$("days").querySelectorAll(".dchip").forEach(b=>b.onclick=()=>{ps.n=+b.dataset.n;psave();$("days").querySelectorAll(".dchip").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));prender()});
+$("startSeg").innerHTML=[["hoy","Hoy"],["manana","Mañana"]].map(([k,t])=>`<button type="button" data-k="${k}" aria-pressed="${ps.start===k}">${t}</button>`).join("");
+$("startSeg").querySelectorAll("button").forEach(b=>b.onclick=()=>{ps.start=b.dataset.k;psave();$("startSeg").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));prender()});
+
+/* ---------- coste en minutos ---------- */
+const MIN={1:9,2:6,3:3};const CARDS=8;
+const bCost=b=>b.m||(b.c.reduce((s,c)=>s+MIN[c.lv],0)+CARDS);
+const REVIEW=[
+ {t:"🔁 Tarjetas: solo las que fallé",d:"En el Repaso: 🃏 Tarjetas → «Solo las que fallé». Hasta que no quede ninguna.",m:20,u:"#fc",rev:1},
+ {t:"📝 Simulacro completo",d:"Todas las partes, <b>sin mirar el Repaso</b>. Corrige cada parte con su botón.",m:100,u:EXAM.simulacro,rev:1},
+ {t:"🩹 Repasa lo que fallaste en el Simulacro",d:"Busca cada fallo en el Repaso (🔎 Buscar) y vuelve a hacer esa parte con «Repetir esta parte».",m:30,u:EXAM.simulacro,rev:1},
+ {t:"⚠️ Trampas y chequeo final",d:"Repasa las trampas y contesta el chequeo final sin mirar.",m:25,u:"#trampas",rev:1},
+ {t:"⚠️ Trampas y 🔢 números clave",d:"Las parejas que se confunden y las cifras (%, µm, mm/h…).",m:20,u:"#trampas",rev:1},
+ {t:"⚡ Lo imprescindible",d:"Pregunta → respuesta corta. Lo último antes de dormir.",m:20,u:"#impres",rev:1}];
+const WARM={t:"🔁 Calentamiento: lo que fallaste ayer",d:"🃏 Tarjetas → «Solo las que fallé». Así lo de ayer no se te olvida.",m:15,u:"#fc",rev:1};
+const toMin=s=>{const [h,m]=(s||"0:0").split(":").map(Number);return h*60+m};
+const toHM=m=>{m=((m%1440)+1440)%1440;return Math.floor(m/60)+":"+String(m%60).padStart(2,"0")};
+function dayDate(i){const d=new Date(today);d.setDate(d.getDate()+i+(ps.start==="manana"?1:0));return d}
+function defTimes(i){const d=dayDate(i);const isToday=d.getTime()===today.getTime();
+  if(isToday){const now=new Date();let s=Math.ceil((now.getHours()*60+now.getMinutes()+15)/15)*15;s=Math.max(s,8*60);const e=Math.max(s+60,22*60);return [toHM(s),toHM(Math.min(e,23*60+30))]}
+  return EXAM.horario}
+function times(i){const k=dayDate(i).toISOString().slice(0,10),t=ps.times&&ps.times[k];return Array.isArray(t)&&t.length===2&&t.every(x=>/^\d{1,2}:\d{2}$/.test(x))?t:defTimes(i)}
+function setTime(i,which,v){const k=dayDate(i).toISOString().slice(0,10);const t=times(i).slice();t[which]=v;ps.times[k]=t;psave();prender()}
+
+function plan(N){
+  const caps=Array.from({length:N},(_,i)=>{const [a,b]=times(i);return Math.max(30,toMin(b)-toMin(a))});
+  const days=Array.from({length:N},()=>[]);
+  const blocks=EXAM.blocks.map(b=>({b,m:bCost(b)}));const total=blocks.reduce((s,x)=>s+x.m,0);
+  let mode="full";
+  if(N===1){
+    const rojo=EXAM.blocks.map(b=>({b,cs:b.c.filter(c=>c.lv===1)})).filter(x=>x.cs.length);
+    const avail=caps[0]-80;
+    days[0].push({t:"🔴 Solo lo imprescindible de cada bloque",d:"En el Repaso pulsa el filtro <b>🔴 Imprescindibles</b> y repasa: "+rojo.map(x=>`<b>${x.b.n}</b> ${x.b.t} (${x.cs.map(c=>c.n).join(", ")})`).join(" · "),m:Math.max(60,avail),u:"#fc"});
+    days[0].push(REVIEW[3],REVIEW[5]);
+    return {days,caps,mode:"rojo"};}
+  const lastRev=REVIEW;const revM=lastRev.reduce((s,x)=>s+x.m,0);
+  // capacidad para bloques: días 1..N-1 (menos calentamiento) + lo que sobre del último día
+  const W=.82;/* tiempo real de estudio descontando descansos */
+  const learnCaps=caps.map((c,i)=>i<N-1?c*W-(i>0?WARM.m:0):Math.max(0,c*W-WARM.m-revM));
+  const learnTotal=learnCaps.reduce((s,x)=>s+x,0);
+  const f=Math.min(1,learnTotal/total);if(f<1)mode=f<.7?"rojo":"rapido";
+  // repartir bloques en orden según capacidad acumulada
+  const cum=[];let acc=0;const tf=total*f;learnCaps.forEach(c=>{acc+=c;cum.push(acc/learnTotal*tf)});
+  let pos=0;
+  blocks.forEach(x=>{const m=x.m*f;const mid=pos+m/2;let d=cum.findIndex(c=>mid<=c);if(d<0)d=N-1;
+    x.day=d;pos+=m;x.mm=Math.round(m)});
+  for(let i=0;i<N;i++){
+    if(i>0)days[i].push(WARM);
+    blocks.filter(x=>x.day===i).forEach(x=>{const r=x.b.c.filter(c=>c.lv===1);
+      days[i].push({t:`Bloque ${x.b.n} · ${x.b.t}`,blk:x.b,m:x.mm,u:"#"+x.b.id,
+        d:(mode==="rojo"?"<b>Poco tiempo:</b> lee bien los 🔴 y los demás por encima. ":"")+"Lee los conceptos "+x.b.c[0].n+"–"+x.b.c[x.b.c.length-1].n+" y al terminar haz sus 🃏 Tarjetas. "+(r.length?"🔴 Imprescindibles: <b>"+r.map(c=>c.n).join(", ")+"</b>.":"")})});
+    if(i===N-1)days[i].push(...lastRev);}
+  return {days,caps,mode,f};
+}
+function schedule(tasks,start){let t=toMin(start),run=0;const out=[];
+  tasks.forEach((x,k)=>{out.push({...x,a:t,b:t+x.m});t+=x.m;run+=x.m;
+    if(run>=45&&k<tasks.length-1){out.push({brk:1,t:"☕ Descanso: levántate, agua, nada de móvil",a:t,b:t+10,m:10});t+=10;run=0}});
+  return out}
+function prender(){
+  const N=ps.n;const P=plan(N);
+  const msg=$("msg");
+  if(left>0&&N>left)msg.innerHTML=`<p class="note warn">⚠️ Elegiste ${N} días pero solo quedan ${left} antes del examen. Los últimos días caerían después del examen.</p>`;
+  else if(N===1)msg.innerHTML=`<p class="note warn">⚡ Con 1 solo día no da para todo: céntrate en los conceptos 🔴 y "Lo imprescindible".</p>`;
+  else if(P.mode==="rojo")msg.innerHTML=`<p class="note warn">⚠️ <b>El tiempo es justo.</b> En cada bloque céntrate en los conceptos 🔴 y los demás léelos por encima. Si puedes, alarga las horas de algún día.</p>`;
+  else if(P.mode==="rapido")msg.innerHTML=`<p class="note warn">⏱️ Vas un poco justo: en cada bloque dale prioridad a los 🔴. Si puedes, añade algo de tiempo a algún día.</p>`;
+  else msg.innerHTML=`<p class="note ok">✅ Te da tiempo de todo. Sigue el plan en orden y tacha cada tarea.</p>`;
+  $("plan").innerHTML=P.days.map((tasks,i)=>{const d=dayDate(i);const [a,b]=times(i);const sch=schedule(tasks,a);
+    const used=sch.length?sch[sch.length-1].b-toMin(a):0;const over=used>P.caps[i]+10;
+    const real=sch.filter(x=>!x.brk);const k=dayDate(i).toISOString().slice(0,10);
+    const doneN=real.filter((x,j)=>ps.done[k+"|"+x.t]).length;
+    const isToday=d.getTime()===today.getTime();
+    const bl=real.filter(x=>x.blk).map(x=>x.blk);const rng=bl.length?(bl.length===1?"Bloque "+bl[0].n:"Bloques "+bl[0].n+" a "+bl[bl.length-1].n):"";
+    const goal=i===N-1&&N>1?(rng?rng+" + Repaso final y Simulacro":"Repaso final y Simulacro"):rng;const names=bl.map(b=>b.t).join(" · ");
+    return `<article class="day" id="pl_d${i}"><div class="day-h">
+      <div class="day-top"><span class="when">Día ${i+1} de ${N} · ${fmtD(d)}</span>${isToday?'<span class="badge today">HOY</span>':""}${doneN===real.length&&real.length?'<span class="badge done">✓ HECHO</span>':""}</div>
+      <h2>${goal||"Repaso"}</h2>${names?`<p class="goal">${names}</p>`:""}
+      <div class="times">De <input type="time" id="pl_ts${i}" value="${a.padStart(5,"0")}" aria-label="Hora de inicio día ${i+1}"> a <input type="time" id="pl_te${i}" value="${b.padStart(5,"0")}" aria-label="Hora de fin día ${i+1}"> · ${Math.round(P.caps[i]/6)/10} h${over?' · <b style="color:var(--warn)">el plan acaba a las '+toHM(sch[sch.length-1].b)+'</b>':""}</div>
+      <div class="dprog"><i style="width:${real.length?doneN/real.length*100:0}%"></i></div></div>
+      <ul class="tasks">${sch.map(x=>x.brk?`<li class="task brk"><span class="t-title"><span class="t-time">${toHM(x.a)}</span> ${x.t}</span></li>`:
+        `<li class="task${x.rev?" rev":""}${ps.done[k+"|"+x.t]?" done":""}"><input type="checkbox" data-k="${k}|${x.t.replace(/"/g,"&quot;")}" ${ps.done[k+"|"+x.t]?"checked":""} aria-label="Hecho: ${x.t.replace(/"/g,"&quot;")}"><div><span class="t-time">${toHM(x.a)}–${toHM(x.b)} · ${x.m} min</span><div class="t-title">${x.blk?`<span class="dot d1"></span>`:""}${x.t}</div><div class="t-det">${x.d||""}</div>${x.u?`<a class="t-go" href="${x.u}"${x.u.startsWith("#")?"":' target="_blank" rel="noopener"'}>${x.u.startsWith("#")?"Ir →":"Abrir →"}</a>`:""}</div></li>`).join("")}</ul></article>`}).join("");
+  P.days.forEach((_,i)=>{$("ts"+i).onchange=e=>setTime(i,0,e.target.value);$("te"+i).onchange=e=>setTime(i,1,e.target.value)});
+  document.querySelectorAll("#planOv .task input").forEach(c=>c.onchange=()=>{if(c.checked)ps.done[c.dataset.k]=1;else delete ps.done[c.dataset.k];psave();prender()});
+  sinEmo(msg);sinEmo($("plan"));
+}
+
+const ov=document.getElementById("planOv");
+function openPlan(){ov.hidden=false;document.body.style.overflow="hidden";prender();ov.scrollTop=0}
+function closePlan(){ov.hidden=true;document.body.style.overflow=""}
+document.getElementById("planOpen").onclick=openPlan;
+const pb=document.getElementById("planOpen2");if(pb)pb.onclick=()=>{if(typeof drwSet==="function"&&!wide())drwSet(false);openPlan()};
+document.getElementById("planClose").onclick=closePlan;
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!ov.hidden)closePlan()});
+ov.addEventListener("click",e=>{const a=e.target.closest("a.t-go");if(!a)return;const h=a.getAttribute("href");if(!h.startsWith("#"))return;e.preventDefault();closePlan();
+  if(h==="#fc"){document.getElementById("fcOpen").click();return}go(h.slice(1))});
+/* resumen de hoy en la tarjeta de entrada */
+{prender();const td=[...ov.querySelectorAll(".day")].find(d=>d.querySelector(".badge.today"));
+  if(td)document.getElementById("planToday").textContent="Hoy toca: "+td.querySelector("h2").textContent;}
+})();
+
+/* ===== Temporizador ===== */
+(function(){
+st.tm=st.tm||{a:null,s:{}};const T=st.tm;
+const pill=document.getElementById("tpill");let iv=null,beeped=false;
+const f2=n=>String(Math.floor(n)).padStart(2,"0");
+const fmt=sec=>{sec=Math.abs(sec);const h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s=Math.floor(sec%60);return (h?h+":"+f2(m):f2(m))+":"+f2(s)};
+const blkOf=id=>document.getElementById(id);
+const elapsed=()=>{const a=T.a;if(!a)return 0;return (a.acc+(a.paused?0:Date.now()-a.start))/1000};
+function beep(){try{const C=new (window.AudioContext||window.webkitAudioContext)();[0,.25,.5].forEach(t=>{const o=C.createOscillator(),g=C.createGain();o.frequency.value=880;o.connect(g);g.connect(C.destination);g.gain.setValueAtTime(.2,C.currentTime+t);g.gain.exponentialRampToValueAtTime(.001,C.currentTime+t+.2);o.start(C.currentTime+t);o.stop(C.currentTime+t+.22)})}catch(e){}
+  try{navigator.vibrate&&navigator.vibrate([200,100,200])}catch(e){}}
+function tick(){const a=T.a;if(!a){pill.hidden=true;return}
+  const tot=a.min*60,el=elapsed(),left=tot-el,over=left<0;
+  pill.hidden=false;pill.classList.toggle("over",over);
+  document.getElementById("tpB").textContent=(over?"Te pasaste · ":"")+a.name+(a.paused?" · en pausa":"");
+  document.getElementById("tpT").textContent=(over?"+":"")+fmt(left);
+  document.getElementById("tpBar").style.width=Math.min(100,el/tot*100)+"%";
+  document.getElementById("tpPause").textContent=a.paused?"Seguir":"Pausa";
+  document.getElementById("tpPause").setAttribute("aria-label",a.paused?"Seguir":"Pausar");
+  if(over&&!beeped&&!a.beeped){beeped=true;a.beeped=1;save();beep()}}
+function run(){clearInterval(iv);if(T.a){iv=setInterval(tick,500)}tick()}
+function startB(b){const name=b.querySelector(".bn").textContent.replace("BLOQUE","Bloque")+" · "+b.querySelector(".bt").textContent;
+  T.a={b:b.id,name,min:+b.dataset.min,start:Date.now(),acc:0,paused:false};beeped=false;save();setOpen(b,true);save();run();
+  requestAnimationFrame(()=>{const y=b.getBoundingClientRect().top+scrollY-70;scrollTo({top:y,behavior:SUAVE})});rowAll()}
+function pause(){const a=T.a;if(!a)return;if(a.paused){a.start=Date.now();a.paused=false}else{a.acc+=Date.now()-a.start;a.paused=true}save();tick()}
+function fin(){const a=T.a;if(!a)return;T.s[a.b]=Math.max(1,Math.round(elapsed()/60));T.a=null;save();run();rowAll()}
+function cancel(){T.a=null;save();run();rowAll()}
+document.getElementById("tpPause").onclick=pause;document.getElementById("tpFin").onclick=fin;document.getElementById("tpX").onclick=cancel;
+function row(b){let r=b.querySelector(".tmr");if(!r){r=document.createElement("div");r.className="tmr";b.querySelector(".blk-h").after(r)}
+  const m=+b.dataset.min,sp=+T.s[b.id]||0,act=T.a&&T.a.b===b.id;
+  r.innerHTML=`<p>${sp?`<span class="tm-done">✓ Lo hiciste en ${sp} min</span> (previsto ${m})`:`⏱ Tiempo para aprenderte este bloque: <b>${m} min</b>`}</p>`+(act?`<p><b>⏳ En marcha…</b></p>`:`<button type="button">${sp?"↻ Otra vez":"▶ Empezar"}</button>`);
+  sinEmo(r);const bt=r.querySelector("button");if(bt)bt.onclick=()=>{if(T.a&&T.a.b!==b.id){fin()}startB(b)}}
+function rowAll(){blks.forEach(row)}
+rowAll();run();
+document.addEventListener("visibilitychange",tick);
+})();
+
+/* ===== Leyenda desplegable ===== */
+(function(){
+const lg=document.querySelector(".top .legend");if(!lg)return;
+const NAMES={1:"🔴 Imprescindibles",2:"🟠 Importantes",3:"🔵 Leer una vez"},COL={1:"var(--lv1)",2:"var(--lv2)",3:"var(--lv3)"};
+const panel=document.createElement("div");panel.className="lvpanel";panel.id="lvpanel";panel.hidden=true;lg.after(panel);
+let cur=null;
+const tags=[...lg.querySelectorAll(".tag")];
+tags.forEach(t=>{const lv=t.classList.contains("lv1")?1:t.classList.contains("lv2")?2:3;
+  const b=document.createElement("button");b.type="button";b.className=t.className;b.innerHTML=t.innerHTML;b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls","lvpanel");t.replaceWith(b);
+  b.onclick=()=>{if(cur===lv){cur=null;panel.hidden=true;b.setAttribute("aria-expanded","false");return}
+    cur=lv;lg.querySelectorAll(".tag").forEach(x=>x.setAttribute("aria-expanded",String(x===b)));show(lv)}});
+function show(lv){panel.style.setProperty("--lc",COL[lv]);
+  const cs=cpts.filter(c=>c.dataset.lv===String(lv));let h=`<h4>${NAMES[lv]} · ${cs.length} conceptos</h4>`,last="";
+  cs.forEach(c=>{const bt=c.closest(".blk").querySelector(".bt").textContent;if(bt!==last){h+=`<p class="lg">${c.closest(".blk").querySelector(".bn").textContent} · ${bt}</p>`;last=bt}
+    const t=c.querySelector("h3").childNodes[0].textContent.trim();h+=`<a href="#${c.id}" class="${st.done[c.id.slice(1)]?"ok":""}"><b>${c.id.slice(1)}</b>${t}</a>`});
+  panel.innerHTML=h;panel.hidden=false;sinEmo(panel);
+  panel.querySelectorAll("a").forEach(a=>a.onclick=e=>{e.preventDefault();go(a.getAttribute("href").slice(1))})}
+})();
+/* ===== Tarjetas ===== */
+(function(){
+const fc=document.getElementById("fc"),$=id=>document.getElementById(id);
+const LVC={1:"var(--lv1)",2:"var(--lv2)",3:"var(--lv3)"};
+const ALL=[];
+cpts.forEach(c=>{const b=c.closest(".blk");const bt=b.querySelector(".bt").textContent;const n=c.id.slice(1);const lv=c.dataset.lv;
+  const qt=c.querySelector(".qt");const prof=[...c.querySelectorAll(".prof-t")].map(x=>x.innerHTML).join("");
+  const src=c.querySelector(".srcl").textContent;
+  if(qt)ALL.push({id:"q"+n,blk:b.id,bt,lv,kind:"q",q:qt.textContent,a:prof,src,title:n+". "+c.querySelector("h3").childNodes[0].textContent});
+  c.querySelectorAll(".defs li").forEach((li,i)=>{const ok=li.querySelector(".fd.ok");if(!ok)return;
+    const term=li.querySelector(".term").textContent;const txt=ok.textContent.replace(/^📌[^«]*/,"");
+    ALL.push({id:"d"+n+"_"+i,blk:b.id,bt,lv,kind:"d",q:"¿Cómo define la diapositiva: «"+term+"»?",a:'<p class="formal">'+txt+"</p>",src,title:term})})});
+st.fc=st.fc||{bad:{}};
+let cfg={blk:"all",kind:"all",lv:"all"},deck=[],i=0,ok=0,ko=0,flipped=false;
+const blkOpts=[["all","Todos los bloques",""]].concat(blks.map(b=>[b.id,b.querySelector(".bn").textContent.replace("BLOQUE","Bloque"),b.querySelector(".bt").textContent]));
+function opts(el,list,key){el.innerHTML=list.map(([v,t,sm])=>`<button type="button" class="opt" data-v="${v}" aria-pressed="${cfg[key]===v}">${t}${sm?`<small>${sm}</small>`:""}</button>`).join("");
+  el.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{cfg[key]=b.dataset.v;el.querySelectorAll(".opt").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));count()})}
+function pool(){return ALL.filter(c=>(cfg.blk==="all"||c.blk===cfg.blk)&&(cfg.kind==="all"||c.kind===cfg.kind)&&(cfg.lv==="all"||(cfg.lv==="bad"?st.fc.bad[c.id]:c.lv===cfg.lv)))}
+function count(){const n=pool().length;$("fcGo").textContent=n?"Empezar · "+n+" tarjetas":"No hay tarjetas con esa elección";$("fcGo").disabled=!n}
+function setup(){opts($("oBlk"),blkOpts,"blk");
+  opts($("oKind"),[["all","Todo","preguntas + definiciones"],["q","❓ Preguntas de cada concepto",""],["d","📌 Definiciones de la diapositiva","las del examen"]],"kind");
+  const nb=Object.keys(st.fc.bad).length;
+  opts($("oLv"),[["all","Todas",""],["1","🔴 Solo imprescindibles",""],["bad","❌ Solo las que fallé",nb+" guardadas"]],"lv");count();
+  sinEmo($("fcSetup"));$("fcSetup").hidden=false;$("fcPlay").hidden=true;$("fcPlay").style.display="none";$("fcEnd").hidden=true}
+function open(){fc.hidden=false;document.body.style.overflow="hidden";setup()}
+function close(){fc.hidden=true;document.body.style.overflow=""}
+$("fcOpen").onclick=open;$("fcOpen2").onclick=open;$("fcClose").onclick=close;
+document.addEventListener("keydown",e=>{if(fc.hidden)return;if(e.key==="Escape")close()});
+function shuffle(a){for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a}
+function start(list){deck=shuffle(list.slice());i=0;ok=0;ko=0;$("fcSetup").hidden=true;$("fcEnd").hidden=true;$("fcPlay").hidden=false;$("fcPlay").style.display="contents";show()}
+$("fcGo").onclick=()=>start(pool());
+function show(){const c=deck[i];flipped=false;$("card3").classList.remove("flip");$("fcFlip").hidden=false;$("fcBtns").hidden=true;
+  $("ffront").style.setProperty("--cc",LVC[c.lv]);
+  $("ffront").innerHTML=`<span class="kind">${c.kind==="d"?"📌 Definición de la diapositiva":"❓ Pregunta"} · ${c.bt}</span><span class="bulb" aria-hidden="true"></span><span class="qq">${c.q}</span><span class="hint">Piensa la respuesta (o dila en voz alta) y toca para encender la luz</span>`;
+  $("fback").innerHTML=`<span class="kind">💡 Respuesta · ${c.title}</span><div class="ans">${c.a}</div><span class="src">${c.src}</span>`;
+  $("fcN").textContent="Tarjeta "+(i+1)+" de "+deck.length;$("fcS").textContent="✅ "+ok+" · ❌ "+ko;
+  $("fcG").style.width=(ok/deck.length*100)+"%";$("fcR").style.width=(ko/deck.length*100)+"%";sinEmo($("ffront"));sinEmo($("fback"));sinEmo($("fcS"))}
+function flip(){flipped=!flipped;$("card3").classList.toggle("flip",flipped);if(flipped){$("fcFlip").hidden=true;$("fcBtns").hidden=false}}
+$("card3").onclick=e=>{if(e.target.closest("a"))return;flip()};$("card3").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();flip()}};
+$("fcFlip").onclick=flip;
+function answer(good){const c=deck[i];if(good){ok++;delete st.fc.bad[c.id]}else{ko++;st.fc.bad[c.id]=1}save();i++;if(i<deck.length)show();else end()}
+$("fcSi").onclick=()=>answer(true);$("fcNo").onclick=()=>answer(false);
+function end(){$("fcPlay").hidden=true;$("fcPlay").style.display="none";const pct=Math.round(ok/deck.length*100);const fails=deck.filter(c=>st.fc.bad[c.id]);
+  const msg=pct>=90?"Nítido: lo tienes dominado.":pct>=70?"Bien. Repasa las que fallaste.":pct>=50?"Vas bien: repite las falladas.":"Toca repasar este bloque y volver a intentarlo.";
+  $("fcEnd").innerHTML=`<span class="kind" style="font-family:var(--f-mono);color:var(--muted)">RESULTADO</span><span class="score">${ok}/${deck.length}</span><p style="margin:0;font-weight:700">${msg}</p>`+
+   (fails.length?`<button type="button" class="go" id="fcRe">🔁 Repetir las ${fails.length} que fallé</button>`:"")+`<button type="button" class="opt" id="fcAgain" style="text-align:center">🃏 Elegir otras tarjetas</button><button type="button" class="opt" id="fcBack" style="text-align:center">Volver al repaso</button>`;
+  sinEmo($("fcEnd"));$("fcEnd").hidden=false;if(fails.length)$("fcRe").onclick=()=>start(fails);$("fcAgain").onclick=setup;$("fcBack").onclick=close}
+})();
+
+</script>
+
+<script src="../../assets/especimen.js"></script>
+<script src="../../assets/repaso.js"></script>
+</body>
+</html>

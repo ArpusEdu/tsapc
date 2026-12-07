@@ -189,6 +189,35 @@ var UNIDADES = [
   ]
  },
  {
+  "id": "bio4",
+  "s": "bio",
+  "codigo": "Bio 4",
+  "titulo": "Extracción de ácidos nucleicos",
+  "examen": "4º examen",
+  "tema": "Tema 5 · Extracción y purificación de ácidos nucleicos",
+  "fecha": null,
+  "pegatina": "gel",
+  "repaso": {
+   "web": "bio4/repaso/"
+  },
+  "extra": [],
+  "progreso": {
+   "clave": "bio4-repaso-v1",
+   "total": 87
+  },
+  "bloques": [
+   "Dónde están los ácidos nucleicos y para qué extraerlos",
+   "Pretratamiento: sangre y cultivos celulares",
+   "Pretratamiento: tejidos y otras muestras",
+   "Extracción: la lisis celular",
+   "Purificación con solventes orgánicos y con sales",
+   "Purificación por cromatografía",
+   "Esferas magnéticas y automatización",
+   "Calidad: integridad, pureza y concentración",
+   "Almacenamiento y trazabilidad"
+  ]
+ },
+ {
   "id": "lab1",
   "s": "lab",
   "codigo": "Lab 1",
@@ -523,6 +552,34 @@ var UNIDADES = [
   ]
  },
  {
+  "id": "gest3",
+  "s": "gest",
+  "codigo": "Gest 3",
+  "titulo": "La documentación",
+  "examen": "3er examen",
+  "tema": "Tema 3 · Identificación de la documentación en el laboratorio",
+  "fecha": null,
+  "pegatina": "hospital",
+  "repaso": {
+   "web": "gest3/repaso/"
+  },
+  "extra": [],
+  "progreso": {
+   "clave": "gest3-repaso-v1",
+   "total": 66
+  },
+  "bloques": [
+   "Recepción, registro y clasificación: la fase preanalítica",
+   "Las fases analítica y postanalítica",
+   "Sistemas informáticos y tipos de documentación",
+   "Los principios de la bioética",
+   "La legislación bioética",
+   "Protección de datos y autonomía del paciente",
+   "Historia clínica, registro y control en Anatomía Patológica",
+   "Presupuestos, suministros y almacén"
+  ]
+ },
+ {
   "id": "ipe2",
   "s": "ipe",
   "codigo": "IPE · Tema 3",
@@ -634,6 +691,55 @@ var UNIDADES = [
    "Los traumatismos",
    "Las heridas",
    "La pérdida de consciencia"
+  ]
+ },
+ {
+  "id": "ipe-tema10",
+  "s": "ipe",
+  "codigo": "IPE · Tema 10",
+  "titulo": "La relación laboral",
+  "examen": "Tema 10",
+  "tema": "La relación laboral",
+  "fecha": null,
+  "pegatina": "botiquin",
+  "repaso": {
+   "web": "ipe-tema10/repaso/"
+  },
+  "extra": [],
+  "progreso": {
+   "clave": "ipe10-repaso-v1",
+   "total": 15
+  },
+  "bloques": [
+   "El trabajo y el derecho laboral",
+   "El origen y el rango de las normas laborales",
+   "Derechos y obligaciones individuales",
+   "Los derechos colectivos",
+   "Los poderes de la empresa",
+   "Organismos que protegen a las personas trabajadoras"
+  ]
+ },
+ {
+  "id": "ipe-tema11",
+  "s": "ipe",
+  "codigo": "IPE · Tema 11",
+  "titulo": "El contrato de trabajo",
+  "examen": "Tema 11",
+  "tema": "El contrato de trabajo",
+  "fecha": null,
+  "pegatina": "botiquin",
+  "repaso": {
+   "web": "ipe-tema11/repaso/"
+  },
+  "extra": [],
+  "progreso": {
+   "clave": "ipe11-repaso-v1",
+   "total": 13
+  },
+  "bloques": [
+   "El contrato de trabajo",
+   "Las modalidades del contrato",
+   "Casos prácticos y repaso"
   ]
  },
  {

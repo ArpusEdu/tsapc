@@ -1,0 +1,613 @@
+=== Diapositiva 1 [1 imagen(es)]
+UNIDAD 3. IDENTIFICACIÓN DE LA DOCUMENTACIÓN EN EL LABORATORIO
+
+=== Diapositiva 2 [1 imagen(es)]
+OBJETIVOS DEL TEMA
+Conocer los sistemas de registro, recepción y clasificación de muestras
+Saber aplicar los programas informáticos para la gestión de un laboratorio
+Apoyarse en los estudios bioéticos para tomar decisiones
+Averiguar la opinión de los expertos en bioética
+Conocer las leyes de protección de datos
+Conocer los protocolos establecidos para archivar la documentación y tramitarla
+
+=== Diapositiva 3 [1 imagen(es)]
+• RECEPCIÓN, REGISTRO Y CLASIFICACIÓN DE LAS MUESTRAS
+Las muestras analizadas llevan un proceso concreto para evitar pérdidas y procurar que la información llegue bien al personal sanitario y en último término al paciente.
+Este proceso puede dividirse en 3 etapas:
+• FASE PREANALÍTICA: abarca desde la solicitud de análisis hasta la recepción en el laboratorio
+• FASE ANALÍTICA: en esta etapa se analizará la muestra
+• FASE POSTANALÍTICA: interpretación y validación por los expertos de los resultados
+
+=== Diapositiva 4 [5 imagen(es)]
+1.1 FASE PREANALÍTICA
+Es la fase del análisis que más está sometida a error, aunque se intente automatizarlo todo y reducir el tiempo que ocupa el proceso.
+Desde la solicitud hasta el análisis, la muestra pasa por varias etapas:
+SOLICITUD DE ANÁLISIS
+OBTENCIÓN DE MUESTRA O MUESTREO
+TRANSPORTE Y CONSERVACIÓN
+RECEPCIÓN EN LABORATORIO
+TRATAMIENTO ANALÍTICO
+
+=== Diapositiva 5
+1.1.1 Solicitud
+La solicitud de una prueba analítica implica varios servicios y departamentos
+Es muy importante un sistema informatizado que gestione las solicitudes
+Es el personal médico el que decide qué prueba o análisis se debe llevar a cabo para realizar el diagnóstico o seguimiento de una enfermedad
+Después de su decisión se realiza un volante marcado con el número de HCL
+Con la gestión electrónica de solicitudes podemos comprobar el estado de la misma
+Los comandos cambian según el programa utilizado pero la estructura es semejante y más o menos será parecida a:
+
+=== Diapositiva 6 [1 imagen(es)]
+1.1.2 Obtención de la muestra
+Una vez que el médico solicita el análisis, el personal de enfermería será el encargado de tomar la muestra
+Según el tipo de muestra que se quiera analizar, la forma de obtenerla se realiza de una manera determinada:
+• Muestras de sangre
+• Muestras de orina
+• Muestras destinadas a estudios microbiológicos
+• Otros tipos de fluidos biológicos: líquido sinovial, pulmonar, amniótico, esputo, heces, etc.
+• Muestras de tejidos
+• Otras muestras como piel, pelo, uñas, etc.
+
+=== Diapositiva 7 [2 imagen(es)]
+• La muestra se toma y se registra informáticamente mediante un código de solicitud relacionado con el Número de Historia Clínica (NHC)
+• Normalmente, el sistema lo registra mediante un código de barras para su fácil lectura e introducción en el sistema mediante un escáner
+• Con ello también se persigue reducir el número de errores
+
+=== Diapositiva 8 [1 imagen(es)]
+1.1.3. Transporte y conservación
+Otra subetapa crítica del proceso corresponde al transporte y conservación de la muestra durante el mismo
+Lo ideal para la mayor parte de las muestras es obtenerla e inmediatamente procesarla
+Dificultades:
+• Los servicios esperan a acumular muestras para analizar, salvo que esta sea urgente
+• No todos los centros donde se recogen muestras disponen de servicios de análisis
+• Para poder trasportar las muestras son necesarios métodos que las conserven en perfecto estado
+• No todas las muestras se conservan ni tratan de la misma manera
+• La degradación biológica en muchas ocasiones compromete el análisis
+
+=== Diapositiva 9
+1.1.4. Recepción en el laboratorio
+En prácticamente todos los laboratorios de análisis hay un habitáculo previo en el que se reciben las muestras, se ordenan y se envían al laboratorio específico de análisis.
+El esquema de la recepción de muestras es:
+CLASIFICACIÓN DE LA MUESTRA
+• En la recepción se vuelve a registrar y se actualiza el estado del programa de gestión.
+• Se clasifica el tipo de muestra y el tipo de análisis.
+FORMACIÓN DE ALÍCUOTAS
+(porción representativa de la muestra)
+Las muestras se fraccionan con varias finalidades.
+Los objetivos son:
+• Repartir la muestra para varios análisis.
+• Conservar una alícuota para un análisis posterior, por si hubiera que repetirlo.
+• Verificar el resultado.
+• Servir para una futura investigación, una vez firmado el consentimiento informado.
+DISTRIBUCIÓN AL ÁREA ESPECÍFICA DE ANÁLISIS
+• Se recoge en el mismo lugar en el que se analiza.
+• Se sitúa en la cadena de montaje de análisis.
+• Se lleva debidamente conservada y etiquetada.
+
+=== Diapositiva 10 [1 imagen(es)]
+1.1.5. Tratamiento de la muestra
+Lo importante es intentar que el tratamiento previo al análisis de la muestra sea mínimo o ninguno, en el caso de que pudiera darse el análisis directo.
+Si se tuviese que tratar la muestra se recurre a los métodos clásicos
+
+=== Diapositiva 11 [1 imagen(es)]
+1.2. FASE ANALÍTICA
+Una vez que tenemos la muestra alicuotada y tratada, se procede al análisis
+La mayor parte de los análisis de laboratorio se realiza en robots automatizados y conectados al sistema electrónico mediante un código para que el envío de datos sea rápido
+Hay ciertos procedimientos analíticos que necesitan personal especializado para su análisis y equipos especiales
+EJEMPLO: Las muestras que van destinadas al servicio de anatomía patológica necesitan también ser tratadas y preparadas para su análisis por microscopio, por parte del patólogo
+En los laboratorios existen protocolos establecidos para el análisis de puesta a punto que se realiza de forma rutinaria
+
+=== Diapositiva 12
+Los procedimientos normalizados de trabajo (PNT) recogen:
+La metodología del trabajo
+La técnica
+Equipos instrumentales…
+Un PNT consta de:
+Título
+Descripción: descripción del equipo
+Fundamento físico en el que se apoya
+Normas de buen funcionamiento
+Aplicaciones concretas
+Documentos que acompañan al equipo, como datos del fabricante y garantía de calidad
+Pueden llevar un anexo con el registro de los controles de calidad.
+Los PNT de los laboratorios son parte de la propiedad intelectual de los laboratorios, se trabaja con ellos para intentar cometer el mínimo error posible. Es obligatorio leer bien estos PNT y tenerlos siempre presentes a la hora de trabajar
+En el caso de que se modifique algo del PNT, debería comunicarse al comité que lo autorizó.
+Si se ha modificado mucho, lo mejor es hacer una versión nueva del PNT
+
+=== Diapositiva 13 [1 imagen(es)]
+PNT: Uso del Microscopio Óptico en el Laboratorio de Anatomía Patológica
+EJEMPLO
+1. Título: Uso, manejo y mantenimiento básico del microscopio óptico.
+2. Descripción: Este procedimiento describe el modo correcto de utilización, limpieza y conservación del microscopio óptico empleado para la observación de preparaciones histológicas en el laboratorio de Anatomía Patológica. Su aplicación garantiza la calidad de la observación y la durabilidad del equipo.
+3. Fundamento físico: El microscopio óptico se basa en la amplificación de la imagen mediante lentes convergentes y en el principio de refracción de la luz. La luz atraviesa la muestra y las lentes del objetivo y ocular amplifican la imagen, permitiendo observar estructuras celulares y tisulares invisibles al ojo humano.
+4. Normas de buen funcionamiento: Encender la fuente de luz y ajustar la intensidad antes de colocar la muestra. Usar siempre el objetivo de menor aumento para enfocar inicialmente. Ajustar el condensador y el diafragma para optimizar la iluminación. No tocar las lentes con los dedos; usar papel especial o gamuza para limpieza óptica. Después de usar, bajar la platina, colocar el objetivo de menor aumento y cubrir el microscopio con su funda. Verificar periódicamente el estado de las lámparas y el cableado eléctrico.
+5. Aplicaciones concretas: Observación de cortes histológicos teñidos (Hematoxilina-Eosina, PAS, etc.). Identificación de alteraciones celulares (displasias, neoplasias, inflamaciones). Revisión de extensiones citológicas. Control de calidad de tinciones antes de diagnóstico.
+6. Documentos que acompañan al equipo: Manual del fabricante. Certificado de calibración y garantía. Registro de mantenimiento preventivo. Ficha de control de limpieza y uso.
+
+=== Diapositiva 14 [2 imagen(es)]
+
+
+=== Diapositiva 15
+CONCEPTOS | DEFINICIÓN | EJEMPLO
+EXACTITUD | Indica lo cerca que está el resultado del valor real. | Si la concentración real de glucosa es 100 mg/dL y el resultado del laboratorio es 99 mg/dL, el análisis es muy exacto.
+PRECISIÓN | Es la repetibilidad de los resultados cuando se analiza la misma muestra varias veces. | Si se mide la misma muestra tres veces y da 98, 99 y 100 mg/dL, el método es preciso.
+SENSIBILIDAD | Es la capacidad del método para detectar pequeñas cantidades del analito (la sustancia que se quiere medir). | Un test de orina casero (tira reactiva) puede detectar hCG a partir de 20-25 mUI/mL: sensibilidad BAJA. Un análisis de sangre en laboratorio puede detectar hCG desde 5 mUI/mL: sensibilidad ALTA.
+SELECTIVIDAD | Es la capacidad del método para medir únicamente el analito de interés, sin que otras sustancias interfieran. | Un test que mide glucosa sin verse afectado por la presencia de fructosa o ácido úrico es selectivo.
+ROBUSTEZ | Es la capacidad del método para resistir pequeñas variaciones en las condiciones experimentales (como temperatura, pH, tiempo, operador, etc.) sin afectar significativamente a los resultados. | Si un método sigue dando resultados correctos aunque cambie ligeramente la temperatura del equipo, es robusto.
+CALIBRACIÓN | Es el ajuste y verificación de los instrumentos o equipos de medición utilizando patrones conocidos, para asegurar que den resultados correctos. | Calibrar un espectrofotómetro con soluciones patrón antes de analizar las muestras.
+
+=== Diapositiva 16 [1 imagen(es)]
+1.3 FASE POSTANALÍTICA
+Para que el resultado tenga validez tiene que pasar y superar esta etapa
+Una vez completado el análisis, un experto o conjunto de expertos hace una revisión y validación
+Validación por parte del experto analista y su interpretación desde el punto de vista químico, bioquímico, microbiológico y citológico
+Validación por parte del equipo médico: una vez que el experto en análisis otorga validez el médico lo valida, interpreta clínicamente junto con un conjunto de datos y exploraciones de interés del paciente.
+En el caso de anatomía patológica es el PATÓLOGO el que directamente, después de analizar la muestra, le da validez e interpretación clínica.
+
+=== Diapositiva 17
+VALIDACIÓN EN LA FASE POSTANALÍTICA
+ANALISTA
+EQUIPO MÉDICO
+Químico
+Bioquímico
+Microbiológico
+Citológico
+Clínicamente
+
+=== Diapositiva 18 [1 imagen(es)]
+2- SISTEMAS INFORMÁTICOS DE GESTIÓN DE LA DOCUMENTACIÓN
+La aparición de las nuevas tecnologías ha facilitado la vida de las personas en muchos aspectos y la clínica no deja de ser uno de ellos
+En cuanto a la gestión de muestras de laboratorio, su análisis y posterior transferencia de resultados, la gestión de la información es fundamental
+Entre las muchas ventajas que ofrece la rapidez en la comunicación están:
+• La rápida interacción entre departamentos y servicios
+• La comodidad en la compra de productos
+• Presentar los resultados para que puedan ser consultados en cualquier parte y momento
+
+=== Diapositiva 19 [2 imagen(es)]
+TIPOS DE DOCUMENTACIÓN
+
+=== Diapositiva 20 [2 imagen(es)]
+En el ámbito de la gestión de muestras biológicas, los aspectos técnicos son solo una parte del trabajo.
+Tan importante como preservar la calidad de las muestras es comprender el marco ético y legal que respalda su obtención, uso y almacenamiento.
+En este sentido, los Derechos Humanos —consagrados en la Declaración Universal de 1948— constituyen la base fundamental sobre la cual se construyen las normativas actuales relacionadas con la protección de la vida, la dignidad y la integridad de las personas
+Estos principios universales nos recuerdan que detrás de cada muestra existe un individuo con derechos inalienables: derecho a la privacidad, a la autonomía, al consentimiento informado y a la protección frente a usos indebidos de su información o material
+
+=== Diapositiva 21 [1 imagen(es)]
+Prioridad de la persona
+Investigación biomédica como derecho
+Evaluación beneficio-riesgo de la experimentación
+Participación voluntaria
+Derecho a la intimidad
+Respeto a la dignidad de la persona
+Protección de las personas vulnerables
+Competencia y responsabilidad del equipo que realiza el ensayo
+Prohibición del uso de partes del ser humano, muestras biológicas extraídas o la propia persona para fines lucrativos, fraudulentos o delictivos
+Protección del material genético humano
+
+=== Diapositiva 22 [1 imagen(es)]
+a. Prioridad de la persona sobre la investigaciónDefender la integridad y dignidad de la persona
+Los intereses científicos o clínicos no deben ponerse por encima de la integridad física, moral y psicológica
+Ejemplo: Un grupo de investigadores quiere probar un nuevo medicamento.
+Invitan a varios pacientes a participar, pero uno de ellos no se siente seguro y decide no hacerlo.
+Los médicos respetan su decisión y no lo presionan, porque la salud, la voluntad y la dignidad de la persona están por encima del interés científico.
+De esta forma, se cumple el principio de que la investigación nunca debe poner en riesgo la integridad física, moral o psicológica de nadie.
+
+=== Diapositiva 23 [1 imagen(es)]
+b. Investigación biomédica como derecho
+No debemos olvidar que la investigación es un derecho que tenemos como comunidad de personas que nos ayuda a progresar, a curar enfermedades, a retrasarlas, o a mejorar las condiciones de vida y el bienestar
+Por ejemplo, durante la pandemia de COVID-19, los científicos investigaron rápidamente para crear vacunas seguras y efectivas. Esa investigación permitió proteger la salud pública y salvar muchas vidas, demostrando que investigar es un derecho y una necesidad social que impulsa el bienestar común.
+
+=== Diapositiva 24 [1 imagen(es)]
+c. Evaluación beneficio-riesgo de la experimentación
+Partimos de la base de que el beneficio de la experimentación tiene que ser mayor que el riesgo
+En este principio también se contempla el uso de tratamientos, la experimentación o el uso de técnicas diagnósticas que, aun con riesgo, se apliquen cuando no queda otra alternativa para el paciente
+Ejemplo:
+Un servicio de Anatomía Patológica quiere probar una nueva técnica de biopsia por punción que obtiene mayor cantidad de tejido para diagnóstico.
+Sin embargo, esta técnica implica mayor riesgo de sangrado o infección en el paciente. Beneficio: permite detectar el tipo exacto de tumor y elegir el tratamiento más adecuado. Riesgo: puede provocar una complicación médica durante o después del procedimiento
+
+=== Diapositiva 25 [1 imagen(es)]
+d. Participación voluntaria
+La participación en un estudio de investigación deberá ser libre después de informar al paciente debidamente de los riesgos, complicaciones o anomalías que pudieran surgir
+El paciente debe ser informado de la finalidad del ensayo o estudio
+Una vez informado el paciente debidamente, y para poder así participar en el estudio, debe firmar un consentimiento informado
+Si se recibe retribución económica por ello, no debe ser una cantidad grande, de tal forma que la persona pudiera rechazarlo con libertad sin verse afectada por el dinero
+Ejemplo:
+Un hospital quiere estudiar un nuevo marcador molecular en pacientes con cáncer de colon.
+Para ello, se solicita permiso a los pacientes para usar parte del tejido sobrante de su biopsia.
+Se les explica el propósito del estudio, los posibles riesgos (por ejemplo, uso de datos personales o muestras biológicas), y se les entrega un consentimiento informado para firmar.
+A algunos se les ofrece una pequeña compensación para cubrir gastos de transporte, pero no una suma grande que los motive a participar solo por el dinero
+
+=== Diapositiva 26 [1 imagen(es)]
+e. Derecho a la intimidad
+Se requiere confidencialidad por parte de todos los sujetos que ejecutan un estudio, ya sea de investigación o análisis de rutina, de las personas que participan en el estudio
+La manera de gestionar datos, hoy en día informatizados, no deberá nunca comprometer esa intimidad.
+No se debe permitir el acceso a los datos de personas no autorizadas en el estudio y para ello se dispondrá de las medidas de gestión adecuadas
+Ejemplo: En el servicio de Anatomía Patológica, se realiza un estudio genético con muestras de pacientes para investigar mutaciones relacionadas con cáncer hereditario.
+Los resultados se guardan en una base de datos protegida con contraseña y acceso restringido solo al personal autorizado.
+Al publicar los resultados, los investigadores usan códigos en lugar de nombres para que nadie pueda identificar a los pacientes.
+Si una persona ajena al estudio pide ver los datos, no se le permite el acceso sin autorización formal.
+
+=== Diapositiva 27 [1 imagen(es)]
+f. Respeto a la dignidad de la persona:
+Dentro de la intimidad se impondrá el derecho a preservar la dignidad, independientemente del origen cultural, sexo o cualquier otra convicción.
+Ejemplo:
+En una autopsia médico-legal o clínica, el personal del laboratorio debe tratar el cuerpo con respeto en todo momento, sin hacer comentarios inapropiados ni tomar fotos fuera del ámbito profesional.
+No importa si el fallecido es una persona sin recursos, de otra cultura o con enfermedades estigmatizadas, su dignidad debe ser siempre preservada.
+Del mismo modo, al trabajar con muestras o imágenes de pacientes, se evita cualquier identificación o trato diferente por motivos personales o culturales.
+
+=== Diapositiva 28 [1 imagen(es)]
+g. Protección de las personas vulnerables
+Se debe prestar especial atención a las personas que no pueden dar su consentimiento a la participación en un ensayo de forma libre. A este grupo de personas pertenecen: menores, ancianos, incapacitados, personas que sufren trastornos mentales, accidentados, enfermos, presos, o en situaciones especiales.
+Ejemplo:
+En un hospital se quiere estudiar un nuevo marcador para diagnosticar Alzheimer usando muestras de sangre de pacientes mayores con demencia.
+Como muchos de estos pacientes no pueden comprender ni firmar el consentimiento informado, el permiso lo otorgan sus familiares o tutores legales.
+Además, el estudio solo se autoriza si no pone en riesgo la salud del paciente y si puede aportar beneficios directos (como mejorar su diagnóstico o tratamiento).
+
+=== Diapositiva 29 [1 imagen(es)]
+h. Competencia y responsabilidad del equipo que realiza el ensayo
+Cada persona que realiza el estudio, desde el jefe de servicio, investigador principal, personal facultativo cualificado, investigadores, técnicos, etc., debe estar suficientemente preparada para la labor que realiza y conocer los problemas éticos derivados para poder evitarlos y solventarlos en el caso de que aparezcan.
+Cada uno de los miembros del equipo es responsable de la actividad que ejerce sobre el sujeto que participa en el estudio y debe constar, como investigador, su nombre e identificación.
+La responsabilidad de la investigación nunca caerá sobre personas que no ejecuten el estudio llevado a cabo.
+
+=== Diapositiva 30 [1 imagen(es)]
+i. Prohibición del uso de partes del ser humano, muestras biológicas extraídas o la propia persona para fines lucrativos, fraudulentos o delictivos
+En los consentimientos informados firmados por la persona que se ofrece a estudio, o paciente que se somete a tratamiento u otro tipo de estudio, deberá establecerse el fin específico para el que se requiere la muestra, no pudiendo derivar para otro estudio.
+Si se quisiera realizar otro tipo de estudio diferente al especificado, deberá reflejarse en el consentimiento informado o en una ampliación del mismo. El uso para otros fines o un uso fraudulento de las muestras o personas está perseguido por la ley.
+Ejemplo:
+Un paciente autoriza el uso de su biopsia para confirmar un diagnóstico de cáncer. Posteriormente, un grupo de investigadores del hospital desea usar parte de esa muestra para un estudio genético experimental.
+Como ese nuevo uso no estaba especificado en el consentimiento original, no pueden hacerlo sin pedir nuevamente el consentimiento del paciente o de su representante legal.
+Si lo hicieran sin permiso, sería un uso fraudulento de la muestra, sancionado ética y legalmente.
+
+=== Diapositiva 31 [1 imagen(es)]
+j. Protección del material genético humano
+En primer lugar, se prohíbe discriminar a una persona por su material genético.
+Las pruebas genéticas están destinadas al diagnóstico o estudio de enfermedades.
+En ningún caso se podrá utilizar la modificación del genoma con el fin de alterar el patrimonio genético de los descendientes
+Ejemplo
+Un laboratorio detecta, mediante una prueba genética, que una persona tiene una mutación hereditaria que aumenta el riesgo de cáncer de mama.
+Esa información solo puede utilizarse para su diagnóstico o tratamiento médico.
+No puede ser usada por una empresa de seguros o un empleador para negarle cobertura o trabajo.
+Tampoco se permite modificar el ADN de sus óvulos o espermatozoides para “eliminar” esa mutación en sus futuros hijos, ya que esto alteraría el patrimonio genético humano, lo cual está prohibido por ley y ética médica.
+
+=== Diapositiva 32 [1 imagen(es)]
+LEGISLACIÓN BIOÉTICA
+1- Legislación a nivel internacional
+1.a. Declaración Universal sobre el Genoma Humano y los Derechos Humanos 1997:
+Basándose en el principio de la dignidad humana la declaración recoge:
+• Prohibida la discriminación por material genético
+• Prohibida la alteración y manipulación del material genético
+• Precaución en el procedimiento, intervención y diagnóstico a la hora de manipular e interpretar los datos extraídos del material genético
+• Consentimiento previo, libre e informado a los fines de investigación, el tratamiento o el diagnóstico con el genoma humano
+• Prohibido el uso fraudulento de la información genética extraída
+• Prohibición de prácticas contra la dignidad humana de la información o material genético
+• Permitir el progreso de los estudios genéticos y la medicina en materia de genoma humano, respetando la dignidad y los derechos de la persona
+
+=== Diapositiva 33 [1 imagen(es)]
+1.b. Declaración internacional sobre los Datos Genéticos Humanos de 2003
+Según el documento elaborado por la UNESCO se protegen principios como la dignidad de la persona; y dentro de los derechos humanos, la libertad de la persona, la autonomía y la igualdad, así como la protección de la vida privada, asegurando la confidencialidad.
+1.c. Declaración Universal sobre Bioética y Derechos Humanos de 2005
+Debemos tener en cuenta que los principios recogidos y descritos no pretenden solucionar problemas éticos sino marcar los límites de actuación. Es la legislación interna de cada país la que deberá decidir cómo proceder en cada caso.
+En la declaración se recogen:
+• El marco para el desarrollo de los derechos humanos
+• Los límites de actuación después de llegar a ellos mediante un consenso global
+
+=== Diapositiva 34 [1 imagen(es)]
+1.d. Declaración de Helsinki de 1964
+Esta declaración está más enfocada a la regulación de la investigación.
+En ella se especifican:
+• El establecimiento de un comité de bioética formado por distintos expertos en diferentes disciplinas
+• El establecimiento de un protocolo sobre investigación que será sometido a la evaluación crítica por parte del comité de bioética. Después de deliberar sobre el protocolo de actuación del estudio será aprobado o no antes de su ejecución
+• Es obligado que el investigador proporcione la información apropiada al comité para la evaluación del proyecto. En el caso de que suceda un incidente adverso o circunstancia anómala, incluso durante la ejecución del mismo, se deberá informar al comité como expertos en la actuación en lo que se refiere a bioética
+
+=== Diapositiva 35 [1 imagen(es)]
+1.e. Guías Éticas Internacionales para la Investigación Biomédica en Seres Humanos (CIOMS, 2016)
+Se elaboran unas guías éticas a nivel internacional donde se recoge lo siguiente:
+• Justificación ética de la investigación biomédica en personas, o muestras de personas
+• Validez científica de la investigación biomédica en personas o muestras de personas
+• Formación de los comités de evaluación ética de estudios
+• Elaboración de los llamados “consentimientos informados”
+• Incentivos para participar en investigación
+• Posibles beneficios y riesgos de participar en un estudio
+• Limitaciones especiales del riesgo con personas que no poseen todas las capacidades para firmar el consentimiento informado
+• Limitaciones para la participación en estudios de las personas vulnerables, niños e individuos con trastornos mentales o conductuales
+• Protección de la mujer
+• Protección de la confidencialidad
+• Derecho a tratamiento y compensación de sujetos que pudieran verse perjudicados tras participar en un estudio
+• Capacidad de evaluación ética y científica de la investigación biomédica
+
+=== Diapositiva 36 [2 imagen(es)]
+1.f. Código de Núremberg de 1947, “Normas éticas acerca de la experimentación en seres humanos”
+Fue redactado después de la Segunda Guerra Mundial y en él se recogen los siguientes principios básicos:
+• Protección de la integridad de las personas que se someten a estudio
+• Establecimiento de las condiciones necesarias para la práctica en investigación con personas
+• Consentimiento informado para la persona que recibe el estudio
+
+=== Diapositiva 37
+Declaración / Código | Año | Aspectos más relevantes
+Declaración Universal sobre el Genoma Humano y los Derechos Humanos | 1997 | Basada en la dignidad humana Prohibición de la discriminación por material genético Prohibición de la alteración y manipulación genética sin control Precaución en procedimientos, intervenciones y diagnósticos Consentimiento previo, libre e informado para investigación
+Guías Éticas Internacionales para la Investigación Biomédica en Seres Humanos (CIOMS) | 2016 | Justificación ética y validez científica de la investigación Formación de comités de evaluación ética Elaboración de consentimientos informados Consideración de beneficios y riesgos Protección de las personas vulnerables, niños… Protección de la mujer y confidencialidad Derecho al tratamiento y compensación por daños Evaluación ética y científica de los estudios
+Declaración Internacional sobre los Datos Genéticos Humanos | 2003 | Documento elaborado por la UNESCO Se protegen principios como la dignidad de la persona Dentro de los derechos humanos, la libertad de la persona, la autonomía y la igualdad, así como la protección de la vida privada, asegurando la confidencialidad
+Declaración Universal sobre Bioética y Derechos Humanos | 2005 | Define el marco para el desarrollo de los derechos humanos en bioética Marca límites de actuación mediante consenso global La legislación interna de cada país decide la aplicación concreta
+Declaración de Helsinki | 1964 | Regulación de la investigación biomédica Establecimiento de comités de bioética multidisciplinares Evaluación crítica y aprobación de protocolos de investigación Información obligatoria de incidentes adversos
+Código de Núremberg | 1947 | Protección de la integridad de los sujetos de investigación Condiciones necesarias para la investigación ética Consentimiento informado obligatorio
+
+=== Diapositiva 38 [1 imagen(es)]
+2. Legislación a nivel europeo
+Abarca no solo lo competente a investigación, sino también contempla lo relativo a las buenas prácticas clínicas:
+2.a. Convenio Europeo sobre Derechos Humanos y Biomedicina
+• El documento tiene carácter vinculante para todos los Estados miembros
+• Fue aprobado definitivamente el 4 de abril de 1997
+• Fundamento: Investigación en medicina
+2.b. Directiva 2001/20/CE, sobre aplicación de buenas prácticas clínicas en la realización de ensayos clínicos de medicamentos de uso humano
+Especialmente diseñada para la realización de ensayos clínicos de fármacos en cuatro fases sometidos a un comité ético
+
+=== Diapositiva 39 [1 imagen(es)]
+3- Legislación a nivel nacional
+3.a. Ley 14/2007, de Investigación Biomédica
+Competencias:
+• Investigaciones relacionadas con la salud de las personas que puedan implicar procedimientos invasivos
+• La donación, el uso de ovocitos, espermatozoides, preembriones, embriones y fetos humanos o de sus células, tejidos u órganos con fines de investigación y sus posibles aplicaciones clínicas
+• El tratamiento de muestras biológicas
+• Los biobancos
+
+=== Diapositiva 40 [1 imagen(es)]
+3.b. Real Decreto Legislativo 1/2015, de 24 de julio
+Recoge:
+• La protección de las personas que participan en el ensayo
+• La regulación de la figura de los Comités éticos de Investigación Clínica (CEIC), con el fin de facilitar el dictamen único que prevé la norma comunitaria
+• Las normas de buenas prácticas clínicas y acentúa su cumplimiento
+• La protección de los datos obtenidos de los ensayos clínicos y su uso
+
+=== Diapositiva 41 [1 imagen(es)]
+PROTECCIÓN DE DATOS
+1. Ley Orgánica de Protección de Datos
+Garantiza la protección de los datos personales
+Están recogidos en:
+• Ley General de Sanidad de 25 de abril de 1986
+• Ley 41/2002 de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica
+• Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.
+
+=== Diapositiva 42
+Un resumen de lo que tratan estas leyes es:
+Los derechos fundamentales de la persona
+Los datos pertenecen al titular de los mismos
+No se prohíbe su manejo, solo su manipulación
+Todo debe llevar la firma de consentimiento
+El titular debe estar informado
+No se pueden ceder los datos
+
+=== Diapositiva 43 [1 imagen(es)]
+2- Ley 41/2002 de autonomía del paciente
+Objeto de la Ley: regulación de los derechos y obligaciones de los pacientes, usuarios, profesionales, centros y servicios sanitarios, públicos y privados, en relación con: la autonomía del paciente, la información y la documentación clínica.
+Principios básicos:
+• Derecho al consentimiento informado
+• Derecho a recibir la información adecuada
+• Derecho a decidir libremente (opciones clínicas disponibles)
+• Deber de los pacientes de facilitar datos veraces sobre su estado físico o sobre su salud
+• Deber del profesional de cumplir con los deberes de información y documentación clínica
+• Deber de confidencialidad
+
+=== Diapositiva 44 [1 imagen(es)]
+A- DERECHO A LA INFORMACIÓN SANITARIA (CAPÍTULO III)
+I. Derecho a la información asistencial:
+• Comprende el derecho del paciente a conocer toda la información disponible sobre su salud como resultado de una actuación sanitaria, que se recogerá en su Historia Clínica
+• Generalmente será ORAL, e incluirá la intervención a realizar, su naturaleza, sus riesgos por circunstancias personales o profesionales (subjetivos) y los probables de la intervención (riesgos objetivos), las consecuencias y sus contraindicaciones.
+• Incluye también el derecho a que se respete la voluntad del paciente de no ser informado y el derecho a que la información clínica sea verdadera, comprensible para el paciente y adecuada para que le ayude a tomar decisiones de acuerdo a su voluntad.
+• El médico responsable del paciente debe garantizarle el cumplimiento de este derecho a la información.
+• El titular del derecho a la información es el paciente: Las personas vinculadas a él, ya sea por un vínculo familiar o, de hecho, serán informadas en función de lo que permita el paciente de forma expresa o tácita, salvo que a criterio del médico el paciente carezca de capacidad para entender la información a causa de su estado físico o psíquico.
+
+=== Diapositiva 45 [1 imagen(es)]
+II. Como excepción a este derecho de información:
+La existencia acreditada de un estado de necesidad terapéutica
+Se entiende por necesidad terapéutica la facultad del médico para actuar profesionalmente sin informar de forma previa al paciente, cuando por razones objetivas el conocimiento de su propia situación pueda perjudicar su salud de forma grave
+En este caso el médico dejará constancia razonada en historia clínica
+Conspiración del silencio: acuerdo implícito o explícito, por parte de familiares, amigos y/o profesionales, de alterar la información que se le da al paciente con el fin de ocultarle el diagnóstico y/o gravedad de la situación
+Generalmente surge en dos situaciones:
+1. Deseo de los familiares de proteger al paciente
+2. Los profesionales no son capaces de trasmitir al paciente la gravedad de su enfermedad o sus consecuencias
+La conspiración del silencio es una conducta contraria a la legalidad y conlleva perjuicios para el paciente:
+• El paciente puede sentirse incomunicado o engañado, y sufrir miedo, ira, depresión y ansiedad
+• Disminuye el umbral de percepción del dolor y de otros síntomas
+• Se inhabilita al paciente para resolver asuntos importantes y elaborar el duelo
+
+=== Diapositiva 46 [2 imagen(es)]
+B- DERECHO A LA INFORMACIÓN EPIDEMIOLÓGICA
+Los ciudadanos tienen derecho a conocer la veracidad de los problemas sanitarios de la colectividad, cuando implican un riesgo para la salud pública o individual, y el derecho a que esta información se difunda en términos verdaderos, comprensibles y adecuados para la protección de la salud
+C- DERECHO A LA INTIMIDAD
+Se reconoce el derecho a la intimidad en los datos de salud, la confidencialidad y el no acceso a estos datos sin previa autorización.
+Los garantes de estos derechos o encargados de velar por este cumplimiento serán los centros sanitarios.
+Además, elaborarán, cuando proceda, las normas y los procedimientos protocolizados que garanticen el acceso legal a los datos del paciente
+
+=== Diapositiva 47 [1 imagen(es)]
+D- EL RESPETO A LA AUTONOMÍA DEL PACIENTE (CAPÍTULO IV)
+Este derecho está expresado en:
+En el DERECHO A LA INFORMACIÓN: donde además de lo dispuesto anteriormente se encuentra la renuncia al mismo, que debe constar documentalmente y que no exime de obtener el consentimiento informado.
+La posibilidad de renuncia a recibir información está limitada por:
+• El interés de su propia salud, la de terceros y la de la colectividad
+• Exigencias terapéuticas del caso
+• En el DERECHO A SER ADVERTIDO SOBRE LA POSIBILIDAD DE FORMAR PARTE DE PROYECTOS DOCENTES O DE INVESTIGACIÓN
+• En el DERECHO A DECIDIR LIBREMENTE ENTRE LAS OPCIONES CLÍNICAS DISPONIBLES
+• EN EL CONSENTIMIENTO INFORMADO
+
+=== Diapositiva 48 [1 imagen(es)]
+CONSENTIMIENTO INFORMADO:
+Es la conformidad libre, voluntaria y consciente de un paciente, manifestada en el pleno uso de sus facultades después de recibir la información adecuada, para que tenga lugar una actuación que afecta a su salud.
+Este consentimiento por regla general será ORAL, salvo excepciones como:
+• Intervención quirúrgica
+• Procedimientos diagnósticos y terapéuticos invasores
+• Procedimientos que impliquen riesgos notorios o con previsible repercusión negativa sobre el paciente
+• Debe incluir toda la información suficiente sobre el procedimiento de aplicación y sobre sus riesgos
+• El paciente puede revocar libremente por escrito su consentimiento en cualquier momento
+
+=== Diapositiva 49 [1 imagen(es)]
+Excepciones al consentimiento:
+• Cuando exista riesgo para la salud pública.
+• Cuando exista un riesgo inmediato grave para la integridad física o psíquica del paciente y no se pueda obtener su autorización, consultando cuando las circunstancias lo permitan, a sus familiares o las personas vinculadas de hecho a él.
+Se otorgará por representación en los siguientes supuestos:
+• Cuando el paciente no sea capaz de tomar decisiones
+• Cuando el paciente tenga la capacidad modificada judicialmente y así conste en sentencia
+• Cuando el paciente sea menor de edad. En este caso, el consentimiento lo dará el representante legal después de haber escuchado su opinión
+• Cuando se trate de menores emancipados o mayores de 16, no cabe prestar el consentimiento por representación
+
+=== Diapositiva 50 [1 imagen(es)]
+DOCUMENTO DE INSTRUCCIONES PREVIAS
+• Conocido como testamento vital
+• Se trata de un documento que siempre debe ser por escrito
+• Se manifiesta anticipadamente la voluntad del paciente acerca de cuidados, tratamientos, o incluso el destino de su cuerpo o de los órganos, para hacer frente a situaciones en las que el otorgante ya no pueda expresarla.
+• Se exige la mayoría de edad, ser capaz y libre a la hora de otorgarlo
+• Quedará constancia en Historia clínica
+• Cabe nombrar en el documento a un representante que vele por que se cumpla lo recogido en el mismo
+• Las instrucciones previas pueden revocarse libremente y por escrito en cualquier momento
+
+=== Diapositiva 51 [2 imagen(es)]
+HISTORIA CLÍNICA
+• Es el conjunto de documentos relativos a los procesos asistenciales de cada paciente realizados por el Servicio de salud tanto en atención primaria como en atención especializada.
+• Incorpora cualquier información necesaria para conocer, de forma veraz y actual el estado de salud del paciente
+• La cumplimentación de la misma será responsabilidad de los profesionales que intervengan en la asistencia directa al paciente y debe ser de forma ordenada y secuencial
+• Los centros sanitarios tienen la obligación de conservar la documentación clínica y guardar los datos de cada proceso asistencial 5 años mínimo
+• Los datos relativos al nacimiento no se eliminan
+
+=== Diapositiva 52 [1 imagen(es)]
+La asignación del número de historia del usuario en AP se hace mediante la configuración de una clave compuesta de varios caracteres:
+• 4 caracteres alfabéticos: corresponden a las dos primeras consonantes de cada apellido del usuario
+• 6 caracteres numéricos: correspondientes a las dos últimas cifras del año, dos dígitos del mes, y dos dígitos del día de nacimiento del usuario.
+En el caso de las mujeres se va a sumar 40 al día de nacimiento
+Lo referente tanto a analíticas, cultivos y transfusiones se encuentra en el apartado pruebas complementarias
+
+=== Diapositiva 53 [1 imagen(es)]
+Registro y archivo de documentación gráfica
+En el laboratorio de Anatomía Patológica se generan archivos gráficos (imágenes) que sirven como pruebas diagnósticas y de seguimiento de enfermedades.
+Estas imágenes permiten establecer diagnósticos precisos mediante la observación de tejidos y células.
+Los archivos se guardan en los sistemas informáticos de los servicios de Anatomía Patológica o del servicio hospitalario correspondiente.
+Acceso a las imágenes del paciente:
+• Con los sistemas de historia clínica informatizada, los pacientes pueden consultar sus pruebas a través del portal del paciente.
+• Este servicio ha supuesto una gran mejora en la información y transparencia hacia el paciente.
+
+=== Diapositiva 54 [1 imagen(es)]
+Control y validación en el servicio de Anatomía Patológica
+El control de calidad de los sistemas gráficos incluye:
+• Calidad de los portaobjetos.
+• Calidad de las tinciones.
+• Exploración microscópica precisa.
+La exploración macroscópica se documenta con etiquetas y fotografías del tejido a analizar.
+Sin embargo, el estudio microscópico sigue siendo el más importante en el diagnóstico anatomopatológico.
+Nuevas tecnologías:
+La espectrometría de masas permite obtener el perfil molecular del tejido, aportando información clave para el diagnóstico.
+Estas técnicas complementan la microscopia tradicional y mejoran la precisión diagnóstica.
+
+=== Diapositiva 55 [2 imagen(es)]
+Pasos para realizar una microscopia
+• Inclusión en parafina: el tejido se embebe en parafina, lo que permite obtener cortes homogéneos.
+• Corte con micrótomo: se obtienen secciones delgadas que se etiquetan correctamente.
+• Tinción: se aplica la tinción adecuada según el tipo de muestra.
+• Visualización inicial: se realiza una primera observación al microscopio para comprobar la calidad.
+• Registro: se documentan los tiempos, incidencias y observaciones en el registro del laboratorio.
+
+=== Diapositiva 56 [1 imagen(es)]
+PRESUPUESTOS, CONTRATACIÓN Y ADMINISTRACIÓN DE SUMINISTROS Y CONTROL DE ALMACÉN
+• El personal técnico tiene que velar por el mantenimiento del lugar de trabajo: el LABORATORIO
+• El suministro de reactivos, material y utensilios que pertenecen al inventario de almacén debe regularse para mantener un orden
+• La gestión del almacén supone un control que ayuda en la actividad del laboratorio y en la prevención de riesgos
+• La gestión de presupuestos para la obtención de material normalmente está regulada por el servicio o departamento de compras del hospital, sin embargo, el control de gastos e ingresos depende de la administración local del técnico
+• Un buen funcionamiento requiere de una buena gestión y trabajo en equipo para que todo marche con facilidad
+
+=== Diapositiva 57 [2 imagen(es)]
+En los hospitales, el departamento o servicio de compras es el que normalmente:
+• Pide presupuestos a proveedores.
+• Compara precios y condiciones.
+• Realiza los pedidos de material.
+• Tramita contratos o licitaciones.
+Se asegura de que todo se haga según la normativa del hospital.
+Es decir: el técnico NO compra directamente el material, sino que solicita lo que necesita y compras lo gestiona.
+¿QUIÉN CONTROLA LOS GASTOS E INGRESOS? (ADMINISTRACIÓN LOCAL DEL TÉCNICO)
+
+=== Diapositiva 58 [2 imagen(es)]
+Material utilizado en el laboratorio
+• Corresponde al material de desecho
+• Agujas, pipetas, jeringuillas, guantes, etc.
+• Es el material que tiene varios usos y un determinado precio de coste (se considera material de larga duración).
+• Corresponde a equipos de laboratorio (del área o generales).
+• Requiere Protocolos Normalizados de Trabajo (PNT), donde se describen su funcionamiento básico regulado y las revisiones técnicas frecuentes.
+
+=== Diapositiva 59 [2 imagen(es)]
+• Con respecto al material de almacén y su control, hay que diferenciar entre el tamaño del almacén para conocer la gestión de los reactivos y el material.
+• Lo habitual es tener un registro (listado) tanto de material inventariable como fungible, así como de los reactivos.
+• En cuanto al material fungible y reactivo se procede de la siguiente manera:
+• Identificar el producto o reactivo con un nombre específico por si existieran posibles variaciones que estén o no presentes en el laboratorio. En el caso de los reactivos puede ser muy confuso si no se especifica
+• Fecha de llegada
+• Fecha de apertura en el caso de un reactivo y control del gasto
+• Número de pedido, para poder recurrir a la factura. En el listado puede aparecer el precio, la casa comercial y/o distribuidor del pedido y el número de pedido interno
+• Número de lote, si procede
+• Número de existencias
+
+=== Diapositiva 60 [1 imagen(es)]
+Esta información debe constar en una etiqueta en el propio material o reactivo
+En el registro o listado deben aparecer:
+Las condiciones de almacenaje (frigorífico ºC, almacén a 25ºC, congelador a -20ºC, congelador a –80ºC o tanque de nitrógeno)
+Se requiere ser exhaustivos en el mantenimiento del almacén, llevar un registro y actualizarlo de vez en cuando.
+Una de las labores de los técnicos es la realización de pedidos cuando se tengan existencias mínimas o cuando se requieran nuevos reactivos o materiales
+
+=== Diapositiva 61 [1 imagen(es)]
+PROCESO DE REALIZACIÓN DEL PEDIDO DE ALMACÉN POR UN TÉCNICO
+1. Revisar las existencias
+• Comprobar cuánto material queda de cada producto.
+• Revisar los productos almacenados y su estado.
+• Detectar materiales próximos a agotarse o caducar.
+2. Comprobar el stock mínimo
+• Comparar las existencias con el stock mínimo establecido.
+• Si la cantidad está por debajo del nivel mínimo, será necesario solicitar reposición.
+
+=== Diapositiva 62 [1 imagen(es)]
+3. Identificar las necesidades
+• Determinar qué productos hacen falta.
+• Por ejemplo: casetes, portaobjetos, cubreobjetos, formol, alcohol, reactivos, guantes, EPI, material fungible, etc.
+4. Calcular la cantidad necesaria
+• Revisar el consumo habitual del laboratorio.
+• Tener en cuenta el número de muestras o el volumen de trabajo previsto.
+• Evitar pedir cantidades excesivas que puedan caducar.
+5. Comprobar el catálogo o sistema de pedidos
+• Localizar el producto en el catálogo o programa informático.
+• Comprobar nombre, referencia, formato y unidad de pedido.
+• Verificar que el producto solicitado es el correcto.
+
+=== Diapositiva 63 [1 imagen(es)]
+6. Realizar el pedido
+Registrar la solicitud indicando:
+• Producto.
+• Referencia.
+• Cantidad.
+• Unidad o formato.
+• Fecha de solicitud.
+• Servicio o área solicitante.
+7. Revisar y validar el pedido
+• Comprobar que no existen errores.
+• Confirmar que las cantidades son adecuadas.
+• La responsable correspondiente valida o autoriza el pedido, según el protocolo del laboratorio.
+
+=== Diapositiva 64 [2 imagen(es)]
+8. Recibir el material
+Cuando llega el pedido:
+• Comprobar que coincide con lo solicitado.
+• Revisar cantidad, referencia y estado del envase.
+• Comprobar fechas de caducidad cuando corresponda.
+9. Registrar la entrada
+• Registrar el material recibido en el sistema de almacén.
+• Actualizar las existencias.
+10. Almacenar correctamente
+• Colocar cada producto en la zona correspondiente.
+• Respetar las condiciones de temperatura, luz y seguridad.
+• Aplicar el sistema FEFO: First Expired, First Out → utilizar primero los productos que caducan antes.
+
+=== Diapositiva 65 [1 imagen(es)]
+En un laboratorio de Anatomía Patológica no solo es importante analizar bien las muestras, sino también saber cómo se almacenan, organizan y utilizan correctamente.
+Una mala gestión del almacén puede provocar errores graves, como el deterioro de las muestras, confusiones en los diagnósticos o incluso problemas legales.
+Por eso, hoy vamos a hablar de los sistemas de organización del almacén, centrándonos especialmente en los métodos de rotación como FIFO, LIFO y FEFO, que nos permiten usar las muestras y los materiales de forma segura, ordenada y eficiente.
+
+=== Diapositiva 66
+Sistema | Significado | ¿Se usa en muestras? | ¿Es seguro?
+FIFO Primero en entrar, primero en salir | La primera muestra que entra en el almacén es la primera que debe salir o procesarse. | SÍ Ejemplo en Anatomía Patológica: Una biopsia llega el lunes. Otra llega el martes. Se debe procesar primero la del lunes. | Evita que las muestras se deterioren Reduce errores Mantiene la trazabilidad correcta Garantiza diagnósticos fiables Es el sistema recomendado para muestras biológicas.
+LIFO Último en entrar, primero en salir | La última muestra que entra es la primera que se utiliza. | NO Ejemplo: Entran 3 muestras. Se empieza a usar la última que llegó. | Puede provocar: Caducidad de muestras antiguas Pérdida de valor diagnóstico Errores graves No es recomendable para muestras biológicas.
+FEFO El primero que caduca es el primero que sale | El material que antes caduca es el primero que se usa, aunque no sea el más antiguo. | NO En Anatomía Patológica se usa mucho para productos químicos y consumibles. Ejemplo: Dos reactivos: uno caduca en marzo y otro en junio. Se usa primero el de marzo. | Muy usado en: Reactivos Tintes Formol Material de laboratorio No es seguro para muestras biológicas.
+
+=== Diapositiva 67 [1 imagen(es)]
+

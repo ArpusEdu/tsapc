@@ -1,0 +1,18 @@
+{
+ "titulo": "Gest 3 · La documentación en el laboratorio",
+ "eyebrow": "🧾 Gestión de muestras · Tema 3",
+ "h1": "Repaso: identificación de la documentación en el laboratorio",
+ "clave": "gest3-repaso-v1",
+ "examen": { "em": "🧾", "asig": "Gestión de muestras", "examen": "Tema 3", "id": "gest3" },
+ "bloques": [
+  ["Recepción, registro y clasificación: la fase preanalítica", 2, 10],
+  ["Las fases analítica y postanalítica", 11, 17],
+  ["Sistemas informáticos y tipos de documentación", 18, 20],
+  ["Los principios de la bioética", 21, 31],
+  ["La legislación bioética", 32, 40],
+  ["Protección de datos y autonomía del paciente", 41, 50],
+  ["Historia clínica, registro y control en Anatomía Patológica", 51, 55],
+  ["Presupuestos, suministros y almacén", 56, 67]
+ ],
+ "saltar": [1]
+}

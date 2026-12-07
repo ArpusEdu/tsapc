@@ -1,0 +1,932 @@
+{
+ "unidad": "gest3",
+ "titulo": "Gest 3 · La documentación en el laboratorio",
+ "eyebrow": "🧾 Gestión de muestras · Tema 3",
+ "h1": "Repaso: identificación de la documentación en el laboratorio",
+ "sub": "Las diapositivas de la profe, tal cual y en orden · 8 bloques · 66 conceptos",
+ "clave": "gest3-repaso-v1",
+ "examen": {
+  "em": "🧾",
+  "asig": "Gestión de muestras",
+  "examen": "Tema 3",
+  "id": "gest3",
+  "fecha": null
+ },
+ "simulacro": null,
+ "bloques": [
+  {
+   "titulo": "Recepción, registro y clasificación: la fase preanalítica",
+   "conceptos": [
+    {
+     "titulo": "OBJETIVOS DEL TEMA",
+     "lv": 2,
+     "fuente": "Diapositiva 2",
+     "prof": "<p>OBJETIVOS DEL TEMA</p><p>Conocer los sistemas de registro, recepción y clasificación de muestras</p><p>Saber aplicar los programas informáticos para la gestión de un laboratorio</p><p>Apoyarse en los estudios bioéticos para tomar decisiones</p><p>Averiguar la opinión de los expertos en bioética</p><p>Conocer las leyes de protección de datos</p><p>Conocer los protocolos establecidos para archivar la documentación y tramitarla</p>",
+     "imgs": [
+      {
+       "src": "img/d002-1.jpg",
+       "alt": "Imagen de la diapositiva 2"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 2 (OBJETIVOS DEL TEMA)?"
+    },
+    {
+     "titulo": "RECEPCIÓN, REGISTRO Y CLASIFICACIÓN DE LAS MUESTRAS",
+     "lv": 2,
+     "fuente": "Diapositiva 3",
+     "prof": "<ul><li>RECEPCIÓN, REGISTRO Y CLASIFICACIÓN DE LAS MUESTRAS</li></ul><p>Las muestras analizadas llevan un proceso concreto para evitar pérdidas y procurar que la información llegue bien al personal sanitario y en último término al paciente.</p><p>Este proceso puede dividirse en 3 etapas:</p><ul><li>FASE PREANALÍTICA: abarca desde la solicitud de análisis hasta la recepción en el laboratorio</li><li>FASE ANALÍTICA: en esta etapa se analizará la muestra</li><li>FASE POSTANALÍTICA: interpretación y validación por los expertos de los resultados</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d003-1.jpg",
+       "alt": "Imagen de la diapositiva 3"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 3 (RECEPCIÓN, REGISTRO Y CLASIFICACIÓN DE LAS MUESTRAS)?"
+    },
+    {
+     "titulo": "1.1 FASE PREANALÍTICA",
+     "lv": 2,
+     "fuente": "Diapositiva 4",
+     "prof": "<p>1.1 FASE PREANALÍTICA</p><p>Es la fase del análisis que más está sometida a error, aunque se intente automatizarlo todo y reducir el tiempo que ocupa el proceso.</p><p>Desde la solicitud hasta el análisis, la muestra pasa por varias etapas:</p><p>SOLICITUD DE ANÁLISIS</p><p>OBTENCIÓN DE MUESTRA O MUESTREO</p><p>TRANSPORTE Y CONSERVACIÓN</p><p>RECEPCIÓN EN LABORATORIO</p><p>TRATAMIENTO ANALÍTICO</p>",
+     "imgs": [
+      {
+       "src": "img/d004-1.jpg",
+       "alt": "Imagen de la diapositiva 4"
+      },
+      {
+       "src": "img/d004-2.jpg",
+       "alt": "Imagen de la diapositiva 4"
+      },
+      {
+       "src": "img/d004-3.jpg",
+       "alt": "Imagen de la diapositiva 4"
+      },
+      {
+       "src": "img/d004-4.jpg",
+       "alt": "Imagen de la diapositiva 4"
+      },
+      {
+       "src": "img/d004-5.jpg",
+       "alt": "Imagen de la diapositiva 4"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 4 (1.1 FASE PREANALÍTICA)?"
+    },
+    {
+     "titulo": "1.1.1 Solicitud",
+     "lv": 2,
+     "fuente": "Diapositiva 5",
+     "prof": "<p>1.1.1 Solicitud</p><p>La solicitud de una prueba analítica implica varios servicios y departamentos</p><p>Es muy importante un sistema informatizado que gestione las solicitudes</p><p>Es el personal médico el que decide qué prueba o análisis se debe llevar a cabo para realizar el diagnóstico o seguimiento de una enfermedad</p><p>Después de su decisión se realiza un volante marcado con el número de HCL</p><p>Con la gestión electrónica de solicitudes podemos comprobar el estado de la misma</p><p>Los comandos cambian según el programa utilizado pero la estructura es semejante y más o menos será parecida a:</p>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 5 (1.1.1 Solicitud)?"
+    },
+    {
+     "titulo": "1.1.2 Obtención de la muestra",
+     "lv": 2,
+     "fuente": "Diapositiva 6",
+     "prof": "<p>1.1.2 Obtención de la muestra</p><p>Una vez que el médico solicita el análisis, el personal de enfermería será el encargado de tomar la muestra</p><p>Según el tipo de muestra que se quiera analizar, la forma de obtenerla se realiza de una manera determinada:</p><ul><li>Muestras de sangre</li><li>Muestras de orina</li><li>Muestras destinadas a estudios microbiológicos</li><li>Otros tipos de fluidos biológicos: líquido sinovial, pulmonar, amniótico, esputo, heces, etc.</li><li>Muestras de tejidos</li><li>Otras muestras como piel, pelo, uñas, etc.</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d006-1.jpg",
+       "alt": "Imagen de la diapositiva 6"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 6 (1.1.2 Obtención de la muestra)?"
+    },
+    {
+     "titulo": "Diapositiva 7",
+     "lv": 2,
+     "fuente": "Diapositiva 7",
+     "prof": "<ul><li>La muestra se toma y se registra informáticamente mediante un código de solicitud relacionado con el Número de Historia Clínica (NHC)</li><li>Normalmente, el sistema lo registra mediante un código de barras para su fácil lectura e introducción en el sistema mediante un escáner</li><li>Con ello también se persigue reducir el número de errores</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d007-1.jpg",
+       "alt": "Imagen de la diapositiva 7"
+      },
+      {
+       "src": "img/d007-2.jpg",
+       "alt": "Imagen de la diapositiva 7"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 7 (Diapositiva 7)?"
+    },
+    {
+     "titulo": "1.1.3. Transporte y conservación",
+     "lv": 2,
+     "fuente": "Diapositiva 8",
+     "prof": "<p>1.1.3. Transporte y conservación</p><p>Otra subetapa crítica del proceso corresponde al transporte y conservación de la muestra durante el mismo</p><p>Lo ideal para la mayor parte de las muestras es obtenerla e inmediatamente procesarla</p><p>Dificultades:</p><ul><li>Los servicios esperan a acumular muestras para analizar, salvo que esta sea urgente</li><li>No todos los centros donde se recogen muestras disponen de servicios de análisis</li><li>Para poder trasportar las muestras son necesarios métodos que las conserven en perfecto estado</li><li>No todas las muestras se conservan ni tratan de la misma manera</li><li>La degradación biológica en muchas ocasiones compromete el análisis</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d008-1.jpg",
+       "alt": "Imagen de la diapositiva 8"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 8 (1.1.3. Transporte y conservación)?"
+    },
+    {
+     "titulo": "1.1.4. Recepción en el laboratorio",
+     "lv": 2,
+     "fuente": "Diapositiva 9",
+     "prof": "<p>1.1.4. Recepción en el laboratorio</p><p>En prácticamente todos los laboratorios de análisis hay un habitáculo previo en el que se reciben las muestras, se ordenan y se envían al laboratorio específico de análisis.</p><p>El esquema de la recepción de muestras es:</p><p>CLASIFICACIÓN DE LA MUESTRA</p><ul><li>En la recepción se vuelve a registrar y se actualiza el estado del programa de gestión.</li><li>Se clasifica el tipo de muestra y el tipo de análisis.</li></ul><p>FORMACIÓN DE ALÍCUOTAS</p><p>(porción representativa de la muestra)</p><p>Las muestras se fraccionan con varias finalidades.</p><p>Los objetivos son:</p><ul><li>Repartir la muestra para varios análisis.</li><li>Conservar una alícuota para un análisis posterior, por si hubiera que repetirlo.</li><li>Verificar el resultado.</li><li>Servir para una futura investigación, una vez firmado el consentimiento informado.</li></ul><p>DISTRIBUCIÓN AL ÁREA ESPECÍFICA DE ANÁLISIS</p><ul><li>Se recoge en el mismo lugar en el que se analiza.</li><li>Se sitúa en la cadena de montaje de análisis.</li><li>Se lleva debidamente conservada y etiquetada.</li></ul>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 9 (1.1.4. Recepción en el laboratorio)?"
+    },
+    {
+     "titulo": "1.1.5. Tratamiento de la muestra",
+     "lv": 2,
+     "fuente": "Diapositiva 10",
+     "prof": "<p>1.1.5. Tratamiento de la muestra</p><p>Lo importante es intentar que el tratamiento previo al análisis de la muestra sea mínimo o ninguno, en el caso de que pudiera darse el análisis directo.</p><p>Si se tuviese que tratar la muestra se recurre a los métodos clásicos</p>",
+     "imgs": [
+      {
+       "src": "img/d010-1.jpg",
+       "alt": "Imagen de la diapositiva 10"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 10 (1.1.5. Tratamiento de la muestra)?"
+    }
+   ]
+  },
+  {
+   "titulo": "Las fases analítica y postanalítica",
+   "conceptos": [
+    {
+     "titulo": "1.2. FASE ANALÍTICA",
+     "lv": 2,
+     "fuente": "Diapositiva 11",
+     "prof": "<p>1.2. FASE ANALÍTICA</p><p>Una vez que tenemos la muestra alicuotada y tratada, se procede al análisis</p><p>La mayor parte de los análisis de laboratorio se realiza en robots automatizados y conectados al sistema electrónico mediante un código para que el envío de datos sea rápido</p><p>Hay ciertos procedimientos analíticos que necesitan personal especializado para su análisis y equipos especiales</p><p>EJEMPLO: Las muestras que van destinadas al servicio de anatomía patológica necesitan también ser tratadas y preparadas para su análisis por microscopio, por parte del patólogo</p><p>En los laboratorios existen protocolos establecidos para el análisis de puesta a punto que se realiza de forma rutinaria</p>",
+     "imgs": [
+      {
+       "src": "img/d011-1.jpg",
+       "alt": "Imagen de la diapositiva 11"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 11 (1.2. FASE ANALÍTICA)?"
+    },
+    {
+     "titulo": "Los procedimientos normalizados de trabajo (PNT) recogen",
+     "lv": 2,
+     "fuente": "Diapositiva 12",
+     "prof": "<p>Los procedimientos normalizados de trabajo (PNT) recogen:</p><p>La metodología del trabajo</p><p>La técnica</p><p>Equipos instrumentales…</p><p>Un PNT consta de:</p><p>Título</p><p>Descripción: descripción del equipo</p><p>Fundamento físico en el que se apoya</p><p>Normas de buen funcionamiento</p><p>Aplicaciones concretas</p><p>Documentos que acompañan al equipo, como datos del fabricante y garantía de calidad</p><p>Pueden llevar un anexo con el registro de los controles de calidad.</p><p>Los PNT de los laboratorios son parte de la propiedad intelectual de los laboratorios, se trabaja con ellos para intentar cometer el mínimo error posible. Es obligatorio leer bien estos PNT y tenerlos siempre presentes a la hora de trabajar</p><p>En el caso de que se modifique algo del PNT, debería comunicarse al comité que lo autorizó.</p><p>Si se ha modificado mucho, lo mejor es hacer una versión nueva del PNT</p>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 12 (Los procedimientos normalizados de trabajo (PNT) recogen)?"
+    },
+    {
+     "titulo": "Diapositiva 13",
+     "lv": 2,
+     "fuente": "Diapositiva 13",
+     "prof": "<p>PNT: Uso del Microscopio Óptico en el Laboratorio de Anatomía Patológica</p><p>EJEMPLO</p><p>1. Título: Uso, manejo y mantenimiento básico del microscopio óptico.</p><p>2. Descripción: Este procedimiento describe el modo correcto de utilización, limpieza y conservación del microscopio óptico empleado para la observación de preparaciones histológicas en el laboratorio de Anatomía Patológica. Su aplicación garantiza la calidad de la observación y la durabilidad del equipo.</p><p>3. Fundamento físico: El microscopio óptico se basa en la amplificación de la imagen mediante lentes convergentes y en el principio de refracción de la luz. La luz atraviesa la muestra y las lentes del objetivo y ocular amplifican la imagen, permitiendo observar estructuras celulares y tisulares invisibles al ojo humano.</p><p>4. Normas de buen funcionamiento: Encender la fuente de luz y ajustar la intensidad antes de colocar la muestra. Usar siempre el objetivo de menor aumento para enfocar inicialmente. Ajustar el condensador y el diafragma para optimizar la iluminación. No tocar las lentes con los dedos; usar papel especial o gamuza para limpieza óptica. Después de usar, bajar la platina, colocar el objetivo de menor aumento y cubrir el microscopio con su funda. Verificar periódicamente el estado de las lámparas y el cableado eléctrico.</p><p>5. Aplicaciones concretas: Observación de cortes histológicos teñidos (Hematoxilina-Eosina, PAS, etc.). Identificación de alteraciones celulares (displasias, neoplasias, inflamaciones). Revisión de extensiones citológicas. Control de calidad de tinciones antes de diagnóstico.</p><p>6. Documentos que acompañan al equipo: Manual del fabricante. Certificado de calibración y garantía. Registro de mantenimiento preventivo. Ficha de control de limpieza y uso.</p>",
+     "imgs": [
+      {
+       "src": "img/d013-1.jpg",
+       "alt": "Imagen de la diapositiva 13"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 13 (Diapositiva 13)?"
+    },
+    {
+     "titulo": "Diapositiva 14",
+     "lv": 2,
+     "fuente": "Diapositiva 14",
+     "prof": "",
+     "imgs": [
+      {
+       "src": "img/d014-1.jpg",
+       "alt": "Imagen de la diapositiva 14"
+      },
+      {
+       "src": "img/d014-2.jpg",
+       "alt": "Imagen de la diapositiva 14"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 14 (Diapositiva 14)?"
+    },
+    {
+     "titulo": "Diapositiva 15",
+     "lv": 2,
+     "fuente": "Diapositiva 15",
+     "prof": "<div class=\"tw\"><table><tbody><tr><td>CONCEPTOS</td><td>DEFINICIÓN</td><td>EJEMPLO</td></tr><tr><td>EXACTITUD</td><td>Indica lo cerca que está el resultado del valor real.</td><td>Si la concentración real de glucosa es 100 mg/dL y el resultado del laboratorio es 99 mg/dL, el análisis es muy exacto.</td></tr><tr><td>PRECISIÓN</td><td>Es la repetibilidad de los resultados cuando se analiza la misma muestra varias veces.</td><td>Si se mide la misma muestra tres veces y da 98, 99 y 100 mg/dL, el método es preciso.</td></tr><tr><td>SENSIBILIDAD</td><td>Es la capacidad del método para detectar pequeñas cantidades del analito (la sustancia que se quiere medir).</td><td>Un test de orina casero (tira reactiva) puede detectar hCG a partir de 20-25 mUI/mL: sensibilidad BAJA. Un análisis de sangre en laboratorio puede detectar hCG desde 5 mUI/mL: sensibilidad ALTA.</td></tr><tr><td>SELECTIVIDAD</td><td>Es la capacidad del método para medir únicamente el analito de interés, sin que otras sustancias interfieran.</td><td>Un test que mide glucosa sin verse afectado por la presencia de fructosa o ácido úrico es selectivo.</td></tr><tr><td>ROBUSTEZ</td><td>Es la capacidad del método para resistir pequeñas variaciones en las condiciones experimentales (como temperatura, pH, tiempo, operador, etc.) sin afectar significativamente a los resultados.</td><td>Si un método sigue dando resultados correctos aunque cambie ligeramente la temperatura del equipo, es robusto.</td></tr><tr><td>CALIBRACIÓN</td><td>Es el ajuste y verificación de los instrumentos o equipos de medición utilizando patrones conocidos, para asegurar que den resultados correctos.</td><td>Calibrar un espectrofotómetro con soluciones patrón antes de analizar las muestras.</td></tr></tbody></table></div>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 15 (Diapositiva 15)?"
+    },
+    {
+     "titulo": "1.3 FASE POSTANALÍTICA",
+     "lv": 2,
+     "fuente": "Diapositiva 16",
+     "prof": "<p>1.3 FASE POSTANALÍTICA</p><p>Para que el resultado tenga validez tiene que pasar y superar esta etapa</p><p>Una vez completado el análisis, un experto o conjunto de expertos hace una revisión y validación</p><p>Validación por parte del experto analista y su interpretación desde el punto de vista químico, bioquímico, microbiológico y citológico</p><p>Validación por parte del equipo médico: una vez que el experto en análisis otorga validez el médico lo valida, interpreta clínicamente junto con un conjunto de datos y exploraciones de interés del paciente.</p><p>En el caso de anatomía patológica es el PATÓLOGO el que directamente, después de analizar la muestra, le da validez e interpretación clínica.</p>",
+     "imgs": [
+      {
+       "src": "img/d016-1.jpg",
+       "alt": "Imagen de la diapositiva 16"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 16 (1.3 FASE POSTANALÍTICA)?"
+    },
+    {
+     "titulo": "VALIDACIÓN EN LA FASE POSTANALÍTICA",
+     "lv": 2,
+     "fuente": "Diapositiva 17",
+     "prof": "<p>VALIDACIÓN EN LA FASE POSTANALÍTICA</p><p>ANALISTA</p><p>EQUIPO MÉDICO</p><p>Químico</p><p>Bioquímico</p><p>Microbiológico</p><p>Citológico</p><p>Clínicamente</p>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 17 (VALIDACIÓN EN LA FASE POSTANALÍTICA)?"
+    }
+   ]
+  },
+  {
+   "titulo": "Sistemas informáticos y tipos de documentación",
+   "conceptos": [
+    {
+     "titulo": "2- SISTEMAS INFORMÁTICOS DE GESTIÓN DE LA DOCUMENTACIÓN",
+     "lv": 2,
+     "fuente": "Diapositiva 18",
+     "prof": "<p>2- SISTEMAS INFORMÁTICOS DE GESTIÓN DE LA DOCUMENTACIÓN</p><p>La aparición de las nuevas tecnologías ha facilitado la vida de las personas en muchos aspectos y la clínica no deja de ser uno de ellos</p><p>En cuanto a la gestión de muestras de laboratorio, su análisis y posterior transferencia de resultados, la gestión de la información es fundamental</p><p>Entre las muchas ventajas que ofrece la rapidez en la comunicación están:</p><ul><li>La rápida interacción entre departamentos y servicios</li><li>La comodidad en la compra de productos</li><li>Presentar los resultados para que puedan ser consultados en cualquier parte y momento</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d018-1.jpg",
+       "alt": "Imagen de la diapositiva 18"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 18 (2- SISTEMAS INFORMÁTICOS DE GESTIÓN DE LA DOCUMENTACIÓN)?"
+    },
+    {
+     "titulo": "TIPOS DE DOCUMENTACIÓN",
+     "lv": 2,
+     "fuente": "Diapositiva 19",
+     "prof": "<p>TIPOS DE DOCUMENTACIÓN</p>",
+     "imgs": [
+      {
+       "src": "img/d019-1.jpg",
+       "alt": "Imagen de la diapositiva 19"
+      },
+      {
+       "src": "img/d019-2.jpg",
+       "alt": "Imagen de la diapositiva 19"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 19 (TIPOS DE DOCUMENTACIÓN)?"
+    },
+    {
+     "titulo": "Diapositiva 20",
+     "lv": 2,
+     "fuente": "Diapositiva 20",
+     "prof": "<p>En el ámbito de la gestión de muestras biológicas, los aspectos técnicos son solo una parte del trabajo.</p><p>Tan importante como preservar la calidad de las muestras es comprender el marco ético y legal que respalda su obtención, uso y almacenamiento.</p><p>En este sentido, los Derechos Humanos —consagrados en la Declaración Universal de 1948— constituyen la base fundamental sobre la cual se construyen las normativas actuales relacionadas con la protección de la vida, la dignidad y la integridad de las personas</p><p>Estos principios universales nos recuerdan que detrás de cada muestra existe un individuo con derechos inalienables: derecho a la privacidad, a la autonomía, al consentimiento informado y a la protección frente a usos indebidos de su información o material</p>",
+     "imgs": [
+      {
+       "src": "img/d020-1.jpg",
+       "alt": "Imagen de la diapositiva 20"
+      },
+      {
+       "src": "img/d020-2.jpg",
+       "alt": "Imagen de la diapositiva 20"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 20 (Diapositiva 20)?"
+    }
+   ]
+  },
+  {
+   "titulo": "Los principios de la bioética",
+   "conceptos": [
+    {
+     "titulo": "Prioridad de la persona",
+     "lv": 2,
+     "fuente": "Diapositiva 21",
+     "prof": "<p>Prioridad de la persona</p><p>Investigación biomédica como derecho</p><p>Evaluación beneficio-riesgo de la experimentación</p><p>Participación voluntaria</p><p>Derecho a la intimidad</p><p>Respeto a la dignidad de la persona</p><p>Protección de las personas vulnerables</p><p>Competencia y responsabilidad del equipo que realiza el ensayo</p><p>Prohibición del uso de partes del ser humano, muestras biológicas extraídas o la propia persona para fines lucrativos, fraudulentos o delictivos</p><p>Protección del material genético humano</p>",
+     "imgs": [
+      {
+       "src": "img/d021-1.jpg",
+       "alt": "Imagen de la diapositiva 21"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 21 (Prioridad de la persona)?"
+    },
+    {
+     "titulo": "Diapositiva 22",
+     "lv": 2,
+     "fuente": "Diapositiva 22",
+     "prof": "<p>a. Prioridad de la persona sobre la investigaciónDefender la integridad y dignidad de la persona</p><p>Los intereses científicos o clínicos no deben ponerse por encima de la integridad física, moral y psicológica</p><p>Ejemplo: Un grupo de investigadores quiere probar un nuevo medicamento.</p><p>Invitan a varios pacientes a participar, pero uno de ellos no se siente seguro y decide no hacerlo.</p><p>Los médicos respetan su decisión y no lo presionan, porque la salud, la voluntad y la dignidad de la persona están por encima del interés científico.</p><p>De esta forma, se cumple el principio de que la investigación nunca debe poner en riesgo la integridad física, moral o psicológica de nadie.</p>",
+     "imgs": [
+      {
+       "src": "img/d022-1.jpg",
+       "alt": "Imagen de la diapositiva 22"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 22 (Diapositiva 22)?"
+    },
+    {
+     "titulo": "b. Investigación biomédica como derecho",
+     "lv": 2,
+     "fuente": "Diapositiva 23",
+     "prof": "<p>b. Investigación biomédica como derecho</p><p>No debemos olvidar que la investigación es un derecho que tenemos como comunidad de personas que nos ayuda a progresar, a curar enfermedades, a retrasarlas, o a mejorar las condiciones de vida y el bienestar</p><p>Por ejemplo, durante la pandemia de COVID-19, los científicos investigaron rápidamente para crear vacunas seguras y efectivas. Esa investigación permitió proteger la salud pública y salvar muchas vidas, demostrando que investigar es un derecho y una necesidad social que impulsa el bienestar común.</p>",
+     "imgs": [
+      {
+       "src": "img/d023-1.jpg",
+       "alt": "Imagen de la diapositiva 23"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 23 (b. Investigación biomédica como derecho)?"
+    },
+    {
+     "titulo": "c. Evaluación beneficio-riesgo de la experimentación",
+     "lv": 2,
+     "fuente": "Diapositiva 24",
+     "prof": "<p>c. Evaluación beneficio-riesgo de la experimentación</p><p>Partimos de la base de que el beneficio de la experimentación tiene que ser mayor que el riesgo</p><p>En este principio también se contempla el uso de tratamientos, la experimentación o el uso de técnicas diagnósticas que, aun con riesgo, se apliquen cuando no queda otra alternativa para el paciente</p><p>Ejemplo:</p><p>Un servicio de Anatomía Patológica quiere probar una nueva técnica de biopsia por punción que obtiene mayor cantidad de tejido para diagnóstico.</p><p>Sin embargo, esta técnica implica mayor riesgo de sangrado o infección en el paciente. Beneficio: permite detectar el tipo exacto de tumor y elegir el tratamiento más adecuado. Riesgo: puede provocar una complicación médica durante o después del procedimiento</p>",
+     "imgs": [
+      {
+       "src": "img/d024-1.jpg",
+       "alt": "Imagen de la diapositiva 24"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 24 (c. Evaluación beneficio-riesgo de la experimentación)?"
+    },
+    {
+     "titulo": "d. Participación voluntaria",
+     "lv": 2,
+     "fuente": "Diapositiva 25",
+     "prof": "<p>d. Participación voluntaria</p><p>La participación en un estudio de investigación deberá ser libre después de informar al paciente debidamente de los riesgos, complicaciones o anomalías que pudieran surgir</p><p>El paciente debe ser informado de la finalidad del ensayo o estudio</p><p>Una vez informado el paciente debidamente, y para poder así participar en el estudio, debe firmar un consentimiento informado</p><p>Si se recibe retribución económica por ello, no debe ser una cantidad grande, de tal forma que la persona pudiera rechazarlo con libertad sin verse afectada por el dinero</p><p>Ejemplo:</p><p>Un hospital quiere estudiar un nuevo marcador molecular en pacientes con cáncer de colon.</p><p>Para ello, se solicita permiso a los pacientes para usar parte del tejido sobrante de su biopsia.</p><p>Se les explica el propósito del estudio, los posibles riesgos (por ejemplo, uso de datos personales o muestras biológicas), y se les entrega un consentimiento informado para firmar.</p><p>A algunos se les ofrece una pequeña compensación para cubrir gastos de transporte, pero no una suma grande que los motive a participar solo por el dinero</p>",
+     "imgs": [
+      {
+       "src": "img/d025-1.jpg",
+       "alt": "Imagen de la diapositiva 25"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 25 (d. Participación voluntaria)?"
+    },
+    {
+     "titulo": "e. Derecho a la intimidad",
+     "lv": 2,
+     "fuente": "Diapositiva 26",
+     "prof": "<p>e. Derecho a la intimidad</p><p>Se requiere confidencialidad por parte de todos los sujetos que ejecutan un estudio, ya sea de investigación o análisis de rutina, de las personas que participan en el estudio</p><p>La manera de gestionar datos, hoy en día informatizados, no deberá nunca comprometer esa intimidad.</p><p>No se debe permitir el acceso a los datos de personas no autorizadas en el estudio y para ello se dispondrá de las medidas de gestión adecuadas</p><p>Ejemplo: En el servicio de Anatomía Patológica, se realiza un estudio genético con muestras de pacientes para investigar mutaciones relacionadas con cáncer hereditario.</p><p>Los resultados se guardan en una base de datos protegida con contraseña y acceso restringido solo al personal autorizado.</p><p>Al publicar los resultados, los investigadores usan códigos en lugar de nombres para que nadie pueda identificar a los pacientes.</p><p>Si una persona ajena al estudio pide ver los datos, no se le permite el acceso sin autorización formal.</p>",
+     "imgs": [
+      {
+       "src": "img/d026-1.jpg",
+       "alt": "Imagen de la diapositiva 26"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 26 (e. Derecho a la intimidad)?"
+    },
+    {
+     "titulo": "f. Respeto a la dignidad de la persona",
+     "lv": 2,
+     "fuente": "Diapositiva 27",
+     "prof": "<p>f. Respeto a la dignidad de la persona:</p><p>Dentro de la intimidad se impondrá el derecho a preservar la dignidad, independientemente del origen cultural, sexo o cualquier otra convicción.</p><p>Ejemplo:</p><p>En una autopsia médico-legal o clínica, el personal del laboratorio debe tratar el cuerpo con respeto en todo momento, sin hacer comentarios inapropiados ni tomar fotos fuera del ámbito profesional.</p><p>No importa si el fallecido es una persona sin recursos, de otra cultura o con enfermedades estigmatizadas, su dignidad debe ser siempre preservada.</p><p>Del mismo modo, al trabajar con muestras o imágenes de pacientes, se evita cualquier identificación o trato diferente por motivos personales o culturales.</p>",
+     "imgs": [
+      {
+       "src": "img/d027-1.jpg",
+       "alt": "Imagen de la diapositiva 27"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 27 (f. Respeto a la dignidad de la persona)?"
+    },
+    {
+     "titulo": "g. Protección de las personas vulnerables",
+     "lv": 2,
+     "fuente": "Diapositiva 28",
+     "prof": "<p>g. Protección de las personas vulnerables</p><p>Se debe prestar especial atención a las personas que no pueden dar su consentimiento a la participación en un ensayo de forma libre. A este grupo de personas pertenecen: menores, ancianos, incapacitados, personas que sufren trastornos mentales, accidentados, enfermos, presos, o en situaciones especiales.</p><p>Ejemplo:</p><p>En un hospital se quiere estudiar un nuevo marcador para diagnosticar Alzheimer usando muestras de sangre de pacientes mayores con demencia.</p><p>Como muchos de estos pacientes no pueden comprender ni firmar el consentimiento informado, el permiso lo otorgan sus familiares o tutores legales.</p><p>Además, el estudio solo se autoriza si no pone en riesgo la salud del paciente y si puede aportar beneficios directos (como mejorar su diagnóstico o tratamiento).</p>",
+     "imgs": [
+      {
+       "src": "img/d028-1.jpg",
+       "alt": "Imagen de la diapositiva 28"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 28 (g. Protección de las personas vulnerables)?"
+    },
+    {
+     "titulo": "h. Competencia y responsabilidad del equipo que realiza el ensayo",
+     "lv": 2,
+     "fuente": "Diapositiva 29",
+     "prof": "<p>h. Competencia y responsabilidad del equipo que realiza el ensayo</p><p>Cada persona que realiza el estudio, desde el jefe de servicio, investigador principal, personal facultativo cualificado, investigadores, técnicos, etc., debe estar suficientemente preparada para la labor que realiza y conocer los problemas éticos derivados para poder evitarlos y solventarlos en el caso de que aparezcan.</p><p>Cada uno de los miembros del equipo es responsable de la actividad que ejerce sobre el sujeto que participa en el estudio y debe constar, como investigador, su nombre e identificación.</p><p>La responsabilidad de la investigación nunca caerá sobre personas que no ejecuten el estudio llevado a cabo.</p>",
+     "imgs": [
+      {
+       "src": "img/d029-1.jpg",
+       "alt": "Imagen de la diapositiva 29"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 29 (h. Competencia y responsabilidad del equipo que realiza el ensayo)?"
+    },
+    {
+     "titulo": "Diapositiva 30",
+     "lv": 2,
+     "fuente": "Diapositiva 30",
+     "prof": "<p>i. Prohibición del uso de partes del ser humano, muestras biológicas extraídas o la propia persona para fines lucrativos, fraudulentos o delictivos</p><p>En los consentimientos informados firmados por la persona que se ofrece a estudio, o paciente que se somete a tratamiento u otro tipo de estudio, deberá establecerse el fin específico para el que se requiere la muestra, no pudiendo derivar para otro estudio.</p><p>Si se quisiera realizar otro tipo de estudio diferente al especificado, deberá reflejarse en el consentimiento informado o en una ampliación del mismo. El uso para otros fines o un uso fraudulento de las muestras o personas está perseguido por la ley.</p><p>Ejemplo:</p><p>Un paciente autoriza el uso de su biopsia para confirmar un diagnóstico de cáncer. Posteriormente, un grupo de investigadores del hospital desea usar parte de esa muestra para un estudio genético experimental.</p><p>Como ese nuevo uso no estaba especificado en el consentimiento original, no pueden hacerlo sin pedir nuevamente el consentimiento del paciente o de su representante legal.</p><p>Si lo hicieran sin permiso, sería un uso fraudulento de la muestra, sancionado ética y legalmente.</p>",
+     "imgs": [
+      {
+       "src": "img/d030-1.jpg",
+       "alt": "Imagen de la diapositiva 30"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 30 (Diapositiva 30)?"
+    },
+    {
+     "titulo": "j. Protección del material genético humano",
+     "lv": 2,
+     "fuente": "Diapositiva 31",
+     "prof": "<p>j. Protección del material genético humano</p><p>En primer lugar, se prohíbe discriminar a una persona por su material genético.</p><p>Las pruebas genéticas están destinadas al diagnóstico o estudio de enfermedades.</p><p>En ningún caso se podrá utilizar la modificación del genoma con el fin de alterar el patrimonio genético de los descendientes</p><p>Ejemplo</p><p>Un laboratorio detecta, mediante una prueba genética, que una persona tiene una mutación hereditaria que aumenta el riesgo de cáncer de mama.</p><p>Esa información solo puede utilizarse para su diagnóstico o tratamiento médico.</p><p>No puede ser usada por una empresa de seguros o un empleador para negarle cobertura o trabajo.</p><p>Tampoco se permite modificar el ADN de sus óvulos o espermatozoides para “eliminar” esa mutación en sus futuros hijos, ya que esto alteraría el patrimonio genético humano, lo cual está prohibido por ley y ética médica.</p>",
+     "imgs": [
+      {
+       "src": "img/d031-1.jpg",
+       "alt": "Imagen de la diapositiva 31"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 31 (j. Protección del material genético humano)?"
+    }
+   ]
+  },
+  {
+   "titulo": "La legislación bioética",
+   "conceptos": [
+    {
+     "titulo": "LEGISLACIÓN BIOÉTICA",
+     "lv": 2,
+     "fuente": "Diapositiva 32",
+     "prof": "<p>LEGISLACIÓN BIOÉTICA</p><p>1- Legislación a nivel internacional</p><p>1.a. Declaración Universal sobre el Genoma Humano y los Derechos Humanos 1997:</p><p>Basándose en el principio de la dignidad humana la declaración recoge:</p><ul><li>Prohibida la discriminación por material genético</li><li>Prohibida la alteración y manipulación del material genético</li><li>Precaución en el procedimiento, intervención y diagnóstico a la hora de manipular e interpretar los datos extraídos del material genético</li><li>Consentimiento previo, libre e informado a los fines de investigación, el tratamiento o el diagnóstico con el genoma humano</li><li>Prohibido el uso fraudulento de la información genética extraída</li><li>Prohibición de prácticas contra la dignidad humana de la información o material genético</li><li>Permitir el progreso de los estudios genéticos y la medicina en materia de genoma humano, respetando la dignidad y los derechos de la persona</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d032-1.jpg",
+       "alt": "Imagen de la diapositiva 32"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 32 (LEGISLACIÓN BIOÉTICA)?"
+    },
+    {
+     "titulo": "Diapositiva 33",
+     "lv": 2,
+     "fuente": "Diapositiva 33",
+     "prof": "<p>1.b. Declaración internacional sobre los Datos Genéticos Humanos de 2003</p><p>Según el documento elaborado por la UNESCO se protegen principios como la dignidad de la persona; y dentro de los derechos humanos, la libertad de la persona, la autonomía y la igualdad, así como la protección de la vida privada, asegurando la confidencialidad.</p><p>1.c. Declaración Universal sobre Bioética y Derechos Humanos de 2005</p><p>Debemos tener en cuenta que los principios recogidos y descritos no pretenden solucionar problemas éticos sino marcar los límites de actuación. Es la legislación interna de cada país la que deberá decidir cómo proceder en cada caso.</p><p>En la declaración se recogen:</p><ul><li>El marco para el desarrollo de los derechos humanos</li><li>Los límites de actuación después de llegar a ellos mediante un consenso global</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d033-1.jpg",
+       "alt": "Imagen de la diapositiva 33"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 33 (Diapositiva 33)?"
+    },
+    {
+     "titulo": "1.d. Declaración de Helsinki de 1964",
+     "lv": 2,
+     "fuente": "Diapositiva 34",
+     "prof": "<p>1.d. Declaración de Helsinki de 1964</p><p>Esta declaración está más enfocada a la regulación de la investigación.</p><p>En ella se especifican:</p><ul><li>El establecimiento de un comité de bioética formado por distintos expertos en diferentes disciplinas</li><li>El establecimiento de un protocolo sobre investigación que será sometido a la evaluación crítica por parte del comité de bioética. Después de deliberar sobre el protocolo de actuación del estudio será aprobado o no antes de su ejecución</li><li>Es obligado que el investigador proporcione la información apropiada al comité para la evaluación del proyecto. En el caso de que suceda un incidente adverso o circunstancia anómala, incluso durante la ejecución del mismo, se deberá informar al comité como expertos en la actuación en lo que se refiere a bioética</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d034-1.jpg",
+       "alt": "Imagen de la diapositiva 34"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 34 (1.d. Declaración de Helsinki de 1964)?"
+    },
+    {
+     "titulo": "Diapositiva 35",
+     "lv": 2,
+     "fuente": "Diapositiva 35",
+     "prof": "<p>1.e. Guías Éticas Internacionales para la Investigación Biomédica en Seres Humanos (CIOMS, 2016)</p><p>Se elaboran unas guías éticas a nivel internacional donde se recoge lo siguiente:</p><ul><li>Justificación ética de la investigación biomédica en personas, o muestras de personas</li><li>Validez científica de la investigación biomédica en personas o muestras de personas</li><li>Formación de los comités de evaluación ética de estudios</li><li>Elaboración de los llamados “consentimientos informados”</li><li>Incentivos para participar en investigación</li><li>Posibles beneficios y riesgos de participar en un estudio</li><li>Limitaciones especiales del riesgo con personas que no poseen todas las capacidades para firmar el consentimiento informado</li><li>Limitaciones para la participación en estudios de las personas vulnerables, niños e individuos con trastornos mentales o conductuales</li><li>Protección de la mujer</li><li>Protección de la confidencialidad</li><li>Derecho a tratamiento y compensación de sujetos que pudieran verse perjudicados tras participar en un estudio</li><li>Capacidad de evaluación ética y científica de la investigación biomédica</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d035-1.jpg",
+       "alt": "Imagen de la diapositiva 35"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 35 (Diapositiva 35)?"
+    },
+    {
+     "titulo": "Diapositiva 36",
+     "lv": 2,
+     "fuente": "Diapositiva 36",
+     "prof": "<p>1.f. Código de Núremberg de 1947, “Normas éticas acerca de la experimentación en seres humanos”</p><p>Fue redactado después de la Segunda Guerra Mundial y en él se recogen los siguientes principios básicos:</p><ul><li>Protección de la integridad de las personas que se someten a estudio</li><li>Establecimiento de las condiciones necesarias para la práctica en investigación con personas</li><li>Consentimiento informado para la persona que recibe el estudio</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d036-1.jpg",
+       "alt": "Imagen de la diapositiva 36"
+      },
+      {
+       "src": "img/d036-2.jpg",
+       "alt": "Imagen de la diapositiva 36"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 36 (Diapositiva 36)?"
+    },
+    {
+     "titulo": "Diapositiva 37",
+     "lv": 2,
+     "fuente": "Diapositiva 37",
+     "prof": "<div class=\"tw\"><table><tbody><tr><td>Declaración / Código</td><td>Año</td><td>Aspectos más relevantes</td></tr><tr><td>Declaración Universal sobre el Genoma Humano y los Derechos Humanos</td><td>1997</td><td>Basada en la dignidad humana Prohibición de la discriminación por material genético Prohibición de la alteración y manipulación genética sin control Precaución en procedimientos, intervenciones y diagnósticos Consentimiento previo, libre e informado para investigación</td></tr><tr><td>Guías Éticas Internacionales para la Investigación Biomédica en Seres Humanos (CIOMS)</td><td>2016</td><td>Justificación ética y validez científica de la investigación Formación de comités de evaluación ética Elaboración de consentimientos informados Consideración de beneficios y riesgos Protección de las personas vulnerables, niños… Protección de la mujer y confidencialidad Derecho al tratamiento y compensación por daños Evaluación ética y científica de los estudios</td></tr><tr><td>Declaración Internacional sobre los Datos Genéticos Humanos</td><td>2003</td><td>Documento elaborado por la UNESCO Se protegen principios como la dignidad de la persona Dentro de los derechos humanos, la libertad de la persona, la autonomía y la igualdad, así como la protección de la vida privada, asegurando la confidencialidad</td></tr><tr><td>Declaración Universal sobre Bioética y Derechos Humanos</td><td>2005</td><td>Define el marco para el desarrollo de los derechos humanos en bioética Marca límites de actuación mediante consenso global La legislación interna de cada país decide la aplicación concreta</td></tr><tr><td>Declaración de Helsinki</td><td>1964</td><td>Regulación de la investigación biomédica Establecimiento de comités de bioética multidisciplinares Evaluación crítica y aprobación de protocolos de investigación Información obligatoria de incidentes adversos</td></tr><tr><td>Código de Núremberg</td><td>1947</td><td>Protección de la integridad de los sujetos de investigación Condiciones necesarias para la investigación ética Consentimiento informado obligatorio</td></tr></tbody></table></div>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 37 (Diapositiva 37)?"
+    },
+    {
+     "titulo": "2. Legislación a nivel europeo",
+     "lv": 2,
+     "fuente": "Diapositiva 38",
+     "prof": "<p>2. Legislación a nivel europeo</p><p>Abarca no solo lo competente a investigación, sino también contempla lo relativo a las buenas prácticas clínicas:</p><p>2.a. Convenio Europeo sobre Derechos Humanos y Biomedicina</p><ul><li>El documento tiene carácter vinculante para todos los Estados miembros</li><li>Fue aprobado definitivamente el 4 de abril de 1997</li><li>Fundamento: Investigación en medicina</li></ul><p>2.b. Directiva 2001/20/CE, sobre aplicación de buenas prácticas clínicas en la realización de ensayos clínicos de medicamentos de uso humano</p><p>Especialmente diseñada para la realización de ensayos clínicos de fármacos en cuatro fases sometidos a un comité ético</p>",
+     "imgs": [
+      {
+       "src": "img/d038-1.jpg",
+       "alt": "Imagen de la diapositiva 38"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 38 (2. Legislación a nivel europeo)?"
+    },
+    {
+     "titulo": "3- Legislación a nivel nacional",
+     "lv": 2,
+     "fuente": "Diapositiva 39",
+     "prof": "<p>3- Legislación a nivel nacional</p><p>3.a. Ley 14/2007, de Investigación Biomédica</p><p>Competencias:</p><ul><li>Investigaciones relacionadas con la salud de las personas que puedan implicar procedimientos invasivos</li><li>La donación, el uso de ovocitos, espermatozoides, preembriones, embriones y fetos humanos o de sus células, tejidos u órganos con fines de investigación y sus posibles aplicaciones clínicas</li><li>El tratamiento de muestras biológicas</li><li>Los biobancos</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d039-1.jpg",
+       "alt": "Imagen de la diapositiva 39"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 39 (3- Legislación a nivel nacional)?"
+    },
+    {
+     "titulo": "3.b. Real Decreto Legislativo 1/2015, de 24 de julio",
+     "lv": 2,
+     "fuente": "Diapositiva 40",
+     "prof": "<p>3.b. Real Decreto Legislativo 1/2015, de 24 de julio</p><p>Recoge:</p><ul><li>La protección de las personas que participan en el ensayo</li><li>La regulación de la figura de los Comités éticos de Investigación Clínica (CEIC), con el fin de facilitar el dictamen único que prevé la norma comunitaria</li><li>Las normas de buenas prácticas clínicas y acentúa su cumplimiento</li><li>La protección de los datos obtenidos de los ensayos clínicos y su uso</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d040-1.jpg",
+       "alt": "Imagen de la diapositiva 40"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 40 (3.b. Real Decreto Legislativo 1/2015, de 24 de julio)?"
+    }
+   ]
+  },
+  {
+   "titulo": "Protección de datos y autonomía del paciente",
+   "conceptos": [
+    {
+     "titulo": "PROTECCIÓN DE DATOS",
+     "lv": 2,
+     "fuente": "Diapositiva 41",
+     "prof": "<p>PROTECCIÓN DE DATOS</p><p>1. Ley Orgánica de Protección de Datos</p><p>Garantiza la protección de los datos personales</p><p>Están recogidos en:</p><ul><li>Ley General de Sanidad de 25 de abril de 1986</li><li>Ley 41/2002 de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica</li><li>Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d041-1.jpg",
+       "alt": "Imagen de la diapositiva 41"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 41 (PROTECCIÓN DE DATOS)?"
+    },
+    {
+     "titulo": "Un resumen de lo que tratan estas leyes es",
+     "lv": 2,
+     "fuente": "Diapositiva 42",
+     "prof": "<p>Un resumen de lo que tratan estas leyes es:</p><p>Los derechos fundamentales de la persona</p><p>Los datos pertenecen al titular de los mismos</p><p>No se prohíbe su manejo, solo su manipulación</p><p>Todo debe llevar la firma de consentimiento</p><p>El titular debe estar informado</p><p>No se pueden ceder los datos</p>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 42 (Un resumen de lo que tratan estas leyes es)?"
+    },
+    {
+     "titulo": "2- Ley 41/2002 de autonomía del paciente",
+     "lv": 2,
+     "fuente": "Diapositiva 43",
+     "prof": "<p>2- Ley 41/2002 de autonomía del paciente</p><p>Objeto de la Ley: regulación de los derechos y obligaciones de los pacientes, usuarios, profesionales, centros y servicios sanitarios, públicos y privados, en relación con: la autonomía del paciente, la información y la documentación clínica.</p><p>Principios básicos:</p><ul><li>Derecho al consentimiento informado</li><li>Derecho a recibir la información adecuada</li><li>Derecho a decidir libremente (opciones clínicas disponibles)</li><li>Deber de los pacientes de facilitar datos veraces sobre su estado físico o sobre su salud</li><li>Deber del profesional de cumplir con los deberes de información y documentación clínica</li><li>Deber de confidencialidad</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d043-1.jpg",
+       "alt": "Imagen de la diapositiva 43"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 43 (2- Ley 41/2002 de autonomía del paciente)?"
+    },
+    {
+     "titulo": "A- DERECHO A LA INFORMACIÓN SANITARIA (CAPÍTULO III)",
+     "lv": 2,
+     "fuente": "Diapositiva 44",
+     "prof": "<p>A- DERECHO A LA INFORMACIÓN SANITARIA (CAPÍTULO III)</p><p>I. Derecho a la información asistencial:</p><ul><li>Comprende el derecho del paciente a conocer toda la información disponible sobre su salud como resultado de una actuación sanitaria, que se recogerá en su Historia Clínica</li><li>Generalmente será ORAL, e incluirá la intervención a realizar, su naturaleza, sus riesgos por circunstancias personales o profesionales (subjetivos) y los probables de la intervención (riesgos objetivos), las consecuencias y sus contraindicaciones.</li><li>Incluye también el derecho a que se respete la voluntad del paciente de no ser informado y el derecho a que la información clínica sea verdadera, comprensible para el paciente y adecuada para que le ayude a tomar decisiones de acuerdo a su voluntad.</li><li>El médico responsable del paciente debe garantizarle el cumplimiento de este derecho a la información.</li><li>El titular del derecho a la información es el paciente: Las personas vinculadas a él, ya sea por un vínculo familiar o, de hecho, serán informadas en función de lo que permita el paciente de forma expresa o tácita, salvo que a criterio del médico el paciente carezca de capacidad para entender la información a causa de su estado físico o psíquico.</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d044-1.jpg",
+       "alt": "Imagen de la diapositiva 44"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 44 (A- DERECHO A LA INFORMACIÓN SANITARIA (CAPÍTULO III))?"
+    },
+    {
+     "titulo": "II. Como excepción a este derecho de información",
+     "lv": 2,
+     "fuente": "Diapositiva 45",
+     "prof": "<p>II. Como excepción a este derecho de información:</p><p>La existencia acreditada de un estado de necesidad terapéutica</p><p>Se entiende por necesidad terapéutica la facultad del médico para actuar profesionalmente sin informar de forma previa al paciente, cuando por razones objetivas el conocimiento de su propia situación pueda perjudicar su salud de forma grave</p><p>En este caso el médico dejará constancia razonada en historia clínica</p><p>Conspiración del silencio: acuerdo implícito o explícito, por parte de familiares, amigos y/o profesionales, de alterar la información que se le da al paciente con el fin de ocultarle el diagnóstico y/o gravedad de la situación</p><p>Generalmente surge en dos situaciones:</p><p>1. Deseo de los familiares de proteger al paciente</p><p>2. Los profesionales no son capaces de trasmitir al paciente la gravedad de su enfermedad o sus consecuencias</p><p>La conspiración del silencio es una conducta contraria a la legalidad y conlleva perjuicios para el paciente:</p><ul><li>El paciente puede sentirse incomunicado o engañado, y sufrir miedo, ira, depresión y ansiedad</li><li>Disminuye el umbral de percepción del dolor y de otros síntomas</li><li>Se inhabilita al paciente para resolver asuntos importantes y elaborar el duelo</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d045-1.jpg",
+       "alt": "Imagen de la diapositiva 45"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 45 (II. Como excepción a este derecho de información)?"
+    },
+    {
+     "titulo": "B- DERECHO A LA INFORMACIÓN EPIDEMIOLÓGICA",
+     "lv": 2,
+     "fuente": "Diapositiva 46",
+     "prof": "<p>B- DERECHO A LA INFORMACIÓN EPIDEMIOLÓGICA</p><p>Los ciudadanos tienen derecho a conocer la veracidad de los problemas sanitarios de la colectividad, cuando implican un riesgo para la salud pública o individual, y el derecho a que esta información se difunda en términos verdaderos, comprensibles y adecuados para la protección de la salud</p><p>C- DERECHO A LA INTIMIDAD</p><p>Se reconoce el derecho a la intimidad en los datos de salud, la confidencialidad y el no acceso a estos datos sin previa autorización.</p><p>Los garantes de estos derechos o encargados de velar por este cumplimiento serán los centros sanitarios.</p><p>Además, elaborarán, cuando proceda, las normas y los procedimientos protocolizados que garanticen el acceso legal a los datos del paciente</p>",
+     "imgs": [
+      {
+       "src": "img/d046-1.jpg",
+       "alt": "Imagen de la diapositiva 46"
+      },
+      {
+       "src": "img/d046-2.jpg",
+       "alt": "Imagen de la diapositiva 46"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 46 (B- DERECHO A LA INFORMACIÓN EPIDEMIOLÓGICA)?"
+    },
+    {
+     "titulo": "D- EL RESPETO A LA AUTONOMÍA DEL PACIENTE (CAPÍTULO IV)",
+     "lv": 2,
+     "fuente": "Diapositiva 47",
+     "prof": "<p>D- EL RESPETO A LA AUTONOMÍA DEL PACIENTE (CAPÍTULO IV)</p><p>Este derecho está expresado en:</p><p>En el DERECHO A LA INFORMACIÓN: donde además de lo dispuesto anteriormente se encuentra la renuncia al mismo, que debe constar documentalmente y que no exime de obtener el consentimiento informado.</p><p>La posibilidad de renuncia a recibir información está limitada por:</p><ul><li>El interés de su propia salud, la de terceros y la de la colectividad</li><li>Exigencias terapéuticas del caso</li><li>En el DERECHO A SER ADVERTIDO SOBRE LA POSIBILIDAD DE FORMAR PARTE DE PROYECTOS DOCENTES O DE INVESTIGACIÓN</li><li>En el DERECHO A DECIDIR LIBREMENTE ENTRE LAS OPCIONES CLÍNICAS DISPONIBLES</li><li>EN EL CONSENTIMIENTO INFORMADO</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d047-1.jpg",
+       "alt": "Imagen de la diapositiva 47"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 47 (D- EL RESPETO A LA AUTONOMÍA DEL PACIENTE (CAPÍTULO IV))?"
+    },
+    {
+     "titulo": "CONSENTIMIENTO INFORMADO",
+     "lv": 2,
+     "fuente": "Diapositiva 48",
+     "prof": "<p>CONSENTIMIENTO INFORMADO:</p><p>Es la conformidad libre, voluntaria y consciente de un paciente, manifestada en el pleno uso de sus facultades después de recibir la información adecuada, para que tenga lugar una actuación que afecta a su salud.</p><p>Este consentimiento por regla general será ORAL, salvo excepciones como:</p><ul><li>Intervención quirúrgica</li><li>Procedimientos diagnósticos y terapéuticos invasores</li><li>Procedimientos que impliquen riesgos notorios o con previsible repercusión negativa sobre el paciente</li><li>Debe incluir toda la información suficiente sobre el procedimiento de aplicación y sobre sus riesgos</li><li>El paciente puede revocar libremente por escrito su consentimiento en cualquier momento</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d048-1.jpg",
+       "alt": "Imagen de la diapositiva 48"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 48 (CONSENTIMIENTO INFORMADO)?"
+    },
+    {
+     "titulo": "Excepciones al consentimiento",
+     "lv": 2,
+     "fuente": "Diapositiva 49",
+     "prof": "<p>Excepciones al consentimiento:</p><ul><li>Cuando exista riesgo para la salud pública.</li><li>Cuando exista un riesgo inmediato grave para la integridad física o psíquica del paciente y no se pueda obtener su autorización, consultando cuando las circunstancias lo permitan, a sus familiares o las personas vinculadas de hecho a él.</li></ul><p>Se otorgará por representación en los siguientes supuestos:</p><ul><li>Cuando el paciente no sea capaz de tomar decisiones</li><li>Cuando el paciente tenga la capacidad modificada judicialmente y así conste en sentencia</li><li>Cuando el paciente sea menor de edad. En este caso, el consentimiento lo dará el representante legal después de haber escuchado su opinión</li><li>Cuando se trate de menores emancipados o mayores de 16, no cabe prestar el consentimiento por representación</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d049-1.jpg",
+       "alt": "Imagen de la diapositiva 49"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 49 (Excepciones al consentimiento)?"
+    },
+    {
+     "titulo": "DOCUMENTO DE INSTRUCCIONES PREVIAS",
+     "lv": 2,
+     "fuente": "Diapositiva 50",
+     "prof": "<p>DOCUMENTO DE INSTRUCCIONES PREVIAS</p><ul><li>Conocido como testamento vital</li><li>Se trata de un documento que siempre debe ser por escrito</li><li>Se manifiesta anticipadamente la voluntad del paciente acerca de cuidados, tratamientos, o incluso el destino de su cuerpo o de los órganos, para hacer frente a situaciones en las que el otorgante ya no pueda expresarla.</li><li>Se exige la mayoría de edad, ser capaz y libre a la hora de otorgarlo</li><li>Quedará constancia en Historia clínica</li><li>Cabe nombrar en el documento a un representante que vele por que se cumpla lo recogido en el mismo</li><li>Las instrucciones previas pueden revocarse libremente y por escrito en cualquier momento</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d050-1.jpg",
+       "alt": "Imagen de la diapositiva 50"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 50 (DOCUMENTO DE INSTRUCCIONES PREVIAS)?"
+    }
+   ]
+  },
+  {
+   "titulo": "Historia clínica, registro y control en Anatomía Patológica",
+   "conceptos": [
+    {
+     "titulo": "HISTORIA CLÍNICA",
+     "lv": 2,
+     "fuente": "Diapositiva 51",
+     "prof": "<p>HISTORIA CLÍNICA</p><ul><li>Es el conjunto de documentos relativos a los procesos asistenciales de cada paciente realizados por el Servicio de salud tanto en atención primaria como en atención especializada.</li><li>Incorpora cualquier información necesaria para conocer, de forma veraz y actual el estado de salud del paciente</li><li>La cumplimentación de la misma será responsabilidad de los profesionales que intervengan en la asistencia directa al paciente y debe ser de forma ordenada y secuencial</li><li>Los centros sanitarios tienen la obligación de conservar la documentación clínica y guardar los datos de cada proceso asistencial 5 años mínimo</li><li>Los datos relativos al nacimiento no se eliminan</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d051-1.jpg",
+       "alt": "Imagen de la diapositiva 51"
+      },
+      {
+       "src": "img/d051-2.jpg",
+       "alt": "Imagen de la diapositiva 51"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 51 (HISTORIA CLÍNICA)?"
+    },
+    {
+     "titulo": "Diapositiva 52",
+     "lv": 2,
+     "fuente": "Diapositiva 52",
+     "prof": "<p>La asignación del número de historia del usuario en AP se hace mediante la configuración de una clave compuesta de varios caracteres:</p><ul><li>4 caracteres alfabéticos: corresponden a las dos primeras consonantes de cada apellido del usuario</li><li>6 caracteres numéricos: correspondientes a las dos últimas cifras del año, dos dígitos del mes, y dos dígitos del día de nacimiento del usuario.</li></ul><p>En el caso de las mujeres se va a sumar 40 al día de nacimiento</p><p>Lo referente tanto a analíticas, cultivos y transfusiones se encuentra en el apartado pruebas complementarias</p>",
+     "imgs": [
+      {
+       "src": "img/d052-1.jpg",
+       "alt": "Imagen de la diapositiva 52"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 52 (Diapositiva 52)?"
+    },
+    {
+     "titulo": "Registro y archivo de documentación gráfica",
+     "lv": 2,
+     "fuente": "Diapositiva 53",
+     "prof": "<p>Registro y archivo de documentación gráfica</p><p>En el laboratorio de Anatomía Patológica se generan archivos gráficos (imágenes) que sirven como pruebas diagnósticas y de seguimiento de enfermedades.</p><p>Estas imágenes permiten establecer diagnósticos precisos mediante la observación de tejidos y células.</p><p>Los archivos se guardan en los sistemas informáticos de los servicios de Anatomía Patológica o del servicio hospitalario correspondiente.</p><p>Acceso a las imágenes del paciente:</p><ul><li>Con los sistemas de historia clínica informatizada, los pacientes pueden consultar sus pruebas a través del portal del paciente.</li><li>Este servicio ha supuesto una gran mejora en la información y transparencia hacia el paciente.</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d053-1.jpg",
+       "alt": "Imagen de la diapositiva 53"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 53 (Registro y archivo de documentación gráfica)?"
+    },
+    {
+     "titulo": "Control y validación en el servicio de Anatomía Patológica",
+     "lv": 2,
+     "fuente": "Diapositiva 54",
+     "prof": "<p>Control y validación en el servicio de Anatomía Patológica</p><p>El control de calidad de los sistemas gráficos incluye:</p><ul><li>Calidad de los portaobjetos.</li><li>Calidad de las tinciones.</li><li>Exploración microscópica precisa.</li></ul><p>La exploración macroscópica se documenta con etiquetas y fotografías del tejido a analizar.</p><p>Sin embargo, el estudio microscópico sigue siendo el más importante en el diagnóstico anatomopatológico.</p><p>Nuevas tecnologías:</p><p>La espectrometría de masas permite obtener el perfil molecular del tejido, aportando información clave para el diagnóstico.</p><p>Estas técnicas complementan la microscopia tradicional y mejoran la precisión diagnóstica.</p>",
+     "imgs": [
+      {
+       "src": "img/d054-1.jpg",
+       "alt": "Imagen de la diapositiva 54"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 54 (Control y validación en el servicio de Anatomía Patológica)?"
+    },
+    {
+     "titulo": "Pasos para realizar una microscopia",
+     "lv": 2,
+     "fuente": "Diapositiva 55",
+     "prof": "<p>Pasos para realizar una microscopia</p><ul><li>Inclusión en parafina: el tejido se embebe en parafina, lo que permite obtener cortes homogéneos.</li><li>Corte con micrótomo: se obtienen secciones delgadas que se etiquetan correctamente.</li><li>Tinción: se aplica la tinción adecuada según el tipo de muestra.</li><li>Visualización inicial: se realiza una primera observación al microscopio para comprobar la calidad.</li><li>Registro: se documentan los tiempos, incidencias y observaciones en el registro del laboratorio.</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d055-1.jpg",
+       "alt": "Imagen de la diapositiva 55"
+      },
+      {
+       "src": "img/d055-2.jpg",
+       "alt": "Imagen de la diapositiva 55"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 55 (Pasos para realizar una microscopia)?"
+    }
+   ]
+  },
+  {
+   "titulo": "Presupuestos, suministros y almacén",
+   "conceptos": [
+    {
+     "titulo": "Diapositiva 56",
+     "lv": 2,
+     "fuente": "Diapositiva 56",
+     "prof": "<p>PRESUPUESTOS, CONTRATACIÓN Y ADMINISTRACIÓN DE SUMINISTROS Y CONTROL DE ALMACÉN</p><ul><li>El personal técnico tiene que velar por el mantenimiento del lugar de trabajo: el LABORATORIO</li><li>El suministro de reactivos, material y utensilios que pertenecen al inventario de almacén debe regularse para mantener un orden</li><li>La gestión del almacén supone un control que ayuda en la actividad del laboratorio y en la prevención de riesgos</li><li>La gestión de presupuestos para la obtención de material normalmente está regulada por el servicio o departamento de compras del hospital, sin embargo, el control de gastos e ingresos depende de la administración local del técnico</li><li>Un buen funcionamiento requiere de una buena gestión y trabajo en equipo para que todo marche con facilidad</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d056-1.jpg",
+       "alt": "Imagen de la diapositiva 56"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 56 (Diapositiva 56)?"
+    },
+    {
+     "titulo": "Diapositiva 57",
+     "lv": 2,
+     "fuente": "Diapositiva 57",
+     "prof": "<p>En los hospitales, el departamento o servicio de compras es el que normalmente:</p><ul><li>Pide presupuestos a proveedores.</li><li>Compara precios y condiciones.</li><li>Realiza los pedidos de material.</li><li>Tramita contratos o licitaciones.</li></ul><p>Se asegura de que todo se haga según la normativa del hospital.</p><p>Es decir: el técnico NO compra directamente el material, sino que solicita lo que necesita y compras lo gestiona.</p><p>¿QUIÉN CONTROLA LOS GASTOS E INGRESOS? (ADMINISTRACIÓN LOCAL DEL TÉCNICO)</p>",
+     "imgs": [
+      {
+       "src": "img/d057-1.jpg",
+       "alt": "Imagen de la diapositiva 57"
+      },
+      {
+       "src": "img/d057-2.jpg",
+       "alt": "Imagen de la diapositiva 57"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 57 (Diapositiva 57)?"
+    },
+    {
+     "titulo": "Material utilizado en el laboratorio",
+     "lv": 2,
+     "fuente": "Diapositiva 58",
+     "prof": "<p>Material utilizado en el laboratorio</p><ul><li>Corresponde al material de desecho</li><li>Agujas, pipetas, jeringuillas, guantes, etc.</li><li>Es el material que tiene varios usos y un determinado precio de coste (se considera material de larga duración).</li><li>Corresponde a equipos de laboratorio (del área o generales).</li><li>Requiere Protocolos Normalizados de Trabajo (PNT), donde se describen su funcionamiento básico regulado y las revisiones técnicas frecuentes.</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d058-1.jpg",
+       "alt": "Imagen de la diapositiva 58"
+      },
+      {
+       "src": "img/d058-2.jpg",
+       "alt": "Imagen de la diapositiva 58"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 58 (Material utilizado en el laboratorio)?"
+    },
+    {
+     "titulo": "Diapositiva 59",
+     "lv": 2,
+     "fuente": "Diapositiva 59",
+     "prof": "<ul><li>Con respecto al material de almacén y su control, hay que diferenciar entre el tamaño del almacén para conocer la gestión de los reactivos y el material.</li><li>Lo habitual es tener un registro (listado) tanto de material inventariable como fungible, así como de los reactivos.</li><li>En cuanto al material fungible y reactivo se procede de la siguiente manera:</li><li>Identificar el producto o reactivo con un nombre específico por si existieran posibles variaciones que estén o no presentes en el laboratorio. En el caso de los reactivos puede ser muy confuso si no se especifica</li><li>Fecha de llegada</li><li>Fecha de apertura en el caso de un reactivo y control del gasto</li><li>Número de pedido, para poder recurrir a la factura. En el listado puede aparecer el precio, la casa comercial y/o distribuidor del pedido y el número de pedido interno</li><li>Número de lote, si procede</li><li>Número de existencias</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d059-1.jpg",
+       "alt": "Imagen de la diapositiva 59"
+      },
+      {
+       "src": "img/d059-2.jpg",
+       "alt": "Imagen de la diapositiva 59"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 59 (Diapositiva 59)?"
+    },
+    {
+     "titulo": "Diapositiva 60",
+     "lv": 2,
+     "fuente": "Diapositiva 60",
+     "prof": "<p>Esta información debe constar en una etiqueta en el propio material o reactivo</p><p>En el registro o listado deben aparecer:</p><p>Las condiciones de almacenaje (frigorífico ºC, almacén a 25ºC, congelador a -20ºC, congelador a –80ºC o tanque de nitrógeno)</p><p>Se requiere ser exhaustivos en el mantenimiento del almacén, llevar un registro y actualizarlo de vez en cuando.</p><p>Una de las labores de los técnicos es la realización de pedidos cuando se tengan existencias mínimas o cuando se requieran nuevos reactivos o materiales</p>",
+     "imgs": [
+      {
+       "src": "img/d060-1.jpg",
+       "alt": "Imagen de la diapositiva 60"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 60 (Diapositiva 60)?"
+    },
+    {
+     "titulo": "PROCESO DE REALIZACIÓN DEL PEDIDO DE ALMACÉN POR UN TÉCNICO",
+     "lv": 2,
+     "fuente": "Diapositiva 61",
+     "prof": "<p>PROCESO DE REALIZACIÓN DEL PEDIDO DE ALMACÉN POR UN TÉCNICO</p><p>1. Revisar las existencias</p><ul><li>Comprobar cuánto material queda de cada producto.</li><li>Revisar los productos almacenados y su estado.</li><li>Detectar materiales próximos a agotarse o caducar.</li></ul><p>2. Comprobar el stock mínimo</p><ul><li>Comparar las existencias con el stock mínimo establecido.</li><li>Si la cantidad está por debajo del nivel mínimo, será necesario solicitar reposición.</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d061-1.jpg",
+       "alt": "Imagen de la diapositiva 61"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 61 (PROCESO DE REALIZACIÓN DEL PEDIDO DE ALMACÉN POR UN TÉCNICO)?"
+    },
+    {
+     "titulo": "3. Identificar las necesidades",
+     "lv": 2,
+     "fuente": "Diapositiva 62",
+     "prof": "<p>3. Identificar las necesidades</p><ul><li>Determinar qué productos hacen falta.</li><li>Por ejemplo: casetes, portaobjetos, cubreobjetos, formol, alcohol, reactivos, guantes, EPI, material fungible, etc.</li></ul><p>4. Calcular la cantidad necesaria</p><ul><li>Revisar el consumo habitual del laboratorio.</li><li>Tener en cuenta el número de muestras o el volumen de trabajo previsto.</li><li>Evitar pedir cantidades excesivas que puedan caducar.</li></ul><p>5. Comprobar el catálogo o sistema de pedidos</p><ul><li>Localizar el producto en el catálogo o programa informático.</li><li>Comprobar nombre, referencia, formato y unidad de pedido.</li><li>Verificar que el producto solicitado es el correcto.</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d062-1.jpg",
+       "alt": "Imagen de la diapositiva 62"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 62 (3. Identificar las necesidades)?"
+    },
+    {
+     "titulo": "6. Realizar el pedido",
+     "lv": 2,
+     "fuente": "Diapositiva 63",
+     "prof": "<p>6. Realizar el pedido</p><p>Registrar la solicitud indicando:</p><ul><li>Producto.</li><li>Referencia.</li><li>Cantidad.</li><li>Unidad o formato.</li><li>Fecha de solicitud.</li><li>Servicio o área solicitante.</li></ul><p>7. Revisar y validar el pedido</p><ul><li>Comprobar que no existen errores.</li><li>Confirmar que las cantidades son adecuadas.</li><li>La responsable correspondiente valida o autoriza el pedido, según el protocolo del laboratorio.</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d063-1.jpg",
+       "alt": "Imagen de la diapositiva 63"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 63 (6. Realizar el pedido)?"
+    },
+    {
+     "titulo": "8. Recibir el material",
+     "lv": 2,
+     "fuente": "Diapositiva 64",
+     "prof": "<p>8. Recibir el material</p><p>Cuando llega el pedido:</p><ul><li>Comprobar que coincide con lo solicitado.</li><li>Revisar cantidad, referencia y estado del envase.</li><li>Comprobar fechas de caducidad cuando corresponda.</li></ul><p>9. Registrar la entrada</p><ul><li>Registrar el material recibido en el sistema de almacén.</li><li>Actualizar las existencias.</li></ul><p>10. Almacenar correctamente</p><ul><li>Colocar cada producto en la zona correspondiente.</li><li>Respetar las condiciones de temperatura, luz y seguridad.</li><li>Aplicar el sistema FEFO: First Expired, First Out → utilizar primero los productos que caducan antes.</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d064-1.jpg",
+       "alt": "Imagen de la diapositiva 64"
+      },
+      {
+       "src": "img/d064-2.jpg",
+       "alt": "Imagen de la diapositiva 64"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 64 (8. Recibir el material)?"
+    },
+    {
+     "titulo": "Diapositiva 65",
+     "lv": 2,
+     "fuente": "Diapositiva 65",
+     "prof": "<p>En un laboratorio de Anatomía Patológica no solo es importante analizar bien las muestras, sino también saber cómo se almacenan, organizan y utilizan correctamente.</p><p>Una mala gestión del almacén puede provocar errores graves, como el deterioro de las muestras, confusiones en los diagnósticos o incluso problemas legales.</p><p>Por eso, hoy vamos a hablar de los sistemas de organización del almacén, centrándonos especialmente en los métodos de rotación como FIFO, LIFO y FEFO, que nos permiten usar las muestras y los materiales de forma segura, ordenada y eficiente.</p>",
+     "imgs": [
+      {
+       "src": "img/d065-1.jpg",
+       "alt": "Imagen de la diapositiva 65"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 65 (Diapositiva 65)?"
+    },
+    {
+     "titulo": "Diapositiva 66",
+     "lv": 2,
+     "fuente": "Diapositiva 66",
+     "prof": "<div class=\"tw\"><table><tbody><tr><td>Sistema</td><td>Significado</td><td>¿Se usa en muestras?</td><td>¿Es seguro?</td></tr><tr><td>FIFO Primero en entrar, primero en salir</td><td>La primera muestra que entra en el almacén es la primera que debe salir o procesarse.</td><td>SÍ Ejemplo en Anatomía Patológica: Una biopsia llega el lunes. Otra llega el martes. Se debe procesar primero la del lunes.</td><td>Evita que las muestras se deterioren Reduce errores Mantiene la trazabilidad correcta Garantiza diagnósticos fiables Es el sistema recomendado para muestras biológicas.</td></tr><tr><td>LIFO Último en entrar, primero en salir</td><td>La última muestra que entra es la primera que se utiliza.</td><td>NO Ejemplo: Entran 3 muestras. Se empieza a usar la última que llegó.</td><td>Puede provocar: Caducidad de muestras antiguas Pérdida de valor diagnóstico Errores graves No es recomendable para muestras biológicas.</td></tr><tr><td>FEFO El primero que caduca es el primero que sale</td><td>El material que antes caduca es el primero que se usa, aunque no sea el más antiguo.</td><td>NO En Anatomía Patológica se usa mucho para productos químicos y consumibles. Ejemplo: Dos reactivos: uno caduca en marzo y otro en junio. Se usa primero el de marzo.</td><td>Muy usado en: Reactivos Tintes Formol Material de laboratorio No es seguro para muestras biológicas.</td></tr></tbody></table></div>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 66 (Diapositiva 66)?"
+    },
+    {
+     "titulo": "Diapositiva 67",
+     "lv": 2,
+     "fuente": "Diapositiva 67",
+     "prof": "",
+     "imgs": [
+      {
+       "src": "img/d067-1.jpg",
+       "alt": "Imagen de la diapositiva 67"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 67 (Diapositiva 67)?"
+    }
+   ]
+  }
+ ]
+}

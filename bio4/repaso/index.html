@@ -1,0 +1,1145 @@
+<!doctype html>
+<html lang="es" data-unit="bio4" data-subject="bio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>/* tema elegido en «Mi mesa» de la app, antes de pintar (sin parpadeo). Solo lee. */try{var v=JSON.parse(localStorage.getItem("tsapc:v2")),t=v&&v.personal&&v.personal.prefs&&v.personal.prefs.tema;if(t==="papel"||t==="noche")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/corte/tokens.css">
+<link rel="stylesheet" href="../../assets/corte/base.css">
+<link rel="stylesheet" href="../../assets/corte/componentes.css">
+<link rel="stylesheet" href="../../assets/repaso-enfoque.css">
+<script>document.addEventListener("DOMContentLoaded",function(){var MCU=(location.pathname.replace(/index\.html$/,"").split("/").filter(Boolean).slice(-2)[0]||"");function mk(c){var a=document.createElement("a");a.className=c;a.href="../../app/#/unidad/"+encodeURIComponent(MCU);a.innerHTML='<svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-volver"/></svg>Volver a la unidad';return a}
+document.querySelectorAll('a.dt.big[href="../../"]').forEach(function(x){x.href="../../app/#/unidad/"+encodeURIComponent(MCU);x.textContent="\u2190 Volver a la unidad"});var top=document.querySelector(".mc-back");if(!top){top=mk("mc-back");document.body.insertBefore(top,document.body.firstChild)}
+var f=mk("mc-back mc-float");f.setAttribute("aria-label","Volver a la unidad en la app");(document.querySelector("main")||document.body).appendChild(f);
+function u(){f.classList.toggle("on",top.getBoundingClientRect().bottom<0)}addEventListener("scroll",u,{passive:true});u();});
+(function(){var PK="pos:"+location.pathname,tm;function sv(){try{localStorage.setItem(PK,String(Math.round(scrollY)))}catch(e){}}addEventListener("scroll",function(){clearTimeout(tm);tm=setTimeout(sv,250)},{passive:true});addEventListener("pagehide",sv);addEventListener("load",function(){if(location.hash)return;var y=0;try{y=+localStorage.getItem(PK)||0}catch(e){}if(y<300)return;setTimeout(function(){scrollTo(0,y);var d=document.createElement("div");d.className="aviso-pos";d.setAttribute("role","status");d.textContent="Seguimos donde lo dejaste";(document.querySelector("main")||document.body).appendChild(d);setTimeout(function(){d.classList.add("fuera")},2600);setTimeout(function(){d.remove()},3200)},60)});})();</script>
+<title>Bio 4 · Extracción y purificación de ácidos nucleicos</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="icon" href="../../assets/enfoque/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/enfoque/apple-touch-icon-180.png">
+<meta name="theme-color" content="#fbf8f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14132a" media="(prefers-color-scheme: dark)">
+</head>
+<body>
+
+<main class="wrap" id="principal">
+<header class="top"><div class="top-barra"><a class="mc-back" href="../../app/#/unidad/bio4"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-volver"/></svg>Volver a la unidad</a><a class="top-marca" href="../../app/#/hoy" aria-label="Enfoque: ir a Hoy"><img class="logo-papel" src="../../assets/enfoque/logo.svg" width="120" height="32" alt=""><img class="logo-noche" src="../../assets/enfoque/logo-noche.svg" width="120" height="32" alt=""></a></div>
+<div class="spec porta"><div class="porta-etq" aria-hidden="true"><span class="porta-cod">BIO 4</span><span class="porta-diap">Tema 5 · 4º examen</span></div><div class="porta-muestra"><p class="eyebrow"><i hidden>🧬 </i>Biología molecular · Tema 5</p>
+<h1>Repaso: extracción y purificación de ácidos nucleicos</h1>
+<p class="sub">Las diapositivas de la profe, tal cual y en orden · 9 bloques · 87 conceptos</p></div></div>
+<div class="legend"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE · 87</span></div></header><details class="how"><summary><i hidden>🧭 </i>Cómo usar este repaso</summary><div class="how-b"><p><b>Cada concepto tiene las mismas partes:</b> <i hidden>📍 </i>de dónde sale · <i hidden>📘 </i>qué significa cada palabra · <i hidden>📋 </i>lo que dice la profe · <i hidden>💡 </i>entiéndelo · <i hidden>🧠 </i>truco · <i hidden>❓ </i>ponte a prueba (si te sale, marca <b>Lo domino</b>).</p>
+<p><b>Colores:</b> los he puesto según lo que resaltan las diapositivas: <i class="nv nv1" role="img" aria-label="imprescindible"><i hidden>🔴</i></i> lo más destacado · <i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> el resto.</p><p><b>Botones:</b> ☰ <b>Índice</b> (abajo a la izquierda) · <i hidden>💡 </i><b>Tapar</b> (tapa las respuestas) · <i hidden>🃏 </i><b>Tarjetas</b> · <i hidden>🔎 </i><b>Buscar</b> · <b>Ponte a prueba</b> · <i hidden>📅 </i><b>Mi plan</b>.</p></div></details>
+<div class="bar">
+  <div class="row">
+    <select id="toc" aria-label="Ir a un bloque"><option value="">Ir a…</option><option value="b0">Bloque 1 · Dónde están los ácidos nucleicos y para qué extraerlos</option><option value="b1">Bloque 2 · Pretratamiento: sangre y cultivos celulares</option><option value="b2">Bloque 3 · Pretratamiento: tejidos y otras muestras</option><option value="b3">Bloque 4 · Extracción: la lisis celular</option><option value="b4">Bloque 5 · Purificación con solventes orgánicos y con sales</option><option value="b5">Bloque 6 · Purificación por cromatografía</option><option value="b6">Bloque 7 · Esferas magnéticas y automatización</option><option value="b7">Bloque 8 · Calidad: integridad, pureza y concentración</option><option value="b8">Bloque 9 · Almacenamiento y trazabilidad</option></select>
+    <div class="mode" role="group" aria-label="Modo"><button type="button" id="mRead" aria-pressed="true">Leer</button><button type="button" id="mTest" aria-pressed="false">Ponte a prueba</button></div>
+  </div>
+  <div class="row srow"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-buscar"/></svg><input type="search" id="q" placeholder="Buscar cualquier palabra" aria-label="Buscar en el repaso" autocomplete="off"></div>
+  <div class="res" id="res" hidden></div>
+  <div class="chips" role="group" aria-label="Filtrar por importancia">
+    <button type="button" class="chip" data-f="0" aria-pressed="true">Todos</button>
+    <button type="button" class="chip c1" data-f="1" aria-pressed="false"><i class="nv nv1" aria-hidden="true"></i>Imprescindibles</button>
+    <button type="button" class="chip c2" data-f="2" aria-pressed="false"><i class="nv nv2" aria-hidden="true"></i>Importantes</button>
+    <button type="button" class="chip c3" data-f="3" aria-pressed="false"><i class="nv nv3" aria-hidden="true"></i>Leer una vez</button>
+    <button type="button" class="chip" data-f="pend" aria-pressed="false">Me faltan</button>
+  </div>
+  <div class="prog"><span id="pText">Dominas 0</span><span id="pHint"></span></div>
+  <div class="pbar"><i id="pBar"></i></div>
+</div>
+<button type="button" class="planlink" id="planOpen"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-calendario"/></svg><span><b>Mi plan de estudio</b> · <span id="planToday">reparte el temario en los días que te quedan</span></span><svg class="ico flecha" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-siguiente"/></svg></button>
+
+
+<section class="blk" id="b0" data-min="28"><h2 class="blk-h"><span class="bn">BLOQUE 1</span><span class="bt">Dónde están los ácidos nucleicos y para qué extraerlos</span><span class="bc"><i hidden>⏱ </i><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-reloj"/></svg>28 min · Conceptos 1–4 · 0 <i class="nv nv1" role="img" aria-label="imprescindible"><i hidden>🔴</i></i> · <b class="bd">0</b>/4 dominados</span></h2><article class="cpt lv2" id="c1" data-lv="2">
+<header class="c-h"><span class="c-n">1</span><h3>Contenidos</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 2</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>Contenidos</p><p>1. Pretratamiento de las muestras biológicas. 2. Extracción de ácidos nucleicos. 3. Purificación de los ácidos nucleicos extraídos. 4. Sistemas automáticos de extracción y</p><p>purificación de ácidos nucleicos. 5. Calidad y concentración de los ácidos</p><p>nucleicos purificados. 6. Almacenamiento de los ácidos nucleicos</p><p>purificados.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 2 (Contenidos)?</p><label class="dom"><input type="checkbox" data-n="1"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c2" data-lv="2">
+<header class="c-h"><span class="c-n">2</span><h3>¿Dónde podemos encontrar ácidos nucleicos?</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 3</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>¿Dónde podemos encontrar ácidos nucleicos?</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 3 (¿Dónde podemos encontrar ácidos nucleicos?)?</p><label class="dom"><input type="checkbox" data-n="2"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c3" data-lv="2">
+<header class="c-h"><span class="c-n">3</span><h3>Diapositiva 4</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 4</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><ul><li>Las membranas celulares son las estructuras que limitan las células y los orgánulos.</li><li>Estructura principal: bicapa lipídica.</li><li>Pared celular → existe en bacterias, hongos y células vegetales.</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 4 (Diapositiva 4)?</p><label class="dom"><input type="checkbox" data-n="3"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c4" data-lv="2">
+<header class="c-h"><span class="c-n">4</span><h3>Diapositiva 5</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 5</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><ul><li>Para poder analizar ácidos nucleicos mediante técnicas de biología molecular, es necesario extraerlos del interior de las células.</li><li>Extracción y purificación de ácidos nucleicos:</li></ul><p>– Extracción → Conseguimos obtener los ácidos nucleicos para realizar diferentes técnicas de análisis..</p><p>– Purificación → Eliminamos las sustancias y elementos que pueden interferir o afectar a los ácidos nucleicos extraídos.</p><ul><li>La obtención de ácidos nucleicos purificados se desarrolla mediante un protocolo que consta de 3 fases:</li></ul><p>– I. Pretratamiento de la muestra – II. Extracción de ácidos nucleicos – III. Purificación de ácidos nucleicos.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 5 (Diapositiva 5)?</p><label class="dom"><input type="checkbox" data-n="4"> Lo domino</label></div>
+</div></article>
+</section>
+<section class="blk" id="b1" data-min="58"><h2 class="blk-h"><span class="bn">BLOQUE 2</span><span class="bt">Pretratamiento: sangre y cultivos celulares</span><span class="bc"><i hidden>⏱ </i><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-reloj"/></svg>58 min · Conceptos 5–13 · 0 <i class="nv nv1" role="img" aria-label="imprescindible"><i hidden>🔴</i></i> · <b class="bd">0</b>/9 dominados</span></h2><article class="cpt lv2" id="c5" data-lv="2">
+<header class="c-h"><span class="c-n">5</span><h3>1. Pretratamiento de las muestras biológicas</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 6</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>1. Pretratamiento de las muestras biológicas</p><ul><li>Objetivo: obtener una suspensión celular de la muestra sobre la que se realizará la extracción y purificación.</li></ul><p>– Suspensión celular → Disoluciones formadas por células libres y agregados celulares que flotan dispersos en un medio líquido.</p><ul><li>Muestras con las que se trabaja en biología molecular:</li></ul><p>– Sangre – Cultivos celulares – Tejidos animales o vegetales frescos – Tejidos fijados en formol e incluidos en parafina – Otras muestras como esputo, células de la mucosa oral o nasal,</p><p>bacterias, etc.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 6 (1. Pretratamiento de las muestras biológicas)?</p><label class="dom"><input type="checkbox" data-n="5"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c6" data-lv="2">
+<header class="c-h"><span class="c-n">6</span><h3>1.1. Sangre</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 7</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>1.1. Sangre</p><ul><li>La sangre es una de las muestras biológicas más habituales para estudiar los ácidos nucleicos de un individuo.</li><li>Para este estudio se tienden a purificar los leucocitos → células encargadas de la defensa del organismo.</li></ul><p>¿Por qué no se purifican glóbulos rojos (eritrocitos)?</p><p>• No tienen material genético.</p><p>• El grupo hemo de la hemoglobina (Hb) interfiere en técnicas de biología molecular (PCR) → Es</p><p>Glóbulos rojos, eritrocitos o hematíes</p><p>necesario eliminar la Hb mediante la lisis de los hematíes.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 7 (1.1. Sangre)?</p><label class="dom"><input type="checkbox" data-n="6"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c7" data-lv="2">
+<header class="c-h"><span class="c-n">7</span><h3>Diapositiva 8</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 8</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>Consideraciones sobre la obtención y conservación de la muestra de sangre:</p><p>1. Para la obtención de ácidos nucleicos en una muestra de sangre, lo ideal es partir de sangre total anticoagulada con EDTA. La heparina y el citrato sódico también se pueden usar.</p><p>1. La extracción de los ácidos nucleicos es conveniente realizarla en las 24 horas siguientes a la obtención de la muestra. Si no se realiza se puede conservar en refrigeración a 4 ºC durante 5 días.</p><p>1. Si se van a aplicar técnicas que requieren moléculas de ADN intactas sin fragmentar la sangre no puede almacenarse en nevera más de 3 días → El ADN se degrada y se fragmenta.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 8 (Diapositiva 8)?</p><label class="dom"><input type="checkbox" data-n="7"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c8" data-lv="2">
+<header class="c-h"><span class="c-n">8</span><h3>El pretratamiento más habitual en muestras de sangre consiste en</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 9</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>El pretratamiento más habitual en muestras de sangre consiste en:</p><p>1. Lisis de los hematíes (hemólisis) → Consiste en romper los</p><p>eritrocitos mediante un choque osmótico .</p><p>Choque hipotónico para que las células se hinchen de agua y se rompan.</p><p>II. Centrifugado de la muestra</p><p>Se centrifuga la muestra y se obtiene un sedimento o pellet y un sobrenadante.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 9 (El pretratamiento más habitual en muestras de sangre consiste en)?</p><label class="dom"><input type="checkbox" data-n="8"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c9" data-lv="2">
+<header class="c-h"><span class="c-n">9</span><h3>III. Eliminación del sobrenadante → Consiste en eliminar la</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 10</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>III. Eliminación del sobrenadante → Consiste en eliminar la</p><p>fracción líquida sobrenadante (plasma sanguíneo con Hb).</p><p>IV. Conservación del pellet → En el sedimento habrán</p><p>quedado los leucocitos. Con estos se continuará el proceso de extracción de ácidos nucleicos.</p><p>centrifugar</p><p>Sangre anticoagulada</p><p>Pasar la muestra a los tubos de</p><p>ensayo</p><p>Añadir la solución para la</p><p>lisis de los hematíes</p><p>Eliminar el sobrenadante</p><p>Conservar el pellet</p><p>(leucocitos) nucleicos</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 10 (III. Eliminación del sobrenadante → Consiste en eliminar la)?</p><label class="dom"><input type="checkbox" data-n="9"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c10" data-lv="2">
+<header class="c-h"><span class="c-n">10</span><h3>1.2. Cultivos celulares</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 11</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>1.2. Cultivos celulares</p><ul><li>Adecuados para realizar estudios genómicos y de expresión génica en determinadas condiciones y bajo ciertos estímulos.</li><li>Pretratamiento: recolección de las células, antes de seguir con la extracción de los ácidos nucleicos.</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 11 (1.2. Cultivos celulares)?</p><label class="dom"><input type="checkbox" data-n="10"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c11" data-lv="2">
+<header class="c-h"><span class="c-n">11</span><h3>En cultivos celulares se dan principalmente 2 situaciones</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 12</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>En cultivos celulares se dan principalmente 2 situaciones:</p><p>A.Cultivos en suspensión → Las células se encuentran dispersas en el medio de cultivo.</p><p>Pretratamiento:</p><ul><li>Recolectar en un tubo</li><li>Centrifugar</li><li>Eliminar el sobrenadante</li></ul><p>(medio de cultivo)</p><ul><li>Lavar las células con tampón o suero</li></ul><p>fisiológico antes de iniciar la extracción y purificación de ADN o ARN.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 12 (En cultivos celulares se dan principalmente 2 situaciones)?</p><label class="dom"><input type="checkbox" data-n="11"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c12" data-lv="2">
+<header class="c-h"><span class="c-n">12</span><h3>En cultivos celulares se dan principalmente 2 situaciones</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 13</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>En cultivos celulares se dan principalmente 2 situaciones:</p><p>B.Cultivos en monocapa → Las células crecen adheridas sobre un soporte sólido (plástico o vidrio).</p><p>2 opciones de pretratamiento:</p><p>1. Utilizar el propio frasco para la extracción</p><ul><li>Retirar el medio de cultivo.</li><li>Lavar la monocapa de células con tampón o solución salina.</li><li>Iniciar in situ el procedimiento de extracción.</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 13 (En cultivos celulares se dan principalmente 2 situaciones)?</p><label class="dom"><input type="checkbox" data-n="12"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c13" data-lv="2">
+<header class="c-h"><span class="c-n">13</span><h3>2. Pasar la monocapa a un tubo</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 14</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>2. Pasar la monocapa a un tubo</p><ul><li>Despegar la monocapa de células de la base del frasco (2 técnicas):</li></ul><p>–De forma mecánica con raspador.</p><p>–Por métodos enzimáticos → tras retirar el medio de</p><p>cultivo y lavar la monocapa con tampón o solución salina, se incuban las células con una solución de tripsina.</p><ul><li>Recolectar las células en un tubo</li><li>Lavar las células antes de continuar con la extracción (para eliminar la tripsina y otros elementos).</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 14 (2. Pasar la monocapa a un tubo)?</p><label class="dom"><input type="checkbox" data-n="13"> Lo domino</label></div>
+</div></article>
+</section>
+<section class="blk" id="b2" data-min="58"><h2 class="blk-h"><span class="bn">BLOQUE 3</span><span class="bt">Pretratamiento: tejidos y otras muestras</span><span class="bc"><i hidden>⏱ </i><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-reloj"/></svg>58 min · Conceptos 14–22 · 0 <i class="nv nv1" role="img" aria-label="imprescindible"><i hidden>🔴</i></i> · <b class="bd">0</b>/9 dominados</span></h2><article class="cpt lv2" id="c14" data-lv="2">
+<header class="c-h"><span class="c-n">14</span><h3>1.3. Tejidos animales o vegetales frescos</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 15</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>1.3. Tejidos animales o vegetales frescos</p><ul><li>La obtención de ácidos nucleicos a partir de tejidos frescos animales o vegetales requiere un pretratamiento previo de homogeneización.</li></ul><p>Tratamiento mecánico y/o químico que se realiza sobre un tejido fresco para liberar y disgregar sus células.</p><ul><li>Tipos de homogeneización: – Mecánica ˙ Manual ˙ Automatizada – Química</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 15 (1.3. Tejidos animales o vegetales frescos)?</p><label class="dom"><input type="checkbox" data-n="14"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c15" data-lv="2">
+<header class="c-h"><span class="c-n">15</span><h3>A.HOMOGENEIZACI Ó N MECÁNICA</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 16</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>A.HOMOGENEIZACI Ó N MECÁNICA</p><p>Consiste en triturar el tejido para pulverizarlo y liberar las células.</p><p>A1. MANUAL:</p><ul><li>Se realiza con mortero.</li><li>Se colocan los fragmentos de tejido en el mortero y se añade nitrógeno líquido.</li><li>Pulverizar los fragmentos congelados hasta conseguir un polvo fino.</li><li>Se deja evaporar el nitrógeno líquido.</li><li>El polvo obtenido se transfiere a un tubo para iniciar el proceso de extracción.</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 16 (A.HOMOGENEIZACI Ó N MECÁNICA)?</p><label class="dom"><input type="checkbox" data-n="15"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c16" data-lv="2">
+<header class="c-h"><span class="c-n">16</span><h3>Diapositiva 17</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 17</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>A.HOMOGENEIZACI Ó N MECÁNICA Consiste en triturar el tejido para pulverizarlo y liberar las células. A2. AUTOMATIZADA:</p><ul><li>Se realiza con máquinas o elementos mecánicos.</li><li>Esferas de vidrio o metal</li><li>Trituradores</li></ul><p>https://www.youtube.com/watch?v=olwyI7_EFNE</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 17 (Diapositiva 17)?</p><label class="dom"><input type="checkbox" data-n="16"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c17" data-lv="2">
+<header class="c-h"><span class="c-n">17</span><h3>Diapositiva 18</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 18</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>B.HOMOGENEIZACIÓN QUÍMICA Consiste en disgregar el tejido mediante el uso de proteasas y detergentes para que las células se separen → se aplica sobre todo en muestras pequeñas.</p><p>Proteasas Proteínas que rompen y degradan otras proteínas</p><p>Detergentes Tienen una estructura similar a los lípidos. Por ello, en presencia de detergente, las membranas lipídicas se degradan y sus lípidos se combinan con el detergente.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 18 (Diapositiva 18)?</p><label class="dom"><input type="checkbox" data-n="17"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c18" data-lv="2">
+<header class="c-h"><span class="c-n">18</span><h3>1.4. Tejidos fijados en formol e incluidos en parafina</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 19</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>1.4. Tejidos fijados en formol e incluidos en parafina</p><ul><li>El tejido fijado en formol e incluido en parafina es un material muy útil para la realización de estudios retrospectivos (aquellos de los que podemos sacar información de un tiempo pasado).</li><li>La calidad de los ácidos nucleicos recuperados suele ser peor que la de aquellos purificados a partir de tejidos frescos → El</li></ul><p>ADN se fragmenta durante el proceso de fijación.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 19 (1.4. Tejidos fijados en formol e incluidos en parafina)?</p><label class="dom"><input type="checkbox" data-n="18"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c19" data-lv="2">
+<header class="c-h"><span class="c-n">19</span><h3>1.4. Tejidos fijados en formol e incluidos en parafina</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 20</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>1.4. Tejidos fijados en formol e incluidos en parafina</p><ul><li>Procedimiento:</li></ul><p>a. Cortar el tejido con el microtomo. b. Desparafinar (con xilol). c. Rehidratar (etanol → agua).</p><p>d. El tejido desparafinado y rehidratado se somete a una homogeneización química similar a la descrita para tejidos frescos (proteasas y detergente).</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 20 (1.4. Tejidos fijados en formol e incluidos en parafina)?</p><label class="dom"><input type="checkbox" data-n="19"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c20" data-lv="2">
+<header class="c-h"><span class="c-n">20</span><h3>1.5. Otras muestras</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 21</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>1.5. Otras muestras</p><p>Cultivos de bacterias y levaduras</p><ul><li>Cultivos en medio líquido: 1. Se centrifuga el tubo para eliminar el medio de cultivo sobrenadante. 2. El pellet se resuspende en el tampón de suspensión.</li><li>Colonias aisladas sobre un medio sólido: 1. Se recoge una colonia de la superficie de la placa con un asa de siembra estéril. 2. Se resuspende la colonia en el tampón de suspensión.</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 21 (1.5. Otras muestras)?</p><label class="dom"><input type="checkbox" data-n="20"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c21" data-lv="2">
+<header class="c-h"><span class="c-n">21</span><h3>1.5. Otras muestras</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 22</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>1.5. Otras muestras</p><p>Células de la mucosa oral</p><p>En el mercado se encuentran soluciones y kits comerciales para la recogida y conservación de este tipo de células. Existen diversos sistemas de obtención:</p><ul><li>Mediante raspado de la mucosa oral con cepillo. Directamente se sumerge el cepillo en una solución conservante para que las células se desprendan.</li><li>Mediante enjuague con una solución conservante.</li><li>Recolectando directamente saliva.</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 22 (1.5. Otras muestras)?</p><label class="dom"><input type="checkbox" data-n="21"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c22" data-lv="2">
+<header class="c-h"><span class="c-n">22</span><h3>1.5. Otras muestras</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 23</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>1.5. Otras muestras</p><p>Esputo</p><ul><li>El esputo puede usarse como material de partida para detectar o confirmar la presencia de microorganismos patógenos causantes de infecciones respiratorias.</li><li>El pretratamiento consiste en la fluidificación con un agente mucolítico (NALC) → para disminuir la viscosidad.</li></ul><p>ESPUTO → mucosidad que proviene de las vías respiratorias inferiores y que puede ser expulsado mediante la tos.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 23 (1.5. Otras muestras)?</p><label class="dom"><input type="checkbox" data-n="22"> Lo domino</label></div>
+</div></article>
+</section>
+<section class="blk" id="b3" data-min="70"><h2 class="blk-h"><span class="bn">BLOQUE 4</span><span class="bt">Extracción: la lisis celular</span><span class="bc"><i hidden>⏱ </i><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-reloj"/></svg>70 min · Conceptos 23–33 · 0 <i class="nv nv1" role="img" aria-label="imprescindible"><i hidden>🔴</i></i> · <b class="bd">0</b>/11 dominados</span></h2><article class="cpt lv2" id="c23" data-lv="2">
+<header class="c-h"><span class="c-n">23</span><h3>2. Extracción de ácidos nucleicos</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 24</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>2. Extracción de ácidos nucleicos</p><ul><li>Partimos de la suspensión celular obtenida en el pretratamiento.</li><li>Objetivo de la extracción: conseguir una solución en la que los ácidos nucleicos se encuentran libres.</li><li>El proceso de extracción implica 2 procesos: – La lisis celular para liberar los ácidos nucleicos. – La inactivación de nucleasas celulares (ADNasa y ARNasa) para evitar la degradación.</li><li>Ambos procesos se consiguen mediante la incubación de la suspensión celular con una solución de lisis.</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 24 (2. Extracción de ácidos nucleicos)?</p><label class="dom"><input type="checkbox" data-n="23"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c24" data-lv="2">
+<header class="c-h"><span class="c-n">24</span><h3>2.1. La solución de lisis</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 25</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>2.1. La solución de lisis</p><ul><li>La composición de la solución de lisis depende del tipo de célula que se va a lisar. Puede incluir: – Detergentes – EDTA – Proteasas – Agentes caotrópicos.</li></ul><p>Detergentes</p><ul><li>Desestructuran la bicapa lipídica de las membranas y desnaturalizan las proteínas que hay en ella.</li><li>El detergente más utilizado es el dodecil-sulfato-sódico (SDS).</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 25 (2.1. La solución de lisis)?</p><label class="dom"><input type="checkbox" data-n="24"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c25" data-lv="2">
+<header class="c-h"><span class="c-n">25</span><h3>2.1. La solución de lisis</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 26</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>2.1. La solución de lisis</p><p>EDTA</p><ul><li>El EDTA es un agente quelante de cationes divalentes como el calcio (Ca2+) y el magnesio (Mg2+).</li><li>El Mg2+ es fundamental para la actividad de muchas enzimas.</li><li>En consecuencia, al atrapar los cationes de Mg2+ que hay en el</li></ul><p>medio, el EDTA inhibe (impide) la actividad de las ADNasas evitando así la degradación del ADN.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 26 (2.1. La solución de lisis)?</p><label class="dom"><input type="checkbox" data-n="25"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c26" data-lv="2">
+<header class="c-h"><span class="c-n">26</span><h3>2.1. La solución de lisis</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 27</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>2.1. La solución de lisis</p><p>Proteasas</p><ul><li>Proteínas que rompen y degradan otras proteínas.</li><li>Se emplean para:</li></ul><p>– Degradar las proteínas de la membrana celular, facilitando la rotura y disolución de las membranas.</p><p>– Eliminar las nucleasas.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 27 (2.1. La solución de lisis)?</p><label class="dom"><input type="checkbox" data-n="26"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c27" data-lv="2">
+<header class="c-h"><span class="c-n">27</span><h3>2.1. La solución de lisis</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 28</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>2.1. La solución de lisis</p><p>Agentes caotrópicos</p><ul><li>Son agentes que desnaturalizan las macromoléculas rompiendo las interacciones intramoleculares (p.e. puentes de hidrógeno). Esto hace que esas moléculas pierdan su actividad.</li><li>En este caso se usan para inactivar las nucleasas.</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 28 (2.1. La solución de lisis)?</p><label class="dom"><input type="checkbox" data-n="27"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c28" data-lv="2">
+<header class="c-h"><span class="c-n">28</span><h3>2.1. La solución de lisis</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 29</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>2.1. La solución de lisis</p><p>Agentes caotrópicos</p><ul><li>Son agentes que desnaturalizan las macromoléculas rompiendo las interacciones intramoleculares (p.e. puentes de hidrógeno). Esto hace que esas moléculas pierdan su actividad.</li><li>En este caso se usan para inactivar las nucleasas.</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 29 (2.1. La solución de lisis)?</p><label class="dom"><input type="checkbox" data-n="28"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c29" data-lv="2">
+<header class="c-h"><span class="c-n">29</span><h3>2.2. Tratamiento en células con pared celular</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 30</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>2.2. Tratamiento en células con pared celular</p><ul><li>La presencia de pared celular en bacterias, levaduras, hongos y células vegetales dificulta la lisis celular.</li><li>Para degradar esta pared son necesarios otros procesos o tratamientos: – Tratamientos enzimáticos – Tratamientos mecánicos – Tratamientos químicos (CTAB).</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 30 (2.2. Tratamiento en células con pared celular)?</p><label class="dom"><input type="checkbox" data-n="29"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c30" data-lv="2">
+<header class="c-h"><span class="c-n">30</span><h3>2.2. Tratamiento en células con pared celular</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 31</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>2.2. Tratamiento en células con pared celular</p><p>Tratamiento enzimático</p><ul><li>Para degradar la pared se suelen emplear enzimas específicas que digieren los componentes de la pared: – Lisozima → Degrada la pared de bacterias (está presente en saliva, lágrimas, moco, etc.) – Liticasa → Degrada la pared de las células vegetales, levaduras y hongos.</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 31 (2.2. Tratamiento en células con pared celular)?</p><label class="dom"><input type="checkbox" data-n="30"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c31" data-lv="2">
+<header class="c-h"><span class="c-n">31</span><h3>2.2. Tratamiento en células con pared celular</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 32</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>2.2. Tratamiento en células con pared celular</p><p>Tratamiento mecánico</p><ul><li>La pared se rompe mediante procesos mecánicos:</li></ul><p>– Sonicación → consiste en</p><p>usar la energía del sonido (ultrasonidos) para agitar las partículas de una muestra, en este caso de la pared celular, y así romperla.</p><p>– Ciclos de congelación descongelación</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 32 (2.2. Tratamiento en células con pared celular)?</p><label class="dom"><input type="checkbox" data-n="31"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c32" data-lv="2">
+<header class="c-h"><span class="c-n">32</span><h3>2.2. Tratamiento en células con pared celular</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 33</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>2.2. Tratamiento en células con pared celular</p><p>Tratamiento químico (CTAB)</p><ul><li>El CTAB es una molécula que facilita la eliminación de polisacáridos abundantes en la pared celular (por ejemplo, la celulosa de las paredes vegetales).</li></ul><p>CTA B</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 33 (2.2. Tratamiento en células con pared celular)?</p><label class="dom"><input type="checkbox" data-n="32"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c33" data-lv="2">
+<header class="c-h"><span class="c-n">33</span><h3>2.3. Verificación del resultado de la lisis</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 34</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>2.3. Verificación del resultado de la lisis</p><ul><li>Es importante asegurarse de que se ha conseguido una solución homogénea que indique que el proceso ha sido eficiente. – Solución homogénea: que no tenga grumos, cuerpos celulares, etc.</li><li>Si la lisis no es eficiente → Prolongar el protocolo hasta conseguir una homogeneización completa.</li></ul><p>2.4. Importante en la extracción de ADN:</p><ul><li>Importante eliminar el ARN de la muestra extraída porque puede interferir en estudios posteriores. – Uso de ARNasas → incubar a 37ºC durante 15-45 minutos.</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 34 (2.3. Verificación del resultado de la lisis)?</p><label class="dom"><input type="checkbox" data-n="33"> Lo domino</label></div>
+</div></article>
+</section>
+<section class="blk" id="b4" data-min="88"><h2 class="blk-h"><span class="bn">BLOQUE 5</span><span class="bt">Purificación con solventes orgánicos y con sales</span><span class="bc"><i hidden>⏱ </i><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-reloj"/></svg>88 min · Conceptos 34–47 · 0 <i class="nv nv1" role="img" aria-label="imprescindible"><i hidden>🔴</i></i> · <b class="bd">0</b>/14 dominados</span></h2><article class="cpt lv2" id="c34" data-lv="2">
+<header class="c-h"><span class="c-n">34</span><h3>3. Purificación de los ácidos nucleicos extraídos</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 36</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>3. Purificación de los ácidos nucleicos extraídos</p><ul><li>Finalizada la lisis celular, los ácidos nucleicos se encuentran libres pero no solos → proteínas, sales minerales, componentes celulares solubles, reactivos de la extracción, etc. → Por ello, es necesario purificar los ácidos nucleicos.</li><li>Objetivo de la purificación: separar los ácidos nucleicos de los demás componentes del lisado celular.</li><li>Existen diversas técnicas de purificación:</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 36 (3. Purificación de los ácidos nucleicos extraídos)?</p><label class="dom"><input type="checkbox" data-n="34"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c35" data-lv="2">
+<header class="c-h"><span class="c-n">35</span><h3>3.1. Purificación con solventes orgánicos</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 37</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>3.1. Purificación con solventes orgánicos</p><ul><li>Fundamentación → la purificación con solventes orgánicos se basa en la distinta solubilidad (capacidad de una sustancia para disolverse en un líquido) de los componentes del lisado obtenido en la extracción.</li><li>Procedimiento → se divide en 4 fases:</li></ul><p>– I. Eliminación de compuestos solubles en solventes orgánicos. – II. Precipitación del ADN. – III. Lavado del ADN. – IV. Resuspensión del ADN.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 37 (3.1. Purificación con solventes orgánicos)?</p><label class="dom"><input type="checkbox" data-n="35"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c36" data-lv="2">
+<header class="c-h"><span class="c-n">36</span><h3>I. Eliminación de compuestos solubles en solventes orgánicos</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 38</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>I. Eliminación de compuestos solubles en solventes orgánicos</p><ul><li>El protocolo más habitual utiliza una combinación de fenol, cloroformo y alcohol isoamílico (25:24:1).</li><li>Se mezclan volúmenes iguales de lisado y reactivo y se agita con un vórtex.</li><li>El cloroformo disuelve los lípidos presentes en el lisado.</li><li>El fenol desnaturaliza y disuelve las proteínas presentes en el lisado.</li><li>Centrifugación:</li></ul><p>Fase orgánica</p><p>Fase acuosa</p><p>Fase orgánica</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 38 (I. Eliminación de compuestos solubles en solventes orgánicos)?</p><label class="dom"><input type="checkbox" data-n="36"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c37" data-lv="2">
+<header class="c-h"><span class="c-n">37</span><h3>II. Precipitación del ADN</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 39</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>II. Precipitación del ADN</p><ul><li>La fase acuosa se transfiere a un tubo limpio y el ADN se precipita</li></ul><p>añadiendo un alcohol → p.e. etanol en frío.</p><p>¿Por qué el ADN se precipita añadiendo un alcohol?</p><p>El ADN tiene una carga negativa (-). En un medio acuoso, esta carga neta (-) hace que las moléculas de ADN se repelan entre sí y se rodeen de una capa hidratante de moléculas de agua que las estabilizan.</p><p>El alcohol (agente deshidratante) elimina la capa hidratante que rodea las moléculas de ADN.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 39 (II. Precipitación del ADN)?</p><label class="dom"><input type="checkbox" data-n="37"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c38" data-lv="2">
+<header class="c-h"><span class="c-n">38</span><h3>Molécula de ADN rodeada por</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 40</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>Molécula de ADN rodeada por</p><p>moléculas de agua.</p><p>Interacción entre el grupo fosfato y las moléculas de agua.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 40 (Molécula de ADN rodeada por)?</p><label class="dom"><input type="checkbox" data-n="38"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c39" data-lv="2">
+<header class="c-h"><span class="c-n">39</span><h3>II. Precipitación del ADN</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 41</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>II. Precipitación del ADN</p><ul><li>La fase acuosa se transfiere a un tubo limpio y el ADN se precipita</li></ul><p>añadiendo un alcohol y sal → p.e. isopropanol o etanol en frío.</p><ul><li>Centrifugar</li><li>Tras centrifugar, el ADN sedimenta en el fondo del tubo y en el</li></ul><p>sobrenadante quedan todos los contaminantes del lisado de partida.</p><ul><li>Eliminar el sobrenadante.</li></ul><p>Fase acuosa</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 41 (II. Precipitación del ADN)?</p><label class="dom"><input type="checkbox" data-n="39"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c40" data-lv="2">
+<header class="c-h"><span class="c-n">40</span><h3>III. Lavado del ADN con etanol y secado</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 42</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>III. Lavado del ADN con etanol y secado</p><ul><li>Una vez eliminado el sobrenadante en el paso anterior, el pellet de ADN se lava con etanol 70-95% y se vuelve a centrifugar x3</li><li>El ADN permanecerá en el pellet pero el resto de sales y posibles contaminantes son solubles en etanol, por lo que se eliminan con el sobrenadante.</li><li>Como el etanol interfiere en muchas técnicas de biología molecular, es necesario eliminar el sobrenadante.</li><li>El pellet de ADN se deja secar a temperatura ambiente.</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 42 (III. Lavado del ADN con etanol y secado)?</p><label class="dom"><input type="checkbox" data-n="40"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c41" data-lv="2">
+<header class="c-h"><span class="c-n">41</span><h3>IV. Resuspensión del ADN</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 43</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>IV. Resuspensión del ADN</p><ul><li>Una vez seco, es necesario rehidratar el ADN.</li><li>Para ello, se resuspende con agua milli-Q o un tampón de baja fuerza</li></ul><p>iónica a pH neutro. Como tampón se utiliza Tris-EDTA (TE).</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 43 (IV. Resuspensión del ADN)?</p><label class="dom"><input type="checkbox" data-n="41"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c42" data-lv="2">
+<header class="c-h"><span class="c-n">42</span><h3>Resumiendo…</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 44</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>Resumiendo…</p><p>Purificación con solventes orgánicos</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 44 (Resumiendo…)?</p><label class="dom"><input type="checkbox" data-n="42"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c43" data-lv="2">
+<header class="c-h"><span class="c-n">43</span><h3>3.2. Precipitación con sales (saltingout)</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 45</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>3.2. Precipitación con sales (saltingout)</p><ul><li>Fundamentación → la precipitación con sales se basa en la precipitación de proteínas en presencia de altas concentraciones salinas. Las elevadas concentraciones de sales provocan que las proteínas formen agregados entre ellas y precipiten.</li><li>Procedimiento → se divide en 4 fases:</li></ul><p>– I. Precipitación de proteínas – II. Precipitación del ADN. – III. Lavado del ADN. – IV. Resuspensión del ADN.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 45 (3.2. Precipitación con sales (saltingout))?</p><label class="dom"><input type="checkbox" data-n="43"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c44" data-lv="2">
+<header class="c-h"><span class="c-n">44</span><h3>I. Precipitación de proteínas</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 46</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>I. Precipitación de proteínas</p><ul><li>Mezclar el lisado con una solución salina concentrada y centrifugar → Sedimentación de proteínas</li><li>En el sobrenadante quedan los ácidos nucleicos, sales y componentes hidrosolubles de lisado.</li></ul><p>Azul → Aminoácidos polares (hidrofílicos) Blanco → Aminoácidos apolares (hidrofóbicos)</p><p>Proteínas plegadas</p><p>Proteínas agregada s</p><p>Sedimentan</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 46 (I. Precipitación de proteínas)?</p><label class="dom"><input type="checkbox" data-n="44"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c45" data-lv="2">
+<header class="c-h"><span class="c-n">45</span><h3>II. Precipitación del ADN</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 47</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>II. Precipitación del ADN</p><ul><li>El sobrenadante del paso anterior se transfiere a un tubo limpio.</li><li>Añadir un volumen igual de isopropanol o etanol y mezclar suavemente</li></ul><p>para que precipite el ADN.</p><p>ADN precipitado</p><ul><li>Centrifugar</li><li>Tras centrifugar, el ADN sedimenta en el fondo del tubo.</li><li>Eliminar el sobrenadante.</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 47 (II. Precipitación del ADN)?</p><label class="dom"><input type="checkbox" data-n="45"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c46" data-lv="2">
+<header class="c-h"><span class="c-n">46</span><h3>III. Lavado del ADN</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 48</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>III. Lavado del ADN</p><p>(*Igual que en la purificación con solventes orgánicos)</p><ul><li>Una vez eliminado el sobrenadante, el pellet de ADN se lava con etanol 70-95% y se vuelve a centrifugar.</li><li>El ADN permanecerá en el pellet pero el resto de sales y contaminantes son solubles en etanol, por lo que se eliminan con el sobrenadante.</li><li>Como el etanol interfiere en muchas técnicas de biología molecular, es necesario eliminar el sobrenadante.</li><li>El pellet de ADN se deja secar a temperatura ambiente.</li></ul><p>IV. Resuspensión del ADN</p><p>(*Igual que en la purificación con solventes orgánicos)</p><ul><li>Una vez seco, es necesario rehidratar el ADN.</li><li>Para ello, se resuspende en agua milli-Q o tampón Tris-EDTA (TE).</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 48 (III. Lavado del ADN)?</p><label class="dom"><input type="checkbox" data-n="46"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c47" data-lv="2">
+<header class="c-h"><span class="c-n">47</span><h3>Resumiendo…</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 49</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>Resumiendo…</p><p>Solución salina concentrada</p><p>Precipitación con sales (saltingout)</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 49 (Resumiendo…)?</p><label class="dom"><input type="checkbox" data-n="47"> Lo domino</label></div>
+</div></article>
+</section>
+<section class="blk" id="b5" data-min="94"><h2 class="blk-h"><span class="bn">BLOQUE 6</span><span class="bt">Purificación por cromatografía</span><span class="bc"><i hidden>⏱ </i><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-reloj"/></svg>94 min · Conceptos 48–62 · 0 <i class="nv nv1" role="img" aria-label="imprescindible"><i hidden>🔴</i></i> · <b class="bd">0</b>/15 dominados</span></h2><article class="cpt lv2" id="c48" data-lv="2">
+<header class="c-h"><span class="c-n">48</span><h3>3.3. Cromatografía</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 50</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>3.3. Cromatografía</p><ul><li>Fundamentación → la cromatografía es un método físico de separación, por lo que permite la separación de los componentes (líquidos o gases) de una mezcla.</li><li>Elementos de una cromatografía: ○ Muestra o analito ○ Fase móvil: fase que se mueve en una dirección definida y que contiene la muestra. ○ Fase estacionaria: sustancia fija por la que se mueve la fase móvil, y provoca la separación de los componentes de la muestra.</li><li>Tipos de cromatografía: ○ A) Cromatografía de intercambio iónico ○ B) Cromatografía de adsorción</li></ul><p>Fase móvil Fase estacionaria</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 50 (3.3. Cromatografía)?</p><label class="dom"><input type="checkbox" data-n="48"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c49" data-lv="2">
+<header class="c-h"><span class="c-n">49</span><h3>A) Cromatografía de intercambio iónico</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 51</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>A) Cromatografía de intercambio iónico</p><p>Fase</p><ul><li>Fundamentación → unión electrostática</li></ul><p>estacionaria</p><p>reversible de iones en solución a grupos funcionales cargados que están unidos covalentemente a una fase estacionaria.</p><p>Fase móvil</p><p>https://www.youtube.com/watch?v=i4U4ndf2ayg</p><p>– Si los grupos funcionales de la fase estacionaria tienen carga (+), se unen iones (-) (aniones).</p><p>– Si los grupos funcionales tienen carga (-), se unen iones (+) (cationes).</p><ul><li>Para la purificación de ácidos nucleicos se usa un intercambiador aniónico (con cargas +).</li></ul><p>– El ADN tiene carga negativa!</p><p>– Al poner cargas positivas en la fase estacionaria el ADN se unirá.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 51 (A) Cromatografía de intercambio iónico)?</p><label class="dom"><input type="checkbox" data-n="49"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c50" data-lv="2">
+<header class="c-h"><span class="c-n">50</span><h3>A) Cromatografía de intercambio iónico</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 52</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>A) Cromatografía de intercambio iónico</p><ul><li>En la cromatografía de intercambio iónico, la unión entre el intercambiador fijado en la fase estacionaria y la molécula de interés es reversible.</li><li>Esta unión dependerá del tipo de molécula que sea, de la concentración salina y el pH del medio.</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 52 (A) Cromatografía de intercambio iónico)?</p><label class="dom"><input type="checkbox" data-n="50"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c51" data-lv="2">
+<header class="c-h"><span class="c-n">51</span><h3>A) Cromatografía de intercambio iónico</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 53</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>A) Cromatografía de intercambio iónico</p><ul><li>Procedimiento: 1. La columna de cromatografía se carga con nuestra muestra, diluida en un tampón de baja salinidad (hasta paso 7)</li></ul><p>➔ En estas condiciones, los ácidos nucleicos tienen carga neta (-) y se unen a los grupos funcionales del intercambiador (tienen carga +).</p><p>➔ Las proteínas, los polisacáridos y otros contaminantes del lisado con carga (+) no se unen al intercambiador y eluyen de la columna.</p><p>Fase móvil</p><p>Fase estacionari</p><p>a</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 53 (A) Cromatografía de intercambio iónico)?</p><label class="dom"><input type="checkbox" data-n="51"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c52" data-lv="2">
+<header class="c-h"><span class="c-n">52</span><h3>A) Cromatografía de intercambio iónico</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 54</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>A) Cromatografía de intercambio iónico</p><ul><li>Procedimiento: 1I. La columna se lava con tampones de concentración salina creciente, con lo que se van eliminando aquellas moléculas que están unidas a la fase estacionaria, pero que tienen una carga neta (-) débil. (Paso 8)</li></ul><p>Tampón con mayor concentración salina</p><p>Fase móvil</p><p>Fase estacionari</p><p>a</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 54 (A) Cromatografía de intercambio iónico)?</p><label class="dom"><input type="checkbox" data-n="52"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c53" data-lv="2">
+<header class="c-h"><span class="c-n">53</span><h3>A) Cromatografía de intercambio iónico</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 55</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>A) Cromatografía de intercambio iónico</p><p>Fase estacionaria</p><p>Fase móvil</p><p>ADN</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 55 (A) Cromatografía de intercambio iónico)?</p><label class="dom"><input type="checkbox" data-n="53"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c54" data-lv="2">
+<header class="c-h"><span class="c-n">54</span><h3>A) Cromatografía de intercambio iónico</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 56</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>A) Cromatografía de intercambio iónico</p><ul><li>Procedimiento:</li></ul><p>1II. El ADN se eluye de la columna con un tampón de máxima salinidad y alto pH. (Paso 9)</p><p>IV. Precipitación y lavado de los ácidos nucleicos con isopropanol o</p><p>etanol para eliminar las sales del tampón de elución. Se resuspenden en agua</p><p>milli-Q o tampón TE.</p><p>Tampón de máxima salinidad</p><p>Fase móvil</p><p>Fase estacionari</p><p>a</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 56 (A) Cromatografía de intercambio iónico)?</p><label class="dom"><input type="checkbox" data-n="54"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c55" data-lv="2">
+<header class="c-h"><span class="c-n">55</span><h3>Resumiendo…</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 57</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>Resumiendo…</p><p>Cromatografía de intercambio iónico</p><p>Tampón de salinidad creciente</p><p>Tampón de máxima salinidad</p><p>ADN</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 57 (Resumiendo…)?</p><label class="dom"><input type="checkbox" data-n="55"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c56" data-lv="2">
+<header class="c-h"><span class="c-n">56</span><h3>B) Cromatografía de adsorción</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 58</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>B) Cromatografía de adsorción</p><ul><li>Fundamentación → consiste en la capacidad de pegarse (adsorción) de los ácidos nucleicos al vidrio y a la sílice (fase estacionaria) en presencia de sales caotrópicas. – Sales caotrópicas → Son sustancias que desorganizan las moléculas del agua, y por tanto, sus interacciones con otras moléculas disueltas. Ej.: urea, tiourea, cloruro de guanidinio.</li><li>En contacto con el agua, – La fase estacionaria (vidrio o sílice) se hidrata, de forma que se recubre de una capa de agua. – La muestra de ADN se hidrata, de forma que se recubre de una capa de agua.</li></ul><p>→ Las capas hidratantes de ambos elementos impiden la interacción entre ellas.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 58 (B) Cromatografía de adsorción)?</p><label class="dom"><input type="checkbox" data-n="56"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c57" data-lv="2">
+<header class="c-h"><span class="c-n">57</span><h3>B) Cromatografía de adsorción</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 59</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>B) Cromatografía de adsorción</p><p>ADN</p><p>H2 O</p><p>Fase móvil</p><p>Fase estacionaria (Sílice)</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 59 (B) Cromatografía de adsorción)?</p><label class="dom"><input type="checkbox" data-n="57"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c58" data-lv="2">
+<header class="c-h"><span class="c-n">58</span><h3>B) Cromatografía de adsorción</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 60</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>B) Cromatografía de adsorción</p><ul><li>Cuando al medio se añade una sal caotrópica, – La sal caotrópica atrae las moléculas de agua y retira las capas hidratantes de ambas estructuras. – De esta manera, se da la interacción entre ADN y fase estacionaria.</li></ul><p>AD N</p><p>Sal caotrópic</p><p>a</p><p>H2 O</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 60 (B) Cromatografía de adsorción)?</p><label class="dom"><input type="checkbox" data-n="58"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c59" data-lv="2">
+<header class="c-h"><span class="c-n">59</span><h3>B) Cromatografía de adsorción</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 61</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>B) Cromatografía de adsorción</p><ul><li>Procedimiento: 1. La columna de cromatografía se carga con nuestra muestra, diluida en un tampón que tenga un agente caotrópico y se eluye Los ácidos nucleicos quedan unidos a la columna (adsorción)</li></ul><p>➔ Las proteínas y otros contaminantes del lisado se eluyen de la columna y se eliminan.</p><p>1I. Lavar la columna de cromatografía con etanol 70%: para eliminar restos de contaminantes</p><p>➔ Cargar la columna con etanol → centrifugar → eliminar lo eluido.</p><p>➔ Para evitar que queden restos de alcohol, la columna vacía se somete a una nueva centrifugación y el tubo recolector se desecha.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 61 (B) Cromatografía de adsorción)?</p><label class="dom"><input type="checkbox" data-n="59"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c60" data-lv="2">
+<header class="c-h"><span class="c-n">60</span><h3>B) Cromatografía de adsorción</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 62</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>B) Cromatografía de adsorción</p><ul><li>Procedimiento: 1II. Cargar columna con agua miliQ o tampón TE. De esta manera, las moléculas de ADN y la fase estacionaria se hidratan y se separan.</li></ul><p>➔ Dejar un periodo corto de incubación para que se produzca la hidratación.</p><p>➔ Centrifugar ➔ En el tubo eppendorf se recolecta el ácido nucleico purificado.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 62 (B) Cromatografía de adsorción)?</p><label class="dom"><input type="checkbox" data-n="60"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c61" data-lv="2">
+<header class="c-h"><span class="c-n">61</span><h3>B) Cromatografía de adsorción</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 63</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>B) Cromatografía de adsorción</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 63 (B) Cromatografía de adsorción)?</p><label class="dom"><input type="checkbox" data-n="61"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c62" data-lv="2">
+<header class="c-h"><span class="c-n">62</span><h3>Resumiendo…</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 64</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>Resumiendo…</p><p>+ sal caotrópica</p><p>Cromatografía de adsorción</p><p>Sal caotrópica</p><p>Etanol</p><p>Agua milli-Q/TE</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 64 (Resumiendo…)?</p><label class="dom"><input type="checkbox" data-n="62"> Lo domino</label></div>
+</div></article>
+</section>
+<section class="blk" id="b6" data-min="40"><h2 class="blk-h"><span class="bn">BLOQUE 7</span><span class="bt">Esferas magnéticas y automatización</span><span class="bc"><i hidden>⏱ </i><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-reloj"/></svg>40 min · Conceptos 63–68 · 0 <i class="nv nv1" role="img" aria-label="imprescindible"><i hidden>🔴</i></i> · <b class="bd">0</b>/6 dominados</span></h2><article class="cpt lv2" id="c63" data-lv="2">
+<header class="c-h"><span class="c-n">63</span><h3>3.4. Purificación con esferas magnéticas</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 65</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>3.4. Purificación con esferas magnéticas</p><ul><li>Fundamentación → la purificación mediante esferas magnéticas se basa</li></ul><p>en la unión de los ácidos nucleicos a microesferas magnéticas que pueden ser retenidas mediante un imán.</p><p>○ Las microesferas suelen estar constituidas por nanopartículas de magnetita.</p><p>Antes</p><p>Después</p><ul><li>Adsorción de ácidos nucleicos a esferas magnéticas:</li></ul><p>Las microesferas se recubren de grupos funcionales con alta afinidad por los ácidos nucleicos (p.e. sílice)</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 65 (3.4. Purificación con esferas magnéticas)?</p><label class="dom"><input type="checkbox" data-n="63"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c64" data-lv="2">
+<header class="c-h"><span class="c-n">64</span><h3>3.4. Purificación con esferas magnéticas</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 66</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>3.4. Purificación con esferas magnéticas</p><ul><li>Procedimiento:</li></ul><p>1. Las esferas se añaden al lisado junto con un agente caotrópico. ➔ De esta manera, los ácidos nucleicos se unen a la superficie de las esferas.</p><p>II. El tubo que contiene la mezcla se coloca en un soporte con un imán.</p><p>➔ Las esferas son atraídas por el imán y se agrupan en la zona de la pared del tubo.</p><p>III. El resto del lisado, proteínas y componentes celulares</p><p>contaminantes se eliminan mediante pipeteo. → lavar con etanol y retirarlo.</p><p>IV. Añadir a las microesferes agua milli-Q o tampón TE. ➔ Así, los ácidos nucleicos se separan de las microseferas.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 66 (3.4. Purificación con esferas magnéticas)?</p><label class="dom"><input type="checkbox" data-n="64"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c65" data-lv="2">
+<header class="c-h"><span class="c-n">65</span><h3>Resumiendo…</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 67</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>Resumiendo…</p><p>Purificación mediante microesferas magnéticas</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 67 (Resumiendo…)?</p><label class="dom"><input type="checkbox" data-n="65"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c66" data-lv="2">
+<header class="c-h"><span class="c-n">66</span><h3>Resumiendo…</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 68</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>Resumiendo…</p><p>Purificación mediante microesferas magnéticas</p><p>Sal caotrópica</p><p>Agua milli-Q TE</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 68 (Resumiendo…)?</p><label class="dom"><input type="checkbox" data-n="66"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c67" data-lv="2">
+<header class="c-h"><span class="c-n">67</span><h3>4. Automatización del proceso extracción y purificación</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 70</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>4. Automatización del proceso extracción y purificación</p><ul><li>Ventajas:</li></ul><p>– Garantiza la obtención de ácidos nucleicos purificados.</p><p>– Minimiza la contaminación por proteínas. – Evita la contaminación cruzada entre muestras. – Aporta rapidez.</p><p>altamente</p><p>Por todas estas razones, muchas de las metodologías descritas anteriormente se han automatizado.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 70 (4. Automatización del proceso extracción y purificación)?</p><label class="dom"><input type="checkbox" data-n="67"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c68" data-lv="2">
+<header class="c-h"><span class="c-n">68</span><h3>Kits comerciales</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 71</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><ul><li>Kits comerciales:</li></ul><p>https://www.qiagen.com/us/shop/sample-technologies/dna/genomic-dna/dneasy-blood-and-tissue-kit/ #orderinginformation https://www.thermofisher.com/es/es/home/life-science/dna-rna-purification-analysis/dnaextraction.html#</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 71 (Kits comerciales)?</p><label class="dom"><input type="checkbox" data-n="68"> Lo domino</label></div>
+</div></article>
+</section>
+<section class="blk" id="b7" data-min="106"><h2 class="blk-h"><span class="bn">BLOQUE 8</span><span class="bt">Calidad: integridad, pureza y concentración</span><span class="bc"><i hidden>⏱ </i><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-reloj"/></svg>106 min · Conceptos 69–85 · 0 <i class="nv nv1" role="img" aria-label="imprescindible"><i hidden>🔴</i></i> · <b class="bd">0</b>/17 dominados</span></h2><article class="cpt lv2" id="c69" data-lv="2">
+<header class="c-h"><span class="c-n">69</span><h3>6. Calidad de los ácidos nucleicos purificados</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 73</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>6. Calidad de los ácidos nucleicos purificados</p><ul><li>Tras finalizar la purificación, es fundamental comprobar su calidad para experimentos posteriores.</li><li>La calidad de los ácidos nucleicos viene determinada por 3 parámetros: – Integridad. – Pureza. – Concentración.</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 73 (6. Calidad de los ácidos nucleicos purificados)?</p><label class="dom"><input type="checkbox" data-n="69"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c70" data-lv="2">
+<header class="c-h"><span class="c-n">70</span><h3>6.1 Integridad de los ácidos nucleicos</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 74</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>6.1 Integridad de los ácidos nucleicos</p><ul><li>Def.: parámetro que determina si un ácido nucleico conserva</li></ul><p>su tamaño original o no.</p><p>La mejor manera de valorar la integridad es realizar una</p><p>electroforesis en gel de agarosa.</p><ul><li>Dependiendo del tipo de ácido nucleico que hayamos</li></ul><p>purificado, el resultado de la electroforesis variará.</p><p>https://www.youtube.com/watch?v=i4l-rVZ3--8</p><p>https://www.youtube.com/watch?v=lCnge-2yPi0</p><p>https://www.youtube.com/watch?v=NL1usCc0n38 Electroforesis en gel de agarosa | | UPV - YouTube</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 74 (6.1 Integridad de los ácidos nucleicos)?</p><label class="dom"><input type="checkbox" data-n="70"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c71" data-lv="2">
+<header class="c-h"><span class="c-n">71</span><h3>ADN genómico</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 75</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><ul><li>ADN genómico</li></ul><p>– En las muestras en las que el ADN haya mantenido su integridad, se obtendrá una banda única de ADN perfectamente definida.</p><p>– Si el ADN se fragmenta o degrada, aparecerá una estela fluorescente o smear a lo largo de la calle de electroforesis.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 75 (ADN genómico)?</p><label class="dom"><input type="checkbox" data-n="71"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c72" data-lv="2">
+<header class="c-h"><span class="c-n">72</span><h3>¿Qué ves aquí?</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 76</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>¿Qué ves aquí?</p><p>ARN r 28S ARN r 18S ARNt, ARNr 5S</p><p>🡨 🡨 🡨</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 76 (¿Qué ves aquí?)?</p><label class="dom"><input type="checkbox" data-n="72"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c73" data-lv="2">
+<header class="c-h"><span class="c-n">73</span><h3>¿Qué ves aquí?</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 77</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>¿Qué ves aquí?</p><p>🡨 🡨 🡪 🡪</p><p>ADN FRAGMENTADO</p><p>ADN FRAGMENTADO</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 77 (¿Qué ves aquí?)?</p><label class="dom"><input type="checkbox" data-n="73"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c74" data-lv="2">
+<header class="c-h"><span class="c-n">74</span><h3>6.2 Pureza de los ácidos nucleicos</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 78</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>6.2 Pureza de los ácidos nucleicos</p><ul><li>Definición: parámetro que determina la ausencia de posibles contaminantes.</li></ul><p>– La medida del grado de pureza se basa en la propiedad de los compuestos de absorber luz UV a diferentes longitudes de onda (nm).</p><p>– Se mide gracias al ESPECTROFOTÓMETRO DE ABSORCIÓN</p><p>Fuente constante de Luz</p><p>(rango de longitudes de onda 10-400 nm)</p><p>Dispersa el haz de luz en</p><p>diferentes longitudes de</p><p>onda</p><p>Atraviesa la muestra ( absorbe una longitud de</p><p>onda )</p><p>Detector mide la radiación no absorbida por la muestra</p><p>Espectros de absorción de las moléculas de la muestra</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 78 (6.2 Pureza de los ácidos nucleicos)?</p><label class="dom"><input type="checkbox" data-n="74"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c75" data-lv="2">
+<header class="c-h"><span class="c-n">75</span><h3>6.2 Pureza de los ácidos nucleicos</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 79</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>6.2 Pureza de los ácidos nucleicos</p><ul><li>ESPECTRO DE ABSORCIÓN:</li></ul><p>– Gráfico representado por el analizador del espectrofotómetro de absorción – Absorción de luz de una muestra medida a diferentes longitudes de onda. ○ Cada molécula de la muestra tendrá un espectro característico – Sirve para analizar cualitativamente las muestras</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 79 (6.2 Pureza de los ácidos nucleicos)?</p><label class="dom"><input type="checkbox" data-n="75"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c76" data-lv="2">
+<header class="c-h"><span class="c-n">76</span><h3>Absorbancia máxima luz UV (nm)</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 80</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>Absorbancia máxima luz UV (nm)</p><ul><li>Ácidos nucleicos: 260 nm.</li></ul><p>https://www.youtube.com/watch?v=gEAFnDFScZs</p><ul><li>Contaminantes: – Carbohidratos o sales (230 nm) – ARN (260 nm, absorbe más que el ADN) – Proteínas o fenoles (280 nm) – Partículas en suspensión (320 nm) → TURBIDEZ</li></ul><p>Cálculo del grado de pureza de la muestra purificada:</p><p>El cociente entre ambas absorbancias da una idea del grado de contaminación de la muestra</p><p>Carbohidratos: A260/A230 A280</p><p>Proteínas: A260/</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 80 (Absorbancia máxima luz UV (nm))?</p><label class="dom"><input type="checkbox" data-n="76"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c77" data-lv="2">
+<header class="c-h"><span class="c-n">77</span><h3>Cociente A260 (adn) /A230 (carbohidratos o sales)</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 81</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><ul><li>Cociente A260 (adn) /A230 (carbohidratos o sales)</li></ul><p>• A260/A230= &lt;1,5 →Contaminación sales o carbohidratos</p><p>• A260/A230 = 1,5-2 → Pureza adecuada</p><ul><li>Coc•ieAn2t60e/AA22806=0 &gt;(a2dn→) C/Aon2c8e0nt(rparcoiótneíenleavoadfaedneolAeRs)N</li></ul><p>• A260/A280 = &lt; 1,6 → Contaminación proteínas o fenoles</p><p>• A260/A280 = 1.7 – 2 → Pureza adecuada</p><p>• A260/A280 = &gt; 2 → Concentración elevada de ARN</p><p>Valores del cociente A260/A280 en el ARN En el caso de ARN se considera que tiene un grado de pureza</p><p>adecuado cuando el valor del cociente está entre 1.8 y 2.1</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 81 (Cociente A260 (adn) /A230 (carbohidratos o sales))?</p><label class="dom"><input type="checkbox" data-n="77"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c78" data-lv="2">
+<header class="c-h"><span class="c-n">78</span><h3>Diapositiva 82</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 82</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>Si se requiere que el cálculo sea lo más exacto posible, hay que corregir el valor de absorbancia producido por las</p><p>partículas en suspensión, TURBIDEZ de la muestra (restando el valor de 320 nm)</p><p>(A260-A320 ) / (A230-A320 ) =</p><ul><li>Analiza la pureza de las siguientes muestras:</li></ul><p>En las muestras en las que consideres que hay contaminación, explica cuáles pueden ser los posibles contaminantes y propón soluciones para</p><p>eliminarlos.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 82 (Diapositiva 82)?</p><label class="dom"><input type="checkbox" data-n="78"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c79" data-lv="2">
+<header class="c-h"><span class="c-n">79</span><h3>Analiza la pureza de las siguientes muestras</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 83</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><ul><li>Analiza la pureza de las siguientes muestras:</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 83 (Analiza la pureza de las siguientes muestras)?</p><label class="dom"><input type="checkbox" data-n="79"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c80" data-lv="2">
+<header class="c-h"><span class="c-n">80</span><h3>6.3 Concentración de ácidos nucleicos</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 84</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>6.3 Concentración de ácidos nucleicos</p><ul><li>Definición: cantidad de ácido nucleico por unidad de volumen de solución final</li><li>Para el cálculo de los cocientes de pureza y concentración, la medida de la absorbancia se realiza sobre una dilución de la muestra.</li><li>Los métodos más utilizados para medir la concentración de una solución de ácidos nucleicos son la espectrofotometría de absorción y de fluorescencia.</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 84 (6.3 Concentración de ácidos nucleicos)?</p><label class="dom"><input type="checkbox" data-n="80"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c81" data-lv="2">
+<header class="c-h"><span class="c-n">81</span><h3>Espectrofotometría de absorción</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 85</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>Espectrofotometría de absorción</p><ul><li>Automático: Nanodrop →</li></ul><p>(Absorbancias y concentración ng/µl o µg/ml )</p><ul><li>Manual → C = (A260 -A320) X Factor de Dilución X Factor de Conversión</li></ul><p>Más concentrada = Más absorbe</p><p>Factor de conversión o Equivalencias de absorbancia</p><p>(en cubetas de 1 cm de espesor de paso óptico)</p><p>➔ 1 unidad de absorbancia o densidad óptica(OD) equivale a:</p><p>– 50 ng/µl (µg/ml) de ADNds (ADN bicatenario). – 33 ng/µl (µg/ml )de ADNss (ADN monocatenario). – 40 ng/µl (µg/ml) de ARN.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 85 (Espectrofotometría de absorción)?</p><label class="dom"><input type="checkbox" data-n="81"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c82" data-lv="2">
+<header class="c-h"><span class="c-n">82</span><h3>Espectrofotometría de absorción</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 86</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>Espectrofotometría de absorción</p><p>Ley de Lambert-Beer: Determina la concentración de una molécula</p><p>en disolución, midiendo su absorbancia y conociendo su coeficiente de extinción molar a una determinada longitud de onda.</p><p>Ɛ → Coeficiente de extinción molar, CONSTANTE PARA CADA SUSTANCIA</p><p>(depende del nº dobles enlaces conjugados de una sustancia,, indica su Abs a una concentración de 1M para cubeta de 1cm ,varía según la longitud de onda)</p><p>l → Longitud de la cubeta de medida (1cm) CONSTANTE</p><p>A→ Absorbancia (directamente proporcional a la concentración de soluto)</p><p>C→ Concentración de soluto</p><p>https://www.youtube.com/watch?v=fXjP10sdmQU</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 86 (Espectrofotometría de absorción)?</p><label class="dom"><input type="checkbox" data-n="82"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c83" data-lv="2">
+<header class="c-h"><span class="c-n">83</span><h3>EJERCICIO 1</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 87</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><ul><li>EJERCICIO 1:</li></ul><p>En un tubo eppendorf tenemos 50 µl de una solución de</p><p>ADN genómico humano. Para calcular su concentración se diluyen 5 µl de la solución con 195 µl de tampón TE y se mide la absorbancia de la dilución a 260 nm, 280 nm y 320 nm. Los valores obtenidos son los siguientes:</p><p>A260 = 0,469 0,019</p><p>A280 = 0,265</p><p>A320 =</p><p>Calcula: - La concentración de la solución original en ng/µl. - La pureza del ADN. - La cantidad total de ADN en µg en la solución original.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 87 (EJERCICIO 1)?</p><label class="dom"><input type="checkbox" data-n="83"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c84" data-lv="2">
+<header class="c-h"><span class="c-n">84</span><h3>EJERCICIO 2</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 88</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><ul><li>EJERCICIO 2:</li></ul><p>Para realizar una técnica de biología molecular necesitamos añadir a una mezcla de reacción 600 ng de ARN. En un tubo tenemos 10 µl de una solución de ARN cuya concentración no es desconocida. Se diluyen 4 µl de la solución con 196 µl de agua destilada y se mide su absorbancia a 260 nm, dando un valor de 0,125.</p><ul><li>¿Qué volumen de la solución original de ARN habrá que añadir a la mezcla de reacción?</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 88 (EJERCICIO 2)?</p><label class="dom"><input type="checkbox" data-n="84"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c85" data-lv="2">
+<header class="c-h"><span class="c-n">85</span><h3>EJERCICIO 1</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 89</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><ul><li>EJERCICIO 1:</li><li>EJERCICIO 2:</li></ul></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 89 (EJERCICIO 1)?</p><label class="dom"><input type="checkbox" data-n="85"> Lo domino</label></div>
+</div></article>
+</section>
+<section class="blk" id="b8" data-min="16"><h2 class="blk-h"><span class="bn">BLOQUE 9</span><span class="bt">Almacenamiento y trazabilidad</span><span class="bc"><i hidden>⏱ </i><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-reloj"/></svg>16 min · Conceptos 86–87 · 0 <i class="nv nv1" role="img" aria-label="imprescindible"><i hidden>🔴</i></i> · <b class="bd">0</b>/2 dominados</span></h2><article class="cpt lv2" id="c86" data-lv="2">
+<header class="c-h"><span class="c-n">86</span><h3>7. Almacenamiento de los ácidos nucleicos</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 91</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><p>7. Almacenamiento de los ácidos nucleicos</p><ul><li>Condiciones para la integridad de las muestras</li></ul><p>– Uso de tubos tipo eppendorf o criotubos con cierre hermético y libres de nucleasas.</p><p>– Se almacenan en frío:</p><p>- Si las muestras se van a utilizar en 4-5 días, nevera de 4ºC. - Para tiempos mayores, congeladores -20 ºC y -80 ºC.</p><p>– Conviene que los congeladores tengan sistemas de seguridad:</p><p>- Sistema de monitorización y alarma por mal funcionamiento de CO2 y Tª. - Sistema de seguridad CO2 y temperatura que permita conservarlos en caso de avería.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 91 (7. Almacenamiento de los ácidos nucleicos)?</p><label class="dom"><input type="checkbox" data-n="86"> Lo domino</label></div>
+</div></article>
+<article class="cpt lv2" id="c87" data-lv="2">
+<header class="c-h"><span class="c-n">87</span><h3>Trazabilidad de las muestras</h3></header>
+<div class="c-meta"><span class="tag lv2"><i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> IMPORTANTE</span><span class="srcl"><i hidden>📍 </i>Diapositiva 92</span></div>
+<div class="c-body">
+<p class="lbl prof"><i hidden>📋 </i>Lo que dice la profe</p>
+<div class="prof-t"><ul><li>Trazabilidad de las muestras</li></ul><p>La trazabilidad requiere un sistema de identificación adecuado de cada muestra:</p><p>– Rotulación directa de los tubos (tintas indelebles, resistentes a solventes orgánicos).</p><p>– Uso de etiquetas con codificación alfanumérica (deben aguantar temperaturas -80 ºC).</p><p>– Uso de etiquetado con código de barras o de puntos. – Uso de tubos con codificación grabada en el propio tubo. – Las cajas de almacenamiento deben estar correctamente</p><p>identificadas.</p></div>
+<div class="box q"><p class="lbl"><i hidden>❓ </i>Ponte a prueba</p><p class="qt">Sin mirar: ¿qué dice la diapositiva 92 (Trazabilidad de las muestras)?</p><label class="dom"><input type="checkbox" data-n="87"> Lo domino</label></div>
+</div></article>
+</section>
+<p class="empty" id="empty" hidden>No hay conceptos con ese filtro o esa búsqueda.</p><section class="xs" id="chequeo"><h2 class="xs-h"><i hidden>✅ </i><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>Chequeo final (contesta sin mirar; si fallas una, vuelve a su bloque)</h2><ol><li>Sin mirar: ¿qué dice la diapositiva 2 (Contenidos)? (Bloque 1)</li><li>Sin mirar: ¿qué dice la diapositiva 6 (1. Pretratamiento de las muestras biológicas)? (Bloque 2)</li><li>Sin mirar: ¿qué dice la diapositiva 15 (1.3. Tejidos animales o vegetales frescos)? (Bloque 3)</li><li>Sin mirar: ¿qué dice la diapositiva 24 (2. Extracción de ácidos nucleicos)? (Bloque 4)</li><li>Sin mirar: ¿qué dice la diapositiva 36 (3. Purificación de los ácidos nucleicos extraídos)? (Bloque 5)</li><li>Sin mirar: ¿qué dice la diapositiva 50 (3.3. Cromatografía)? (Bloque 6)</li><li>Sin mirar: ¿qué dice la diapositiva 65 (3.4. Purificación con esferas magnéticas)? (Bloque 7)</li><li>Sin mirar: ¿qué dice la diapositiva 73 (6. Calidad de los ácidos nucleicos purificados)? (Bloque 8)</li><li>Sin mirar: ¿qué dice la diapositiva 91 (7. Almacenamiento de los ácidos nucleicos)? (Bloque 9)</li></ol></section>
+</main>
+<div class="tpill" id="tpill" hidden role="timer" aria-live="off"><span class="tp-txt"><span class="tp-b" id="tpB"></span><span class="tp-t" id="tpT">00:00</span></span><button type="button" id="tpPause">Pausa</button><button type="button" class="fin" id="tpFin">✓ Terminé</button><button type="button" class="x" id="tpX" aria-label="Cancelar temporizador"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-cerrar"/></svg></button><span class="tp-bar"><i id="tpBar"></i></span></div>
+<aside class="drw" id="drw" aria-label="Índice"><div class="drw-h"><b>Índice</b><button type="button" class="drw-x" id="drwClose" aria-label="Cerrar índice"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-cerrar"/></svg></button></div>
+<div class="drw-tools"><a class="dt big" href="../../app/#/unidad/bio4"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-volver"/></svg>Volver a la unidad</a><button type="button" class="dt big" id="fcOpen2">Tarjetas</button><button type="button" class="dt" id="planOpen2"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-calendario"/></svg>Mi plan</button><button type="button" class="dt" id="openAll">Abrir todo</button><button type="button" class="dt" id="closeAll">Cerrar todo</button></div><div class="drw-l">
+<details class="db"><summary><span class="dn">1</span><span class="dt2">Dónde están los ácidos nucleicos y para qué extraerlos</span><span class="dc" data-b="b0">0/4</span></summary><a class="dbk" href="#b0">Ir al inicio del bloque</a><a class="dl i2" href="#c1"><i></i>1. Contenidos</a><a class="dl i2" href="#c2"><i></i>2. ¿Dónde podemos encontrar ácidos nucleicos?</a><a class="dl i2" href="#c3"><i></i>3. Diapositiva 4</a><a class="dl i2" href="#c4"><i></i>4. Diapositiva 5</a></details>
+<details class="db"><summary><span class="dn">2</span><span class="dt2">Pretratamiento: sangre y cultivos celulares</span><span class="dc" data-b="b1">0/9</span></summary><a class="dbk" href="#b1">Ir al inicio del bloque</a><a class="dl i2" href="#c5"><i></i>5. 1. Pretratamiento de las muestras biológicas</a><a class="dl i2" href="#c6"><i></i>6. 1.1. Sangre</a><a class="dl i2" href="#c7"><i></i>7. Diapositiva 8</a><a class="dl i2" href="#c8"><i></i>8. El pretratamiento más habitual en muestras de sangre consiste en</a><a class="dl i2" href="#c9"><i></i>9. III. Eliminación del sobrenadante → Consiste en eliminar la</a><a class="dl i2" href="#c10"><i></i>10. 1.2. Cultivos celulares</a><a class="dl i2" href="#c11"><i></i>11. En cultivos celulares se dan principalmente 2 situaciones</a><a class="dl i2" href="#c12"><i></i>12. En cultivos celulares se dan principalmente 2 situaciones</a><a class="dl i2" href="#c13"><i></i>13. 2. Pasar la monocapa a un tubo</a></details>
+<details class="db"><summary><span class="dn">3</span><span class="dt2">Pretratamiento: tejidos y otras muestras</span><span class="dc" data-b="b2">0/9</span></summary><a class="dbk" href="#b2">Ir al inicio del bloque</a><a class="dl i2" href="#c14"><i></i>14. 1.3. Tejidos animales o vegetales frescos</a><a class="dl i2" href="#c15"><i></i>15. A.HOMOGENEIZACI Ó N MECÁNICA</a><a class="dl i2" href="#c16"><i></i>16. Diapositiva 17</a><a class="dl i2" href="#c17"><i></i>17. Diapositiva 18</a><a class="dl i2" href="#c18"><i></i>18. 1.4. Tejidos fijados en formol e incluidos en parafina</a><a class="dl i2" href="#c19"><i></i>19. 1.4. Tejidos fijados en formol e incluidos en parafina</a><a class="dl i2" href="#c20"><i></i>20. 1.5. Otras muestras</a><a class="dl i2" href="#c21"><i></i>21. 1.5. Otras muestras</a><a class="dl i2" href="#c22"><i></i>22. 1.5. Otras muestras</a></details>
+<details class="db"><summary><span class="dn">4</span><span class="dt2">Extracción: la lisis celular</span><span class="dc" data-b="b3">0/11</span></summary><a class="dbk" href="#b3">Ir al inicio del bloque</a><a class="dl i2" href="#c23"><i></i>23. 2. Extracción de ácidos nucleicos</a><a class="dl i2" href="#c24"><i></i>24. 2.1. La solución de lisis</a><a class="dl i2" href="#c25"><i></i>25. 2.1. La solución de lisis</a><a class="dl i2" href="#c26"><i></i>26. 2.1. La solución de lisis</a><a class="dl i2" href="#c27"><i></i>27. 2.1. La solución de lisis</a><a class="dl i2" href="#c28"><i></i>28. 2.1. La solución de lisis</a><a class="dl i2" href="#c29"><i></i>29. 2.2. Tratamiento en células con pared celular</a><a class="dl i2" href="#c30"><i></i>30. 2.2. Tratamiento en células con pared celular</a><a class="dl i2" href="#c31"><i></i>31. 2.2. Tratamiento en células con pared celular</a><a class="dl i2" href="#c32"><i></i>32. 2.2. Tratamiento en células con pared celular</a><a class="dl i2" href="#c33"><i></i>33. 2.3. Verificación del resultado de la lisis</a></details>
+<details class="db"><summary><span class="dn">5</span><span class="dt2">Purificación con solventes orgánicos y con sales</span><span class="dc" data-b="b4">0/14</span></summary><a class="dbk" href="#b4">Ir al inicio del bloque</a><a class="dl i2" href="#c34"><i></i>34. 3. Purificación de los ácidos nucleicos extraídos</a><a class="dl i2" href="#c35"><i></i>35. 3.1. Purificación con solventes orgánicos</a><a class="dl i2" href="#c36"><i></i>36. I. Eliminación de compuestos solubles en solventes orgánicos</a><a class="dl i2" href="#c37"><i></i>37. II. Precipitación del ADN</a><a class="dl i2" href="#c38"><i></i>38. Molécula de ADN rodeada por</a><a class="dl i2" href="#c39"><i></i>39. II. Precipitación del ADN</a><a class="dl i2" href="#c40"><i></i>40. III. Lavado del ADN con etanol y secado</a><a class="dl i2" href="#c41"><i></i>41. IV. Resuspensión del ADN</a><a class="dl i2" href="#c42"><i></i>42. Resumiendo…</a><a class="dl i2" href="#c43"><i></i>43. 3.2. Precipitación con sales (saltingout)</a><a class="dl i2" href="#c44"><i></i>44. I. Precipitación de proteínas</a><a class="dl i2" href="#c45"><i></i>45. II. Precipitación del ADN</a><a class="dl i2" href="#c46"><i></i>46. III. Lavado del ADN</a><a class="dl i2" href="#c47"><i></i>47. Resumiendo…</a></details>
+<details class="db"><summary><span class="dn">6</span><span class="dt2">Purificación por cromatografía</span><span class="dc" data-b="b5">0/15</span></summary><a class="dbk" href="#b5">Ir al inicio del bloque</a><a class="dl i2" href="#c48"><i></i>48. 3.3. Cromatografía</a><a class="dl i2" href="#c49"><i></i>49. A) Cromatografía de intercambio iónico</a><a class="dl i2" href="#c50"><i></i>50. A) Cromatografía de intercambio iónico</a><a class="dl i2" href="#c51"><i></i>51. A) Cromatografía de intercambio iónico</a><a class="dl i2" href="#c52"><i></i>52. A) Cromatografía de intercambio iónico</a><a class="dl i2" href="#c53"><i></i>53. A) Cromatografía de intercambio iónico</a><a class="dl i2" href="#c54"><i></i>54. A) Cromatografía de intercambio iónico</a><a class="dl i2" href="#c55"><i></i>55. Resumiendo…</a><a class="dl i2" href="#c56"><i></i>56. B) Cromatografía de adsorción</a><a class="dl i2" href="#c57"><i></i>57. B) Cromatografía de adsorción</a><a class="dl i2" href="#c58"><i></i>58. B) Cromatografía de adsorción</a><a class="dl i2" href="#c59"><i></i>59. B) Cromatografía de adsorción</a><a class="dl i2" href="#c60"><i></i>60. B) Cromatografía de adsorción</a><a class="dl i2" href="#c61"><i></i>61. B) Cromatografía de adsorción</a><a class="dl i2" href="#c62"><i></i>62. Resumiendo…</a></details>
+<details class="db"><summary><span class="dn">7</span><span class="dt2">Esferas magnéticas y automatización</span><span class="dc" data-b="b6">0/6</span></summary><a class="dbk" href="#b6">Ir al inicio del bloque</a><a class="dl i2" href="#c63"><i></i>63. 3.4. Purificación con esferas magnéticas</a><a class="dl i2" href="#c64"><i></i>64. 3.4. Purificación con esferas magnéticas</a><a class="dl i2" href="#c65"><i></i>65. Resumiendo…</a><a class="dl i2" href="#c66"><i></i>66. Resumiendo…</a><a class="dl i2" href="#c67"><i></i>67. 4. Automatización del proceso extracción y purificación</a><a class="dl i2" href="#c68"><i></i>68. Kits comerciales</a></details>
+<details class="db"><summary><span class="dn">8</span><span class="dt2">Calidad: integridad, pureza y concentración</span><span class="dc" data-b="b7">0/17</span></summary><a class="dbk" href="#b7">Ir al inicio del bloque</a><a class="dl i2" href="#c69"><i></i>69. 6. Calidad de los ácidos nucleicos purificados</a><a class="dl i2" href="#c70"><i></i>70. 6.1 Integridad de los ácidos nucleicos</a><a class="dl i2" href="#c71"><i></i>71. ADN genómico</a><a class="dl i2" href="#c72"><i></i>72. ¿Qué ves aquí?</a><a class="dl i2" href="#c73"><i></i>73. ¿Qué ves aquí?</a><a class="dl i2" href="#c74"><i></i>74. 6.2 Pureza de los ácidos nucleicos</a><a class="dl i2" href="#c75"><i></i>75. 6.2 Pureza de los ácidos nucleicos</a><a class="dl i2" href="#c76"><i></i>76. Absorbancia máxima luz UV (nm)</a><a class="dl i2" href="#c77"><i></i>77. Cociente A260 (adn) /A230 (carbohidratos o sales)</a><a class="dl i2" href="#c78"><i></i>78. Diapositiva 82</a><a class="dl i2" href="#c79"><i></i>79. Analiza la pureza de las siguientes muestras</a><a class="dl i2" href="#c80"><i></i>80. 6.3 Concentración de ácidos nucleicos</a><a class="dl i2" href="#c81"><i></i>81. Espectrofotometría de absorción</a><a class="dl i2" href="#c82"><i></i>82. Espectrofotometría de absorción</a><a class="dl i2" href="#c83"><i></i>83. EJERCICIO 1</a><a class="dl i2" href="#c84"><i></i>84. EJERCICIO 2</a><a class="dl i2" href="#c85"><i></i>85. EJERCICIO 1</a></details>
+<details class="db"><summary><span class="dn">9</span><span class="dt2">Almacenamiento y trazabilidad</span><span class="dc" data-b="b8">0/2</span></summary><a class="dbk" href="#b8">Ir al inicio del bloque</a><a class="dl i2" href="#c86"><i></i>86. 7. Almacenamiento de los ácidos nucleicos</a><a class="dl i2" href="#c87"><i></i>87. Trazabilidad de las muestras</a></details>
+
+<p class="dx">Extras</p><a class="dl" href="#chequeo"><i hidden>✅ </i><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>Chequeo final (contesta sin mirar; si fallas una, vuelve a su bloque)</a></div></aside><div id="planOv" hidden role="dialog" aria-modal="true" aria-label="Mi plan de estudio"><div class="pwrap">
+<div class="ptop"><header><p class="eyebrow" id="pl_eb"></p><h1>Mi plan de estudio</h1><p class="sub" id="pl_sub"></p></header><button type="button" class="px" id="planClose" aria-label="Cerrar plan"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-cerrar"/></svg></button></div>
+<section class="count" id="pl_count"></section>
+<section class="cfg">
+  <div><label class="k" for="pl_fecha" style="display:block;margin:0 0 6px">Fecha del examen</label><input type="date" id="pl_fecha"></div>
+  <div><p class="k" style="margin:0 0 6px">1 · ¿Cuántos días vas a estudiar?</p><div class="days" id="pl_days"></div></div>
+  <div><p class="k" style="margin:0 0 6px">2 · ¿Cuándo empiezas?</p><div class="seg" id="pl_startSeg"></div></div>
+  <p class="foot" style="margin:0">Cambia la hora de inicio y fin de cada día si hace falta: el plan se reparte solo según el tiempo que tengas.</p>
+</section>
+<div id="pl_msg"></div>
+<div id="pl_plan" style="display:flex;flex-direction:column;gap:14px"></div>
+<p class="foot">Toca <b>Ir →</b> para saltar a esa parte del repaso. Marca la casilla cuando termines cada tarea. Se guarda en este móvil.</p>
+</div></div>
+<div class="scrim" id="scrim" hidden></div><button type="button" class="fab hf" id="hideFab" aria-pressed="false"><span class="sw" aria-hidden="true"><i></i></span><span id="hideFabTxt">Tapar</span></button><button type="button" class="fab" id="fcOpen">Tarjetas</button><button type="button" class="fab idx" id="drwOpen" aria-label="Abrir índice"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-menu"/></svg>Índice</button><button type="button" class="fab up" id="upBtn" aria-label="Volver arriba" hidden><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-subir"/></svg></button>
+<div class="fc" id="fc" hidden role="dialog" aria-modal="true" aria-labelledby="fcTitle"><div class="fc-in">
+ <div class="fc-top"><h2 id="fcTitle">Tarjetas de preguntas</h2><button type="button" class="fc-x" id="fcClose" aria-label="Cerrar"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-cerrar"/></svg></button></div>
+ <div class="fc-setup" id="fcSetup">
+  <p class="meta" style="margin:0">Pregunta por delante, respuesta por detrás. Toca la tarjeta para <b>encender la luz</b> y darle la vuelta. Luego di si te la sabías.</p>
+  <p class="lbl">1 · ¿Qué bloque?</p><div class="opts" id="oBlk"></div>
+  <p class="lbl">2 · ¿Qué preguntas?</p><div class="opts" id="oKind"></div>
+  <p class="lbl">3 · ¿Cuáles?</p><div class="opts" id="oLv"></div>
+  <button type="button" class="go" id="fcGo">Empezar</button>
+ </div>
+ <div id="fcPlay" hidden style="display:contents">
+  <div class="fc-prog"><span id="fcN"></span><span id="fcS"></span></div>
+  <div class="fc-bar"><i class="g" id="fcG"></i><i class="r" id="fcR"></i></div>
+  <div class="stage"><div class="card3" id="card3" tabindex="0" role="button" aria-label="Dar la vuelta a la tarjeta">
+   <div class="face front" id="ffront"></div><div class="face back" id="fback"></div></div></div>
+  <button type="button" class="flipb" id="fcFlip">Ver respuesta</button>
+  <div class="btns" id="fcBtns" hidden><button type="button" class="b-no" id="fcNo"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-cerrar"/></svg>No me la sé</button><button type="button" class="b-si" id="fcSi"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>Me la sé</button></div>
+ </div>
+ <div class="fc-end" id="fcEnd" hidden></div>
+</div></div>
+<script>
+const KEY="bio4-repaso-v1";
+/* Enfoque: los emojis de los textos que se pintan con JS se esconden (siguen en el texto, con hidden); los de nivel pasan a su marca.
+   No toca lo de la profe (.prof-t, .ans) ni los datos: solo nodos de texto ya pintados. */
+const SUAVE=matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth";
+const EMO=/(?:\p{Extended_Pictographic}|\p{Regional_Indicator}{2})(?:\uFE0F|\u200D\p{Extended_Pictographic})*\s?/gu,NIVEL={"🔴":[1,"imprescindible"],"🟠":[2,"importante"],"🔵":[3,"leer una vez"]};
+function sinEmo(root){if(!root)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:t=>t.parentNode.closest(".ans,.prof-t,i[hidden],.nv,script,style,textarea,option")?2:1}),ns=[];while(w.nextNode())ns.push(w.currentNode);
+  ns.forEach(t=>{const s=t.nodeValue;EMO.lastIndex=0;if(!EMO.test(s))return;EMO.lastIndex=0;const f=document.createDocumentFragment();let last=0,m;
+    while((m=EMO.exec(s))){f.append(s.slice(last,m.index));const e=m[0].trim(),k=NIVEL[e],x=document.createElement("i");x.hidden=true;
+      if(k){x.textContent=e;const nv=document.createElement("i");nv.className="nv nv"+k[0];nv.setAttribute("role","img");nv.setAttribute("aria-label",k[1]);nv.append(x);f.append(nv);if(m[0]!==e)f.append(" ")}else{x.textContent=m[0];f.append(x)}
+      last=m.index+m[0].length}
+    f.append(s.slice(last));t.replaceWith(f)})}
+let st={done:{},f:"0",mode:"read",open:{}};
+try{const s=JSON.parse(localStorage.getItem(KEY)||"null");if(s&&s.done)st=Object.assign(st,s)}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const bar=document.querySelector(".bar");
+const setBar=()=>document.documentElement.style.setProperty("--bar","8px");setBar();addEventListener("resize",setBar);
+const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+const cpts=[...document.querySelectorAll(".cpt")];
+const blks=[...document.querySelectorAll(".blk")];
+cpts.forEach(c=>{c._t=norm(c.textContent);const cb=c.querySelector(".dom input");const n=cb.dataset.n;cb.checked=!!st.done[n];c.classList.toggle("done",cb.checked);
+  cb.addEventListener("change",()=>{if(cb.checked)st.done[n]=1;else delete st.done[n];c.classList.toggle("done",cb.checked);save();prog();if(st.f==="pend")apply()});
+  const b=document.createElement("button");b.type="button";b.className="show";b.textContent="Ver respuesta";
+  const q=c.querySelector(".box.q");q.insertBefore(b,q.querySelector(".dom"));
+  b.addEventListener("click",()=>{c.classList.toggle("reveal");b.textContent=c.classList.contains("reveal")?"Ocultar respuesta":"Ver respuesta"})});
+function setOpen(b,v){b.classList.toggle("open",v);(b.querySelector(".blk-btn")||b.querySelector(".blk-h")).setAttribute("aria-expanded",String(v));if(v)st.open[b.id]=1;else delete st.open[b.id]}
+{const vistos={};document.querySelectorAll("main pre").forEach((p,i)=>{p.tabIndex=0;p.setAttribute("role","region");p.setAttribute("aria-label","Esquema "+(i+1)+", desliza para ver más")});document.querySelectorAll(".tw").forEach(w=>{w.tabIndex=0;w.setAttribute("role","region");w.querySelectorAll("th").forEach(t=>{if(!t.textContent.trim())t.setAttribute("role","cell")});const d=w.closest(".cpt,.xs"),t=d?(d.querySelector("h3,.xs-h")||{}).textContent||"":"",k=(t.trim().slice(0,60)||"Tabla");vistos[k]=(vistos[k]||0)+1;w.setAttribute("aria-label","Tabla"+(t?" de «"+k+"»":"")+(vistos[k]>1?" ("+vistos[k]+")":"")+", desliza para ver más")})}blks.forEach(b=>{const h=b.querySelector(".blk-h");const bt=document.createElement("button");bt.type="button";bt.className="blk-btn";while(h.firstChild)bt.appendChild(h.firstChild);h.appendChild(bt);setOpen(b,!!st.open[b.id]);
+  const t=()=>{setOpen(b,!b.classList.contains("open"));save()};h.addEventListener("click",t);h.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();t()}})});
+document.getElementById("openAll").onclick=()=>{blks.forEach(b=>setOpen(b,true));save()};
+document.getElementById("closeAll").onclick=()=>{blks.forEach(b=>setOpen(b,false));save()};
+function go(id){const el=document.getElementById(id);if(!el)return;const b=el.closest(".blk");if(b){setOpen(b,true);save()}
+  requestAnimationFrame(()=>{const y=el.getBoundingClientRect().top+scrollY-8;scrollTo({top:y,behavior:SUAVE})})}
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener("click",e=>{e.preventDefault();go(a.getAttribute("href").slice(1))}));
+document.getElementById("toc").addEventListener("change",e=>{if(e.target.value)go(e.target.value);e.target.value=""});
+function prog(){blks.forEach(b=>{const cs=[...b.querySelectorAll(".dom input")];const k=cs.filter(x=>st.done[x.dataset.n]).length;const el=b.querySelector(".bd");if(el)el.textContent=k;const dc=document.querySelector('.dc[data-b="'+b.id+'"]');if(dc){dc.textContent=(k===cs.length?"✓ ":"")+k+"/"+cs.length;dc.classList.toggle("full",k===cs.length)}});
+  const n=Object.keys(st.done).length;document.getElementById("pText").textContent="Dominas "+n+" de "+cpts.length;document.getElementById("pBar").style.width=(n/cpts.length*100)+"%";
+  const p1=cpts.filter(c=>c.dataset.lv==="1"&&!st.done[c.id.slice(1)]).length;document.getElementById("pHint").textContent=p1?"Te faltan "+p1+(p1===1?" imprescindible":" imprescindibles"):"Todos los imprescindibles dominados"}
+function apply(){const q="";let shown=0;const filt=st.f!=="0";
+  cpts.forEach(c=>{const n=c.id.slice(1);let ok=true;if(st.f==="pend")ok=!st.done[n];else if(st.f!=="0")ok=c.dataset.lv===st.f;if(q)ok=ok&&c._t.includes(q);c.hidden=!ok;if(ok)shown++});
+  blks.forEach(b=>{const any=[...b.querySelectorAll(".cpt")].some(c=>!c.hidden);b.hidden=!any;if(any&&filt)b.classList.add("open")});
+  if(!filt)blks.forEach(b=>b.classList.toggle("open",!!st.open[b.id]));
+  document.getElementById("empty").hidden=shown>0;
+  document.querySelectorAll(".chips .chip").forEach(ch=>ch.setAttribute("aria-pressed",String(ch.dataset.f===st.f)))}
+document.querySelectorAll(".chips .chip").forEach(ch=>ch.addEventListener("click",()=>{st.f=ch.dataset.f;save();apply()}));
+
+function setMode(m){st.mode=m;save();document.body.classList.toggle("test",m==="test");
+  document.getElementById("mRead").setAttribute("aria-pressed",String(m==="read"));document.getElementById("mTest").setAttribute("aria-pressed",String(m==="test"));
+  cpts.forEach(c=>{c.classList.remove("reveal");c.querySelector(".show").textContent="Ver respuesta"})}
+document.getElementById("mRead").onclick=()=>setMode("read");document.getElementById("mTest").onclick=()=>setMode("test");
+function setHide(v){st.hide=v;save();document.body.classList.toggle("hidedefs",v);
+  document.querySelectorAll(".fd.peek").forEach(x=>x.classList.remove("peek"));setBar();
+  const hf=document.getElementById("hideFab");hf.setAttribute("aria-pressed",String(v));document.getElementById("hideFabTxt").textContent=v?"Tapadas":"Tapar"}
+document.getElementById("hideFab").addEventListener("click",()=>setHide(!st.hide));
+document.addEventListener("click",e=>{const f=e.target.closest(".fd.easy,.fd.ok");if(f&&document.body.classList.contains("hidedefs"))f.classList.toggle("peek")});
+setHide(!!st.hide);
+setMode(st.mode);apply();prog();
+if(/^#[\w-]+$/.test(location.hash)){const h=location.hash.slice(1);setTimeout(()=>go(h),300)}
+const drw=document.getElementById("drw"),scrim=document.getElementById("scrim");
+const wide=()=>matchMedia("(min-width:1100px)").matches;
+function drwSet(v){drw.classList.toggle("on",v);scrim.hidden=!v;document.body.style.overflow=v&&!wide()?"hidden":""}
+document.getElementById("drwOpen").onclick=()=>drwSet(true);document.getElementById("drwClose").onclick=()=>drwSet(false);scrim.onclick=()=>drwSet(false);
+drw.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{if(!wide())drwSet(false)}));
+document.getElementById("fcOpen2").addEventListener("click",()=>{if(!wide())drwSet(false)});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&drw.classList.contains("on"))drwSet(false)});
+const upB=document.getElementById("upBtn");addEventListener("scroll",()=>{upB.hidden=scrollY<600},{passive:true});upB.onclick=()=>scrollTo({top:0,behavior:SUAVE});
+
+/* ===== Buscador ===== */
+(function(){
+const qi=document.getElementById("q"),res=document.getElementById("res");
+const U=[];
+const txt=el=>{const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);const out=[];while(w.nextNode()){const t=w.currentNode;if(t.parentNode.closest(".fl,.lbl,.tag,.show,.dom,.srcl,figcaption"))continue;const v=t.nodeValue.trim();if(v)out.push(v)}return out.join(" ")};
+const add=(el,kind,title,text)=>U.push({el,kind,title,text,n:norm(text),nt:norm(title)});
+cpts.forEach(c=>{const t=c.querySelector("h3").childNodes[0].textContent.trim();add(c,"Concepto "+c.id.slice(1)+" · "+c.closest(".blk").querySelector(".bt").textContent,t,txt(c))});
+document.querySelectorAll("#hoja .pq").forEach(d=>add(d,"20 preguntas de la hoja",d.querySelector("summary").textContent,txt(d)));
+document.querySelectorAll("#llave .pq").forEach(d=>add(d,"🔑 Preguntas llave",d.querySelector("summary").textContent,txt(d)));document.querySelectorAll("#impres .pq").forEach(d=>add(d,"Lo imprescindible",d.querySelector("summary").textContent,txt(d)));
+[["glosario","Glosario"],["trampas","Trampas"],["numeros","Números clave"]].forEach(([id,k])=>document.querySelectorAll("#"+id+" tbody tr").forEach(r=>add(r,k,r.cells[0].textContent,txt(r))));
+document.querySelectorAll("#chequeo li").forEach(li=>add(li,"Chequeo final",li.textContent,li.textContent));
+const escH=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function snip(text,q){const n=norm(text);const i=n.indexOf(q);if(i<0)return escH(text.slice(0,110))+"…";
+  const a=Math.max(0,i-50),b=Math.min(text.length,i+q.length+70);
+  return (a?"…":"")+escH(text.slice(a,i))+"<mark>"+escH(text.slice(i,i+q.length))+"</mark>"+escH(text.slice(i+q.length,b))+(b<text.length?"…":"")}
+function markT(t,q){const n=norm(t);const i=n.indexOf(q);return i<0?escH(t):escH(t.slice(0,i))+"<mark>"+escH(t.slice(i,i+q.length))+"</mark>"+escH(t.slice(i+q.length))}
+let found=[];
+function run(){const raw=qi.value.trim();const q=norm(raw);if(q.length<2){res.hidden=true;return}
+  found=U.filter(u=>u.n.includes(q)).sort((a,b)=>(b.nt.includes(q)-a.nt.includes(q)));
+  res.hidden=false;
+  if(!found.length){res.innerHTML=`<div class="none">No aparece «${escH(raw)}» en el repaso. Prueba con otra palabra o sin la última letra.</div>`;return}
+  res.innerHTML=`<div class="rh"><span>${found.length} resultado${found.length>1?"s":""} para «${escH(raw)}»</span><button type="button" id="resX">Cerrar</button></div>`+
+   found.slice(0,60).map((u,k)=>`<button type="button" class="ri" data-k="${k}"><span class="rk">${escH(u.kind)}</span><span class="rt">${markT(u.title.slice(0,120),q)}</span><span class="rs">${snip(u.text.replace(/\s+/g," "),q)}</span></button>`).join("");
+  document.getElementById("resX").onclick=()=>{qi.value="";res.hidden=true};
+  res.querySelectorAll(".ri").forEach(b=>b.onclick=()=>jump(found[+b.dataset.k],q));res.querySelectorAll(".rk").forEach(sinEmo)}
+function jump(u,q){const el=u.el;const b=el.closest(".blk");if(b){setOpen(b,true);save()}if(b&&b.hidden){st.f="0";save();apply()}
+  if(el.tagName==="DETAILS")el.open=true;const d=el.closest("details");if(d)d.open=true;
+  if(el.closest(".cpt")&&document.body.classList.contains("test")){const c=el.closest(".cpt");c.classList.add("reveal")}
+  highlight(el,q);
+  requestAnimationFrame(()=>{const tgt=firstMark(el)||el;const y=tgt.getBoundingClientRect().top+scrollY-90;scrollTo({top:y,behavior:SUAVE});
+    el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash")})}
+function clearHL(){document.querySelectorAll("mark.sh").forEach(m=>{const t=document.createTextNode(m.textContent);m.replaceWith(t);t.parentNode&&t.parentNode.normalize()})}
+function highlight(root,q){clearHL();const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
+  nodes.forEach(t=>{const n=norm(t.nodeValue);let i=n.indexOf(q);if(i<0||t.parentNode.closest("script,style,.res"))return;
+    const frag=document.createDocumentFragment();let last=0;const s=t.nodeValue;
+    while(i>=0){frag.append(s.slice(last,i));const m=document.createElement("mark");m.className="sh";m.textContent=s.slice(i,i+q.length);frag.append(m);last=i+q.length;i=n.indexOf(q,last)}
+    frag.append(s.slice(last));t.replaceWith(frag)})}
+function firstMark(el){return el.querySelector("mark.sh")}
+qi.addEventListener("input",run);qi.addEventListener("focus",run);
+qi.addEventListener("keydown",e=>{if(e.key==="Enter"&&found.length){e.preventDefault();jump(found[0],norm(qi.value.trim()))}if(e.key==="Escape"){res.hidden=true}});
+})();
+/* ===== Mi plan ===== */
+(function(){
+
+const EXAM={id:"bio4",em:"🧬",asig:"Biología molecular",examen:"Tema 5",fecha:null,horario:["8:00","13:25"],repaso:"#",simulacro:null,
+  blocks:blks.map(b=>({id:b.id,n:b.querySelector(".bn").textContent.replace(/\D+/g,""),t:b.querySelector(".bt").textContent,m:+b.dataset.min||0,c:[...b.querySelectorAll(".cpt")].map(c=>({n:+c.id.slice(1),lv:+c.dataset.lv}))}))};
+const PKEY="plan-estudio-v1-"+EXAM.id;
+let ps={n:null,start:"hoy",times:{},done:{}};
+try{const s=JSON.parse(localStorage.getItem(PKEY)||"null");if(s)ps=Object.assign(ps,s)}catch(e){}
+const psave=()=>{try{localStorage.setItem(PKEY,JSON.stringify(ps))}catch(e){}};
+const $=id=>document.getElementById("pl_"+id);
+const DIAS=["domingo","lunes","martes","miércoles","jueves","viernes","sábado"],MES=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
+const today=new Date();today.setHours(0,0,0,0);
+const fmtD=d=>DIAS[d.getDay()]+" "+d.getDate()+" "+MES[d.getMonth()];
+const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+let exam,left;const maxN=10;
+function setExam(){const f=ps.fecha||EXAM.fecha||iso(new Date(today.getTime()+7*864e5));exam=new Date(f+"T00:00:00");left=Math.round((exam-today)/864e5);
+  $("fecha").value=f;
+  $("eb").textContent=EXAM.em+" "+EXAM.asig+" · "+EXAM.examen;sinEmo($("eb"));
+  $("sub").textContent="Examen: "+fmtD(exam)+(ps.fecha||EXAM.fecha?"":" (fecha de ejemplo: pon la tuya arriba)")+". El plan reparte los "+EXAM.blocks.length+" bloques del Repaso y deja el último día para repasar.";
+  $("count").innerHTML=left>0?`<span class="n">${left}</span><div><p class="k">${left===1?"día para el examen":"días para el examen"}</p><p><b>${fmtD(exam)}</b>. Puedes estudiar hasta ${left===1?"hoy":"el "+fmtD(new Date(exam-864e5))}.</p></div>`:left===0?`<span class="n">0</span><div><p><b>¡Hoy es el examen!</b> Mira solo "Lo imprescindible".</p></div>`:`<span class="n">✓</span><div><p>El examen ya pasó.</p></div>`}
+setExam();
+if(!ps.n)ps.n=Math.min(maxN,Math.max(1,left));
+$("fecha").addEventListener("change",e=>{if(!e.target.value)return;ps.fecha=e.target.value;setExam();ps.n=Math.min(maxN,Math.max(1,left));psave();
+  $("days").querySelectorAll(".dchip").forEach(x=>x.setAttribute("aria-pressed",String(+x.dataset.n===ps.n)));prender()});
+$("days").innerHTML=Array.from({length:maxN},(_,i)=>`<button type="button" class="dchip" data-n="${i+1}" aria-pressed="${ps.n===i+1}" aria-label="${i+1} días">${i+1}</button>`).join("");
+$("days").querySelectorAll(".dchip").forEach(b=>b.onclick=()=>{ps.n=+b.dataset.n;psave();$("days").querySelectorAll(".dchip").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));prender()});
+$("startSeg").innerHTML=[["hoy","Hoy"],["manana","Mañana"]].map(([k,t])=>`<button type="button" data-k="${k}" aria-pressed="${ps.start===k}">${t}</button>`).join("");
+$("startSeg").querySelectorAll("button").forEach(b=>b.onclick=()=>{ps.start=b.dataset.k;psave();$("startSeg").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));prender()});
+
+/* ---------- coste en minutos ---------- */
+const MIN={1:9,2:6,3:3};const CARDS=8;
+const bCost=b=>b.m||(b.c.reduce((s,c)=>s+MIN[c.lv],0)+CARDS);
+const REVIEW=[
+ {t:"🔁 Tarjetas: solo las que fallé",d:"En el Repaso: 🃏 Tarjetas → «Solo las que fallé». Hasta que no quede ninguna.",m:20,u:"#fc",rev:1},
+ {t:"📝 Simulacro completo",d:"Todas las partes, <b>sin mirar el Repaso</b>. Corrige cada parte con su botón.",m:100,u:EXAM.simulacro,rev:1},
+ {t:"🩹 Repasa lo que fallaste en el Simulacro",d:"Busca cada fallo en el Repaso (🔎 Buscar) y vuelve a hacer esa parte con «Repetir esta parte».",m:30,u:EXAM.simulacro,rev:1},
+ {t:"⚠️ Trampas y chequeo final",d:"Repasa las trampas y contesta el chequeo final sin mirar.",m:25,u:"#trampas",rev:1},
+ {t:"⚠️ Trampas y 🔢 números clave",d:"Las parejas que se confunden y las cifras (%, µm, mm/h…).",m:20,u:"#trampas",rev:1},
+ {t:"⚡ Lo imprescindible",d:"Pregunta → respuesta corta. Lo último antes de dormir.",m:20,u:"#impres",rev:1}];
+const WARM={t:"🔁 Calentamiento: lo que fallaste ayer",d:"🃏 Tarjetas → «Solo las que fallé». Así lo de ayer no se te olvida.",m:15,u:"#fc",rev:1};
+const toMin=s=>{const [h,m]=(s||"0:0").split(":").map(Number);return h*60+m};
+const toHM=m=>{m=((m%1440)+1440)%1440;return Math.floor(m/60)+":"+String(m%60).padStart(2,"0")};
+function dayDate(i){const d=new Date(today);d.setDate(d.getDate()+i+(ps.start==="manana"?1:0));return d}
+function defTimes(i){const d=dayDate(i);const isToday=d.getTime()===today.getTime();
+  if(isToday){const now=new Date();let s=Math.ceil((now.getHours()*60+now.getMinutes()+15)/15)*15;s=Math.max(s,8*60);const e=Math.max(s+60,22*60);return [toHM(s),toHM(Math.min(e,23*60+30))]}
+  return EXAM.horario}
+function times(i){const k=dayDate(i).toISOString().slice(0,10),t=ps.times&&ps.times[k];return Array.isArray(t)&&t.length===2&&t.every(x=>/^\d{1,2}:\d{2}$/.test(x))?t:defTimes(i)}
+function setTime(i,which,v){const k=dayDate(i).toISOString().slice(0,10);const t=times(i).slice();t[which]=v;ps.times[k]=t;psave();prender()}
+
+function plan(N){
+  const caps=Array.from({length:N},(_,i)=>{const [a,b]=times(i);return Math.max(30,toMin(b)-toMin(a))});
+  const days=Array.from({length:N},()=>[]);
+  const blocks=EXAM.blocks.map(b=>({b,m:bCost(b)}));const total=blocks.reduce((s,x)=>s+x.m,0);
+  let mode="full";
+  if(N===1){
+    const rojo=EXAM.blocks.map(b=>({b,cs:b.c.filter(c=>c.lv===1)})).filter(x=>x.cs.length);
+    const avail=caps[0]-80;
+    days[0].push({t:"🔴 Solo lo imprescindible de cada bloque",d:"En el Repaso pulsa el filtro <b>🔴 Imprescindibles</b> y repasa: "+rojo.map(x=>`<b>${x.b.n}</b> ${x.b.t} (${x.cs.map(c=>c.n).join(", ")})`).join(" · "),m:Math.max(60,avail),u:"#fc"});
+    days[0].push(REVIEW[3],REVIEW[5]);
+    return {days,caps,mode:"rojo"};}
+  const lastRev=REVIEW;const revM=lastRev.reduce((s,x)=>s+x.m,0);
+  // capacidad para bloques: días 1..N-1 (menos calentamiento) + lo que sobre del último día
+  const W=.82;/* tiempo real de estudio descontando descansos */
+  const learnCaps=caps.map((c,i)=>i<N-1?c*W-(i>0?WARM.m:0):Math.max(0,c*W-WARM.m-revM));
+  const learnTotal=learnCaps.reduce((s,x)=>s+x,0);
+  const f=Math.min(1,learnTotal/total);if(f<1)mode=f<.7?"rojo":"rapido";
+  // repartir bloques en orden según capacidad acumulada
+  const cum=[];let acc=0;const tf=total*f;learnCaps.forEach(c=>{acc+=c;cum.push(acc/learnTotal*tf)});
+  let pos=0;
+  blocks.forEach(x=>{const m=x.m*f;const mid=pos+m/2;let d=cum.findIndex(c=>mid<=c);if(d<0)d=N-1;
+    x.day=d;pos+=m;x.mm=Math.round(m)});
+  for(let i=0;i<N;i++){
+    if(i>0)days[i].push(WARM);
+    blocks.filter(x=>x.day===i).forEach(x=>{const r=x.b.c.filter(c=>c.lv===1);
+      days[i].push({t:`Bloque ${x.b.n} · ${x.b.t}`,blk:x.b,m:x.mm,u:"#"+x.b.id,
+        d:(mode==="rojo"?"<b>Poco tiempo:</b> lee bien los 🔴 y los demás por encima. ":"")+"Lee los conceptos "+x.b.c[0].n+"–"+x.b.c[x.b.c.length-1].n+" y al terminar haz sus 🃏 Tarjetas. "+(r.length?"🔴 Imprescindibles: <b>"+r.map(c=>c.n).join(", ")+"</b>.":"")})});
+    if(i===N-1)days[i].push(...lastRev);}
+  return {days,caps,mode,f};
+}
+function schedule(tasks,start){let t=toMin(start),run=0;const out=[];
+  tasks.forEach((x,k)=>{out.push({...x,a:t,b:t+x.m});t+=x.m;run+=x.m;
+    if(run>=45&&k<tasks.length-1){out.push({brk:1,t:"☕ Descanso: levántate, agua, nada de móvil",a:t,b:t+10,m:10});t+=10;run=0}});
+  return out}
+function prender(){
+  const N=ps.n;const P=plan(N);
+  const msg=$("msg");
+  if(left>0&&N>left)msg.innerHTML=`<p class="note warn">⚠️ Elegiste ${N} días pero solo quedan ${left} antes del examen. Los últimos días caerían después del examen.</p>`;
+  else if(N===1)msg.innerHTML=`<p class="note warn">⚡ Con 1 solo día no da para todo: céntrate en los conceptos 🔴 y "Lo imprescindible".</p>`;
+  else if(P.mode==="rojo")msg.innerHTML=`<p class="note warn">⚠️ <b>El tiempo es justo.</b> En cada bloque céntrate en los conceptos 🔴 y los demás léelos por encima. Si puedes, alarga las horas de algún día.</p>`;
+  else if(P.mode==="rapido")msg.innerHTML=`<p class="note warn">⏱️ Vas un poco justo: en cada bloque dale prioridad a los 🔴. Si puedes, añade algo de tiempo a algún día.</p>`;
+  else msg.innerHTML=`<p class="note ok">✅ Te da tiempo de todo. Sigue el plan en orden y tacha cada tarea.</p>`;
+  $("plan").innerHTML=P.days.map((tasks,i)=>{const d=dayDate(i);const [a,b]=times(i);const sch=schedule(tasks,a);
+    const used=sch.length?sch[sch.length-1].b-toMin(a):0;const over=used>P.caps[i]+10;
+    const real=sch.filter(x=>!x.brk);const k=dayDate(i).toISOString().slice(0,10);
+    const doneN=real.filter((x,j)=>ps.done[k+"|"+x.t]).length;
+    const isToday=d.getTime()===today.getTime();
+    const bl=real.filter(x=>x.blk).map(x=>x.blk);const rng=bl.length?(bl.length===1?"Bloque "+bl[0].n:"Bloques "+bl[0].n+" a "+bl[bl.length-1].n):"";
+    const goal=i===N-1&&N>1?(rng?rng+" + Repaso final y Simulacro":"Repaso final y Simulacro"):rng;const names=bl.map(b=>b.t).join(" · ");
+    return `<article class="day" id="pl_d${i}"><div class="day-h">
+      <div class="day-top"><span class="when">Día ${i+1} de ${N} · ${fmtD(d)}</span>${isToday?'<span class="badge today">HOY</span>':""}${doneN===real.length&&real.length?'<span class="badge done">✓ HECHO</span>':""}</div>
+      <h2>${goal||"Repaso"}</h2>${names?`<p class="goal">${names}</p>`:""}
+      <div class="times">De <input type="time" id="pl_ts${i}" value="${a.padStart(5,"0")}" aria-label="Hora de inicio día ${i+1}"> a <input type="time" id="pl_te${i}" value="${b.padStart(5,"0")}" aria-label="Hora de fin día ${i+1}"> · ${Math.round(P.caps[i]/6)/10} h${over?' · <b style="color:var(--warn)">el plan acaba a las '+toHM(sch[sch.length-1].b)+'</b>':""}</div>
+      <div class="dprog"><i style="width:${real.length?doneN/real.length*100:0}%"></i></div></div>
+      <ul class="tasks">${sch.map(x=>x.brk?`<li class="task brk"><span class="t-title"><span class="t-time">${toHM(x.a)}</span> ${x.t}</span></li>`:
+        `<li class="task${x.rev?" rev":""}${ps.done[k+"|"+x.t]?" done":""}"><input type="checkbox" data-k="${k}|${x.t.replace(/"/g,"&quot;")}" ${ps.done[k+"|"+x.t]?"checked":""} aria-label="Hecho: ${x.t.replace(/"/g,"&quot;")}"><div><span class="t-time">${toHM(x.a)}–${toHM(x.b)} · ${x.m} min</span><div class="t-title">${x.blk?`<span class="dot d1"></span>`:""}${x.t}</div><div class="t-det">${x.d||""}</div>${x.u?`<a class="t-go" href="${x.u}"${x.u.startsWith("#")?"":' target="_blank" rel="noopener"'}>${x.u.startsWith("#")?"Ir →":"Abrir →"}</a>`:""}</div></li>`).join("")}</ul></article>`}).join("");
+  P.days.forEach((_,i)=>{$("ts"+i).onchange=e=>setTime(i,0,e.target.value);$("te"+i).onchange=e=>setTime(i,1,e.target.value)});
+  document.querySelectorAll("#planOv .task input").forEach(c=>c.onchange=()=>{if(c.checked)ps.done[c.dataset.k]=1;else delete ps.done[c.dataset.k];psave();prender()});
+  sinEmo(msg);sinEmo($("plan"));
+}
+
+const ov=document.getElementById("planOv");
+function openPlan(){ov.hidden=false;document.body.style.overflow="hidden";prender();ov.scrollTop=0}
+function closePlan(){ov.hidden=true;document.body.style.overflow=""}
+document.getElementById("planOpen").onclick=openPlan;
+const pb=document.getElementById("planOpen2");if(pb)pb.onclick=()=>{if(typeof drwSet==="function"&&!wide())drwSet(false);openPlan()};
+document.getElementById("planClose").onclick=closePlan;
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!ov.hidden)closePlan()});
+ov.addEventListener("click",e=>{const a=e.target.closest("a.t-go");if(!a)return;const h=a.getAttribute("href");if(!h.startsWith("#"))return;e.preventDefault();closePlan();
+  if(h==="#fc"){document.getElementById("fcOpen").click();return}go(h.slice(1))});
+/* resumen de hoy en la tarjeta de entrada */
+{prender();const td=[...ov.querySelectorAll(".day")].find(d=>d.querySelector(".badge.today"));
+  if(td)document.getElementById("planToday").textContent="Hoy toca: "+td.querySelector("h2").textContent;}
+})();
+
+/* ===== Temporizador ===== */
+(function(){
+st.tm=st.tm||{a:null,s:{}};const T=st.tm;
+const pill=document.getElementById("tpill");let iv=null,beeped=false;
+const f2=n=>String(Math.floor(n)).padStart(2,"0");
+const fmt=sec=>{sec=Math.abs(sec);const h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s=Math.floor(sec%60);return (h?h+":"+f2(m):f2(m))+":"+f2(s)};
+const blkOf=id=>document.getElementById(id);
+const elapsed=()=>{const a=T.a;if(!a)return 0;return (a.acc+(a.paused?0:Date.now()-a.start))/1000};
+function beep(){try{const C=new (window.AudioContext||window.webkitAudioContext)();[0,.25,.5].forEach(t=>{const o=C.createOscillator(),g=C.createGain();o.frequency.value=880;o.connect(g);g.connect(C.destination);g.gain.setValueAtTime(.2,C.currentTime+t);g.gain.exponentialRampToValueAtTime(.001,C.currentTime+t+.2);o.start(C.currentTime+t);o.stop(C.currentTime+t+.22)})}catch(e){}
+  try{navigator.vibrate&&navigator.vibrate([200,100,200])}catch(e){}}
+function tick(){const a=T.a;if(!a){pill.hidden=true;return}
+  const tot=a.min*60,el=elapsed(),left=tot-el,over=left<0;
+  pill.hidden=false;pill.classList.toggle("over",over);
+  document.getElementById("tpB").textContent=(over?"Te pasaste · ":"")+a.name+(a.paused?" · en pausa":"");
+  document.getElementById("tpT").textContent=(over?"+":"")+fmt(left);
+  document.getElementById("tpBar").style.width=Math.min(100,el/tot*100)+"%";
+  document.getElementById("tpPause").textContent=a.paused?"Seguir":"Pausa";
+  document.getElementById("tpPause").setAttribute("aria-label",a.paused?"Seguir":"Pausar");
+  if(over&&!beeped&&!a.beeped){beeped=true;a.beeped=1;save();beep()}}
+function run(){clearInterval(iv);if(T.a){iv=setInterval(tick,500)}tick()}
+function startB(b){const name=b.querySelector(".bn").textContent.replace("BLOQUE","Bloque")+" · "+b.querySelector(".bt").textContent;
+  T.a={b:b.id,name,min:+b.dataset.min,start:Date.now(),acc:0,paused:false};beeped=false;save();setOpen(b,true);save();run();
+  requestAnimationFrame(()=>{const y=b.getBoundingClientRect().top+scrollY-70;scrollTo({top:y,behavior:SUAVE})});rowAll()}
+function pause(){const a=T.a;if(!a)return;if(a.paused){a.start=Date.now();a.paused=false}else{a.acc+=Date.now()-a.start;a.paused=true}save();tick()}
+function fin(){const a=T.a;if(!a)return;T.s[a.b]=Math.max(1,Math.round(elapsed()/60));T.a=null;save();run();rowAll()}
+function cancel(){T.a=null;save();run();rowAll()}
+document.getElementById("tpPause").onclick=pause;document.getElementById("tpFin").onclick=fin;document.getElementById("tpX").onclick=cancel;
+function row(b){let r=b.querySelector(".tmr");if(!r){r=document.createElement("div");r.className="tmr";b.querySelector(".blk-h").after(r)}
+  const m=+b.dataset.min,sp=+T.s[b.id]||0,act=T.a&&T.a.b===b.id;
+  r.innerHTML=`<p>${sp?`<span class="tm-done">✓ Lo hiciste en ${sp} min</span> (previsto ${m})`:`⏱ Tiempo para aprenderte este bloque: <b>${m} min</b>`}</p>`+(act?`<p><b>⏳ En marcha…</b></p>`:`<button type="button">${sp?"↻ Otra vez":"▶ Empezar"}</button>`);
+  sinEmo(r);const bt=r.querySelector("button");if(bt)bt.onclick=()=>{if(T.a&&T.a.b!==b.id){fin()}startB(b)}}
+function rowAll(){blks.forEach(row)}
+rowAll();run();
+document.addEventListener("visibilitychange",tick);
+})();
+
+/* ===== Leyenda desplegable ===== */
+(function(){
+const lg=document.querySelector(".top .legend");if(!lg)return;
+const NAMES={1:"🔴 Imprescindibles",2:"🟠 Importantes",3:"🔵 Leer una vez"},COL={1:"var(--lv1)",2:"var(--lv2)",3:"var(--lv3)"};
+const panel=document.createElement("div");panel.className="lvpanel";panel.id="lvpanel";panel.hidden=true;lg.after(panel);
+let cur=null;
+const tags=[...lg.querySelectorAll(".tag")];
+tags.forEach(t=>{const lv=t.classList.contains("lv1")?1:t.classList.contains("lv2")?2:3;
+  const b=document.createElement("button");b.type="button";b.className=t.className;b.innerHTML=t.innerHTML;b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls","lvpanel");t.replaceWith(b);
+  b.onclick=()=>{if(cur===lv){cur=null;panel.hidden=true;b.setAttribute("aria-expanded","false");return}
+    cur=lv;lg.querySelectorAll(".tag").forEach(x=>x.setAttribute("aria-expanded",String(x===b)));show(lv)}});
+function show(lv){panel.style.setProperty("--lc",COL[lv]);
+  const cs=cpts.filter(c=>c.dataset.lv===String(lv));let h=`<h4>${NAMES[lv]} · ${cs.length} conceptos</h4>`,last="";
+  cs.forEach(c=>{const bt=c.closest(".blk").querySelector(".bt").textContent;if(bt!==last){h+=`<p class="lg">${c.closest(".blk").querySelector(".bn").textContent} · ${bt}</p>`;last=bt}
+    const t=c.querySelector("h3").childNodes[0].textContent.trim();h+=`<a href="#${c.id}" class="${st.done[c.id.slice(1)]?"ok":""}"><b>${c.id.slice(1)}</b>${t}</a>`});
+  panel.innerHTML=h;panel.hidden=false;sinEmo(panel);
+  panel.querySelectorAll("a").forEach(a=>a.onclick=e=>{e.preventDefault();go(a.getAttribute("href").slice(1))})}
+})();
+/* ===== Tarjetas ===== */
+(function(){
+const fc=document.getElementById("fc"),$=id=>document.getElementById(id);
+const LVC={1:"var(--lv1)",2:"var(--lv2)",3:"var(--lv3)"};
+const ALL=[];
+cpts.forEach(c=>{const b=c.closest(".blk");const bt=b.querySelector(".bt").textContent;const n=c.id.slice(1);const lv=c.dataset.lv;
+  const qt=c.querySelector(".qt");const prof=[...c.querySelectorAll(".prof-t")].map(x=>x.innerHTML).join("");
+  const src=c.querySelector(".srcl").textContent;
+  if(qt)ALL.push({id:"q"+n,blk:b.id,bt,lv,kind:"q",q:qt.textContent,a:prof,src,title:n+". "+c.querySelector("h3").childNodes[0].textContent});
+  c.querySelectorAll(".defs li").forEach((li,i)=>{const ok=li.querySelector(".fd.ok");if(!ok)return;
+    const term=li.querySelector(".term").textContent;const txt=ok.textContent.replace(/^📌[^«]*/,"");
+    ALL.push({id:"d"+n+"_"+i,blk:b.id,bt,lv,kind:"d",q:"¿Cómo define la diapositiva: «"+term+"»?",a:'<p class="formal">'+txt+"</p>",src,title:term})})});
+st.fc=st.fc||{bad:{}};
+let cfg={blk:"all",kind:"all",lv:"all"},deck=[],i=0,ok=0,ko=0,flipped=false;
+const blkOpts=[["all","Todos los bloques",""]].concat(blks.map(b=>[b.id,b.querySelector(".bn").textContent.replace("BLOQUE","Bloque"),b.querySelector(".bt").textContent]));
+function opts(el,list,key){el.innerHTML=list.map(([v,t,sm])=>`<button type="button" class="opt" data-v="${v}" aria-pressed="${cfg[key]===v}">${t}${sm?`<small>${sm}</small>`:""}</button>`).join("");
+  el.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{cfg[key]=b.dataset.v;el.querySelectorAll(".opt").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));count()})}
+function pool(){return ALL.filter(c=>(cfg.blk==="all"||c.blk===cfg.blk)&&(cfg.kind==="all"||c.kind===cfg.kind)&&(cfg.lv==="all"||(cfg.lv==="bad"?st.fc.bad[c.id]:c.lv===cfg.lv)))}
+function count(){const n=pool().length;$("fcGo").textContent=n?"Empezar · "+n+" tarjetas":"No hay tarjetas con esa elección";$("fcGo").disabled=!n}
+function setup(){opts($("oBlk"),blkOpts,"blk");
+  opts($("oKind"),[["all","Todo","preguntas + definiciones"],["q","❓ Preguntas de cada concepto",""],["d","📌 Definiciones de la diapositiva","las del examen"]],"kind");
+  const nb=Object.keys(st.fc.bad).length;
+  opts($("oLv"),[["all","Todas",""],["1","🔴 Solo imprescindibles",""],["bad","❌ Solo las que fallé",nb+" guardadas"]],"lv");count();
+  sinEmo($("fcSetup"));$("fcSetup").hidden=false;$("fcPlay").hidden=true;$("fcPlay").style.display="none";$("fcEnd").hidden=true}
+function open(){fc.hidden=false;document.body.style.overflow="hidden";setup()}
+function close(){fc.hidden=true;document.body.style.overflow=""}
+$("fcOpen").onclick=open;$("fcOpen2").onclick=open;$("fcClose").onclick=close;
+document.addEventListener("keydown",e=>{if(fc.hidden)return;if(e.key==="Escape")close()});
+function shuffle(a){for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a}
+function start(list){deck=shuffle(list.slice());i=0;ok=0;ko=0;$("fcSetup").hidden=true;$("fcEnd").hidden=true;$("fcPlay").hidden=false;$("fcPlay").style.display="contents";show()}
+$("fcGo").onclick=()=>start(pool());
+function show(){const c=deck[i];flipped=false;$("card3").classList.remove("flip");$("fcFlip").hidden=false;$("fcBtns").hidden=true;
+  $("ffront").style.setProperty("--cc",LVC[c.lv]);
+  $("ffront").innerHTML=`<span class="kind">${c.kind==="d"?"📌 Definición de la diapositiva":"❓ Pregunta"} · ${c.bt}</span><span class="bulb" aria-hidden="true"></span><span class="qq">${c.q}</span><span class="hint">Piensa la respuesta (o dila en voz alta) y toca para encender la luz</span>`;
+  $("fback").innerHTML=`<span class="kind">💡 Respuesta · ${c.title}</span><div class="ans">${c.a}</div><span class="src">${c.src}</span>`;
+  $("fcN").textContent="Tarjeta "+(i+1)+" de "+deck.length;$("fcS").textContent="✅ "+ok+" · ❌ "+ko;
+  $("fcG").style.width=(ok/deck.length*100)+"%";$("fcR").style.width=(ko/deck.length*100)+"%";sinEmo($("ffront"));sinEmo($("fback"));sinEmo($("fcS"))}
+function flip(){flipped=!flipped;$("card3").classList.toggle("flip",flipped);if(flipped){$("fcFlip").hidden=true;$("fcBtns").hidden=false}}
+$("card3").onclick=e=>{if(e.target.closest("a"))return;flip()};$("card3").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();flip()}};
+$("fcFlip").onclick=flip;
+function answer(good){const c=deck[i];if(good){ok++;delete st.fc.bad[c.id]}else{ko++;st.fc.bad[c.id]=1}save();i++;if(i<deck.length)show();else end()}
+$("fcSi").onclick=()=>answer(true);$("fcNo").onclick=()=>answer(false);
+function end(){$("fcPlay").hidden=true;$("fcPlay").style.display="none";const pct=Math.round(ok/deck.length*100);const fails=deck.filter(c=>st.fc.bad[c.id]);
+  const msg=pct>=90?"Nítido: lo tienes dominado.":pct>=70?"Bien. Repasa las que fallaste.":pct>=50?"Vas bien: repite las falladas.":"Toca repasar este bloque y volver a intentarlo.";
+  $("fcEnd").innerHTML=`<span class="kind" style="font-family:var(--f-mono);color:var(--muted)">RESULTADO</span><span class="score">${ok}/${deck.length}</span><p style="margin:0;font-weight:700">${msg}</p>`+
+   (fails.length?`<button type="button" class="go" id="fcRe">🔁 Repetir las ${fails.length} que fallé</button>`:"")+`<button type="button" class="opt" id="fcAgain" style="text-align:center">🃏 Elegir otras tarjetas</button><button type="button" class="opt" id="fcBack" style="text-align:center">Volver al repaso</button>`;
+  sinEmo($("fcEnd"));$("fcEnd").hidden=false;if(fails.length)$("fcRe").onclick=()=>start(fails);$("fcAgain").onclick=setup;$("fcBack").onclick=close}
+})();
+
+</script>
+
+<script src="../../assets/especimen.js"></script>
+<script src="../../assets/repaso.js"></script>
+</body>
+</html>

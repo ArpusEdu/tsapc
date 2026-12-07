@@ -447,25 +447,35 @@
       "diapositivas": "2-106"
     },
     {
+      "id": "gest-examen-tema3",
+      "tipo": "examen",
+      "asig": "gest",
+      "titulo": "Examen · Tema 3 de Gestión de muestras: la documentación en el laboratorio",
+      "unidad": "gest3",
+      "fecha": "2026-12-10",
+      "hora": null,
+      "nota": "En horario de clase. Entra el tema 3."
+    },
+    {
       "id": "bio-examen-diciembre",
       "tipo": "examen",
       "asig": "bio",
-      "titulo": "Examen · Unidad 3 de Biología molecular: ácidos nucleicos",
+      "titulo": "Examen · Temas 4 y 5 de Biología molecular: ácidos nucleicos y su extracción y purificación",
       "unidad": "bio3",
       "diapositivas": "6-110",
       "fecha": "2026-12-14",
       "hora": null,
-      "nota": "En horario de clase (lunes, 18:00). Entra solo la unidad 3."
+      "nota": "En horario de clase (lunes, 18:00). Entran los temas 4 y 5: ácidos nucleicos (Bio 3) y extracción y purificación de ácidos nucleicos (Bio 4)."
     },
     {
       "id": "ipe-examen-nomina",
       "tipo": "examen",
       "asig": "ipe",
-      "titulo": "Examen · Nómina",
+      "titulo": "Examen · Temas 10 y 11: la relación laboral y el contrato de trabajo",
+      "unidad": "ipe-tema10",
       "fecha": "2026-12-15",
       "hora": null,
-      "provisional": true,
-      "nota": "Fecha provisional, puede cambiar. Si los puntos 2 y 3 no entraron el 17 de noviembre, entran aquí."
+      "nota": "En horario de clase. Entran los temas 10 (la relación laboral) y 11 (el contrato de trabajo)."
     },
     {
       "id": "ipe-examen-seguridad-social",

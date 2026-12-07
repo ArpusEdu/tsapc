@@ -1,0 +1,20 @@
+{
+ "titulo": "Bio 4 · Extracción y purificación de ácidos nucleicos",
+ "eyebrow": "🧬 Biología molecular · Tema 5",
+ "h1": "Repaso: extracción y purificación de ácidos nucleicos",
+ "clave": "bio4-repaso-v1",
+ "examen": { "em": "🧬", "asig": "Biología molecular", "examen": "Tema 5", "id": "bio4" },
+ "bloques": [
+  ["Dónde están los ácidos nucleicos y para qué extraerlos", 2, 5],
+  ["Pretratamiento: sangre y cultivos celulares", 6, 14],
+  ["Pretratamiento: tejidos y otras muestras", 15, 23],
+  ["Extracción: la lisis celular", 24, 34],
+  ["Purificación con solventes orgánicos y con sales", 36, 49],
+  ["Purificación por cromatografía", 50, 64],
+  ["Esferas magnéticas y automatización", 65, 71],
+  ["Calidad: integridad, pureza y concentración", 73, 89],
+  ["Almacenamiento y trazabilidad", 91, 93]
+ ],
+ "saltar": [1, 35, 69, 72, 90],
+ "quitar": ["Cromatografía intercambio iónico [(]"]
+}

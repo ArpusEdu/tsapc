@@ -1,0 +1,130 @@
+{
+ "unidad": "ipe-tema11",
+ "titulo": "IPE · Tema 11 · El contrato de trabajo",
+ "eyebrow": "🦺 IPE 1 · Tema 11",
+ "h1": "Repaso: el contrato de trabajo",
+ "sub": "Las diapositivas de la profe, tal cual y en orden · 3 bloques · 13 conceptos",
+ "clave": "ipe11-repaso-v1",
+ "examen": {
+  "em": "🦺",
+  "asig": "IPE 1",
+  "examen": "Tema 11",
+  "id": "ipe11",
+  "fecha": null
+ },
+ "simulacro": null,
+ "bloques": [
+  {
+   "titulo": "El contrato de trabajo",
+   "conceptos": [
+    {
+     "titulo": "11. El contrato de trabajo",
+     "lv": 2,
+     "fuente": "Diapositiva 1",
+     "prof": "<p>11. El contrato de trabajo:</p><p>modalidades y características</p><p>Aprenderás a leer un contrato y a justificar qué modalidad encaja en cada situación.</p><p>Introducción</p>",
+     "imgs": [
+      {
+       "src": "img/d001-1.jpg",
+       "alt": "Imagen de la diapositiva 1"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 1 (11. El contrato de trabajo)?"
+    },
+    {
+     "titulo": "1. El contrato de trabajo",
+     "lv": 2,
+     "fuente": "Diapositiva 2",
+     "prof": "<p>1. El contrato de trabajo</p><p>1.1. Quién firma y qué se acuerda</p><p>Es el acuerdo entre dos partes por el que una de ellas, la persona trabajadora, se compromete a prestar determinados servicios por cuenta ajena bajo la dirección de la empresa, y recibe a cambio una retribución.</p><div class=\"tw\"><table><tbody><tr><td>Persona trabajadora</td><td>Presta servicios voluntariamente, bajo la organización de la empresa, a cambio de un salario.</td></tr><tr><td>Empresa</td><td>Organiza el trabajo y paga la retribución. Puede ser una persona física o jurídica, entre otras formas.</td></tr><tr><td>Capacidad</td><td>Desde los 18 años. Entre 16 y 17 años, con emancipación o con el consentimiento o autorización que corresponda.</td></tr><tr><td>Elementos básicos</td><td>Consentimiento de las partes, objeto lícito y determinado, y causa del acuerdo.</td></tr></tbody></table></div>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 2 (1. El contrato de trabajo)?"
+    },
+    {
+     "titulo": "1. El contrato de trabajo",
+     "lv": 2,
+     "fuente": "Diapositiva 3",
+     "prof": "<p>1. El contrato de trabajo</p><p>1.2. Forma y cláusulas del contrato</p><div class=\"tw\"><table><tbody><tr><td>Forma escrita</td><td>Es obligatoria cuando la ley lo exige. Entre otros, en los contratos a tiempo parcial, fijos-discontinuos y formativos. Cualquiera de las partes puede pedir que el contrato se ponga por escrito.</td></tr><tr><td>Si falta la forma escrita</td><td>Si era obligatoria, se presume que el contrato es indefinido y a jornada completa, salvo prueba en contrario sobre su duración o el carácter parcial de la jornada.</td></tr><tr><td>Información esencial</td><td>Si esos datos no figuran en el contrato escrito, la empresa los comunica por escrito al inicio y cuando cambien, según los términos y plazos reglamentarios.</td></tr><tr><td>Cláusulas inválidas</td><td>Firmar una cláusula contraria a los derechos indisponibles del trabajador no la convierte en válida.</td></tr></tbody></table></div>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 3 (1. El contrato de trabajo)?"
+    },
+    {
+     "titulo": "1. El contrato de trabajo",
+     "lv": 2,
+     "fuente": "Diapositiva 4",
+     "prof": "<p>1. El contrato de trabajo</p><p>1.3. Qué revisar antes de firmar</p><div class=\"tw\"><table><tbody><tr><td>Puesto y centro</td><td>Empresa, grupo profesional, funciones y lugar donde se trabaja.</td></tr><tr><td>Duración y prueba</td><td>Fecha de inicio, modalidad, causa si es temporal y periodo de prueba si se pacta.</td></tr><tr><td>Condiciones</td><td>Jornada y horario, salario bruto, vacaciones y convenio aplicable.</td></tr></tbody></table></div><p>Jornada ordinaria en Navarra</p><p>El máximo estatal general es de 40 horas semanales de trabajo efectivo de media anual. El convenio aplicable puede fijar una jornada inferior. Compárala con la jornada que figura en el contrato.</p>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 4 (1. El contrato de trabajo)?"
+    },
+    {
+     "titulo": "1. El contrato de trabajo",
+     "lv": 2,
+     "fuente": "Diapositiva 5",
+     "prof": "<p>1. El contrato de trabajo</p><p>1.4. El periodo de prueba</p><div class=\"tw\"><table><tbody><tr><td>Pacto escrito</td><td>Es opcional y debe constar por escrito. Es nulo si ya se hicieron las mismas funciones en esa empresa bajo cualquier modalidad contractual.</td></tr><tr><td>Límites generales</td><td>Hasta 6 meses para técnicos titulados y 2 para el resto (3 en empresas con menos de 25 personas para quienes no sean técnicos titulados).</td></tr><tr><td>Duración determinada</td><td>Hasta 1 mes si el contrato dura 6 meses o más. Si dura menos, el tope se reduce proporcionalmente.</td></tr><tr><td>Papel del convenio</td><td>Revisa el convenio aplicable. Un límite superior exige que el propio convenio lo justifique en los supuestos del art. 14.</td></tr><tr><td>Durante la prueba</td><td>Hay salario y alta en Seguridad Social desde el inicio. Cualquiera de las partes puede dar por terminada la relación, con las garantías legales.</td></tr></tbody></table></div>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 5 (1. El contrato de trabajo)?"
+    },
+    {
+     "titulo": "1. El contrato de trabajo",
+     "lv": 2,
+     "fuente": "Diapositiva 6",
+     "prof": "<p>1. El contrato de trabajo</p><p>Lee el contrato antes de firmar</p><p>Extracto de contrato · Ejemplo didáctico</p><p>Partes y puesto</p><p>Clínica Arga · Técnica superior en Higiene Bucodental</p><p>Inicio y duración</p><p>15 de enero de 2027 · Por tiempo indefinido</p><p>Jornada y horario</p><p>20 h semanales · Lunes a viernes, de 9:00 a 13:00</p><p>Salario y convenio</p><p>850 € brutos al mes</p><p>Periodo de prueba</p><p>Un mes. Antes tuviste un contrato aquí para las mismas funciones.</p><p>Antes de firmar</p><p>Si la jornada completa es de 40 h, ¿qué modalidad y jornada tienes?</p><p>¿Qué falta para comprobar el salario bruto anual?</p><p>¿Tiene validez ese periodo de prueba?</p><p>Ver modelos oficiales del SEPE</p>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 6 (1. El contrato de trabajo)?"
+    }
+   ]
+  },
+  {
+   "titulo": "Las modalidades del contrato",
+   "conceptos": [
+    {
+     "titulo": "Modalidades de un vistazo",
+     "lv": 2,
+     "fuente": "Diapositiva 7",
+     "prof": "<p>Modalidades de un vistazo</p><p>2. Las modalidades del contrato de trabajo</p><div class=\"tw\"><table><tbody><tr><td>Indefinido ordinario</td><td>La empresa cubre una necesidad estable y continuada. El contrato no fija una fecha de fin.</td></tr><tr><td>Fijo-discontinuo</td><td>También es indefinido. Se utiliza, entre otros supuestos, para trabajos estacionales o intermitentes.</td></tr><tr><td>Duración determinada</td><td>Permite cubrir una causa temporal concreta: circunstancias de la producción o sustitución.</td></tr><tr><td>Formativos</td><td>La finalidad es combinar trabajo y formación, o adquirir práctica profesional después de titularse.</td></tr></tbody></table></div>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 7 (Modalidades de un vistazo)?"
+    },
+    {
+     "titulo": "2.1. El contrato fijo-discontinuo",
+     "lv": 2,
+     "fuente": "Diapositiva 8",
+     "prof": "<p>2.1. El contrato fijo-discontinuo</p><p>2. Las modalidades del contrato de trabajo</p><div class=\"tw\"><table><tbody><tr><td>Cuándo encaja</td><td>Cuando la actividad es estacional o se repite de forma intermitente. La relación laboral se mantiene entre los periodos de actividad.</td></tr><tr><td>Forma</td><td>Por escrito. Debe recoger, entre otros datos, el periodo de actividad, la jornada y su distribución. La jornada y su distribución pueden ser estimadas.</td></tr><tr><td>Llamamiento</td><td>La empresa avisa de la reincorporación por escrito o por otro medio que deje constancia. Rigen los criterios del convenio o, en su defecto, del acuerdo de empresa.</td></tr></tbody></table></div><p>Ejemplo</p><p>Una empresa navarra de turismo contrata guías cada verano para las mismas visitas de temporada.</p>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 8 (2.1. El contrato fijo-discontinuo)?"
+    },
+    {
+     "titulo": "2.2. Los contratos temporales",
+     "lv": 2,
+     "fuente": "Diapositiva 9",
+     "prof": "<p>2.2. Los contratos temporales</p><p>2. Las modalidades del contrato de trabajo</p><div class=\"tw\"><table><tbody><tr><td>Producción Ocasional e imprevisible</td><td>Pico imprevisto u oscilación temporal de plantilla, incluidas las vacaciones. Hasta 6 meses, ampliables por convenio sectorial hasta 1 año.</td></tr><tr><td>Producción Ocasional y previsible</td><td>Necesidad puntual, breve y delimitada. Regla general: hasta 90 días no continuados por empresa y año natural. En el sector agrario y agroalimentario, 120 días.</td></tr><tr><td>Sustitución</td><td>Reserva de puesto, cobertura de una reducción de jornada o de una vacante durante la selección para un puesto fijo. En selección, máximo general de 3 meses o plazo inferior del convenio.</td></tr><tr><td>Causa y duración</td><td>El contrato debe identificar la causa concreta y su relación con la duración prevista. Si se sustituye a una persona, se identifica a quién y por qué.</td></tr></tbody></table></div>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 9 (2.2. Los contratos temporales)?"
+    },
+    {
+     "titulo": "2.3. Los contratos formativos",
+     "lv": 2,
+     "fuente": "Diapositiva 10",
+     "prof": "<p>2.3. Los contratos formativos</p><p>2. Las modalidades del contrato de trabajo</p><div class=\"tw\"><table><tbody><tr><td>Formación en alternancia</td><td>Combina trabajo remunerado y formación. Regla general: de 3 meses a 2 años. El trabajo efectivo ocupa como máximo el 65 % de la jornada de referencia el primer año y el 85 % el segundo. Sin periodo de prueba.</td></tr><tr><td>Obtención de práctica profesional</td><td>Para quien ya tiene la titulación exigida. Dentro de los 3 años posteriores a terminar los estudios (5 si tiene discapacidad). Regla general: de 6 meses a 1 año. Prueba máxima de 1 mes, salvo que el convenio fije menos.</td></tr><tr><td>En ambos</td><td>Contrato por escrito, plan formativo individual y tutorización. En práctica profesional, el puesto permite aplicar la formación adquirida.</td></tr></tbody></table></div>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 10 (2.3. Los contratos formativos)?"
+    },
+    {
+     "titulo": "2.4. La jornada a tiempo parcial",
+     "lv": 2,
+     "fuente": "Diapositiva 11",
+     "prof": "<p>2.4. La jornada a tiempo parcial</p><p>2. Las modalidades del contrato de trabajo</p><div class=\"tw\"><table><tbody><tr><td>Qué significa</td><td>Se trabajan menos horas que en un puesto comparable a tiempo completo. Puede combinarse, por ejemplo, con un contrato indefinido ordinario.</td></tr><tr><td>Forma escrita</td><td>El contrato indica el número de horas ordinarias y su distribución conforme al convenio. La empresa registra la jornada día a día.</td></tr><tr><td>Horas complementarias</td><td>El pacto exige al menos 10 h semanales en cómputo anual. Preaviso general de 3 días, salvo plazo inferior fijado en convenio.</td></tr><tr><td>Si se incumple el aviso</td><td>La persona puede rechazar esas horas sin consecuencias desfavorables. Si la empresa cancela horas ya asignadas, conserva la retribución por las horas canceladas.</td></tr></tbody></table></div>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 11 (2.4. La jornada a tiempo parcial)?"
+    }
+   ]
+  },
+  {
+   "titulo": "Casos prácticos y repaso",
+   "conceptos": [
+    {
+     "titulo": "¿Qué contrato encaja y por qué?",
+     "lv": 2,
+     "fuente": "Diapositiva 12",
+     "prof": "<p>¿Qué contrato encaja y por qué?</p><p>3. Casos prácticos</p><p>En cada caso, elige la modalidad y cita el dato que justifica tu respuesta.</p><div class=\"tw\"><table><tbody><tr><td>A. Clínica dental</td><td>Una clínica necesita una higienista todo el año, 20 h semanales. La jornada completa comparable es de 40 h.</td></tr><tr><td>B. Piscina municipal</td><td>El servicio de socorrismo vuelve cada verano, coincidiendo con la apertura de la piscina exterior.</td></tr><tr><td>C. Farmacia</td><td>La farmacia necesita un refuerzo durante dos semanas por un aumento imprevisto y temporal de pedidos.</td></tr><tr><td>D. Escuela infantil</td><td>Una educadora está de baja y tiene derecho a que se le reserve el puesto.</td></tr><tr><td>E. Laboratorio</td><td>Una técnica recién titulada trabajará con un plan formativo y tutoría para adquirir práctica vinculada a su título.</td></tr><tr><td>F. Centro deportivo</td><td>Un estudiante de FP combina su formación con trabajo remunerado vinculado al ciclo, con plan formativo y tutoría.</td></tr></tbody></table></div>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 12 (¿Qué contrato encaja y por qué?)?"
+    },
+    {
+     "titulo": "4. Repaso y fuentes",
+     "lv": 2,
+     "fuente": "Diapositiva 13",
+     "prof": "<p>4. Repaso y fuentes</p><p>Cierre de la tercera hora</p><p>Una feria sanitaria puntual de tres días, anunciada con meses de antelación, requiere refuerzo. ¿Qué contrato encaja?</p><p>Una clínica recurre a una ETT para incorporar personal y contrata a una empresa de limpieza. ¿Quién contrata al personal en cada caso?</p><p>Estatuto de los Trabajadores (arts. 8, 11, 12, 14, 15, 16 y 34)</p><p>Real Decreto-ley 39/2026 (cambios de noviembre)</p><p>Real Decreto 1065/2025 (contratos formativos)</p><p>REGCON Navarra (consulta de convenios colectivos)</p><p>SEPE (modelos de contrato)</p>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 13 (4. Repaso y fuentes)?"
+    }
+   ]
+  }
+ ]
+}

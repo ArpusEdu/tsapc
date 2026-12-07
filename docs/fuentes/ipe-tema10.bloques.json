@@ -1,0 +1,16 @@
+{
+ "titulo": "IPE · Tema 10 · La relación laboral",
+ "eyebrow": "🦺 IPE 1 · Tema 10",
+ "h1": "Repaso: la relación laboral",
+ "clave": "ipe10-repaso-v1",
+ "examen": { "em": "🦺", "asig": "IPE 1", "examen": "Tema 10", "id": "ipe10" },
+ "bloques": [
+  ["El trabajo y el derecho laboral", 2, 4],
+  ["El origen y el rango de las normas laborales", 5, 7],
+  ["Derechos y obligaciones individuales", 8, 8],
+  ["Los derechos colectivos", 9, 13],
+  ["Los poderes de la empresa", 14, 15],
+  ["Organismos que protegen a las personas trabajadoras", 16, 16]
+ ],
+ "saltar": [1]
+}

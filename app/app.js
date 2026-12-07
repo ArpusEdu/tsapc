@@ -98,7 +98,7 @@
   function insigniaExamen(u, n) {
     var ex = examenDe(u);
     if (!ex) return '<span class="insignia por-confirmar">Fecha por confirmar</span>';
-    var pasado = ex.due <= n;
+    var pasado = !L.sigue(ex, n);
     return (ex.provisional && !pasado ? provisional(ex) + " " : "") + '<span class="insignia' + (pasado ? " pasada" : "") + '">' + ico("calendario") + (pasado ? "Examen hecho · " + ex.date.getDate() + " " + L.MESES[ex.date.getMonth()].slice(0, 3) : "Examen · " + L.diaRelativo(ex.date, n).toLowerCase().replace(/^hoy$/, "hoy") + (ex.claseHora ? " · en tu hora de clase" : "")) + "</span>";
   }
   function progresoDe(u, conSesiones) {
@@ -742,7 +742,7 @@
       porta(s, S1.ab.toUpperCase(), u.length ? u.length + (u.length === 1 ? " unidad" : " unidades") + " · 1.º" : "pronto · 1.º", titulo(S1.nombre) + '<p class="sub">' + S1.completo + (pf ? " · " + esc(pf) : "") + "</p>") + "</header>";
     var evs = EVS.filter(function (e) { return e.s === s; });
     var fechas = '<section aria-labelledby="hLt"><div class="sec-cab"><h2 id="hLt">Fechas de ' + S1.nombre + "</h2></div>" + (evs.length ? '<ul class="lista-dia">' + evs.map(function (e) {
-      var pas = e.due <= n;
+      var pas = !L.sigue(e, n);
       return '<li data-subject="' + s + '" class="' + (pas ? "pasada" : "") + '"><span class="t">' + L.may(L.fechaLarga(e.date)) + '</span><span><b>' + esc(e.titulo) + "</b>" + (pas ? '<span class="sr"> (pasada)</span>' : "") + (e.provisional && !pas ? " " + provisional(e) : "") + (e.nota ? '<span class="ev-nota">' + esc(e.nota) + "</span>" : "") + "</span></li>";
     }).join("") + "</ul>" : '<p class="vacio-linea">' + ico("calendario") + "<span>Nada apuntado todavía.</span></p>") + "</section>";
     var cuerpo;

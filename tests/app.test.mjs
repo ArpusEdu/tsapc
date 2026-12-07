@@ -51,9 +51,11 @@ test("lo urgente: pendientes ordenados y sin tachados", () => {
 
 test("próximo examen: agenda y fechas de las unidades", () => {
   assert.equal(L.proximoExamen(EVS, D.UNIDADES, AG.horario, at("2026-11-03T17:00")).id, "bio-examen-citogenetica");
-  assert.equal(L.proximoExamen(EVS, D.UNIDADES, AG.horario, at("2026-11-04T17:00")).id, "lab-examen-u2");
+  /* el mismo día sigue siendo el próximo aunque ya haya empezado; al día siguiente, el siguiente */
+  assert.equal(L.proximoExamen(EVS, D.UNIDADES, AG.horario, at("2026-11-04T17:00")).id, "bio-examen-citogenetica");
+  assert.equal(L.proximoExamen(EVS, D.UNIDADES, AG.horario, at("2026-11-05T00:01")).id, "lab-examen-u2");
   /* después de la semana del 3 de noviembre, el siguiente que haya en el JSON (se lee, no se copia) */
-  const sig = EVS.filter((e) => (e.tipo === "examen" || e.tipo === "oral") && e.due > at("2026-11-09T12:00")).sort((a, b) => a.due - b.due)[0] || null;
+  const sig = EVS.filter((e) => (e.tipo === "examen" || e.tipo === "oral") && L.sigue(e, at("2026-11-09T12:00"))).sort((a, b) => a.due - b.due)[0] || null;
   const px = L.proximoExamen(EVS, D.UNIDADES, AG.horario, at("2026-11-09T12:00"));
   assert.equal(px ? px.id : null, sig ? sig.id : null);
   assert.equal(L.proximoExamen(EVS, D.UNIDADES, AG.horario, at("2027-06-30T23:00")), null);
@@ -114,8 +116,8 @@ test("calendario: festivos, rangos y fechas clave", () => {
   assert.equal(L.infoDia(AG.calendario, EVS, "2026-11-05").evs.length, 3);
 });
 
-test("datos: 15 unidades, ids de carpeta y bloques", () => {
-  assert.equal(D.UNIDADES.length, 15);
+test("datos: 19 unidades, ids de carpeta y bloques", () => {
+  assert.equal(D.UNIDADES.length, 19);
   const S = req("../assets/store.js");
   assert.deepEqual(D.UNIDADES.map((u) => u.id).sort(), [...S.UNIDADES].sort());
   for (const u of D.UNIDADES) {

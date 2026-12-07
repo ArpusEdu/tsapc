@@ -1,0 +1,12 @@
+{
+ "titulo": "IPE · Tema 11 · El contrato de trabajo",
+ "eyebrow": "🦺 IPE 1 · Tema 11",
+ "h1": "Repaso: el contrato de trabajo",
+ "clave": "ipe11-repaso-v1",
+ "examen": { "em": "🦺", "asig": "IPE 1", "examen": "Tema 11", "id": "ipe11" },
+ "bloques": [
+  ["El contrato de trabajo", 1, 6],
+  ["Las modalidades del contrato", 7, 11],
+  ["Casos prácticos y repaso", 12, 13]
+ ]
+}

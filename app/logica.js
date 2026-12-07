@@ -72,10 +72,14 @@
     }).filter(Boolean);
   }
 
+  /* sigue por delante: un examen u oral, hasta que acaba su día (el mismo día aún es «próximo»); una entrega, hasta su hora de cierre */
+  function sigue(e, n) {
+    return e.tipo === "examen" || e.tipo === "oral" ? clave(e.date) >= clave(n) : e.due > n;
+  }
   /* lo urgente: entregas, exámenes y orales que no han vencido y no están tachados, del más cercano al más lejano */
   function pendientes(evs, hechas, n) {
     hechas = hechas || {};
-    return evs.filter(function (e) { return e.due > n && !hechas[e.id]; }).sort(function (a, b) { return a.due - b.due; });
+    return evs.filter(function (e) { return sigue(e, n) && !hechas[e.id]; }).sort(function (a, b) { return a.due - b.due; });
   }
 
   /* próximo examen: los de la agenda y las fechas de examen de las unidades (sin repetir unidad) */
@@ -88,7 +92,7 @@
       lista.push({ id: "unidad-" + u.id, tipo: "examen", s: u.s, unidad: u.id, titulo: "Examen · " + u.tema, fecha: u.fecha, date: d,
         due: new Date(d.getFullYear(), d.getMonth(), d.getDate(), t[0], t[1]), claseHora: cs });
     });
-    return lista.filter(function (e) { return e.due > n; }).sort(function (a, b) { return a.due - b.due; })[0] || null;
+    return lista.filter(function (e) { return sigue(e, n); }).sort(function (a, b) { return a.due - b.due; })[0] || null;
   }
 
   /* «3 d 4 h», «2 h 05 min» (corta) o «02:05:09»; «cerrado» si ya pasó */
@@ -224,7 +228,7 @@
   }
 
   return { DIAS: DIAS, MESES: MESES, TIPO: TIPO, pad: pad, may: may, escapar: escapar, sid: sid, clave: clave, parseDia: parseDia, hm: hm, difDias: difDias,
-    ahoraDesde: ahoraDesde, reloj: reloj, inicioClase: inicioClase, prepararEventos: prepararEventos, pendientes: pendientes, proximoExamen: proximoExamen,
+    ahoraDesde: ahoraDesde, reloj: reloj, inicioClase: inicioClase, prepararEventos: prepararEventos, pendientes: pendientes, sigue: sigue, proximoExamen: proximoExamen,
     cuentaAtras: cuentaAtras, partes: partes, faltan: faltan, h12: h12, h12r: h12r, hora: hora, rango: rango, formatoValido: formatoValido, diaRelativo: diaRelativo, fechaLarga: fechaLarga,
     semana: semana, infoDia: infoDia, progreso: progreso, planta: planta, formaPlanta: formaPlanta, resumenHoy: resumenHoy, examenDeHoy: examenDeHoy, notaVisible: notaVisible,
     coleccionLimpia: coleccionLimpia, estampar: estampar, refrescar: refrescar, marcarVistas: marcarVistas, palidez: palidez, diapositiva: diapositiva };
