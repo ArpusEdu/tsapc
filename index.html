@@ -13,16 +13,14 @@ if(!/[?&]portada\b/.test(location.search)){var h=location.hash.slice(1);location
 <link rel="icon" href="assets/enfoque/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="assets/enfoque/apple-touch-icon-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Atkinson+Hyperlegible:wght@400;700&family=Caveat:wght@700&display=swap">
+<link rel="stylesheet" href="assets/fuentes.css">
 <style>
 /* Capítulos de color de la tinción: hematoxilina (portada), eosina (por preparar) y papel (pasados) */
 :root{
   --hema:#21124f; --hema-2:#35207a; --on-hema:#ffffff; --eosin:#ee4d84; --on-eosin:#1c0a1a;
   --paper:#f8f2e8; --ink:#1c1626; --muted:#5f5868; --line:#ddd3c3; --card:#fffdf9; --edge:#8c8476;
   --glass:#f1ebf5; --focus:#a91f55; --accent:#a91f55; --hema-b:#21124f; --hema-bi:#fff; --hema-bh:#35207a;
-  --f-display:"Young Serif",Georgia,"Times New Roman",serif; --f-body:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif; --f-hand:"Caveat","Segoe Script",cursive;
+  --f-display:"Fraunces",Georgia,"Times New Roman",serif; --f-body:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif; --f-hand:"Caveat","Segoe Script",cursive;
   --ease-out:cubic-bezier(.23,1,.32,1);
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
