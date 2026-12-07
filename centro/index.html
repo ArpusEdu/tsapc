@@ -699,14 +699,18 @@ var UNITS = {
   fisio2:{s:'fisio',code:'Fisio 2',t:'Tejidos',st:'scope',path:'fisio2/',blocks:['Histología: conceptos base','Tejido epitelial','Epitelio glandular','Tejido muscular','Tejido nervioso','Tejido conectivo: general y conjuntivo','Tejido adiposo','Tejido cartilaginoso','Tejido óseo y el hueso','Tejido sanguíneo','Tejido hematopoyético','Tejido linfático','Anatomía']},
   fisio3:{s:'fisio',code:'Fisio 3',t:'La patología',st:'heart',path:'fisio3/',blocks:['Los procesos patológicos y los agentes patógenos','Los factores patógenos','La célula: salud y lesión','Las respuestas celulares adaptativas','Nivel anatómico: la necrosis tisular','Las respuestas tisulares adaptativas','Procesos patológicos fundamentales y reparación','El estudio de los procesos patológicos','La enfermedad y su clasificación','El desarrollo de la enfermedad','El diagnóstico de la enfermedad','Diagnóstico por imagen y electrodiagnóstico','El tratamiento de la enfermedad']},
   fisio4:{s:'fisio',code:'Fisio 4',t:'Vascular y hemodinámica',st:'heart',path:'fisio4/',blocks:['El corazón','El sistema vascular','La sangre y la hemodinámica','Hemostasia y coagulación','Fisiopatología vascular: los vasos','Patologías obstructivas: aterosclerosis y trombosis','Embolias y accidentes cerebrovasculares','Fisiopatología cardiaca','Fisiopatología hemodinámica y de la coagulación','El aparato urinario: anatomía','El aparato urinario: fisiología','Fisiopatología urinaria']},
+  fisio5:{s:'fisio',code:'Fisio 5',t:'Neurológica y endocrina',st:'heart',path:'fisio5/',blocks:['El sistema nervioso y el impulso nervioso','El sistema nervioso central','El sistema nervioso periférico y el autónomo','Los sentidos','Fisiopatología del sistema nervioso: las manifestaciones','Las enfermedades del sistema nervioso','Las alteraciones de los sentidos y sensoriales','El sistema endocrino y la función endocrina','Las glándulas endocrinas: hipotálamo e hipófisis','Las glándulas endocrinas: tiroides, paratiroides y suprarrenales']},
   gest1:{s:'gest',code:'Gest 1',t:'Sector sanitario',st:'hospital',path:'gest1/',blocks:['Sistema sanitario y salud','Determinantes de la salud','Qué hace un sistema sanitario y cómo se organiza','Modelos sanitarios','El Sistema Nacional de Salud (SNS) en España','Organización asistencial y cartera de servicios','Deontología y bioética','Ley de Ordenación de las Profesiones Sanitarias (LOPS)','Economía de la salud y sostenibilidad','Calidad asistencial y evaluación']},
   gest2:{s:'gest',code:'Gest 2',t:'El laboratorio',st:'tubes',path:'gest2/',blocks:['TSLCB: qué hace y para qué','TSLCB: funciones profesionales, personales y sociales','TSLCB: áreas, puestos y ambiente profesional','TSLCB: objetivos','TSAPC (tu título): funciones','TSAPC: áreas, puestos, ambiente y calidad','TSAPC: objetivos (4 grupos)']},
   gest3:{s:'gest',code:'Gest 3',t:'La documentación',st:'hospital',path:'gest3/',blocks:['Recepción, registro y clasificación: la fase preanalítica','Las fases analítica y postanalítica','Sistemas informáticos y tipos de documentación','Los principios de la bioética','La legislación bioética','Protección de datos y autonomía del paciente','Historia clínica, registro y control en Anatomía Patológica','Presupuestos, suministros y almacén']},
+  ipe1:{s:'ipe',code:'IPE 1',t:'Prevención y salud laboral',st:'kit',path:'ipe-tema1/',blocks:['El trabajo y la salud','El marco normativo de la prevención de riesgos laborales','Los daños derivados del trabajo','Las técnicas de prevención y de protección','La señalización de los riesgos laborales']},
+  ipe02:{s:'ipe',code:'IPE 2',t:'Gestión de la prevención',st:'kit',path:'ipe-tema2/',blocks:['La gestión de la prevención en la empresa','La evaluación de riesgos laborales','La planificación de la acción preventiva y las herramientas para pymes','La participación y los organismos públicos','Las medidas de emergencia en la empresa','Reto profesional']},
   ipe2:{s:'ipe',code:'IPE 2',t:'Riesgos ambientales',st:'sound',path:'ipe2/',blocks:['Riesgos físicos: introducción','El ruido','Las vibraciones mecánicas','El ambiente térmico','Las radiaciones electromagnéticas','Los riesgos químicos','Los riesgos biológicos']},
   ipe4:{s:'ipe',code:'IPE 4',t:'Seguridad y ergonomía',st:'kit',path:'ipe-tema4/',blocks:['Condiciones de seguridad: los lugares de trabajo','Los equipos de trabajo','El riesgo eléctrico','Los incendios','Los riesgos ergonómicos','Los riesgos psicosociales']},
   ipe5:{s:'ipe',code:'IPE 5',t:'Primeros auxilios',st:'kit',path:'ipe-tema5/',blocks:['Los primeros auxilios','El triaje','El botiquín de primeros auxilios','El soporte vital básico','La actuación ante atragantamientos','Las hemorragias','Las quemaduras','Los traumatismos','Las heridas','La pérdida de consciencia']},
   ipe10:{s:'ipe',code:'IPE 10',t:'La relación laboral',st:'kit',path:'ipe-tema10/',blocks:['El trabajo y el derecho laboral','El origen y el rango de las normas laborales','Derechos y obligaciones individuales','Los derechos colectivos','Los poderes de la empresa','Organismos que protegen a las personas trabajadoras']},
   ipe11:{s:'ipe',code:'IPE 11',t:'El contrato de trabajo',st:'kit',path:'ipe-tema11/',blocks:['El contrato de trabajo','Las modalidades del contrato','Casos prácticos y repaso']},
+  ipe13:{s:'ipe',code:'IPE 13',t:'El salario y la nómina',st:'kit',path:'ipe-tema13/',blocks:['El salario','La nómina y los devengos','Las deducciones y la cotización a la Seguridad Social','El cálculo de las bases de cotización','La retención a cuenta del IRPF']},
   ing1:{s:'ing',code:'Inglés 1',t:'Units 1-2 · Verbs and Present',st:'hello',path:'ingles1/',blocks:['Unit 1: Regular and Irregular Verbs','Unit 2: Present Simple','Unit 2: Present Continuous','Unit 2: Present Perfect Simple','Unit 2: Present Perfect Continuous']}
 };
 Object.keys(UNITS).forEach(function(k){ UNITS[k].id=k; });
@@ -715,9 +719,9 @@ Object.keys(UNITS).forEach(function(k){ UNITS[k].id=k; });
 var ROOMS = {
   bio:  {name:'Biología Molecular', place:'Laboratorio de Biología Molecular', subs:['bio'], units:['bio1','bio2','bio3','bio4']},
   lab:  {name:'Técnicas de Laboratorio', place:'Laboratorio de Técnicas Generales', subs:['lab'], units:['lab1','lab2']},
-  fisio:{name:'Fisiopatología', place:'Aula de Fisiopatología', subs:['fisio'], units:['fisio1','fisio2','fisio3','fisio4']},
+  fisio:{name:'Fisiopatología', place:'Aula de Fisiopatología', subs:['fisio'], units:['fisio1','fisio2','fisio3','fisio4','fisio5']},
   gest: {name:'Gestión de Muestras', place:'Recepción de muestras', subs:['gest'], units:['gest1','gest2','gest3']},
-  ipe:  {name:'IPE I', place:'Sala de prevención', subs:['ipe'], units:['ipe2','ipe4','ipe5','ipe10','ipe11']},
+  ipe:  {name:'IPE I', place:'Sala de prevención', subs:['ipe'], units:['ipe1','ipe02','ipe2','ipe4','ipe5','ipe10','ipe11','ipe13']},
   ing:  {name:'Inglés', place:'Aula de idiomas', subs:['ing'], units:['ing1']},
   digi: {name:'Digitalización', place:'Sala de pantallas', subs:['digi'], units:[]},
   sost: {name:'Sostenibilidad', place:'Invernadero', subs:['sost'], units:[]}
@@ -1385,7 +1389,7 @@ function placeFocus(){
 function fromCtx(){ for(var i=stack.length-1;i>=0;i--){ if(stack[i]==='cyto') return 'cyto'; if(stack[i]==='room') return 'sala'; } return 'pasillo'; }
 
 /* ---------- el cuaderno es la app (../app/): cada página de la maqueta va a su pantalla ---------- */
-var A_APP = { ipe5: 'ipe-tema5', ipe10: 'ipe-tema10', ipe11: 'ipe-tema11', ing1: 'ingles1' };
+var A_APP = { ipe5: 'ipe-tema5', ipe10: 'ipe-tema10', ipe11: 'ipe-tema11', ipe1: 'ipe-tema1', ipe02: 'ipe-tema2', ipe13: 'ipe-tema13', ing1: 'ingles1' };
 function rutaApp(kind, arg) {
   if (kind === 'hoy') return '#/hoy';
   if (kind === 'horario') return '#/agenda';

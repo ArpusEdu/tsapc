@@ -1,0 +1,193 @@
+{
+ "unidad": "ipe-tema13",
+ "titulo": "IPE · Tema 13 · El salario y la nómina",
+ "eyebrow": "🦺 IPE 1 · Tema 13",
+ "h1": "Repaso: el salario y la nómina",
+ "sub": "Las diapositivas de la profe, tal cual y en orden · 5 bloques · 16 conceptos",
+ "clave": "ipe13-repaso-v1",
+ "examen": {
+  "em": "🦺",
+  "asig": "IPE 1",
+  "examen": "Tema 13",
+  "id": "ipe13",
+  "fecha": null
+ },
+ "simulacro": null,
+ "bloques": [
+  {
+   "titulo": "El salario",
+   "conceptos": [
+    {
+     "titulo": "1. El salario",
+     "lv": 2,
+     "fuente": "Diapositiva 3",
+     "prof": "<p>1. El salario</p><p>El salario es la totalidad de las percepciones económicas que reciben las personas trabajadoras, sin discriminación por razón de sexo, en dinero o en especie (productos o servicios), por el desempeño de un trabajo por cuenta ajena.</p><p>Retribuye:</p><ul><li>el trabajo efectivo.</li><li>los periodos de descanso computables como trabajo (días de descanso, vacaciones, permisos retribuidos, etc.).</li></ul><p>TIPOS DE SALARIO</p><p>En DINERO (retribución dineraria); pago de una cantidad en metálico, cheque o transferencia bancaria.</p><ul><li>En ESPECIE (retribución en especie) entrega de productos o servicios (uso de vivienda o de vehículo, seguros médicos, etc.), cuyo valor no puede superar el 30 % del total de retribuciones de la persona trabajadora.</li></ul>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 3 (1. El salario)?"
+    },
+    {
+     "titulo": "1. El salario",
+     "lv": 2,
+     "fuente": "Diapositiva 4",
+     "prof": "<p>1. El salario</p><p>ESTRUCTURA DEL SALARIO</p><p>DOS PAGAS EXTRAORDINARIAS al año por ley. Una en Navidad y la otra en el mes que se pacte. Se pueden prorratear cada mes.</p>",
+     "imgs": [
+      {
+       "src": "img/d004-1.jpg",
+       "alt": "Imagen de la diapositiva 4"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 4 (1. El salario)?"
+    },
+    {
+     "titulo": "1. El salario",
+     "lv": 2,
+     "fuente": "Diapositiva 5",
+     "prof": "<p>1. El salario</p><p>1.1. El salario mínimo interprofesional (SMI)</p><p>Es la cantidad mínima que debe percibir una persona trabajadora, como salario base por una jornada completa.</p><ul><li>SE APLICA a todos los sectores y ramas de actividad,</li><li>LO FIJA ANUALMENTE el Gobierno, previa consulta a las organizaciones sindicales y las asociaciones empresariales.</li><li>ES INEMBARGABLE para hacer frente a las deudas de la persona trabajadora.</li></ul><p>1.2. El fondo de Garantía Salarial (FOGASA)</p><ul><li>El FOGASA es un organismo que depende del Ministerio de Trabajo.</li><li>Por insolvencia o concurso de acreedores del empresario, GARANTIZA la percepción de un SALARIO, así como las INDEMNIZACIONES por despido o extinción de la relación laboral, pendientes de pago.</li></ul><p>Importante</p><p>Igualdad salarial</p><p>Todas las empresas deben contar con un REGISTRO de DATOS, SEPARADOS POR SEXO de los trabajadores que incluya</p><ul><li>el valor promedio de los sueldos reales (indicando salario base y complementos) por cada grupo profesional y puesto, incluidos los altos cargos.</li></ul>",
+     "imgs": [
+      {
+       "src": "img/d005-1.jpg",
+       "alt": "Imagen de la diapositiva 5"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 5 (1. El salario)?"
+    }
+   ]
+  },
+  {
+   "titulo": "La nómina y los devengos",
+   "conceptos": [
+    {
+     "titulo": "2. El recibo de salarios o nómina",
+     "lv": 2,
+     "fuente": "Diapositiva 6",
+     "prof": "<p>2. El recibo de salarios o nómina</p><p>Se ha de ajustar al modelo establecido por el Ministerio de Trabajo; no obstante, las empresas pueden implantar su propio modelo de nómina siempre que respete la información que exige el modelo oficial.</p>",
+     "imgs": [
+      {
+       "src": "img/d006-1.jpg",
+       "alt": "Imagen de la diapositiva 6"
+      },
+      {
+       "src": "img/d006-2.jpg",
+       "alt": "Imagen de la diapositiva 6"
+      },
+      {
+       "src": "img/d006-3.jpg",
+       "alt": "Imagen de la diapositiva 6"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 6 (2. El recibo de salarios o nómina)?"
+    },
+    {
+     "titulo": "3. Lo que se cobra: los DEVENGOS",
+     "lv": 2,
+     "fuente": "Diapositiva 7",
+     "prof": "<p>3. Lo que se cobra: los DEVENGOS</p><p>Son las cantidades, EN METÁLICO O EN ESPECIE, que percibe la persona trabajadora por diversos conceptos. Dentro de ellas cabe distinguir entre:</p><ul><li>PERCEPCIONES SALARIALES. Retribuyen el trabajo y las condiciones laborales, COTIZAN a la Seguridad Social y tributan en el IRPF.</li><li>PERCEPCIONES NO SALARIALES. Se perciben en función de determinadas circunstancias,</li></ul><p>pero no retribuyen ni el trabajo efectivo</p><p>ni los periodos de descanso.</p><div class=\"tw\"><table><tbody><tr><td>PERCEPCIONES SALARIALES</td></tr><tr><td>SALARIO BASE</td></tr><tr><td>COMPLEMENTOS SALARIALES Retribuyen determinadas circunstancias que no han sido valoradas al determinar el salario base. Se regulan en los convenios colectivoso en los contratosde trabajo.</td></tr><tr><td>DE VENCIMIENTO PERIÓDICO SUPERIORAL MES</td></tr><tr><td>SALARIO EN ESPECIEO RETRIBUCIÓN FLEXIBLE</td></tr></tbody></table></div><div class=\"tw\"><table><tbody><tr><td>PERCEPCIONES NO SALARIALES</td></tr><tr><td>INDEMNIZACIONESY SUPLIDOS Cantidades que se abonan por los gastos que la persona trabajadora realiza como consecuencia de la actividad laboral.</td></tr><tr><td>PRESTACIONES DELA SEGURIDAD SOCIAL</td></tr><tr><td>MEJORAS DE LA ACCIÓN PROTECTORA DE LA SEGURIDAD SOCIAL</td></tr><tr><td>INDEMNIZACIONES</td></tr><tr><td>OTRAS PERCEPCIONESNO SALARIALES</td></tr></tbody></table></div>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 7 (3. Lo que se cobra: los DEVENGOS)?"
+    },
+    {
+     "titulo": "3. Lo que se cobra: los DEVENGOS",
+     "lv": 2,
+     "fuente": "Diapositiva 8",
+     "prof": "<p>3. Lo que se cobra: los DEVENGOS</p><p>3.1. Las percepciones salariales</p><div class=\"tw\"><table><tbody><tr><td>SALARIO BASE</td><td>Según Convenio Colectivo para cada grupo profesional.</td></tr><tr><td>SALARIO EN ESPECIEO RETRIBUCIÓN FLEXIBLE</td><td>Consiste en la utilización, el consumo o la obtención, para fines particulares, de bienes, derechos o servicios de forma gratuita o por precio inferior al normal de mercado. Ejemplos de productos o servicios que se consideran salario en especie: Vivienda de empresa/Uso de coche de empresa/Vales o tiques restaurante/Seguro médico/Tarjetas de transporte público/Entrega de acciones.</td></tr><tr><td>COMPLEMENTOS SALARIALES</td><td>Complementos PERSONALES. Retribuyen conocimientos especiales (idiomas) o el complemento de antigüedad.</td></tr><tr><td></td><td>Complementos de PUESTO DE TRABAJO. No son consolidables, solo se perciben mientras se desempeña el puesto. Su cuantía según convenio colectivo. Pertenecen a este tipo, entre otros: Plus de penosidad, toxicidad, peligrosidad, turnicidad. Se perciben únicamente por los días trabajados en estas situaciones. Plus de disponibilidad, movilidad funcional, encargado de zona, residencia, expatriación, etc. Plus de nocturnidad. Se percibe por trabajar entre las 22:00 y las 6:00.</td></tr><tr><td></td><td>Complementos POR CANTIDAD O CALIDAD DEL TRABAJO. Plus de asistencia y puntualidad, incentivos, primas, comisiones, Horas extraordinarias, etc.</td></tr><tr><td>DE VENCIMIENTO PERIÓDICO SUPERIORAL MES</td><td>PAGAS EXTRAORDINARIAS. Como mínimo, 2 al año: en Navidad y otra en el mes que se pacte. Su importe según convenio, al menos 30 días de salario base o igual al SMI. PARTICIPACIÓN EN BENEFICIOS. Gratificación anual según los beneficios de la empresa, aunque se puede pactar cantidad fija con independencia de los beneficios obtenidos. BONUS. Bonificación anual de los objetivos marcados por la empresa.</td></tr></tbody></table></div>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 8 (3. Lo que se cobra: los DEVENGOS)?"
+    },
+    {
+     "titulo": "3. Lo que se cobra: los devengos",
+     "lv": 2,
+     "fuente": "Diapositiva 9",
+     "prof": "<p>3. Lo que se cobra: los devengos</p><p>3.2. Las percepciones no salariales</p><div class=\"tw\"><table><tbody><tr><td>IMDEMNIZACIONESY SUPLIDOS</td><td>GASTOS DE MANUTENCIÓN Y ESTANCIA EN VIAJES. DIETAS. PLUS DE TRANSPORTE URBANO Y DISTANCIA. Por gastos de desplazamiento diario desde su lugar de residencia hasta el centro habitual de trabajo. GASTOS DE LOCOMOCIÓN. Desplazamientos realizados en el coche del trabajador fuera del lugar habitual de trabajo. QUEBRANTO DE MONEDA. Se perciben para cubrir errores en cobros y pagos o pérdidas involuntarias. Por ejemplo: conductores de autobús, repartidores a domicilio, cajeros, etc. PLUS DE DESGASTE DE ÚTILES O HERRAMIENTAS (adquisición y desgaste de herramientas), PLUS DE ROPA DE TRABAJO (adquisición y mantenimiento de prendas de trabajo) y PLUS DE TELETRABAJO (gastos de conectividad, uso de equipos informáticos del trabajador, etc.).</td></tr><tr><td>PRESTACIONES DELA SEGURIDAD SOCIAL</td><td>Prestación por INCAPACIDAD TEMPORAL derivada de enfermedad o accidente y por DESEMPLEO PARCIAL O TEMPORAL por ERTE, La empresa las abona por “pago delegado”.</td></tr><tr><td>MEJORAS DE LA ACCIÓN PROTECTORA DE LA SEGURIDAD SOCIAL</td><td>Abonadas por la empresa para MEJORAR LAS PRESTACIONES DE LA SEGURIDAD SOCIAL por incapacidad temporal, nacimiento y cuidado de menor, riesgo durante el embarazo o lactancia natural, desempleo parcial o incapacidad permanente.</td></tr><tr><td>INDEMNIZACIONES</td><td>Por FALLECIMIENTOS, TRASLADOS, EXTINCIONES DEL CONTRATO O SUSPENSIONES, INDEMNIZACIONES POR LESIONES de accidentes debidos a incumplimientos de la empresa de sus obligaciones en materia de prevención de riesgos laborales.</td></tr><tr><td>OTRAS PERCEPCIONESNO SALARIALES</td><td>Destacan, entre otras, la tarjeta de transporte, el cheque guardería, el coste de educación de los hijos desde Infantil a Bachillerato y FP, etc.</td></tr></tbody></table></div>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 9 (3. Lo que se cobra: los devengos)?"
+    }
+   ]
+  },
+  {
+   "titulo": "Las deducciones y la cotización a la Seguridad Social",
+   "conceptos": [
+    {
+     "titulo": "4. Las deducciones: los descuentos en las nóminas",
+     "lv": 2,
+     "fuente": "Diapositiva 10",
+     "prof": "<p>4. Las deducciones: los descuentos en las nóminas</p><p>Para calcular el LÍQUIDO A PERCIBIR (Salario neto) de una persona trabajadora, al TOTAL DEVENGADO se les descuenta las DEDUCCIONES.</p><p>4.1. La cotización a la Seguridad Social y la retención a cuenta del IRPF</p><p>APORTACIONES DEL TRABAJADOR A LAS COTIZACIONES DE LA SEGURIDAD SOCIAL Y CONCEPTOS DE RECAUDACIÓN CONJUNTA.</p><p>Para calcularlo, a las bases de cotización se les aplicar los tipos de cotización.</p><p>RETENCIONES A CUENTA DEL IRPF.</p><p>Para calcularlo, a la base sujeta a retención se le aplicar el tipo de retención.</p>",
+     "imgs": [
+      {
+       "src": "img/d010-1.jpg",
+       "alt": "Imagen de la diapositiva 10"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 10 (4. Las deducciones: los descuentos en las nóminas)?"
+    },
+    {
+     "titulo": "4. Las deducciones: los descuentos en las nóminas",
+     "lv": 2,
+     "fuente": "Diapositiva 11",
+     "prof": "<p>4. Las deducciones: los descuentos en las nóminas</p><p>4.1. La cotización a la Seguridad Social y la retención a cuenta del IRPF</p><p>Contingencias protegidas por las cotizaciones a la Seguridad Social</p><p>Las APORTACIONES DEL TRABAJADOR A LAS COTIZACIONES DE LA SEGURIDAD SOCIAL Y CONCEPTOS DE RECAUDACIÓN CONJUNTA</p><p>Las personas trabajadoras y las empresas cotizan a la Seguridad Social para cubrir contingencias.</p><ul><li>INCAPACIDAD TEMPORAL: enfermedad común o accidente no laboral + enfermedad profesional o accidente de trabajo + Riesgo para el embarazo o la lactancia.</li><li>PENSIÓN de incapacidad permanente,</li><li>PRESTACIÓN POR nacimiento y cuidado de menor.</li><li>INDEMNIZACIONES Y PENSIONES por muerte y supervivencia (viudedad, etc)</li><li>PENSIÓN de Jubilación.</li></ul>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 11 (4. Las deducciones: los descuentos en las nóminas)?"
+    },
+    {
+     "titulo": "4. Las deducciones: los descuentos en las nóminas",
+     "lv": 2,
+     "fuente": "Diapositiva 12",
+     "prof": "<p>4. Las deducciones: los descuentos en las nóminas</p><p>4.1. La cotización a la Seguridad Social</p><div class=\"tw\"><table><tbody><tr><td>DEDUCCIONES POR APORTACIONES DEL TRABAJADOR A LAS COTIZACIONES DE LA SEGURIDAD SOCIAL Y CONCEPTOS DE RECAUDACIÓN CONJUNTA</td><td></td></tr><tr><td>CONTINGENCIAS COMUNES</td><td>A CARGO DE LAS PERSONAS TRABAJADORAS Y DE LAS EMPRESAS</td></tr><tr><td>MECANISMO DE EQUIDAD INTERGENERACIONAL (MEI) Sirve para garantizar las pensiones a largo plazo.</td><td></td></tr><tr><td>CONCEPTOS DE RECAUDACIÓN CONJUNTA DESEMPLEO FORMACIÓN PROFESIONAL</td><td></td></tr><tr><td>COTIZACIÓN ADICIONAL DE LAS HORAS EXTRAORDINARIAS ORDINARIAS Y POR FUERZA MAYOR</td><td></td></tr><tr><td>FONDO DE GARANTÍA SALARIAL(D, FP, FOGASA) ACCIDENTES DE TRABAJOY ENFERMEDADES PROFESIONALES (AT Y EP) corre a cargo exclusivo de la empresa</td><td>A CARGO EXCLUSIVO DE LAS EMPRESAS</td></tr></tbody></table></div><p>Conceptos para cotizar a la Seguridad Social.</p>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 12 (4. Las deducciones: los descuentos en las nóminas)?"
+    },
+    {
+     "titulo": "4. Las deducciones: los descuentos en las nóminas",
+     "lv": 2,
+     "fuente": "Diapositiva 13",
+     "prof": "<p>4. Las deducciones: los descuentos en las nóminas</p><p>4.1. La cotización a la Seguridad Social</p><p>Proceso del cálculo de la cotización (deducción). Los tipos de cotización.</p><div class=\"tw\"><table><tbody><tr><td>TIPOS DE COTIZACIÓN ( %) año 2025</td><td></td><td></td><td></td></tr><tr><td>CONCEPTO</td><td>EMPRESA</td><td>PERSONA TRABAJADORA</td><td>TOTAL</td></tr><tr><td>CONTINGENCIAS COMUNES</td><td>23,60</td><td>4,70</td><td>28,30</td></tr><tr><td>Mecanismo de Equidad Intergeneracional (MEI)</td><td>0,67</td><td>0,13</td><td>0,70</td></tr><tr><td>DESEMPLEO</td><td></td><td></td><td></td></tr><tr><td>Contratos indefinidos</td><td>5,50</td><td>1,55</td><td>7,05</td></tr><tr><td>Contrato de duración determinada</td><td>6,70</td><td>1,60</td><td>8,30</td></tr><tr><td>FORMACIÓN PROFESIONAL</td><td>0,60</td><td>0,10</td><td>0,70</td></tr><tr><td>HORAS EXTRAORDINARIAS de fuerza mayor</td><td>12,00</td><td>2,00</td><td>14,00</td></tr><tr><td>RESTO DE HORAS EXTRAORDINARIAS</td><td>23,60</td><td>4,70</td><td>28,30</td></tr><tr><td>FOGASA</td><td>0,20</td><td></td><td>0,20</td></tr><tr><td>ACCIDENTES DE TRABAJO Y ENFERMEDADES PROFESIONALES (AT y EP)</td><td>Tarifa de primas según la actividad económica de la empresa, conforme a la Clasificación Nacional de Actividades Económicas (CNAE).</td><td></td><td></td></tr></tbody></table></div>",
+     "imgs": [
+      {
+       "src": "img/d013-1.jpg",
+       "alt": "Imagen de la diapositiva 13"
+      }
+     ],
+     "q": "Sin mirar: ¿qué dice la diapositiva 13 (4. Las deducciones: los descuentos en las nóminas)?"
+    }
+   ]
+  },
+  {
+   "titulo": "El cálculo de las bases de cotización",
+   "conceptos": [
+    {
+     "titulo": "4. Las deducciones: los descuentos en las nóminas",
+     "lv": 2,
+     "fuente": "Diapositiva 14",
+     "prof": "<p>4. Las deducciones: los descuentos en las nóminas</p><p>El procedimiento para calcular las bases de cotización</p><p>4.2. El cálculo de las bases de cotización</p><div class=\"tw\"><table><tbody><tr><td>Grupo</td><td>Grupos profesionales</td><td>Bases mínimas</td><td>Bases máximas</td></tr><tr><td>1</td><td>Ingenieros y licenciados</td><td>1759,50 €/mes</td><td>4720,50</td></tr><tr><td>2</td><td>Ingenieros técnicos, peritos y ayudantes titulados</td><td>1459,20 €/mes</td><td>4720,50</td></tr><tr><td>3</td><td>Jefes administrativos y de taller</td><td>1269,30 €/mes</td><td>4720,50</td></tr><tr><td>4</td><td>Ayudantes no titulados</td><td>1260,00 €/mes</td><td>4720,50</td></tr><tr><td>5</td><td>Oficiales administrativos</td><td>1260,00 €/mes</td><td>4720,50</td></tr><tr><td>6</td><td>Subalternos</td><td>1260,00 €/mes</td><td>4720,50</td></tr><tr><td>7</td><td>Auxiliares administrativos</td><td>1260,00 €/mes</td><td>4720,50</td></tr><tr><td>8</td><td>Oficiales de primera y segunda</td><td>42 €/día</td><td>157,35</td></tr><tr><td>9</td><td>Oficiales de tercera y especialistas</td><td>42 €/día</td><td>157,35</td></tr><tr><td>10</td><td>Peones</td><td>42 €/día</td><td>157,35</td></tr><tr><td>11</td><td>Trabajadores menores de dieciocho años, cualquiera que sea su grupo profesional</td><td>42 €/día</td><td>157,35</td></tr></tbody></table></div><p>La Seguridad Social establece MÍNIMOS Y MÁXIMOS de cotización según el GRUPO PROFESIONAL de los trabajadores.</p><ul><li>Grupos del 1 al 7 …………….Bases de cotización mensuales (30 días todos los meses).</li><li>Grupos del 8 al 11 …………Bases de cotización diarias (por los días naturales que tenga el mes: 28, 29, 30, o 31).</li></ul><p>* La cuantía de las BASES DE COTIZACIÓN POR CONTINGENCIAS PROFESIONALES, no tiene en cuenta el grupo de cotización del trabajador, no podrá ser superior al tope máximo (4720,50 €/mes), ni inferior al tope mínimo vigente; (1759,50 €/mes).</p>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 14 (4. Las deducciones: los descuentos en las nóminas)?"
+    },
+    {
+     "titulo": "4. Las deducciones: los descuentos en las nóminas",
+     "lv": 2,
+     "fuente": "Diapositiva 15",
+     "prof": "<p>4. Las deducciones: los descuentos en las nóminas</p><p>El procedimiento para calcular las bases de cotización</p><p>4.2. El cálculo de las bases de cotización</p><div class=\"tw\"><table><tbody><tr><td>BASE DE COTIZACIÓN POR CONTINGENCIAS COMUNES (BCCC)</td><td>Base de cotización MENSUAL (grupos de cotización 1 a 7)</td><td>SE SUMAN los devengos salariales del mes de la cotización, excluidos los conceptos no computables y las horas extraordinarias. SE SUMA la parte proporcional mensual de las pagas extras (lo mismo si hay percepciones salariales no mensuales) de la siguiente forma: 3) SE COMPRUEBA que la base de cotización esté entre el mínimo y del máximo del grupo profesional, grupos del 1 al 7 (Tabla 13.4). Si la base calculada es Inferior a la mínima, se cotizará por la mínima de ese grupo profesional; Superior a la máxima, se cotizará por la máxima de ese grupo profesional.</td></tr><tr><td></td><td>Base de cotización DIARIA (salario diario, grupos 8 a 11)</td><td>SE SUMAN, por días, los devengos salariales, se excluyen los conceptos no computables y las horas extraordinarias. SE SUMA la parte proporcional diaria de las pagas extras (lo mismo si hay percepciones salariales no mensuales) de la siguiente forma: 3) SE COMPRUEBA igual que Base cotización mensual, grupos del 8 al 11 (Tabla 13.4) 4) SE MULTIPLICA la base diaria de cotización por los días del mes de que se trate (28, 29, 30 o 31).</td></tr></tbody></table></div><p>Importe anual estimado de las pagas extraordinarias /12</p><p>Importe anual estimado de las pagas extraordinarias /365 o 366</p>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 15 (4. Las deducciones: los descuentos en las nóminas)?"
+    },
+    {
+     "titulo": "4. Las deducciones: los descuentos en las nóminas",
+     "lv": 2,
+     "fuente": "Diapositiva 16",
+     "prof": "<p>4. Las deducciones: los descuentos en las nóminas</p><p>El procedimiento para calcular las bases de cotización</p><p>4.2. El cálculo de las bases de cotización</p><div class=\"tw\"><table><tbody><tr><td>BASE DE COTIZACIÓNPOR CONTINGENCIAS PROFESIONALES Y CONCEPTOS DE RECAUDACIÓN CONJUNTA (BCCP)</td><td>SE SUMA el importe de las horas extraordinarias de ese mes a la base de contingencias comunes que se ha calculado. 2) SE COMPRUEBA que la base está comprendida dentro del tope mínimo y tope máximo de cotización establecidos para los grupos del 1 al 11 (Tabla 13.5).</td></tr><tr><td>COTIZACIÓN ADICIONAL DE LAS HORAS EXTRAORDINARIAS</td><td></td></tr></tbody></table></div><p>Base cotización contingencias profesionales</p><p>=</p><p>BASE COTIZACIÓN CONTINGENCIAS COMUNES + HORAS EXTRAS del mes</p><p>Base cotización adicional por horas extras</p><p>=</p><p>IMPORTE HORAS EXTRAS DEL MES</p>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 16 (4. Las deducciones: los descuentos en las nóminas)?"
+    },
+    {
+     "titulo": "4. Las deducciones: los descuentos en las nóminas",
+     "lv": 2,
+     "fuente": "Diapositiva 17",
+     "prof": "<p>4. Las deducciones: los descuentos en las nóminas</p><ul><li>Las percepciones que no se incluyen en la base de cotización</li></ul><p>Conceptos excluidos de la base de cotización y límites exentos de cotización:</p><p>4.2. El cálculo de las bases de cotización</p><div class=\"tw\"><table><tbody><tr><td>CONCEPTO</td><td></td><td>IMPORTE EXENTO</td><td>IMPORTE COMPUTABLE</td></tr><tr><td>GASTOS DE MANUTENCIÓNY ESTANCIA</td><td>Gastos de estancia.</td><td>Importe justificado.</td><td></td></tr><tr><td></td><td>Gastos de manutención.</td><td>Importe establecido por la Agencia Tributaria.</td><td>Exceso de esas cantidades.</td></tr><tr><td>GASTOS DE LOCOMOCIÓN</td><td>Según factura.</td><td>Importe justificado.</td><td>Exceso de ese importe.</td></tr><tr><td></td><td>Sin factura.</td><td>0,26 € por cada kilómetro recorrido.</td><td>Exceso de ese importe.</td></tr><tr><td>INDEMNIZACIONES POR FALLECIMIENTO,TRASLADOS Y SUSPENSIONES</td><td></td><td>Importe establecido en el Estatuto de los Trabajadores.</td><td>Exceso sobre el importe legal.</td></tr><tr><td>PRESTACIONES DE LA SEGURIDAD SOCIALY SUS MEJORAS</td><td></td><td>Importe legal.</td><td></td></tr></tbody></table></div>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 17 (4. Las deducciones: los descuentos en las nóminas)?"
+    }
+   ]
+  },
+  {
+   "titulo": "La retención a cuenta del IRPF",
+   "conceptos": [
+    {
+     "titulo": "4. Las deducciones: los descuentos en las nóminas",
+     "lv": 2,
+     "fuente": "Diapositiva 18",
+     "prof": "<p>4. Las deducciones: los descuentos en las nóminas</p><p>Las empresas están obligadas a efectuar RETENCIONES A CUENTA DEL IRPF sobre las retribuciones que abonen al personal, descontando el importe en la nómina.</p><p>Las retenciones se practican sobre los rendimientos íntegros del trabajador, excepto sobre:</p><p>4.4. El cálculo de la base sujeta a retención del IRPF</p><p>Las retenciones se practican sobre los rendimientos íntegros del trabajador,</p><p>Excepto:</p><p>a. Los gastos de LOCOMOCIÓN, siempre que estén debidamente justificados.</p><p>b. Las asignaciones para GASTOS DE VIAJE Y ESTANCIA (DIETAS), siempre que no superen los límites establecidos en el reglamento del IRPF.</p><p>c. Las INDEMNIZACIONES POR FALLECIMIENTO.</p><p>d. Los GASTOS OCASIONADOS POR TRASLADOS del puesto de trabajo a un municipio distinto.</p><p>e. Las INDEMNIZACIONES POR TRASLADOS, SUSPENSIONES O EXTINCIÓN del contrato de trabajo que no superen los 180 000 €.</p><p>f. PERCEPCIONES EN ESPECIE en los siguientes supuestos:</p><ul><li>Tiques restaurante hasta 11 €/día hábil.</li><li>Seguro médico hasta un límite de 500 €/año por cada asegurado o 1500 € si es discapacitado. El exceso sobre las citadas cuantías constituirá retribución en especie del trabajo.</li><li>Servicios educativos desde Educación Infantil hasta Bachillerato y FP abonados directamente por la empresa al centro educativo.</li><li>El cheque guardería sin límite de cantidad.</li><li>Tarjetas de transporte público colectivo hasta 1500 €/año.</li><li>Entrega de acciones por un importe de hasta 12 000 €.</li></ul>",
+     "q": "Sin mirar: ¿qué dice la diapositiva 18 (4. Las deducciones: los descuentos en las nóminas)?"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "titulo": "Fisio 5 · Fisiopatología neurológica y endocrina",
+ "eyebrow": "🫀 Fisiopatología · 5º examen",
+ "h1": "Repaso: fisiopatología neurológica y endocrina",
+ "clave": "fisio5-repaso-v1",
+ "examen": { "em": "🫀", "asig": "Fisiopatología", "examen": "5º examen", "id": "fisio5" },
+ "bloques": [
+  ["El sistema nervioso y el impulso nervioso", 2, 7],
+  ["El sistema nervioso central", 8, 14],
+  ["El sistema nervioso periférico y el autónomo", 15, 22],
+  ["Los sentidos", 23, 33],
+  ["Fisiopatología del sistema nervioso: las manifestaciones", 34, 38],
+  ["Las enfermedades del sistema nervioso", 39, 44],
+  ["Las alteraciones de los sentidos y sensoriales", 45, 48],
+  ["El sistema endocrino y la función endocrina", 49, 54],
+  ["Las glándulas endocrinas: hipotálamo e hipófisis", 55, 58],
+  ["Las glándulas endocrinas: tiroides, paratiroides y suprarrenales", 59, 65]
+ ],
+ "saltar": [1]
+}

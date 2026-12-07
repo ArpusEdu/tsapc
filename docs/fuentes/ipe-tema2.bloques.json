@@ -1,0 +1,17 @@
+{
+ "titulo": "IPE · Tema 2 · La gestión de la prevención de riesgos laborales",
+ "eyebrow": "🦺 IPE 1 · Tema 2",
+ "h1": "Repaso: la gestión de la prevención de riesgos laborales",
+ "clave": "ipe02-repaso-v1",
+ "examen": { "em": "🦺", "asig": "IPE 1", "examen": "Tema 2", "id": "ipe02" },
+ "bloques": [
+  ["La gestión de la prevención en la empresa", 2, 6],
+  ["La evaluación de riesgos laborales", 7, 10],
+  ["La planificación de la acción preventiva y las herramientas para pymes", 11, 12],
+  ["La participación y los organismos públicos", 13, 14],
+  ["Las medidas de emergencia en la empresa", 15, 20],
+  ["Reto profesional", 21, 23]
+ ],
+ "saltar": [1],
+ "quitar": ["^Transversales CFGS$", "^© McGraw Hill$"]
+}

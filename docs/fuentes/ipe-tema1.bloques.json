@@ -1,0 +1,16 @@
+{
+ "titulo": "IPE · Tema 1 · La prevención de riesgos laborales y la salud laboral",
+ "eyebrow": "🦺 IPE 1 · Tema 1",
+ "h1": "Repaso: la prevención de riesgos laborales y la salud laboral",
+ "clave": "ipe1-repaso-v1",
+ "examen": { "em": "🦺", "asig": "IPE 1", "examen": "Tema 1", "id": "ipe1" },
+ "bloques": [
+  ["El trabajo y la salud", 2, 5],
+  ["El marco normativo de la prevención de riesgos laborales", 6, 8],
+  ["Los daños derivados del trabajo", 9, 10],
+  ["Las técnicas de prevención y de protección", 11, 11],
+  ["La señalización de los riesgos laborales", 12, 12]
+ ],
+ "saltar": [1],
+ "quitar": ["^Transversales CFGS$", "^© McGraw Hill$"]
+}

@@ -471,6 +471,36 @@ var UNIDADES = [
   ]
  },
  {
+  "id": "fisio5",
+  "s": "fisio",
+  "codigo": "Fisio 5",
+  "titulo": "Neurológica y endocrina",
+  "examen": "5º examen",
+  "tema": "Unidad 5 · Fisiopatología neurológica y endocrina",
+  "fecha": null,
+  "pegatina": "corazon",
+  "repaso": {
+   "web": "fisio5/repaso/"
+  },
+  "extra": [],
+  "progreso": {
+   "clave": "fisio5-repaso-v1",
+   "total": 63
+  },
+  "bloques": [
+   "El sistema nervioso y el impulso nervioso",
+   "El sistema nervioso central",
+   "El sistema nervioso periférico y el autónomo",
+   "Los sentidos",
+   "Fisiopatología del sistema nervioso: las manifestaciones",
+   "Las enfermedades del sistema nervioso",
+   "Las alteraciones de los sentidos y sensoriales",
+   "El sistema endocrino y la función endocrina",
+   "Las glándulas endocrinas: hipotálamo e hipófisis",
+   "Las glándulas endocrinas: tiroides, paratiroides y suprarrenales"
+  ]
+ },
+ {
   "id": "gest1",
   "s": "gest",
   "codigo": "Gest 1",
@@ -577,6 +607,57 @@ var UNIDADES = [
    "Protección de datos y autonomía del paciente",
    "Historia clínica, registro y control en Anatomía Patológica",
    "Presupuestos, suministros y almacén"
+  ]
+ },
+ {
+  "id": "ipe-tema1",
+  "s": "ipe",
+  "codigo": "IPE · Tema 1",
+  "titulo": "Prevención y salud laboral",
+  "examen": "Tema 1",
+  "tema": "La prevención de riesgos laborales y la salud laboral",
+  "fecha": null,
+  "pegatina": "botiquin",
+  "repaso": {
+   "web": "ipe-tema1/repaso/"
+  },
+  "extra": [],
+  "progreso": {
+   "clave": "ipe1-repaso-v1",
+   "total": 11
+  },
+  "bloques": [
+   "El trabajo y la salud",
+   "El marco normativo de la prevención de riesgos laborales",
+   "Los daños derivados del trabajo",
+   "Las técnicas de prevención y de protección",
+   "La señalización de los riesgos laborales"
+  ]
+ },
+ {
+  "id": "ipe-tema2",
+  "s": "ipe",
+  "codigo": "IPE · Tema 2",
+  "titulo": "Gestión de la prevención",
+  "examen": "Tema 2",
+  "tema": "La gestión de la prevención de riesgos laborales",
+  "fecha": null,
+  "pegatina": "botiquin",
+  "repaso": {
+   "web": "ipe-tema2/repaso/"
+  },
+  "extra": [],
+  "progreso": {
+   "clave": "ipe02-repaso-v1",
+   "total": 22
+  },
+  "bloques": [
+   "La gestión de la prevención en la empresa",
+   "La evaluación de riesgos laborales",
+   "La planificación de la acción preventiva y las herramientas para pymes",
+   "La participación y los organismos públicos",
+   "Las medidas de emergencia en la empresa",
+   "Reto profesional"
   ]
  },
  {
@@ -740,6 +821,31 @@ var UNIDADES = [
    "El contrato de trabajo",
    "Las modalidades del contrato",
    "Casos prácticos y repaso"
+  ]
+ },
+ {
+  "id": "ipe-tema13",
+  "s": "ipe",
+  "codigo": "IPE · Tema 13",
+  "titulo": "El salario y la nómina",
+  "examen": "Tema 13",
+  "tema": "El salario y la nómina",
+  "fecha": null,
+  "pegatina": "botiquin",
+  "repaso": {
+   "web": "ipe-tema13/repaso/"
+  },
+  "extra": [],
+  "progreso": {
+   "clave": "ipe13-repaso-v1",
+   "total": 16
+  },
+  "bloques": [
+   "El salario",
+   "La nómina y los devengos",
+   "Las deducciones y la cotización a la Seguridad Social",
+   "El cálculo de las bases de cotización",
+   "La retención a cuenta del IRPF"
   ]
  },
  {

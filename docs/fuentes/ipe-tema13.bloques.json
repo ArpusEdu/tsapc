@@ -1,0 +1,16 @@
+{
+ "titulo": "IPE · Tema 13 · El salario y la nómina",
+ "eyebrow": "🦺 IPE 1 · Tema 13",
+ "h1": "Repaso: el salario y la nómina",
+ "clave": "ipe13-repaso-v1",
+ "examen": { "em": "🦺", "asig": "IPE 1", "examen": "Tema 13", "id": "ipe13" },
+ "bloques": [
+  ["El salario", 3, 5],
+  ["La nómina y los devengos", 6, 9],
+  ["Las deducciones y la cotización a la Seguridad Social", 10, 13],
+  ["El cálculo de las bases de cotización", 14, 17],
+  ["La retención a cuenta del IRPF", 18, 18]
+ ],
+ "saltar": [1, 2],
+ "quitar": ["^Transversales CFGS$", "^© McGraw Hill$"]
+}
