@@ -30,6 +30,7 @@ Contexto de producto: `PRODUCT.md`. Marca: `docs/enfoque/marca.md` (aprobada; ma
 - `extraer-preguntas.mjs` también genera en cada unidad el banco «Práctica de Enfoque» (`scripts/practica-enfoque.mjs`): huecos, relacionar y verdadero/falso hechos solo con frases literales de `prof`; `tests/preguntas.test.mjs` comprueba que cada trozo está tal cual.
 - Sesión de estudio: escribir `app/sesiones/<id>.json` con `profe.dice` vacío → `node scripts/copiar-profe.mjs <u> <id>` → `node scripts/registrar-sesiones.mjs <ids…>`.
 - Tras tocar archivos del SHELL: `node scripts/sw-version.mjs`.
+- Tras editar cualquier `<script>` en línea de una página: `node scripts/csp.mjs` para rehacer los hashes de la CSP (`--comprobar` solo comprueba); si no, falla `tests/seguridad.test.mjs`.
 - Siempre antes de dar algo por hecho: `node --test tests/` (todo en verde). GitHub las repite en cada push (`.github/workflows/pruebas.yml`).
 - Commits con el correo anónimo de GitHub (`git config user.email` ya lo tiene en este repo); nunca un correo personal.
 - `core.autocrlf=false`: los finales de línea CRLF rompen los tests y el hash del service worker.
