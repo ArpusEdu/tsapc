@@ -125,3 +125,44 @@ test("tus fechas y recordatorios van en la copia de seguridad (tsapc:v2)", () =>
   assert.equal(v2.personal.recordatorios[0].titulo, "Bata");
   assert.ok(!(L.AGENDA_KEY in copia.claves));
 });
+
+test(".ics: RFC 5545, CRLF, escapes, plegado a 75 octetos, día entero o con hora y uid estable", () => {
+  const largo = "Examen · " + "Técnicas generales de laboratorio, unidad 2; ".repeat(4);
+  const items = [
+    { uid: "lab-examen-u2@enfoque-tsapc", titulo: largo, fecha: "2026-12-31", nota: "En horario de clase, aula 3; traer bata" },
+    { uid: "fisio-infografia@enfoque-tsapc", titulo: "Fisiopatología · Infografía", fecha: "2026-12-14", hora: "23:59" },
+    { uid: "r1@enfoque-tsapc", titulo: "Tu recordatorio", fecha: "2026-12-10" },
+    { uid: "malo", titulo: "x", fecha: "2026-02-30" },
+  ];
+  const t = L.calendarioIcs(items, new Date(Date.UTC(2026, 11, 8, 10, 5, 9, 123)));
+  assert.ok(t.endsWith("END:VCALENDAR\r\n"));
+  assert.ok(!/[^\r]\n/.test(t), "solo CRLF");
+  const lineas = t.split("\r\n").slice(0, -1);
+  for (const l of lineas) assert.ok(Buffer.byteLength(l, "utf8") <= 75, "línea de más de 75 octetos: " + l);
+  const desplegado = t.replace(/\r\n /g, "");
+  assert.equal(lineas[0], "BEGIN:VCALENDAR"); assert.ok(lineas.includes("VERSION:2.0")); assert.ok(lineas.some((l) => l.startsWith("PRODID:")));
+  assert.equal((desplegado.match(/BEGIN:VEVENT/g) || []).length, 3, "la fecha imposible no entra");
+  assert.ok(desplegado.includes("DTSTAMP:20261208T100509Z"));
+  /* día entero: DTEND es el día siguiente (aquí, cambio de año) */
+  assert.ok(desplegado.includes("DTSTART;VALUE=DATE:20261231\r\nDTEND;VALUE=DATE:20270101"));
+  assert.ok(desplegado.includes("DTSTART:20261214T235900\r\n"));
+  assert.ok(desplegado.includes("UID:lab-examen-u2@enfoque-tsapc"));
+  assert.ok(desplegado.includes("SUMMARY:" + largo.replace(/,/g, "\\,").replace(/;/g, "\\;")));
+  assert.ok(desplegado.includes("DESCRIPTION:En horario de clase\\, aula 3\\; traer bata"));
+  assert.ok(/^ /m.test(t), "las líneas largas se pliegan");
+  /* plegar no parte una letra con tilde ni un emoji */
+  const raro = L.calendarioIcs([{ uid: "e", titulo: "ñ".repeat(60) + "🔬".repeat(10), fecha: "2026-12-10" }], new Date(0));
+  assert.ok(!raro.includes("\uFFFD") && Buffer.from(raro, "utf8").toString("utf8").replace(/\r\n /g, "").includes("ñ".repeat(60) + "🔬".repeat(10)));
+  assert.equal(L.calendarioIcs(items, new Date(0)), L.calendarioIcs(items, new Date(0)), "igual entrada, igual archivo");
+  assert.equal(L.icsTexto("a\\b\nc"), "a\\\\b\\nc");
+});
+
+test(".ics de lo que viene con tus fechas y recordatorios", () => {
+  const ex = AG.eventos.find((e) => e.tipo === "examen" && !e.hora);
+  const evs = L.prepararEventos(L.conFechas(AG, { [ex.id]: "2027-01-12" }));
+  const lista = L.proximas(evs, [{ id: "r1", titulo: "Llevar bata", fecha: "2026-12-10" }], new Date(2026, 11, 8, 12));
+  const t = L.calendarioIcs(lista.map((e) => ({ uid: e.id + "@enfoque-tsapc", titulo: e.titulo, fecha: e.fecha, hora: e.hora || null })), new Date(0)).replace(/\r\n /g, "");
+  assert.ok(t.includes("UID:" + ex.id + "@enfoque-tsapc\r\nDTSTAMP:19700101T000000Z\r\nDTSTART;VALUE=DATE:20270112"));
+  assert.ok(t.includes("UID:r1@enfoque-tsapc"));
+  assert.ok(!/DTSTART[^\r]*:2026(0|1[01])/.test(t), "nada pasado");
+});

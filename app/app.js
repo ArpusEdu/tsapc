@@ -756,7 +756,18 @@
       '<button type="submit" class="boton">Apuntar recordatorio</button></form></details>';
     return '<section class="tus-fechas" aria-labelledby="hTf"><div class="sec-cab"><h2 id="hTf" tabindex="-1">Lo que viene</h2><span class="mano">con tus cambios</span></div>' +
       '<p class="sub">¿Ha cambiado una fecha en clase? Corrígela aquí. Tus cambios y recordatorios se quedan en este móvil y van en tu copia de seguridad.</p>' +
-      (li ? '<ul class="lista-dia">' + li + "</ul>" : '<p class="vacio-linea">' + ico("calendario") + "<span>Nada apuntado por delante.</span></p>") + nuevo + "</section>";
+      (li ? '<ul class="lista-dia">' + li + "</ul>" : '<p class="vacio-linea">' + ico("calendario") + "<span>Nada apuntado por delante.</span></p>") + nuevo +
+      (li ? '<p class="ics-p"><button type="button" class="boton secundario" data-ics>' + ico("descargar") + 'Descargar para tu calendario (.ics)</button></p><p class="sub">Lo que viene, con tus cambios. Ábrelo en el móvil para añadirlo a tu calendario; si cambias algo, descárgalo otra vez.</p>' : "") + "</section>";
+  }
+  /* el .ics se hace aquí mismo (L.calendarioIcs) y se descarga con un Blob: no pasa por ningún servidor */
+  function descargarIcs() {
+    var items = L.proximas(EVS, misRecs(), ahora()).map(function (e) {
+      return { uid: e.id + "@enfoque-tsapc", titulo: (A[e.s] ? A[e.s].nombre + " · " : "") + e.titulo, fecha: e.fecha, hora: e.hora || null, nota: [e.nota || "", e.fechaAgenda ? "Fecha corregida por ti." : ""].join(" ").trim() };
+    });
+    var url = URL.createObjectURL(new Blob([L.calendarioIcs(items, new Date())], { type: "text/calendar;charset=utf-8" })), a = document.createElement("a");
+    a.href = url; a.download = "enfoque-fechas.ics"; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
+    decir("Descargado: " + items.length + (items.length === 1 ? " fecha." : " fechas."));
   }
 
   /* ================= ASIGNATURAS ================= */
@@ -1185,6 +1196,7 @@
     if (t.hasAttribute("data-pp")) return profeMarcar(t.getAttribute("data-pp"));
     if (t.hasAttribute("data-tengo")) { TANDA_MIN = +t.getAttribute("data-tengo"); repintarConFoco('[data-tengo="' + TANDA_MIN + '"]'); return decir(tandaAnuncio()); }
     if (t.hasAttribute("data-estima-borrar")) { var eb = t.getAttribute("data-estima-borrar"); if (ponerEstimacion(eb, null)) repintarConFoco('[data-estima="' + eb + '"] input'); return; }
+    if (t.hasAttribute("data-ics")) return descargarIcs();
     if (t.hasAttribute("data-fecha-quitar")) {
       var fq = misFechas(); delete fq[t.getAttribute("data-fecha-quitar")];
       if (!guardar("personal.fechas", fq)) { aviso("No se ha podido guardar. Tus fechas siguen como estaban.", "error"); return; }

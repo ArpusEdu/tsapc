@@ -1015,3 +1015,4 @@ html.ss-foco .pomo-mini{bottom:max(16px,env(safe-area-inset-bottom))}
 .rec-f{display:grid;gap:4px;max-width:32em;margin-top:var(--e-2)}
 .rec-f label{margin-top:var(--e-2);font-size:var(--t-sm);font-weight:700}
 .rec-f .boton{justify-self:start;margin-top:var(--e-3)}
+.tus-fechas .ics-p{margin-top:var(--e-4)}

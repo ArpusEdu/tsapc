@@ -314,11 +314,44 @@
       .sort(function (a, b) { return a.fecha < b.fecha ? -1 : a.fecha > b.fecha ? 1 : a.due - b.due; });
   }
 
+  /* ---------- calendario .ics (RFC 5545) para importarlo en el móvil ----------
+     items: [{ uid, titulo, fecha: "AAAA-MM-DD", hora?: "HH:MM", nota? }]. Sin hora, evento de día entero; con hora, a esa hora local.
+     Líneas terminadas en CRLF y plegadas a 75 octetos; comas, puntos y comas y barras escapados. El uid es estable: reimportar no inventa otro. */
+  function icsTexto(s) { return String(s == null ? "" : s).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n"); }
+  function plegar(linea) {
+    var out = [], cur = "", n = 0;
+    for (var i = 0; i < linea.length; i++) {
+      var c = linea.charAt(i), cc = linea.charCodeAt(i);
+      if (cc >= 0xd800 && cc <= 0xdbff && i + 1 < linea.length) c += linea.charAt(++i);   /* un emoji no se parte */
+      var b = c.length === 2 ? 4 : cc < 0x80 ? 1 : cc < 0x800 ? 2 : 3;
+      if (n + b > 75) { out.push(cur); cur = " "; n = 1; }
+      cur += c; n += b;
+    }
+    out.push(cur);
+    return out.join("\r\n");
+  }
+  function calendarioIcs(items, sello) {
+    var st = sello.toISOString().replace(/\.\d+/, "").replace(/[-:]/g, ""), ls = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Enfoque//Agenda//ES", "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:Enfoque"];
+    (items || []).forEach(function (it) {
+      if (!it || !it.uid || !diaValido(it.fecha)) return;
+      var f = it.fecha.replace(/-/g, ""), sig = parseDia(it.fecha); sig.setDate(sig.getDate() + 1);
+      ls.push("BEGIN:VEVENT", "UID:" + icsTexto(it.uid), "DTSTAMP:" + st);
+      if (it.hora && horaValida(it.hora)) ls.push("DTSTART:" + f + "T" + it.hora.replace(":", "") + "00");
+      else ls.push("DTSTART;VALUE=DATE:" + f, "DTEND;VALUE=DATE:" + clave(sig).replace(/-/g, ""));
+      ls.push("SUMMARY:" + icsTexto(it.titulo));
+      if (it.nota) ls.push("DESCRIPTION:" + icsTexto(it.nota));
+      ls.push("END:VEVENT");
+    });
+    ls.push("END:VCALENDAR");
+    return ls.map(plegar).join("\r\n") + "\r\n";
+  }
+
   return { DIAS: DIAS, MESES: MESES, TIPO: TIPO, pad: pad, may: may, escapar: escapar, sid: sid, clave: clave, parseDia: parseDia, hm: hm, difDias: difDias,
     ahoraDesde: ahoraDesde, reloj: reloj, inicioClase: inicioClase, prepararEventos: prepararEventos, pendientes: pendientes, sigue: sigue, proximoExamen: proximoExamen,
     cuentaAtras: cuentaAtras, partes: partes, faltan: faltan, h12: h12, h12r: h12r, hora: hora, rango: rango, formatoValido: formatoValido, diaRelativo: diaRelativo, fechaLarga: fechaLarga,
     semana: semana, infoDia: infoDia, progreso: progreso, planta: planta, formaPlanta: formaPlanta, resumenHoy: resumenHoy, examenDeHoy: examenDeHoy, notaVisible: notaVisible,
     coleccionLimpia: coleccionLimpia, estampar: estampar, refrescar: refrescar, marcarVistas: marcarVistas, palidez: palidez, diapositiva: diapositiva,
     AGENDA_KEY: AGENDA_KEY, diaValido: diaValido, agendaValida: agendaValida, elegirAgenda: elegirAgenda,
-    fechasLimpias: fechasLimpias, conFechas: conFechas, recordatoriosLimpios: recordatoriosLimpios, nuevoRecordatorio: nuevoRecordatorio, prepararRecordatorios: prepararRecordatorios, proximas: proximas };
+    fechasLimpias: fechasLimpias, conFechas: conFechas, recordatoriosLimpios: recordatoriosLimpios, nuevoRecordatorio: nuevoRecordatorio, prepararRecordatorios: prepararRecordatorios, proximas: proximas,
+    icsTexto: icsTexto, calendarioIcs: calendarioIcs };
 });
