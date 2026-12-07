@@ -43,7 +43,7 @@ const html = `<!doctype html>
 <title>Examen · ${esc(D.titulo)} · Enfoque</title>
 <meta name="description" content="Repaso para el examen de ${esc(D.asignatura)}: diapositivas ${esc(D.diapositivas)}.">
 <link rel="icon" href="../../assets/enfoque/favicon.svg" type="image/svg+xml">
-<script>try{var v=JSON.parse(localStorage.getItem("tsapc:v2")),t=v&&v.personal&&v.personal.prefs&&v.personal.prefs.tema;if(t==="papel"||t==="noche")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script src="../../assets/tema.js"></script>
 <link rel="stylesheet" href="../../assets/corte/tokens.css">
 <link rel="stylesheet" href="../../assets/corte/base.css">
 <style>
@@ -124,11 +124,7 @@ ${tarjetas.map((t) => "<details><summary>" + esc(t.frente) + "</summary><div>" +
 <section id="chuleta" class="chuleta"><h2>${esc(T.chuleta)}</h2><div class="caja"><ul>${D.chuleta.map((x) => "<li>" + esc(x) + "</li>").join("")}</ul></div>
 <p class="sub">${esc(T.chuletaSub)} Lo de la profe va tal cual; mapa, trucos, casos y chuleta son de Enfoque.</p></section>
 </main>
-<script>
-(function(){var b=document.getElementById("tapar"),s=document.getElementById("diapos");if(!b||!s)return;
-b.addEventListener("click",function(){var on=!s.classList.contains("tapado");s.classList.toggle("tapado",on);b.setAttribute("aria-pressed",String(on));b.textContent=on?"Destapar todo":"Tapar lo de la profe"});
-s.addEventListener("click",function(e){var p=e.target.closest(".profe");if(p&&s.classList.contains("tapado")){p.querySelectorAll(".profe-t,.defs").forEach(function(x){x.style.filter="none"})}});})();
-</script>
+<script src="../../assets/tapar.js"></script>
 <script src="../../assets/sw-register.js" defer></script>
 </body>
 </html>

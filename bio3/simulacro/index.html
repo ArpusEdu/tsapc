@@ -3,18 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<script>/* tema elegido en «Mi mesa» de la app, antes de pintar (sin parpadeo). Solo lee. */try{var v=JSON.parse(localStorage.getItem("tsapc:v2")),t=v&&v.personal&&v.personal.prefs&&v.personal.prefs.tema;if(t==="papel"||t==="noche")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script src="../../assets/tema.js"></script>
 <link rel="preload" href="../../assets/corte/fuentes/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/corte/fuentes/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/corte/tokens.css">
 <link rel="stylesheet" href="../../assets/corte/base.css">
 <link rel="stylesheet" href="../../assets/corte/componentes.css">
 <link rel="stylesheet" href="../../assets/simulacro-enfoque.css">
-<script>document.addEventListener("DOMContentLoaded",function(){var MCU=(location.pathname.replace(/index\.html$/,"").split("/").filter(Boolean).slice(-2)[0]||"");function mk(c){var a=document.createElement("a");a.className=c;a.href="../../app/#/unidad/"+encodeURIComponent(MCU);a.innerHTML='<svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-volver"/></svg>Volver a la unidad';return a}
-var M=document.querySelector("main")||document.body,top=mk("mc-back");M.insertBefore(top,M.firstChild);
-var f=mk("mc-back mc-float");f.setAttribute("aria-label","Volver a la unidad en la app");M.appendChild(f);
-function u(){f.classList.toggle("on",top.getBoundingClientRect().bottom<0)}addEventListener("scroll",u,{passive:true});u();});
-(function(){var PK="pos:"+location.pathname,tm;function sv(){try{localStorage.setItem(PK,String(Math.round(scrollY)))}catch(e){}}addEventListener("scroll",function(){clearTimeout(tm);tm=setTimeout(sv,250)},{passive:true});addEventListener("pagehide",sv);addEventListener("load",function(){if(location.hash)return;var y=0;try{y=+localStorage.getItem(PK)||0}catch(e){}if(y<300)return;setTimeout(function(){scrollTo(0,y);var d=document.createElement("div");d.className="aviso-pos";d.setAttribute("role","status");d.textContent="Seguimos donde lo dejaste";(document.querySelector("main")||document.body).appendChild(d);setTimeout(function(){d.classList.add("fuera")},2600);setTimeout(function(){d.remove()},3200)},60)});})();</script>
+<script src="../../assets/volver-simulacro.js"></script>
 <title>Bio 3 · Simulacro</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="icon" href="../../assets/enfoque/favicon.svg" type="image/svg+xml">
