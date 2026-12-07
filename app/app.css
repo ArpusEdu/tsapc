@@ -98,8 +98,6 @@ body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
 .planta .maceta-borde{fill:#b05d3b;stroke:var(--fijo-tinta);stroke-width:2}
 .planta .brota path{transform-box:fill-box;transform-origin:0 50%;animation:brota 900ms var(--ease-muelle)}
 @keyframes brota{from{transform:scale(0)}}
-.dias{font-family:var(--f-titulo);font-variation-settings:var(--suave);font-weight:700;font-size:52px;line-height:1}
-.dias small{margin-left:6px;font-family:var(--f-texto);font-size:var(--t-base);font-weight:400;color:var(--c-tinta-2)}
 .planta p+p{margin-top:var(--e-2);color:var(--c-tinta-2);font-size:var(--t-sm);max-width:34ch}
 
 .notas-fila{display:flex;flex-wrap:wrap;gap:var(--e-5) var(--e-4);padding:6px 4px}

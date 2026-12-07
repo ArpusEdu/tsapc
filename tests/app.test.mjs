@@ -109,6 +109,16 @@ test("planta: una hoja por día con algo tachado", () => {
   assert.deepEqual(L.planta(null, "2026-11-03", false), []);
 });
 
+test("planta: desmarcar una entrega no quita el día de hoy; la cuenta solo va en el <title>", () => {
+  const src = readFileSync(new URL("../app/app.js", import.meta.url), "utf8");
+  const i = src.indexOf("function tachar("), tachar = src.slice(i, src.indexOf("\n  }\n", i));
+  assert.match(tachar, /despues = on \? L\.planta\(antes, k, true\) : antes/, "al desmarcar, la planta se queda como estaba");
+  assert.equal((tachar.match(/L\.planta\(/g) || []).length, 1);
+  const j = src.indexOf("function plantaHTML("), html = src.slice(j, src.indexOf("\n  }\n", j));
+  assert.ok(!html.includes('class="dias'), "sin el número visible de días");
+  assert.match(html, /<title id="plT">' \+ desc \+ ": " \+ nd \+/);
+});
+
 test("calendario: festivos, rangos y fechas clave", () => {
   assert.deepEqual(L.infoDia(AG.calendario, EVS, "2026-11-02").cls, ["es-festivo"]);
   assert.deepEqual(L.infoDia(AG.calendario, EVS, "2026-12-28").cls, ["es-sinclase"]);
