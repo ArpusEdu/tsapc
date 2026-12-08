@@ -108,7 +108,7 @@ body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
 .horario-caja{overflow:hidden;margin-top:var(--e-3)}
 .horario .celda{overflow-wrap:normal;word-break:normal;hyphens:none}
 @media (max-width:759px){ .horario .celda{padding:4px 3px;font-size:var(--t-min)} }
-.lista-dia .t small{display:block;font-family:var(--f-texto);font-weight:400;color:inherit}
+.lista-dia .t small{display:block;font-family:var(--f-texto);font-size:var(--t-min);font-weight:400;color:inherit}
 .lista-dia{display:grid;gap:var(--e-2);margin:0;padding:0;list-style:none}
 .lista-dia li{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:4px var(--e-3);padding:8px 12px;background:var(--asig-suave);color:var(--c-tinta);border-radius:var(--r-2);font-size:var(--t-sm)}
 .lista-dia .t{font-family:var(--f-mono);font-weight:700}
