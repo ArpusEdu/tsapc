@@ -154,7 +154,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .paper{display:flex;flex-direction:column;gap:var(--e-6);padding:0;background:none;border:0}
 .fields{display:flex;flex-wrap:wrap;gap:var(--e-2) var(--e-5);font-size:var(--t-sm)}
 .fields label{display:flex;gap:8px;align-items:baseline;flex:1 1 220px;min-width:0}
-.fields input{flex:1;min-width:0;min-height:36px;padding:2px 4px;border:0;border-bottom:1.5px solid var(--c-tinta-2);border-radius:0;background:transparent;font:inherit;font-size:16px;color:var(--c-tinta)}
+.fields input{flex:1;min-width:0;min-height:var(--toque);padding:2px 4px;border:0;border-bottom:1.5px solid var(--c-tinta-2);border-radius:0;background:transparent;font:inherit;font-size:16px;color:var(--c-tinta)}
 section.ex{display:flex;flex-direction:column;gap:var(--e-3)}
 .ex-h{display:flex;justify-content:space-between;align-items:baseline;gap:var(--e-3);flex-wrap:wrap}
 .ex-h h2{font-size:clamp(1.15rem,1rem + 1vw,1.4rem);line-height:1.2}
@@ -168,7 +168,7 @@ ol.items>li{padding-left:4px}
 .paper .opts{flex-direction:row;flex-wrap:wrap;gap:6px var(--e-4);margin-top:4px}
 .paper .opt{display:flex;gap:6px;min-height:var(--toque);padding:0 var(--e-2);background:none;border:0}
 .paper .opt:has(input:checked){background:var(--asig-suave);box-shadow:none}
-input.g,select.g{min-width:0;min-height:40px;padding:3px 8px;font:inherit;font-size:16px;color:var(--c-tinta);background:var(--c-hoja-2);
+input.g,select.g{min-width:0;min-height:var(--toque);padding:3px 8px;font:inherit;font-size:16px;color:var(--c-tinta);background:var(--c-hoja-2);
   border:1px solid var(--c-linea-suave);border-bottom:2px solid var(--asig-borde);border-radius:var(--r-1) var(--r-1) 0 0}
 input.g{width:12em;max-width:100%}
 input.g.wide{width:100%}

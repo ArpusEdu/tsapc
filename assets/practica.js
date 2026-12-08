@@ -5,7 +5,7 @@
   document.documentElement.style.setProperty("--spec",tsapcSpecUrl(unit));
   const h1=document.querySelector(".wrap h1,h1"),top=h1&&h1.parentElement;
   if(top&&top!==document.body&&!top.classList.contains("wrap")){top.classList.add("top");
-    const eb=top.querySelector(".eyebrow,.school"),hit=(eb?.textContent||"").match(/\d+\S*\s+examen|tema\s+\d+|unidad\s+\d+|units?\s+[\d–-]+/i),m=hit?hit[0].replace(/\s+examen$/i,""):"";
+    const eb=top.querySelector(".eyebrow,.school"),hit=(eb?.textContent||"").match(/\d+\S*\s+examen|tema\s+\d+|unidad\s+\d+|units?\s+[\d–-]+/i),m=hit?hit[0]:"";
     const d=document.createElement("div");d.className="spec";d.setAttribute("aria-hidden","true");
     const l=document.createElement("div");l.className="spec-l";l.textContent=SHORT[unit]||"";if(m){const b=document.createElement("b");b.textContent=m;l.appendChild(b)}d.appendChild(l);top.prepend(d)}
   const bar=document.createElement("div");bar.id="readbar";bar.setAttribute("aria-hidden","true");document.body.appendChild(bar);
