@@ -643,7 +643,9 @@ html.ss-foco{scroll-padding-bottom:16px}
 .aviso-hoy p{margin:0}
 
 .av-t{font-size:var(--t-lg);line-height:1.25;margin-block:2px 4px!important}
-.av-acc{display:flex;flex-wrap:wrap;gap:var(--e-2)}
+.av-acc{display:flex;flex-wrap:wrap;align-items:center;gap:var(--e-2)}
+.av-sec{display:flex;flex-wrap:wrap;align-items:center;gap:0 var(--e-1)}
+.av-sec .boton.fantasma{padding:0 var(--e-3)}
 @media (min-width:640px){ .aviso-hoy{grid-template-columns:1fr auto;align-items:center} }
 .plan-ex{margin-block:var(--e-4);padding:var(--e-3) var(--e-4);border-radius:var(--r-1);background:var(--asig-suave,var(--c-tarjeta));color:var(--c-tinta)}
 .plan-ex p{margin:0 0 var(--e-2)}

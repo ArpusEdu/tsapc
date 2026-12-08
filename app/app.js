@@ -308,7 +308,8 @@
     return '<div class="avisos-hoy" role="group" aria-label="Avisos que insisten hasta que lo hagas"><ul>' + lista.map(function (a) {
       var S1 = A[a.evento.s] || {}, ir = a.tipo === "estudio" ? "#/examen/" + encodeURIComponent(a.evento.id) : null;
       return '<li class="aviso-hoy nivel-' + a.nivel + '" data-subject="' + esc(a.evento.s) + '"><div><p class="av-k"><span class="av-cod">' + esc((S1.ab || "") + " · " + (a.tipo === "entrega" ? "entrega" : "examen")) + '</span><span class="av-nivel">' + (a.nivel === "hoy" ? ico("alerta") : ico("reloj")) + (a.dias <= 0 ? "Hoy" : a.dias === 1 ? "Mañana" : "En " + a.dias + " días") + '</span></p><p class="av-t"><b>' + esc(a.titulo) + "</b></p><p>" + esc(a.texto) + "</p></div>" +
-        '<div class="av-acc">' + (ir ? '<a class="boton" href="' + esc(ir) + '">Estudiar ahora</a>' : "") + '<button type="button" class="boton secundario" data-aviso="' + esc(a.id) + '">' + esc(a.accion) + "</button>" + (a.otra ? '<button type="button" class="boton secundario" data-aviso-no="' + esc(a.id) + '">' + esc(a.otra) + "</button>" : "") + "</div></li>";
+        /* una acción principal; «Ya lo hice» y «Hoy no puedo», discretas en una línea (misma lógica: data-aviso y data-aviso-no) */
+        '<div class="av-acc">' + (ir ? '<a class="boton" href="' + esc(ir) + '">Estudiar ahora</a>' : "") + '<div class="av-sec"><button type="button" class="boton ' + (ir ? "fantasma" : "secundario") + '" data-aviso="' + esc(a.id) + '">' + esc(a.accion) + "</button>" + (a.otra ? '<button type="button" class="boton fantasma" data-aviso-no="' + esc(a.id) + '">' + esc(a.otra) + "</button>" : "") + "</div></div></li>";
     }).join("") + "</ul></div>";
   }
   function planHTML(ex, n) {
