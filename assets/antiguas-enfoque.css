@@ -3,7 +3,7 @@
    tabla-periodica e ingles1/examen, examen-vocabulario, simulacro-vocabulario, vocabulario).
    Va después de assets/corte/tokens.css y base.css. Lo común: la cabecera (volver + logo),
    el «volver» flotante y el aviso «Seguimos donde lo dejaste» (assets/volver-repaso.js).
-   Lo propio de cada página sigue en su <style> o en assets/practica.css.
+   Lo propio de cada página sigue en su <style>.
    ========================================================= */
 .ico{display:inline-block;width:1.25em;height:1.25em;vertical-align:-.25em;flex:none;fill:currentColor}
 

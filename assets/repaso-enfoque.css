@@ -1,7 +1,7 @@
 /* =========================================================
    Enfoque · repasos (scripts/plantilla-repaso.html → <u>/repaso/)
    Va después de assets/corte/tokens.css, base.css y componentes.css (en capas) y sin capa, así que manda.
-   Solo los repasos la usan: los simulacros siguen con assets/repaso.css y assets/unidades.css.
+   Solo los repasos la usan: los simulacros llevan assets/simulacro-enfoque.css.
    Cuaderno de prácticas: hoja lisa, Fraunces en títulos, Atkinson en el texto, la asignatura en su portaobjetos,
    hematoxilina de día y lámpara de noche para la acción. Sin bordes laterales gruesos, sin emojis a la vista.
    ========================================================= */
