@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-j1es4e8R9HiCYnLJg+jDWQQ5JtvcLiMeq66Cnfz5HWM=' 'sha256-FWoRYrFByXTOspGMhVLJA94SQOb7cMuknP3T9PpSXcY=' 'sha256-/D+dryqvKPwn5GHD4s+V0vrWO6m/98qOi6nuXboNYkI=' 'sha256-4zDSC4MPB4zCOVQUBnmyDJaaU38Ved1nHSitEbpmZfA=' 'sha256-zZSW0n73LJURrpdp+FOQRojM69Oc8jnUmr1MgwWJE7w='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://api.open-meteo.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-j1es4e8R9HiCYnLJg+jDWQQ5JtvcLiMeq66Cnfz5HWM=' 'sha256-eb0ugpQA8ufBEX99fq3sUWGUl0haRkrCyakku86Mio0=' 'sha256-/D+dryqvKPwn5GHD4s+V0vrWO6m/98qOi6nuXboNYkI=' 'sha256-4zDSC4MPB4zCOVQUBnmyDJaaU38Ved1nHSitEbpmZfA=' 'sha256-zZSW0n73LJURrpdp+FOQRojM69Oc8jnUmr1MgwWJE7w='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://api.open-meteo.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Centro · Enfoque</title>
@@ -969,7 +969,7 @@ function pageHoy(){
       '<p style="margin:0;color:var(--ink-soft)">'+esc(ex.titulo.replace(/^Examen · /,''))+'. En tu hora de clase, a las '+ex.claseHora+'.</p>'+(ex.provisional?'<p class="hand" style="margin:6px 0 0;color:var(--d)">Fecha provisional: puede cambiar.</p>':'')+
       '<div class="timer"><div class="timer-dev" role="timer" aria-label="Cuenta atrás hasta el examen"><span class="knob" aria-hidden="true"></span>'+
       '<div class="lcd"><span id="tH">--</span><span class="u">h</span><span id="tM">--</span><span class="u">m</span><span id="tS">--</span><span class="u">s</span></div>'+
-      '<div class="caption"><span>LAB TIMER</span><span>'+DOW[ex.date.getDay()].slice(0,3).toUpperCase()+' → '+ex.claseHora+'</span></div></div><span class="hand" style="font-size:21px">hasta el examen</span></div>'+
+      '<div class="caption"><span>LAB TIMER</span><span>'+DOW[ex.date.getDay()].slice(0,3).toUpperCase()+' <svg class="ico" width="14" height="14" style="vertical-align:-.15em" aria-hidden="true" focusable="false"><use href="../assets/corte/iconos.svg#i-siguiente"/></svg> '+ex.claseHora+'</span></div></div><span class="hand" style="font-size:21px">hasta el examen</span></div>'+
       (ex.unidad?'<button class="cta" type="button" data-unit="'+ex.unidad+'">Preparar '+esc((ex.corto||'').replace(/^Examen de /,''))+'</button>':'')+'</div></section>':'')+
     '<section class="block span-2" aria-labelledby="hSem"><div class="block-title"><h2 id="hSem">Esta semana</h2><span class="hand">de lunes a viernes</span></div><div class="week">'+week+'</div></section>'+
     '<section class="block" aria-labelledby="hPl"><div class="block-title"><h2 id="hPl">Tu planta</h2><span class="hand">crece contigo</span></div>'+

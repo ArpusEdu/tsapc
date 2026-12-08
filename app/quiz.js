@@ -126,8 +126,8 @@
     } else if (q.tipo === "relacionar") {
       detalle = q.filas.map(function (f, k) { var v = Array.isArray(r) ? r[k] : undefined; return { ok: typeof v === "number" && f[1].indexOf(v) >= 0, dada: typeof v === "number" ? q.opciones[v] : "", buena: q.opciones[f[1][0]], texto: f[0] }; });
       puntos = detalle.filter(function (d) { return d.ok; }).length;
-      dada = detalle.map(function (d) { return plano(d.texto) + " → " + (d.dada ? plano(d.dada) : "—"); }).join(" · ");
-      buena = detalle.map(function (d) { return plano(d.texto) + " → " + plano(d.buena); }).join(" · ");
+      dada = detalle.map(function (d) { return plano(d.texto) + ": " + (d.dada ? plano(d.dada) : "—"); }).join(" · ");
+      buena = detalle.map(function (d) { return plano(d.texto) + ": " + plano(d.buena); }).join(" · ");
     } else if (q.tipo === "esquema") {
       detalle = q.respuestas.map(function (a, k) { var v = Array.isArray(r) ? r[k] : ""; return { ok: okEsquema(v, a) || (Array.isArray(auto) && auto[k] === 1), dada: v || "", buena: a }; });
       puntos = detalle.filter(function (d) { return d.ok; }).length;

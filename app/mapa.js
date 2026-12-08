@@ -10,7 +10,7 @@
 })(typeof self !== "undefined" ? self : this, function () {
   "use strict";
 
-  /* «Diapositiva 8» → «8», «Diapositivas 35 a 37 …» → «35 a 37»; «U1, diapositiva 3» va entero; «Bloque 1 · …» no es una diapositiva → "" */
+  /* «Diapositiva 8» → «8», «Diapositivas 35 a 37 …» → «35 a 37»; «U1, diapositiva 3» va entero; «Bloque 1 · …» no es una diapositiva: queda "" */
   function diapDe(fuente) {
     var t = String(fuente || "").trim(), m = t.match(/^Diapositivas?\s+(\d+(?:\s*(?:,|y|a|-)\s*\d+)*)/i);
     return m ? m[1] : /diapositiva/i.test(t) ? t : "";
