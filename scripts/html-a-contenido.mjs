@@ -121,7 +121,7 @@ const interior = (el) => el.slice(el.indexOf(">") + 1, el.lastIndexOf("</"));
 export const plano = (s) => s.replace(/\s+/g, " ").replace(/> </g, "><").replace(/&quot;/g, '"').replace(/&#39;/g, "'").trim();
 
 /* ---------- lo que pinta el generador (copia de scripts/repaso.mjs, con los campos nuevos) ---------- */
-const TAG = { 1: "🔴 IMPRESCINDIBLE", 2: "🟠 IMPORTANTE", 3: "🔵 LEER UNA VEZ" };
+const TAG = { 1: "Imprescindible", 2: "Importante", 3: "Leer una vez" };
 const MIN = { 1: 9, 2: 6, 3: 3 };
 export const ETQ = { defs: "📘 Qué significa cada palabra", facil: "💡 Para entenderlo", diapo: "📌 Definición de la diapositiva · la del examen", no: "⚠️ La diapositiva no la define",
   prof: "📋 Lo que dice la profe", entiende: "💡 Entiéndelo", truco: "🧠 Truco para recordarlo", q: "❓ Ponte a prueba" };

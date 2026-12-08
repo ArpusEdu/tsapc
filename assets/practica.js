@@ -13,7 +13,15 @@
     const cod=document.createElement("span");cod.className="porta-cod";cod.textContent=(COD[unit]||"").toUpperCase();etq.appendChild(cod);
     if(m){const d=document.createElement("span");d.className="porta-diap";d.textContent=m;etq.appendChild(d)}
     const mu=document.createElement("div");mu.className="porta-muestra";
-    h1.before(po);po.append(etq,mu);mu.appendChild(h1)}
+    h1.before(po);po.append(etq,mu);mu.appendChild(h1);
+    /* en lugar del antetítulo (DESIGN.md no lo quiere), la ruta como en la app: asignatura / unidad / esta página */
+    const s=document.documentElement.dataset.subject||"",ASIG={bio:"Biología Molecular",lab:"Laboratorio",fisio:"Fisiopatología",gest:"Gestión de Muestras",ipe:"IPE",ing:"Inglés"};
+    const PAG={simulacro:"Simulacro",examen:"Examen",banco:"Banco de preguntas","test-50":"Test de 50","test-50-b":"Test de 50 (B)",vocabulario:"Vocabulario","examen-vocabulario":"Examen de vocabulario","simulacro-vocabulario":"Simulacro de vocabulario"};
+    if(eb&&ASIG[s]&&COD[unit]){
+      const nav=document.createElement("nav");nav.setAttribute("aria-label","Estás en");const ol=document.createElement("ol");ol.className="ruta";
+      [[ASIG[s],"../../app/#/asignatura/"+s],[COD[unit],"../../app/#/unidad/"+encodeURIComponent(unit)],[PAG[path.filter(x=>!x.endsWith(".html")).pop()]||h1.textContent.trim()]].forEach(([t,href])=>{
+        const li=document.createElement("li"),x=document.createElement(href?"a":"span");x.textContent=t;if(href)x.href=href;else x.setAttribute("aria-current","page");li.appendChild(x);ol.appendChild(li)});
+      nav.appendChild(ol);po.before(nav);eb.remove()}}
   const bar=document.createElement("div");bar.id="readbar";bar.setAttribute("aria-hidden","true");document.body.appendChild(bar);
   let tick=false;const upd=()=>{tick=false;const h=document.documentElement.scrollHeight-innerHeight;bar.style.setProperty("--p",h>0?Math.min(1,scrollY/h):0)};
   addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});addEventListener("resize",upd);upd();

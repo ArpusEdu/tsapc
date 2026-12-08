@@ -40,11 +40,12 @@ const u = args[0];
 const opcion = (k) => { const i = args.indexOf(k); return i > 0 ? args[i + 1] : null; };
 if (!u || u.startsWith("--")) { console.error("Uso: node scripts/repaso.mjs <unidad> [--comprobar] [--salida <carpeta>] [--plantilla <html>]"); process.exit(1); }
 const D = JSON.parse(fs.readFileSync(path.join(RAIZ, u, "repaso", "contenido.json"), "utf8"));
-const APP = createRequire(import.meta.url)("../app/datos.js").UNIDADES.find((x) => x.id === u);
+const DATOS = createRequire(import.meta.url)("../app/datos.js");
+const APP = DATOS.UNIDADES.find((x) => x.id === u);
 if (!APP) throw new Error("La unidad " + u + " no está en app/datos.js");
 const plantilla = fs.readFileSync(opcion("--plantilla") || path.join(RAIZ, "scripts", "plantilla-repaso.html"), "utf8");
 
-const TAG = { 1: "🔴 IMPRESCINDIBLE", 2: "🟠 IMPORTANTE", 3: "🔵 LEER UNA VEZ" };
+const TAG = { 1: "Imprescindible", 2: "Importante", 3: "Leer una vez" };
 const MIN = { 1: 9, 2: 6, 3: 3 };
 const H = (o, k) => (o[k + "Html"] != null ? o[k + "Html"] : esc(o[k]));
 
@@ -89,13 +90,15 @@ const VOLVER = "../../app/#/unidad/" + encodeURIComponent(u);
 cambia(/<a class="dt big" href="[^"]*">/, '<a class="dt big" href="' + VOLVER + '">', "volver del índice");
 cambia(/<title>[^<]*<\/title>/, "<title>" + esc(D.titulo) + "</title>", "title");
 const leyenda = D.leyenda != null ? D.leyenda : [1, 2, 3].filter((lv) => cuenta(lv)).map((lv) => '<span class="tag lv' + lv + '">' + TAG[lv] + " · " + cuenta(lv) + "</span>").join("");
-/* cabecera como la de la unidad en la app: volver y logo arriba (en el HTML, para que nada salte al cargar);
+/* cabecera como la de la unidad en la app: volver y logo arriba (en el HTML, para que nada salte al cargar), la ruta
+   (asignatura / unidad / Repaso) en lugar del antetítulo, que DESIGN.md no quiere;
    el portaobjetos (assets/corte/componentes.css) con el código y el tema en el color de la asignatura */
 const diap = (() => { const t = String(APP.tema || "").split(" · ")[0]; return t && t !== APP.examen && t.length <= 14 ? t + " · " + APP.examen : APP.examen; })().replace(/(\d)er\b/g, "$1.er").replace(/(\d)º/g, "$1.º");
 cambia(/<header class="top">[\s\S]*?<\/header><details class="how">/, () => '<header class="top"><div class="top-barra"><a class="mc-back" href="' + VOLVER + '">' + ICO("volver") + "Volver a la unidad</a>" +
   '<a class="top-marca" href="../../app/#/hoy" aria-label="Enfoque: ir a Hoy"><img class="logo-papel" src="../../assets/enfoque/logo.svg" width="120" height="32" alt=""><img class="logo-noche" src="../../assets/enfoque/logo-noche.svg" width="120" height="32" alt=""></a></div>\n' +
+  '<nav aria-label="Estás en"><ol class="ruta"><li><a href="../../app/#/asignatura/' + APP.s + '">' + esc(DATOS.ASIGNATURAS[APP.s].nombre) + '</a></li><li><a href="' + VOLVER + '">' + esc(APP.codigo) + '</a></li><li><span aria-current="page">Repaso</span></li></ol></nav>\n' +
   '<div class="portaobjetos"><div class="porta-etq" aria-hidden="true"><span class="porta-cod">' + esc(APP.codigo.toUpperCase()) + '</span><span class="porta-diap">' + esc(diap) + '</span></div><div class="porta-muestra">' +
-  '<p class="eyebrow">' + H(D, "eyebrow") + "</p>\n<h1>" + H(D, "h1") + '</h1>\n<p class="sub">' + H(D, "sub") + '</p></div></div>\n<div class="legend">' + leyenda + '</div></header><details class="how">', "cabecera");
+  "<h1>" + H(D, "h1") + '</h1>\n<p class="sub">' + H(D, "sub") + '</p></div></div>\n<div class="legend">' + leyenda + '</div></header><details class="how">', "cabecera");
 if (D.como != null) cambia(/<details class="how">[\s\S]*?<\/details>/, () => '<details class="how">' + D.como + "</details>", "cómo usar");
 cambia(/(<select id="toc"[^>]*><option value="">Ir a…<\/option>)[\s\S]*?(<\/select>)/, (m, a, b) => a + pintaToc(D, bloques) + b, "índice desplegable");
 const sim = D.simulacro ? "../../" + D.simulacro : null;
