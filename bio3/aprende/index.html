@@ -2,12 +2,15 @@
 <html lang="es" data-unit="bio3" data-subject="bio">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-zkMj9xORXB/ofne1i1yJQGG27rW3tySTX/Cv+t7H7QI='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-N6wO4jXcQiooYw/zoj9EJqZgpS4VgvvnuM5bhzbtniA='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Bio 3 · Aprende el Tema 4 jugando</title>
+<title>Bio 3 · Aprende el Tema 4 haciendo</title>
 <script src="../../assets/tema.js"></script>
 <link rel="stylesheet" href="../../assets/corte/tokens.css">
+<link rel="stylesheet" href="../../assets/corte/base.css">
+<link rel="stylesheet" href="../../assets/corte/componentes.css">
+<link rel="stylesheet" href="../../assets/antiguas-enfoque.css">
 <link rel="icon" href="../../assets/enfoque/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="../../manifest.webmanifest">
 <link rel="apple-touch-icon" href="../../assets/enfoque/apple-touch-icon-180.png">
@@ -108,6 +111,20 @@ select{border:1px solid var(--c-linea)}
 textarea{border:1px solid var(--c-linea)}
 nav.tabs{background:var(--c-hoja);border-top:1px solid var(--c-linea-suave)}
 nav.tabs a span{display:none}
+nav.tabs{gap:4px;overflow-x:auto;justify-content:flex-start}
+nav.tabs a{flex:0 0 auto;padding:4px 10px}
+.cab{max-width:760px;margin:0 auto;padding:max(8px,env(safe-area-inset-top,0px)) 16px 0}
+main{padding-top:var(--e-2)}
+main p{margin:.6em 0}
+.hero p{margin:8px 0 0}
+.tile{border:1px solid var(--ln);background:var(--sf);cursor:pointer;font:inherit}
+.tile .e{display:block;line-height:0}
+.tile .e .pegatina{width:52px;height:52px}
+.tile b{hyphens:auto;-webkit-hyphens:auto}
+.opt{font:inherit;border-style:solid}
+.btn{font:inherit}
+.mc-back{border:0;background:none;cursor:pointer}
+#app>.mc-back{margin-bottom:var(--e-2)}
 nav.tabs a{font-size:var(--t-xs);color:var(--c-tinta-2)}
 nav.tabs a[aria-current="page"]{color:var(--c-tinta);background:var(--c-hoja-2);box-shadow:inset 0 -3px 0 var(--asig)}
 .toast{background:var(--c-tinta);color:var(--c-hoja)}
@@ -115,6 +132,7 @@ nav.tabs a[aria-current="page"]{color:var(--c-tinta);background:var(--c-hoja-2);
 </style>
 </head>
 <body>
+<header class="top cab"><div class="top-barra"><a class="mc-back" href="../../app/#/unidad/bio3"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-volver"/></svg>Volver a la unidad</a><a class="top-marca" href="../../app/#/hoy" aria-label="Enfoque: ir a Hoy"><img class="logo-papel" src="../../assets/enfoque/logo.svg" width="120" height="32" alt=""><img class="logo-noche" src="../../assets/enfoque/logo-noche.svg" width="120" height="32" alt=""></a></div></header>
 <main id="app" aria-live="polite"></main>
 <nav class="tabs" aria-label="Secciones">
 <a href="#inicio" data-v="inicio"><span>🏠</span>Inicio</a>
@@ -236,9 +254,9 @@ var LAB=[
 function done(area,id){S[area][id]=true;save()}
 
 function viewLab(sub){
-  if(sub){var m=LAB.filter(function(x){return x.id===sub})[0];if(m){app.innerHTML='<button class="btn ghost sm" id="bk">← Laboratorio</button><div id="lab" style="margin-top:10px"></div>';$("#bk").onclick=function(){go("laboratorio")};m.run($("#lab"));scrollTo(0,0);return}}
-  app.innerHTML=hero("🧪 Laboratorio interactivo","Tú haces el trabajo de la célula. Si te equivocas, no pasa nada: te explico por qué no funciona, que es justo lo que hay que entender.")+
-  '<div class="grid">'+LAB.map(function(m){return '<button class="tile'+(m.act?" act":"")+(S.lab[m.id]?" done":"")+'" data-m="'+m.id+'"><span class="e">'+m.e+'</span><b>'+m.t+'</b><span class="dp">📍 '+m.d+'</span></button>'}).join("")+"</div>";
+  if(sub){var m=LAB.filter(function(x){return x.id===sub})[0];if(m){app.innerHTML='<button class="mc-back" type="button" id="bk"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-volver"/></svg>Laboratorio</button><div id="lab" style="margin-top:10px"></div>';$("#bk").onclick=function(){go("laboratorio")};m.run($("#lab"));scrollTo(0,0);return}}
+  app.innerHTML=hero("Laboratorio interactivo","Tú haces el trabajo de la célula. Si te equivocas, no pasa nada: te explico por qué no funciona, que es justo lo que hay que entender.")+
+  '<div class="grid">'+LAB.map(function(m){return '<button class="tile'+(m.act?" act":"")+(S.lab[m.id]?" done":"")+'" data-m="'+m.id+'"><span class="e">'+stk(STK[m.id]||"st-matraz")+'</span><b>'+m.t+'</b><span class="dp">'+m.d+'</span></button>'}).join("")+"</div>";
   $$(".tile[data-m]").forEach(function(b){b.onclick=function(){openLab(b.dataset.m)}});
 }
 var labSub=null;function openLab(id){labSub=id;viewLab(id)}
@@ -489,13 +507,13 @@ q:{q:"¿Qué me haría más daño, normalmente?",o:[["Cambiar la 3.ª letra de u
 ];
 function viewHist(sub){
   if(sub!=null&&HIST[sub]){var h=HIST[sub],n=+sub;
-    app.innerHTML='<button class="btn ghost sm" id="bk">← Capítulos</button><div class="card story" style="margin-top:10px"><p class="mu">Capítulo '+(n+1)+' de '+HIST.length+' · <span class="dp">📍 '+h.d+'</span></p><h2>'+h.t+'</h2><br>'+h.p.map(function(x){return "<p>"+x[0]+' <span class="ref">· diap. '+x[1]+"</span></p>"}).join("")+
+    app.innerHTML='<button class="mc-back" type="button" id="bk"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-volver"/></svg>Capítulos</button><div class="card story" style="margin-top:10px"><p class="mu">Capítulo '+(n+1)+' de '+HIST.length+' · <span class="dp">'+h.d+'</span></p><h2>'+h.t+'</h2><br>'+h.p.map(function(x){return "<p>"+x[0]+' <span class="ref">· diap. '+x[1]+"</span></p>"}).join("")+
     '<div class="fb in"><b>🤔 Tú decides</b>'+h.q.q+'</div><div class="opts">'+h.q.o.map(function(o,k){return '<button class="opt" data-o="'+k+'">'+o[0]+"</button>"}).join("")+'</div><div id="f"></div></div>';
     $("#bk").onclick=function(){histSub=null;viewHist()};scrollTo(0,0);
     $$("[data-o]").forEach(function(b){b.onclick=function(){var o=h.q.o[+b.dataset.o];b.classList.add(o[1]?"ok":"no");$("#f").innerHTML='<div class="fb '+(o[1]?"ok":"no")+'"><b>'+(o[1]?"✅ ":"❌ ")+'</b>'+o[2]+'</div>'+(o[1]?(n+1<HIST.length?'<button class="btn" id="nx">Capítulo '+(n+2)+' →</button>':'<div class="fb ok"><b>🎉 Fin de la historia</b>Has seguido a un gen desde la biblioteca hasta la proteína. Ahora prueba a contarla tú en «Explícalo».</div>'):"");if(o[1]){S.hist[n]=true;save();var nx=$("#nx");if(nx)nx.onclick=function(){histSub=n+1;viewHist(n+1)}}}});
     return}
-  app.innerHTML=hero("📖 El viaje de INS","La historia de un gen, el de la insulina, desde el núcleo hasta convertirse en proteína. Cada capítulo es una parte del tema, y al final tomas una decisión.")+
-  HIST.map(function(h,k){return '<button class="tile'+(S.hist[k]?" done":"")+'" style="width:100%;min-height:0;margin-bottom:10px" data-h="'+k+'"><b>'+(k+1)+'. '+h.t+'</b><span class="dp">📍 '+h.d+'</span></button>'}).join("");
+  app.innerHTML=hero("El viaje de INS","La historia de un gen, el de la insulina, desde el núcleo hasta convertirse en proteína. Cada capítulo es una parte del tema, y al final tomas una decisión.")+
+  HIST.map(function(h,k){return '<button class="tile'+(S.hist[k]?" done":"")+'" style="width:100%;min-height:0;margin-bottom:10px" data-h="'+k+'"><b>'+(k+1)+'. '+h.t+'</b><span class="dp">'+h.d+'</span></button>'}).join("");
   $$("[data-h]").forEach(function(b){b.onclick=function(){histSub=+b.dataset.h;viewHist(histSub)}});
 }
 var histSub=null;
@@ -521,9 +539,9 @@ var CASOS=[
 ];
 function viewCasos(){
   var hechos=CASOS.filter(function(c){return S.casos[c.id]!=null}).length,ok=CASOS.filter(function(c){return S.casos[c.id]===true}).length;
-  app.innerHTML=hero("🔬 Casos del laboratorio","Situaciones reales de un laboratorio de anatomía patológica que se resuelven con la teoría del tema.")+
+  app.innerHTML=hero("Casos del laboratorio","Situaciones reales de un laboratorio de anatomía patológica que se resuelven con la teoría del tema.")+
   '<div class="card"><div class="row" style="justify-content:space-between"><b>'+hechos+'/'+CASOS.length+' resueltos · '+ok+' a la primera</b><button class="btn ghost sm" id="fl">Repetir los fallados</button></div><div class="prog" style="margin-top:8px"><i style="width:'+Math.round(hechos/CASOS.length*100)+'%"></i></div><p class="mu" style="margin:8px 0 0">Los casos son ampliación (no vienen en las diapositivas), pero cada uno indica en qué diapositiva está la teoría que lo resuelve.</p></div><div id="cl"></div>';
-  var lista=CASOS;function pinta(L){$("#cl").innerHTML=L.map(function(c){var st=S.casos[c.id];return '<div class="card" id="'+c.id+'"><div class="row"><span class="tag x">Caso '+c.id.slice(1)+'</span><span class="dp">📍 '+c.d+'</span>'+(st===true?'<span class="tag" style="background:var(--oks);color:var(--ok)">✓ a la primera</span>':st===false?'<span class="tag" style="background:var(--nos);color:var(--no)">a repasar</span>':"")+'</div><h3 style="margin-top:8px">'+c.t+'</h3><p>'+c.q+'</p><div class="opts">'+c.o.map(function(o,k){return '<button class="opt" data-c="'+c.id+'" data-o="'+k+'">'+o[0]+"</button>"}).join("")+'</div><div class="f"></div></div>'}).join("");
+  var lista=CASOS;function pinta(L){$("#cl").innerHTML=L.map(function(c){var st=S.casos[c.id];return '<div class="card" id="'+c.id+'"><div class="row"><span class="tag x">Caso '+c.id.slice(1)+'</span><span class="dp">'+c.d+'</span>'+(st===true?'<span class="tag" style="background:var(--oks);color:var(--ok)">✓ a la primera</span>':st===false?'<span class="tag" style="background:var(--nos);color:var(--no)">a repasar</span>':"")+'</div><h3 style="margin-top:8px">'+c.t+'</h3><p>'+c.q+'</p><div class="opts">'+c.o.map(function(o,k){return '<button class="opt" data-c="'+c.id+'" data-o="'+k+'">'+o[0]+"</button>"}).join("")+'</div><div class="f"></div></div>'}).join("");
     $$("[data-c]").forEach(function(b){b.onclick=function(){var c=CASOS.filter(function(x){return x.id===b.dataset.c})[0],o=c.o[+b.dataset.o],card=$("#"+c.id);
       if(card.dataset.ans)return;b.classList.add(o[1]?"ok":"no");if(!card.dataset.tried){S.casos[c.id]=!!o[1];save()}card.dataset.tried=1;
       $(".f",card).innerHTML='<div class="fb '+(o[1]?"ok":"no")+'"><b>'+(o[1]?"✅ Bien resuelto":"❌ No es eso")+'</b>'+o[2]+'</div>';if(o[1])card.dataset.ans=1}})}
@@ -550,7 +568,7 @@ function norm(s){return " "+s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,
 function viewExp(sub){
   if(sub){var e=EXP.filter(function(x){return x.id===sub})[0];if(e){
     var txt=S.notas[e.id]||"",man=(S.manual||{})[e.id]||{};
-    app.innerHTML='<button class="btn ghost sm" id="bk">← Temas</button><div class="card" style="margin-top:10px"><div class="row">'+(e.k?'<span class="tag k">🔑 Posible pregunta llave</span>':"")+'<span class="dp">📍 '+e.d+'</span></div><h2 style="margin-top:8px">'+e.q+'</h2><p class="mu">Escríbelo (o díctalo con el micrófono del teclado) como si se lo contaras a un amigo que no sabe nada. Sin mirar los apuntes. Luego pulsa <b>Comprobar</b>.</p><textarea id="tx" placeholder="Empieza por: Imagina que…">'+esc(txt)+'</textarea><div class="row" style="margin-top:8px"><button class="btn" id="ck">Comprobar</button><button class="btn ghost" id="cp">📋 Copiar para Claude</button></div><div id="res"></div></div>';
+    app.innerHTML='<button class="mc-back" type="button" id="bk"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-volver"/></svg>Temas</button><div class="card" style="margin-top:10px"><div class="row">'+(e.k?'<span class="tag k">🔑 Posible pregunta llave</span>':"")+'<span class="dp">'+e.d+'</span></div><h2 style="margin-top:8px">'+e.q+'</h2><p class="mu">Escríbelo (o díctalo con el micrófono del teclado) como si se lo contaras a un amigo que no sabe nada. Sin mirar los apuntes. Luego pulsa <b>Comprobar</b>.</p><textarea id="tx" placeholder="Empieza por: Imagina que…">'+esc(txt)+'</textarea><div class="row" style="margin-top:8px"><button class="btn" id="ck">Comprobar</button><button class="btn ghost" id="cp">📋 Copiar para Claude</button></div><div id="res"></div></div>';
     $("#bk").onclick=function(){expSub=null;viewExp()};scrollTo(0,0);
     var tx=$("#tx");tx.oninput=function(){S.notas[e.id]=tx.value;save()};
     function check(){var n=norm(tx.value),c=0;
@@ -561,8 +579,8 @@ function viewExp(sub){
     $("#ck").onclick=check;
     $("#cp").onclick=function(){var t="Hazme de alumno que no sabe nada (método Feynman). Te explico: «"+e.q+"»\n\n"+tx.value+"\n\n¿Qué me falta, qué está mal y qué me preguntarías para pillarme?";try{navigator.clipboard.writeText(t).then(function(){toast("Copiado: pégalo en el chat con Claude")},function(){toast("No se pudo copiar")})}catch(er){toast("No se pudo copiar")}};
     if(txt)check();return}}
-  app.innerHTML=hero("🗣️ Explícalo tú","Método Feynman: si sabes explicarlo con tus palabras, lo has entendido. Escribes tu explicación y la página busca las ideas clave. Para que te corrija una persona de verdad, cópiala y pégala en el chat conmigo: haré de alumno preguntón.")+
-  EXP.map(function(e){return '<button class="tile'+(S.exp[e.id]?" done":"")+'" style="width:100%;min-height:0;margin-bottom:10px" data-e="'+e.id+'"><b>'+e.q+'</b><span class="row">'+(e.k?'<span class="tag k">🔑 pregunta llave</span>':"")+'<span class="dp">📍 '+e.d+'</span></span></button>'}).join("");
+  app.innerHTML=hero("Explícalo tú","Método Feynman: si sabes explicarlo con tus palabras, lo has entendido. Escribes tu explicación y la página busca las ideas clave. Para que te corrija una persona de verdad, cópiala y pégala en el chat conmigo: haré de alumno preguntón.")+
+  EXP.map(function(e){return '<button class="tile'+(S.exp[e.id]?" done":"")+'" style="width:100%;min-height:0;margin-bottom:10px" data-e="'+e.id+'"><b>'+e.q+'</b><span class="row">'+(e.k?'<span class="tag k">🔑 pregunta llave</span>':"")+'<span class="dp">'+e.d+'</span></span></button>'}).join("");
   $$("[data-e]").forEach(function(b){b.onclick=function(){expSub=b.dataset.e;viewExp(expSub)}});
 }
 var expSub=null;
@@ -576,18 +594,20 @@ var TEMAS=[
 {n:5,t:"Maduración del ARN",lab:["mad"]},
 {n:6,t:"Código genético y traducción",lab:["trad"]},
 {n:7,t:"Mutaciones",lab:["mut"]}];
-function hero(t,p){return '<a class="back" id="back" href="../../app/#/unidad/bio3" hidden>← Volver a la unidad</a><header class="hero"><p class="eb">🧬 Biología Molecular · 3er examen · Tema 4</p><h1>'+t+'</h1><p>'+p+'</p></header>'}
+function stk(id){return '<svg class="pegatina quieta" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#'+id+'"/></svg>'}
+var STK={nuc:"st-adn",comp:"st-adn",emp:"st-gel",rep:"st-tubos",act6:"st-hoja",trans:"st-pantalla",mad:"st-petri",trad:"st-matraz",mut:"st-botiquin"};
+function hero(t,p){return '<header class="hero"><p class="eb">Biología Molecular · 3er examen · Tema 4</p><h1>'+t+'</h1><p>'+p+'</p></header>'}
 function viewInicio(){
   var tot=LAB.length+HIST.length+CASOS.length+EXP.length,hc=Object.keys(S.lab).length+Object.keys(S.hist).length+Object.keys(S.casos).length+Object.keys(S.exp).length;
   app.innerHTML=hero("Aprende el Tema 4 haciendo","Ácidos nucleicos y enzimas asociadas, las 110 diapositivas. Nada de leer y subrayar: aquí montas, decides, resuelves y explicas.")+
   '<div class="card"><h2>Tu avance</h2><div class="prog"><i style="width:'+Math.round(hc/tot*100)+'%"></i></div><p class="mu" style="margin:6px 0 0">'+hc+' de '+tot+' actividades · se guarda en este móvil</p></div>'+
   '<div class="grid">'+
-  '<a class="tile" href="#laboratorio" style="text-decoration:none"><span class="e">🧪</span><b>Laboratorio</b><span class="mu">Haces tú el trabajo de la célula</span></a>'+
-  '<a class="tile" href="#historia" style="text-decoration:none"><span class="e">📖</span><b>Historia</b><span class="mu">El viaje de un gen hasta la proteína</span></a>'+
-  '<a class="tile" href="#casos" style="text-decoration:none"><span class="e">🔬</span><b>Casos</b><span class="mu">Problemas reales de laboratorio</span></a>'+
-  '<a class="tile" href="#explica" style="text-decoration:none"><span class="e">🗣️</span><b>Explícalo</b><span class="mu">Si sabes contarlo, lo sabes</span></a></div>'+
-  '<div class="card" style="margin-top:14px"><h2>📅 Mi plan de estudio</h2><p class="mu">Cada día sigue el mismo orden, el que mejor funciona para entender: <b>historia</b> (te sitúas) → <b>laboratorio</b> (lo haces) → <b>casos</b> (lo aplicas) → <b>explícalo</b> (lo cuentas tú).</p><div class="row"><label for="ds"><b>¿Cuántos días te quedan?</b></label><select id="ds">'+[1,2,3,4,5,6,7,8,9,10].map(function(n){return "<option"+(n==S.dias?" selected":"")+">"+n+"</option>"}).join("")+'</select></div><div id="pl"></div></div>'+
-  '<div class="card"><h2>¿Qué es cada cosa?</h2><p><span class="tag k">🔑</span> posible pregunta llave · <span class="tag a">📘</span> actividad de clase de la profe · <span class="tag x">Caso</span> ampliación de laboratorio (no viene en las diapositivas) · <span class="dp">📍 diap.</span> dónde está la teoría en el PDF de la profe.</p><p class="mu">Si prefieres la explicación completa para leer, la tienes en la página «Entender el porqué».</p></div>';
+  '<a class="tile" href="#laboratorio" style="text-decoration:none"><span class="e">'+stk("st-matraz")+'</span><b>Laboratorio</b><span class="mu">Haces tú el trabajo de la célula</span></a>'+
+  '<a class="tile" href="#historia" style="text-decoration:none"><span class="e">'+stk("st-hoja")+'</span><b>Historia</b><span class="mu">El viaje de un gen hasta la proteína</span></a>'+
+  '<a class="tile" href="#casos" style="text-decoration:none"><span class="e">'+stk("st-microscopio")+'</span><b>Casos</b><span class="mu">Problemas reales de laboratorio</span></a>'+
+  '<a class="tile" href="#explica" style="text-decoration:none"><span class="e">'+stk("st-hello")+'</span><b>Explícalo</b><span class="mu">Si sabes contarlo, lo sabes</span></a></div>'+
+  '<div class="card" style="margin-top:14px"><h2>Mi plan de estudio</h2><p class="mu">Cada día sigue el mismo orden, el que mejor funciona para entender: <b>historia</b> (te sitúas) → <b>laboratorio</b> (lo haces) → <b>casos</b> (lo aplicas) → <b>explícalo</b> (lo cuentas tú).</p><div class="row"><label for="ds"><b>¿Cuántos días te quedan?</b></label><select id="ds">'+[1,2,3,4,5,6,7,8,9,10].map(function(n){return "<option"+(n==S.dias?" selected":"")+">"+n+"</option>"}).join("")+'</select></div><div id="pl"></div></div>'+
+  '<div class="card"><h2>¿Qué es cada cosa?</h2><p><span class="tag k">🔑</span> posible pregunta llave · <span class="tag a">📘</span> actividad de clase de la profe · <span class="tag x">Caso</span> ampliación de laboratorio (no viene en las diapositivas) · <span class="dp">diap.</span> dónde está la teoría en el PDF de la profe.</p><p class="mu">Si prefieres la explicación completa para leer, la tienes en la página «Entender el porqué».</p></div>';
   $("#ds").onchange=function(){S.dias=+this.value;save();plan()};plan();showBack();
 }
 function plan(){
@@ -600,7 +620,7 @@ function plan(){
   h+='<div class="day rev"><b>'+(d===1?"Al final del día":"Día "+d+" · Repaso final")+'</b><ul><li>🗣️ Explica en voz alta todas las 🔑 preguntas llave</li><li>🔬 «Repetir los fallados» en Casos</li><li>⚠️ Laboratorio de mutaciones: completa los 5 retos</li><li>Haz el simulacro del tema</li></ul></div>';
   $("#pl").innerHTML=h;
 }
-function viewGlos(){app.innerHTML=hero("📚 Glosario","Todas las palabras importantes del tema, de la A a la Z.")+'<div class="card">'+$("#glos").innerHTML+'</div>';showBack()}
+function viewGlos(){app.innerHTML=hero("Glosario","Todas las palabras importantes del tema, de la A a la Z.")+'<div class="card">'+$("#glos").innerHTML+'</div>';showBack()}
 
 /* ================= RUTAS ================= */
 var VIEWS={inicio:viewInicio,laboratorio:function(){labSub=null;viewLab()},historia:function(){viewHist(histSub)},casos:viewCasos,explica:function(){viewExp(expSub)},glosario:viewGlos};
