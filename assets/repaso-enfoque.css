@@ -497,7 +497,7 @@ body>.fab{display:none}
 .lupa-t[aria-expanded="true"]{text-decoration-style:solid;background:var(--asig-suave);color:var(--c-tinta)}
 .lupa-t:focus-visible{outline:3px solid var(--c-foco);outline-offset:2px}
 .lupa-pop{position:absolute;z-index:var(--z-dialogo);width:max-content;max-width:min(22rem,calc(100vw - 24px));padding:var(--e-3);
-  background:var(--c-tarjeta);color:var(--c-tinta);border:1px solid var(--c-linea);border-left:4px solid var(--c-marca);border-radius:var(--r-3);
+  background:var(--c-tarjeta);color:var(--c-tinta);border:1px solid var(--c-linea);border-radius:var(--r-3);
   box-shadow:var(--sombra-flota);font-size:var(--t-sm);line-height:1.5;opacity:0;transform:translateY(-4px);
   transition:opacity var(--d-rapida) ease-out,transform var(--d-rapida) ease-out}
 .lupa-pop[hidden]{display:none}
