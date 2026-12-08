@@ -2,43 +2,67 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-RZ6wfKxXk8n3e334pfSR3Lxq1r8vWSVtpjK42ucs5oA='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-m/8lq9jOxIri2i/Eueboujbn0IYsZnRHDhSGBOgRWAU=' 'sha256-L+/joLOeeEKG9ySNaMieOOC25HbmfIIcyl9vQ68p33o='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sin conexión · tsapc</title>
-<meta name="theme-color" content="#0b0d12">
+<title>Sin conexión · Enfoque</title>
+<script>
+  /* el service worker sirve esta página en lugar de cualquier otra: las rutas cuelgan de la carpeta de la web (/tsapc/ en GitHub Pages, / en local) */
+  (function () { var b = document.createElement("base"); b.href = location.pathname.indexOf("/tsapc/") === 0 ? "/tsapc/" : "/"; document.head.appendChild(b); })();
+</script>
+<meta name="theme-color" content="#fbf8f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14132a" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/enfoque/favicon.svg" type="image/svg+xml">
+<script src="assets/tema.js"></script>
+<link rel="stylesheet" href="assets/corte/tokens.css">
+<link rel="stylesheet" href="assets/corte/base.css">
+<link rel="stylesheet" href="assets/corte/texturas.css">
+<link rel="stylesheet" href="assets/corte/componentes.css">
 <style>
-  :root{color-scheme:dark;--bg:#0b0d12;--ink:#f3ede2;--soft:#c9c1b3;--lamp:#ffcf8a;--line:rgba(243,237,226,.16)}
-  *{box-sizing:border-box}
-  html,body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
-  main{max-width:560px;margin:0 auto;padding:max(48px,env(safe-area-inset-top)) 20px 40px}
-  .dot{width:12px;height:12px;border-radius:50%;background:var(--lamp);margin-bottom:22px}
-  h1{font:600 clamp(32px,9vw,46px)/1.05 Georgia,serif;letter-spacing:-.02em;margin:0 0 12px}
-  p{color:var(--soft);margin:0 0 16px}
-  button,a.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:999px;border:0;background:var(--lamp);color:#14110d;font:700 16px system-ui,sans-serif;text-decoration:none;cursor:pointer}
-  h2{font:600 20px Georgia,serif;margin:34px 0 10px}
-  ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-  li a{display:flex;min-height:48px;align-items:center;padding:0 16px;border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none}
-  li a:hover,li a:focus-visible{background:rgba(243,237,226,.06)}
-  :focus-visible{outline:3px solid var(--lamp);outline-offset:3px}
+  .pag{width:min(100% - 2 * var(--e-4),720px);margin:0 auto;padding:max(var(--e-4),env(safe-area-inset-top)) 0 max(var(--e-6),env(safe-area-inset-bottom))}
+  .pag-marca{display:inline-flex;align-items:center;min-height:var(--toque);margin-bottom:var(--e-4);border-radius:var(--r-2)}
+  .pag-marca img{width:120px;height:auto}
+  .logo-noche{display:none!important}
+  :root[data-theme="noche"] .logo-papel{display:none!important}
+  :root[data-theme="noche"] .logo-noche{display:block!important}
+  @media (prefers-color-scheme:dark){
+    :root:not([data-theme="papel"]) .logo-papel{display:none!important}
+    :root:not([data-theme="papel"]) .logo-noche{display:block!important}
+  }
+  .pag .hoja h1{margin-bottom:var(--e-5)}
+  .pag .estado-tit{font-size:var(--t-lg);margin-bottom:4px}
+  .pag h2.guardadas{margin:var(--e-6) 0 var(--e-2)}
+  .pag .sub{color:var(--c-tinta-2);margin-bottom:var(--e-4)}
+  .notas{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr));gap:var(--e-5) var(--e-4);padding:var(--e-2) var(--e-1)}
+  .notas .nota-boton{width:100%;min-height:104px}
+  .notas li:nth-child(even) .nota-boton{--nota:var(--nota-amarilla);--giro:2deg}
 </style>
 </head>
 <body>
-<main>
-  <div class="dot" aria-hidden="true"></div>
-  <h1>Sin conexión</h1>
-  <p>Esta página no estaba guardada en el móvil. Tu progreso está a salvo: se guarda en este navegador y no depende de internet.</p>
-  <button type="button" id="retry">Reintentar</button>
-  <h2>Lo que puedes abrir sin internet</h2>
-  <ul id="list"><li><a id="home" href="/tsapc/">Inicio</a></li></ul>
-</main>
+<div class="pag">
+  <a class="pag-marca" href="./" id="home" aria-label="Enfoque: ir a Hoy"><img class="logo-papel" src="assets/enfoque/logo.svg" width="120" height="32" alt=""><img class="logo-noche" src="assets/enfoque/logo-noche.svg" width="120" height="32" alt=""></a>
+  <main class="hoja tx-hoja">
+    <h1>Sin <em>conexión</em></h1>
+    <div class="estado">
+      <svg aria-hidden="true" focusable="false"><use href="assets/corte/iconos.svg#i-sin-conexion"/></svg>
+      <div>
+        <h2 class="estado-tit">Esta página no estaba guardada</h2>
+        <p>Tu progreso está a salvo: se guarda en este navegador y no depende de internet.</p>
+        <div class="acciones"><button class="boton" type="button" id="retry"><svg aria-hidden="true" focusable="false"><use href="assets/corte/iconos.svg#i-actualizar"/></svg>Reintentar</button></div>
+      </div>
+    </div>
+    <h2 class="guardadas">Lo que puedes abrir sin internet</h2>
+    <p class="sub">Lo que ya abriste con conexión se queda guardado en el móvil.</p>
+    <ul class="notas" id="list"><li><a class="nota-boton" id="inicio" href="./"><b>Hoy</b><span class="mano">La app de Enfoque</span></a></li></ul>
+  </main>
+</div>
 <script>
   document.getElementById("retry").addEventListener("click", function () { location.reload(); });
   /* lista las páginas que ya están guardadas (repasos, simulacros…) */
   (async function () {
     /* solo lo de esta web: el dominio se comparte con otros proyectos (carpeta del registro, /tsapc/ por defecto) */
     var carpeta = "/tsapc/";
-    if ("serviceWorker" in navigator) { var reg = await navigator.serviceWorker.getRegistration(); if (reg) { document.getElementById("home").href = reg.scope; carpeta = new URL(reg.scope).pathname; } }
+    if ("serviceWorker" in navigator) { var reg = await navigator.serviceWorker.getRegistration(); if (reg) { document.getElementById("home").href = document.getElementById("inicio").href = reg.scope; carpeta = new URL(reg.scope).pathname; } }
     if (!("caches" in self)) return;
     var nombres = { repaso: "Repaso", simulacro: "Simulacro", vocabulario: "Vocabulario", examen: "Examen", banco: "Banco de preguntas", "test-50": "Test 50", "test-50-b": "Test 50 B", "examen-vocabulario": "Examen de vocabulario", "simulacro-vocabulario": "Simulacro de vocabulario" };
     var vistas = {}, items = [];
@@ -50,12 +74,16 @@
         var m = new URL(r.url).pathname.match(/\/([a-z0-9-]+)\/([a-z0-9-]+)\/$/);
         if (!m || vistas[m[0]]) continue; vistas[m[0]] = 1;
         var u = m[1].replace("ipe-tema", "ipe").replace(/^([a-z]+)(\d+)$/, function (_, a, n) { return ({ bio: "Bio", fisio: "Fisio", gest: "Gest", ipe: "IPE", ingles: "Inglés", lab: "Lab" }[a] || a) + " " + n; });
-        items.push([u + " · " + (nombres[m[2]] || m[2]), r.url]);
+        items.push([u, nombres[m[2]] || m[2], r.url]);
       }
     }
-    items.sort(function (a, b) { return a[0].localeCompare(b[0], "es"); });
+    items.sort(function (a, b) { return (a[0] + a[1]).localeCompare(b[0] + b[1], "es", { numeric: true }); });
     var ul = document.getElementById("list");
-    items.forEach(function (it) { var li = document.createElement("li"), a = document.createElement("a"); a.href = it[1]; a.textContent = it[0]; li.appendChild(a); ul.appendChild(li); });
+    items.forEach(function (it) {
+      var li = document.createElement("li"), a = document.createElement("a"), b = document.createElement("b"), s = document.createElement("span");
+      a.className = "nota-boton"; a.href = it[2]; b.textContent = it[0]; s.className = "mano"; s.textContent = it[1];
+      a.appendChild(b); a.appendChild(s); li.appendChild(a); ul.appendChild(li);
+    });
   })().catch(function () {});
 </script>
 </body>
