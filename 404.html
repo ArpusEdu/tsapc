@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-1MmdifmvcXY2I1F/TU2qGH7RWxFjazvvkyOKcmfG8uI='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>No encontrada · Enfoque</title>
+<script>
+  /* GitHub Pages sirve esta página en cualquier dirección que no exista: las rutas cuelgan de la carpeta de la web (/tsapc/ en GitHub Pages, / en local) */
+  (function () { var b = document.createElement("base"); b.href = location.pathname.indexOf("/tsapc/") === 0 ? "/tsapc/" : "/"; document.head.appendChild(b); })();
+</script>
+<meta name="theme-color" content="#fbf8f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14132a" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/enfoque/favicon.svg" type="image/svg+xml">
+<script src="assets/tema.js"></script>
+<link rel="stylesheet" href="assets/corte/tokens.css">
+<link rel="stylesheet" href="assets/corte/base.css">
+<link rel="stylesheet" href="assets/corte/texturas.css">
+<link rel="stylesheet" href="assets/corte/componentes.css">
+<style>
+  .pag{width:min(100% - 2 * var(--e-4),720px);margin:0 auto;padding:max(var(--e-4),env(safe-area-inset-top)) 0 max(var(--e-6),env(safe-area-inset-bottom))}
+  .pag-marca{display:inline-flex;align-items:center;min-height:var(--toque);margin-bottom:var(--e-4);border-radius:var(--r-2)}
+  .pag-marca img{width:120px;height:auto}
+  .logo-noche{display:none!important}
+  :root[data-theme="noche"] .logo-papel{display:none!important}
+  :root[data-theme="noche"] .logo-noche{display:block!important}
+  @media (prefers-color-scheme:dark){
+    :root:not([data-theme="papel"]) .logo-papel{display:none!important}
+    :root:not([data-theme="papel"]) .logo-noche{display:block!important}
+  }
+  .pag .hoja h1{margin-bottom:var(--e-5)}
+  .pag .estado-tit{font-size:var(--t-lg);margin-bottom:4px}
+</style>
+</head>
+<body>
+<div class="pag">
+  <a class="pag-marca" href="app/#/hoy" aria-label="Enfoque: ir a Hoy"><img class="logo-papel" src="assets/enfoque/logo.svg" width="120" height="32" alt=""><img class="logo-noche" src="assets/enfoque/logo-noche.svg" width="120" height="32" alt=""></a>
+  <main class="hoja tx-hoja">
+    <h1>Esta página <em>no está</em></h1>
+    <div class="estado">
+      <svg aria-hidden="true" focusable="false"><use href="assets/corte/iconos.svg#i-info"/></svg>
+      <div>
+        <h2 class="estado-tit">No hay nada en esta dirección</h2>
+        <p>Puede que el enlace esté mal escrito o que la unidad aún no exista.</p>
+        <div class="acciones"><a class="boton" href="app/#/hoy">Ir a Hoy</a></div>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

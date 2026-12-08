@@ -8,7 +8,7 @@ import { RAIZ, paginas, conSeguridad } from "../scripts/csp.mjs";
 const P = paginas();
 
 test("hay páginas que comprobar", () => {
-  for (const f of ["index.html", "offline.html", "app/index.html", "centro/index.html", "bio1/repaso/index.html"]) assert.ok(P.includes(f), f);
+  for (const f of ["index.html", "offline.html", "404.html", "app/index.html", "centro/index.html", "bio1/repaso/index.html"]) assert.ok(P.includes(f), f);
 });
 
 for (const f of P) {

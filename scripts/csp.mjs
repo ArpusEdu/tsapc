@@ -14,14 +14,14 @@ import fs from "node:fs"; import path from "node:path"; import crypto from "node
 export const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const FUERA = new Set(["docs", "scripts", "node_modules", "graphify-out", "files"]);
 
-/* todas las páginas que se publican: index.html de cada carpeta y offline.html */
+/* todas las páginas que se publican: index.html de cada carpeta, offline.html y 404.html */
 export function paginas(dir = RAIZ) {
   const out = [];
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     if (e.name.startsWith(".") || (dir === RAIZ && FUERA.has(e.name))) continue;
     const p = path.join(dir, e.name);
     if (e.isDirectory()) out.push(...paginas(p));
-    else if (e.name === "index.html" || (dir === RAIZ && e.name === "offline.html")) out.push(path.relative(RAIZ, p).split(path.sep).join("/"));
+    else if (e.name === "index.html" || (dir === RAIZ && (e.name === "offline.html" || e.name === "404.html"))) out.push(path.relative(RAIZ, p).split(path.sep).join("/"));
   }
   return out.sort();
 }
