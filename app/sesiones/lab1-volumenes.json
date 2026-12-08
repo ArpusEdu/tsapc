@@ -197,7 +197,7 @@
         "img": "../lab1/repaso/img/009.jpg",
         "imgAlt": "Enrase: se lee por la parte baja del menisco",
         "dice": "<ul>\n<li>El material volumétrico puede ser <strong>aforado</strong> (marca <strong>un volumen concreto</strong>) o <strong>graduado</strong> (marca <strong>un rango graduado</strong> de volumen).</li>\n<li><strong>Enrase:</strong> <strong>llenar el recipiente hasta una marca</strong> que indica un volumen concreto. Es importante saber dónde está el límite: el volumen <strong>se mide por el menisco</strong>, la <strong>forma cóncava</strong> que forma la disolución.</li>\n</ul>",
-        "entiende": "el agua \"se sube\" un poco por las paredes del tubo y forma una sonrisa (U). ⚠️ (la profe no lo detalla) <strong>Se lee por la parte de abajo de esa curva</strong>, con los ojos a la altura de la marca.",
+        "entiende": "el agua \"se sube\" un poco por las paredes del tubo y forma una sonrisa (U). Atención: (la profe no lo detalla) <strong>Se lee por la parte de abajo de esa curva</strong>, con los ojos a la altura de la marca.",
         "truco": "<strong>Aforado = 1 raya (un volumen) · Graduado = muchas rayas (una regla)</strong>. <strong>Enrase = el fondo de la sonrisa toca la raya</strong>."
       },
       "porque": {

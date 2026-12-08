@@ -102,7 +102,7 @@
       "gancho": "La sangre se coagula si no le pones nada. ¿Vale cualquier anticoagulante si luego quieres que las células se dividan?",
       "profe": {
         "glosario": "<p><b>Venopunción:</b> pinchar una vena para sacar sangre. <b>Heparina sódica / EDTA:</b> anticoagulantes, sustancias que impiden que la sangre se coagule.</p>",
-        "dice": "<ul>\n<li>Sangre periférica por <strong>venopunción</strong> en tubo <strong>estéril</strong> con <strong>heparina sódica</strong>.</li>\n<li>Procesar <strong>lo antes posible</strong>; <strong>nunca congelar ni mantener a altas temperaturas</strong> (mueren las células).</li>\n<li>🟥 <strong>Nunca usar EDTA como anticoagulante: es tóxico para las células.</strong></li>\n</ul>",
+        "dice": "<ul>\n<li>Sangre periférica por <strong>venopunción</strong> en tubo <strong>estéril</strong> con <strong>heparina sódica</strong>.</li>\n<li>Procesar <strong>lo antes posible</strong>; <strong>nunca congelar ni mantener a altas temperaturas</strong> (mueren las células).</li>\n<li>(rojo) <strong>Nunca usar EDTA como anticoagulante: es tóxico para las células.</strong></li>\n</ul>",
         "entiende": "La <strong>heparina</strong> impide la coagulación sin dañar las células; el <strong>EDTA</strong> sí las daña (son células que necesitamos vivas para que se dividan). Por eso <strong>nunca EDTA</strong> y nunca congelar ni calentar.",
         "truco": "<strong>«Heparina sí, EDTA nunca (es tóxico)»</strong>: el recuadro rojo de la profe."
       },
@@ -140,7 +140,7 @@
       "gancho": "Fuera del cuerpo, la sangre ya no recibe comida. ¿Qué harías para que sus células sigan vivas y se dividan?",
       "profe": {
         "glosario": "<p><b>Inoculación:</b> introducir la muestra en el medio. <b>Medio de cultivo:</b> líquido con los nutrientes que necesitan las células.</p>",
-        "dice": "<ul>\n<li><strong>Consiste en la inoculación de la muestra con medio de cultivo.</strong></li>\n<li>Se añade <strong>1,5-10 ml de medio</strong>.</li>\n<li>Medio: 🟨 <strong>RPMI 1640</strong> (el resaltado); también <strong>DMEM y Ham F10</strong>.</li>\n</ul>",
+        "dice": "<ul>\n<li><strong>Consiste en la inoculación de la muestra con medio de cultivo.</strong></li>\n<li>Se añade <strong>1,5-10 ml de medio</strong>.</li>\n<li>Medio: (amarillo) <strong>RPMI 1640</strong> (el resaltado); también <strong>DMEM y Ham F10</strong>.</li>\n</ul>",
         "entiende": "Sembrar = <strong>poner la sangre en un medio de cultivo</strong> (un «caldo» con nutrientes) para que las células puedan vivir y dividirse.",
         "truco": "<strong>RPMI 1640</strong> (lo que la profe resaltó en amarillo): <strong>«R de Receta principal»</strong>. Cantidad: <strong>1,5-10 ml</strong>."
       },

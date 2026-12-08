@@ -27,7 +27,7 @@
       "gancho": "Si todos los cromosomas salieran del mismo color, ¿podrías saber cuál es el 7 y cuál el 8?",
       "profe": {
         "glosario": "<p><b>Bandeo:</b> técnica que tiñe los cromosomas con un patrón de rayas claras y oscuras.</p>",
-        "dice": "<p>Una vez secas las extensiones:</p>\n<ul>\n<li><strong>Tinción convencional, 10 min</strong> → solución <strong>Giemsa 2-3 % u orceína</strong>.</li>\n<li><strong>Lavar</strong> → <strong>agua destilada</strong> → <strong>secar</strong>.</li>\n<li>🟩 <strong>Permiten contar y agrupar los cromosomas por características morfológicas comunes.</strong></li>\n<li>Se tiñen <strong>de manera uniforme</strong>; la <strong>identificación detallada</strong> de cada cromosoma <strong>solo se consigue con técnicas de bandeo</strong>.</li>\n</ul>",
+        "dice": "<p>Una vez secas las extensiones:</p>\n<ul>\n<li><strong>Tinción convencional, 10 min</strong> → solución <strong>Giemsa 2-3 % u orceína</strong>.</li>\n<li><strong>Lavar</strong> → <strong>agua destilada</strong> → <strong>secar</strong>.</li>\n<li>(verde) <strong>Permiten contar y agrupar los cromosomas por características morfológicas comunes.</strong></li>\n<li>Se tiñen <strong>de manera uniforme</strong>; la <strong>identificación detallada</strong> de cada cromosoma <strong>solo se consigue con técnicas de bandeo</strong>.</li>\n</ul>",
         "entiende": "Con la tinción convencional <strong>todos los cromosomas salen del mismo color</strong>: puedes <strong>contarlos</strong> y agruparlos por forma, pero no saber exactamente cuál es cada uno. Para eso hace falta <strong>bandeo</strong>.",
         "truco": "<strong>«Convencional = cuento; bandeo = reconozco»</strong> · Giemsa <strong>2-3 %</strong>, <strong>10 min</strong>."
       },
@@ -159,7 +159,7 @@
       "gancho": "¿Y si en vez de un colorante normal usaras uno que brilla con una luz especial?",
       "profe": {
         "glosario": "<p><b>Microscopio de fluorescencia:</b> ilumina con una luz especial que hace brillar los colorantes fluorescentes.</p>",
-        "dice": "<ul>\n<li>Se usa <strong>acridina</strong> (quinacrina) y se observan con <strong>microscopio de fluorescencia</strong>.</li>\n<li><strong>Bandas brillantes → G+.</strong></li>\n<li>🟩 <strong>Ventaja: rápido.</strong> 🟥 <strong>Desventaja: poco duradero (≈ 1 min).</strong></li>\n</ul>",
+        "dice": "<ul>\n<li>Se usa <strong>acridina</strong> (quinacrina) y se observan con <strong>microscopio de fluorescencia</strong>.</li>\n<li><strong>Bandas brillantes → G+.</strong></li>\n<li>(verde) <strong>Ventaja: rápido.</strong> (rojo) <strong>Desventaja: poco duradero (≈ 1 min).</strong></li>\n</ul>",
         "entiende": "La <strong>quinacrina</strong> brilla con luz especial (fluorescencia): es <strong>rápida</strong>, pero el brillo <strong>dura solo 1 minuto</strong>.",
         "truco": "<strong>Q = Quinacrina = brillo rápido que se apaga (1 min)</strong>."
       },

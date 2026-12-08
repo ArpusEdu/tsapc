@@ -31,7 +31,7 @@
         "glosario": "<p><b>Colchicina:</b> sustancia que deja la célula parada en metafase. <b>Microtúbulos:</b> tubitos de proteína (tubulina) que forman el huso. <b>Huso mitótico:</b> las «cuerdas» que separan los cromosomas al dividirse la célula.</p>",
         "img": "../bio2/repaso/img/005.jpg",
         "imgAlt": "Microtúbulo de α- y β-tubulina (diap. 12)",
-        "dice": "<ul>\n<li>Es la <strong>parada del cultivo en metafase</strong>.</li>\n<li>Tras las 72 h se añade 🟥 <strong>colchicina</strong>, que <strong>inhibe la polimerización de los microtúbulos</strong> → <strong>destruye el huso mitótico</strong> → las células <strong>se detienen en metafase</strong>.</li>\n<li>🟨 <strong>45-60 minutos a 37 º.</strong>\nImagen: microtúbulo formado por <strong>α- y β-tubulina</strong> (22 nm de diámetro).</li>\n</ul>",
+        "dice": "<ul>\n<li>Es la <strong>parada del cultivo en metafase</strong>.</li>\n<li>Tras las 72 h se añade (rojo) <strong>colchicina</strong>, que <strong>inhibe la polimerización de los microtúbulos</strong> → <strong>destruye el huso mitótico</strong> → las células <strong>se detienen en metafase</strong>.</li>\n<li>(amarillo) <strong>45-60 minutos a 37 º.</strong>\nImagen: microtúbulo formado por <strong>α- y β-tubulina</strong> (22 nm de diámetro).</li>\n</ul>",
         "entiende": "La <strong>colchicina</strong> rompe el «andamio» (huso mitótico) que separa los cromosomas: la célula queda <strong>congelada en metafase</strong>, justo cuando los cromosomas se ven mejor.",
         "truco": "<strong>«Colchicina = Congela en metafase»</strong> · <strong>45-60 min a 37 º</strong> (recuadro amarillo de la profe)."
       },

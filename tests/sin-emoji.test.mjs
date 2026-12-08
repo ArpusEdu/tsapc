@@ -3,9 +3,11 @@
    ni las flechas sueltas de los botones y enlaces («← Volver», «Siguiente →»).
    Se recorre lo publicado (HTML, JS, CSS, JSON fuera de docs/, scripts/ y tests/). Se dejan:
    - lo que va dentro de <i hidden>…</i> (los repasos guardan ahí el emoji para que los scripts lean el mismo texto);
-   - lo de la profe, tal cual (.prof-t en los repasos; en la app, .ss-profe): no se toca, se avisa en el informe;
    - lo que pintan los scripts de las páginas que lo limpian al pintar (assets/sin-emoji.js, o sinEmo en los repasos):
      sus emojis y símbolos pasan a icono, marca de color o <i hidden>. El HTML fijo y las flechas de los botones sí se miran.
+   Lo de la profe tampoco lleva ninguno (2026-12-08): no venían de sus PDF, se añadieron al hacer los repasos. En el dato
+   fuente (prof de contenido.json, profe.* de app/sesiones, app/profe) un color pasa a palabra («(rojo)»), un aviso a
+   «Atención:» y un adorno se quita, sin tocar sus palabras. Se queda la notación de sus diapositivas (⬇, ♀, ♂, ↔).
    Las flechas dentro de una frase («ADN → ARN → proteína», «5' → 3'») son notación del contenido y se quedan. */
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -26,19 +28,6 @@ const publicados = execSync("git ls-files --cached --others --exclude-standard",
   .filter((f) => !/^(docs|scripts|tests|assets\/vendor|\.github|\.impeccable|\.claude)\//.test(f))
   .filter((f) => f !== "assets/sin-emoji.js");   /* el limpiador lleva escritos los emojis que busca */
 
-/* quita un elemento entero (con lo que lleve dentro) a partir de su etiqueta de apertura */
-function sinElemento(h, re) {
-  let m;
-  while ((m = re.exec(h))) {
-    const a = m.index, tag = m[1], abre = new RegExp("<" + tag + "\\b|</" + tag + ">", "g");
-    abre.lastIndex = a + 1; let n = 1, x;
-    while (n && (x = abre.exec(h))) n += x[0][1] === "/" ? -1 : 1;
-    h = h.slice(0, a) + h.slice(x ? abre.lastIndex : h.length);
-    re.lastIndex = a;
-  }
-  return h;
-}
-
 export function fallos(f) {
   let t = leer(f);
   const out = [];
@@ -56,7 +45,6 @@ export function fallos(f) {
   }
   if (!f.endsWith(".html")) { mira(t, true); return out; }
   t = t.replace(/<i hidden>[^<]*<\/i>/g, "");
-  t = sinElemento(t, /<(\w+)[^>]*class="[^"]*\bprof-t\b[^"]*"/g);
   const limpiaAlPintar = /function sinEmo\(|sin-emoji\.js|simulacro-enfoque\.js/.test(t);
   /* en esas páginas lo que pintan los scripts pasa por el limpiador: ahí solo se miran las flechas de los botones,
      y los datos (const D = {…} en una línea) ni eso */
@@ -76,3 +64,19 @@ test("la app y los simulacros limpian los emojis de los datos al pintarlos", () 
 });
 
 for (const f of publicados) test("sin emojis · " + f, () => assert.deepEqual(fallos(f), [], f));
+
+/* lo de la profe en el dato fuente: ni emojis ni símbolos-icono (esto no pasa por el limpiador al pintar) */
+function profeConEmoji(o, ruta = "", dentro = false, out = []) {
+  for (const [k, v] of Object.entries(o)) {
+    const r = ruta + "." + k, es = dentro || k === "prof" || k === "profe";
+    if (typeof v === "string") { if (es) { const m = v.match(EMOJI) || v.match(SIMBOLO); if (m) out.push(r + " «" + m[0] + "»"); } }
+    else if (v && typeof v === "object") profeConEmoji(v, r, es, out);
+  }
+  return out;
+}
+const fuentesProfe = publicados.filter((f) => /\/repaso\/contenido\.json$|^app\/sesiones\/.+\.json$|^app\/profe\/.+\.json$/.test(f));
+test("hay datos de la profe que mirar", () => assert.ok(fuentesProfe.length > 40));
+for (const f of fuentesProfe) test("lo de la profe sin emojis · " + f, () => {
+  const o = JSON.parse(leer(f));
+  assert.deepEqual(profeConEmoji(/^app\/profe\//.test(f) ? { profe: o } : o), [], f);
+});
