@@ -238,7 +238,7 @@ a.tarjeta:active,button.tarjeta:active{transform:scale(.98)}
 .avisos.en-linea{position:static;padding:0;justify-items:start}
 
 /* ---------- segmentado ---------- */
-.segmentado{display:inline-flex;max-width:100%;border:1.5px solid var(--c-tinta);border-radius:var(--r-pildora);overflow:hidden;background:var(--c-hoja)}
+.segmentado{display:inline-flex;flex-wrap:wrap;max-width:100%;border:1.5px solid var(--c-tinta);border-radius:var(--r-pildora);overflow:hidden;background:var(--c-hoja)}
 .segmentado button{min-height:var(--toque);padding:0 18px;font-weight:700;color:var(--c-tinta);white-space:nowrap;transition:background-color var(--d-media) var(--ease-salida),color var(--d-media) ease}
 .segmentado button+button{border-left:1.5px solid var(--c-linea-suave)}
 @media (hover:hover){ .segmentado button:not([aria-pressed="true"]):hover{background:var(--c-hoja-2)} }
@@ -246,6 +246,13 @@ a.tarjeta:active,button.tarjeta:active{transform:scale(.98)}
 .segmentado button:focus-visible{outline-offset:-4px;border-radius:var(--r-pildora)}
 .segmentado button:disabled{opacity:.45}
 .segmentado.compacto button{padding:0 14px}
+/* con 4 opciones o más, en el móvil estrecho no se corta ninguna: 2 × 2, con la misma raya entre ellas */
+@media (max-width:420px){
+  .segmentado:has(>button:nth-child(4)){display:grid;grid-template-columns:1fr 1fr;border-radius:var(--r-3)}
+  .segmentado:has(>button:nth-child(4)) button:nth-child(n+3){border-top:1.5px solid var(--c-linea-suave)}
+  .segmentado:has(>button:nth-child(4)) button:nth-child(odd){border-left:0}
+  .segmentado:has(>button:nth-child(4)) button:focus-visible{border-radius:var(--r-2)}
+}
 
 /* ---------- insignia de examen ---------- */
 .insignia{display:inline-flex;align-items:center;gap:var(--e-2);min-height:32px;padding:6px 12px;border-radius:var(--r-2);background:var(--asig-suave);color:var(--c-tinta);font-weight:700;font-size:15px;line-height:1.2;transform:rotate(-1deg);box-shadow:0 2px 2px -1px rgba(0,0,0,.18)}
