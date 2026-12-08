@@ -339,4 +339,57 @@ a.tarjeta:active,button.tarjeta:active{transform:scale(.98)}
   .pildora-hoy .punto::after{animation:none;opacity:0}
   .fluor.por-pintar{background-size:100% 62%}
 }
+/* ---------- controles nativos dibujados con el sistema (radio, casilla, desplegable, fecha, hora, número) ----------
+   Van en esta capa: las hojas de cada página (sin capa) siguen mandando en tamaño y márgenes; aquí solo el aspecto.
+   Los iconos de los campos son i-siguiente (girado 90°), i-calendario e i-reloj del sprite, en tinta de cada tema. */
+:root,[data-theme="papel"]{
+  --ctl-flecha:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg transform='rotate(90 12 12)' fill='none' stroke='%231b1840' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 5 7 7-7 7'/%3E%3C/g%3E%3C/svg%3E");
+  --ctl-fecha:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%231b1840' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='16' rx='2'/%3E%3Cpath d='M3 10h18M8 3v4M16 3v4'/%3E%3C/g%3E%3C/svg%3E");
+  --ctl-hora:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%231b1840' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3.5 2'/%3E%3C/g%3E%3C/svg%3E");
+}
+[data-theme="noche"]{
+  --ctl-flecha:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg transform='rotate(90 12 12)' fill='none' stroke='%23f4ede2' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 5 7 7-7 7'/%3E%3C/g%3E%3C/svg%3E");
+  --ctl-fecha:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23f4ede2' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='16' rx='2'/%3E%3Cpath d='M3 10h18M8 3v4M16 3v4'/%3E%3C/g%3E%3C/svg%3E");
+  --ctl-hora:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23f4ede2' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3.5 2'/%3E%3C/g%3E%3C/svg%3E");
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="papel"]){
+    --ctl-flecha:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg transform='rotate(90 12 12)' fill='none' stroke='%23f4ede2' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 5 7 7-7 7'/%3E%3C/g%3E%3C/svg%3E");
+    --ctl-fecha:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23f4ede2' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='16' rx='2'/%3E%3Cpath d='M3 10h18M8 3v4M16 3v4'/%3E%3C/g%3E%3C/svg%3E");
+    --ctl-hora:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='%23f4ede2' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3.5 2'/%3E%3C/g%3E%3C/svg%3E");
+  }
+}
+/* radio: círculo de tinta con el punto del color de acción */
+input[type="radio"],input[type="checkbox"]{-webkit-appearance:none;appearance:none;position:relative;flex:none;display:inline-grid;place-content:center;width:22px;height:22px;margin:0;vertical-align:middle;background-color:var(--c-hoja);border:2px solid var(--c-tinta);cursor:pointer;transition:background-color var(--d-rapida) ease}
+input[type="radio"]{width:20px;height:20px;border-radius:50%}
+input[type="radio"]::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--asig-relleno);transform:scale(0);transition:transform var(--d-media) var(--ease-muelle)}
+input[type="radio"]:checked::before{transform:scale(1)}
+/* casilla: la caja y el tic de .casilla, a mano alzada y saliéndose un poco por arriba */
+input[type="checkbox"]{border-radius:6px 4px 7px 5px}
+input[type="checkbox"]::before{content:"";position:absolute;left:-32%;top:-32%;width:165%;height:165%;background:var(--asig-texto);
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 38'%3E%3Cpath d='M9 19 16 27 34 4' fill='none' stroke='%23000' stroke-width='4.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 38'%3E%3Cpath d='M9 19 16 27 34 4' fill='none' stroke='%23000' stroke-width='4.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;
+  opacity:0;transform:scale(.4) rotate(-8deg);transform-origin:40% 70%;transition:opacity var(--d-rapida) ease,transform var(--d-media) var(--ease-muelle)}
+input[type="checkbox"]:checked::before{opacity:1;transform:none}
+/* objetivo táctil de 44 px aunque la casilla vaya suelta, sin etiqueta que la envuelva */
+input[type="radio"]::after,input[type="checkbox"]::after{content:"";position:absolute;inset:-12px}
+@media (hover:hover){ input[type="radio"]:not(:disabled):hover,input[type="checkbox"]:not(:disabled):hover{background-color:var(--c-hoja-2)} }
+input[type="radio"]:disabled,input[type="checkbox"]:disabled{opacity:.45;cursor:not-allowed}
+@media (forced-colors:active){ input[type="radio"]::before,input[type="checkbox"]::before{background:CanvasText} }
+
+/* desplegable, fecha, hora y número: el mismo campo que el resto del cuaderno */
+select,input[type="date"],input[type="time"],input[type="number"]{-webkit-appearance:none;appearance:none;min-height:var(--toque);padding:0 12px;font:inherit;font-size:16px;color:var(--c-tinta);background-color:var(--c-hoja);border:1.5px solid var(--c-linea);border-radius:var(--r-2);cursor:pointer}
+select{padding-right:40px;background-image:var(--ctl-flecha);background-repeat:no-repeat;background-position:right 12px center;background-size:20px 20px;text-overflow:ellipsis}
+select::-ms-expand{display:none}
+input[type="number"]{-moz-appearance:textfield;appearance:textfield;cursor:text;font-variant-numeric:tabular-nums}
+input[type="number"]::-webkit-inner-spin-button,input[type="number"]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+/* fecha y hora: el selector del navegador sigue abriéndose al tocar el icono (la flecha nativa, invisible, queda encima) */
+@supports selector(::-webkit-calendar-picker-indicator){
+  input[type="date"],input[type="time"]{position:relative;padding-right:44px;background-repeat:no-repeat;background-position:right 12px center;background-size:20px 20px}
+  input[type="date"]{background-image:var(--ctl-fecha)}
+  input[type="time"]{background-image:var(--ctl-hora)}
+  input[type="date"]::-webkit-calendar-picker-indicator,input[type="time"]::-webkit-calendar-picker-indicator{position:absolute;top:0;right:0;bottom:0;width:44px;height:auto;margin:0;padding:0;opacity:0;cursor:pointer}
+}
+:is(select,input[type="date"],input[type="time"],input[type="number"]):disabled{opacity:.5;cursor:not-allowed}
+@media (hover:hover){ :is(select,input[type="date"],input[type="time"],input[type="number"]):not(:disabled):hover{border-color:var(--c-tinta-2)} }
 }
