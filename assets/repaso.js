@@ -1,5 +1,7 @@
 /* Mejoras comunes de los repasos: muestra de la asignatura, barra inferior, progreso de lectura y «siguiente bloque».
    No toca el contenido ni el progreso guardado de cada página. */
+/* icono del sprite (los repasos están en <unidad>/repaso/) */
+const ICO=n=>'<svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-'+n+'"/></svg>';
 (function(){
   const path=location.pathname.split("/").filter(Boolean),folder=path[path.length-2]||"";
   const col=/^fisio/.test(folder)?"fisio":/^bio/.test(folder)?"bio":/^gest/.test(folder)?"gest":/^ingles/.test(folder)?"ing":/^ipe/.test(folder)?"ipe":/^lab/.test(folder)?"lab":"fisio";
@@ -25,7 +27,7 @@
   const blks=[...document.querySelectorAll(".blk")];
   blks.forEach((b,i)=>{const n=blks[i+1];if(!n)return;const t=n.querySelector(".bt")?.textContent||"";
     const btn=document.createElement("button");btn.type="button";btn.className="nextblk";
-    const a=document.createElement("span");a.textContent="Siguiente bloque: "+t;const c=document.createElement("span");c.setAttribute("aria-hidden","true");c.textContent="→";btn.append(a,c);
+    const a=document.createElement("span");a.textContent="Siguiente bloque: "+t;btn.append(a);btn.insertAdjacentHTML("beforeend",ICO("siguiente"));
     btn.addEventListener("click",()=>{if(!n.classList.contains("open"))n.querySelector(".blk-h").click();n.scrollIntoView();n.querySelector(".blk-h").focus({preventScroll:true})});
     b.appendChild(btn)});
 
@@ -52,7 +54,7 @@
   function caja(q){
     const e=estado()[q.id]||{},on=!!e.hecha;
     return '<p class="pp-r-k">Para preguntar en clase · '+esc(TIPO[q.tipo]||q.tipo)+'</p><p class="pp-r-q">'+esc(q.pregunta)+'</p><p class="pp-r-por">'+esc(q.porque)+'</p>'+
-      '<button type="button" class="pp-r-b" data-ppr="'+esc(q.id)+'" aria-pressed="'+on+'">'+(on?"✓ La pregunté":"Marcar como preguntada")+'</button>'+
+      '<button type="button" class="pp-r-b" data-ppr="'+esc(q.id)+'" aria-pressed="'+on+'">'+(on?ICO("check")+"La pregunté":"Marcar como preguntada")+'</button>'+
       (on?'<label class="pp-r-l" for="ppr-'+esc(q.id)+'">Lo que te respondió</label><textarea id="ppr-'+esc(q.id)+'" rows="3" data-ppr-nota="'+esc(q.id)+'" placeholder="Apúntalo con tus palabras.">'+esc(e.nota||"")+'</textarea>':"")+
       '<p class="pp-r-ver"><a href="../../app/#/unidad/'+esc(u)+'">Ver todas en la unidad</a></p>';
   }
@@ -132,21 +134,21 @@
   /* barra del reproductor */
   const bar=document.createElement("div");bar.className="voz-bar";bar.hidden=true;bar.setAttribute("role","region");bar.setAttribute("aria-label","Lectura en voz alta");
   bar.innerHTML='<span class="voz-que"></span><div class="voz-bs">'+
-    '<button type="button" data-voz="ant" aria-label="Concepto anterior">⏮</button>'+
-    '<button type="button" data-voz="pp" aria-label="Pausar">⏸</button>'+
-    '<button type="button" data-voz="sig" aria-label="Concepto siguiente">⏭</button>'+
+    '<button type="button" data-voz="ant" aria-label="Concepto anterior">'+ICO("anterior")+'</button>'+
+    '<button type="button" data-voz="pp" aria-label="Pausar">'+ICO("pausa")+'</button>'+
+    '<button type="button" data-voz="sig" aria-label="Concepto siguiente">'+ICO("posterior")+'</button>'+
     '<button type="button" data-voz="vel" aria-label="Velocidad">1×</button>'+
-    '<button type="button" data-voz="fin" aria-label="Dejar de escuchar">✕</button></div>';
+    '<button type="button" data-voz="fin" aria-label="Dejar de escuchar">'+ICO("cerrar")+'</button></div>';
   document.body.appendChild(bar);
   const $=k=>bar.querySelector('[data-voz="'+k+'"]');
   const velTxt=()=>{const v=String(vel).replace(".",",");$("vel").textContent=v+"×";$("vel").setAttribute("aria-label","Velocidad: "+v+" veces. Cambiar")};velTxt();
 
   function marcar(){
     arts.forEach((a,i)=>{const on=i===actual&&sonando;a.classList.toggle("voz-on",on);const b=a.querySelector(".voz-b");
-      if(b){b.setAttribute("aria-pressed",String(on));b.textContent=on?"■ Parar":"🔊 Escuchar"}});
+      if(b){b.setAttribute("aria-pressed",String(on));b.innerHTML=on?ICO("parar")+"Parar":ICO("altavoz")+"Escuchar"}});
     bar.hidden=!sonando;
     if(sonando){const a=arts[actual];bar.querySelector(".voz-que").textContent=(a.querySelector(".c-n")?.textContent||"")+" · "+(a.querySelector(".c-h h3")?.textContent||"");
-      $("pp").textContent=pausado?"▶":"⏸";$("pp").setAttribute("aria-label",pausado?"Seguir":"Pausar")}
+      $("pp").innerHTML=ICO(pausado?"play":"pausa");$("pp").setAttribute("aria-label",pausado?"Seguir":"Pausar")}
   }
   function abrirBloque(a){const b=a.closest(".blk");if(b&&!b.classList.contains("open")){const h=b.querySelector(".blk-h");if(h)h.click()}}
   function hablar(f,fin){
@@ -173,7 +175,7 @@
   function pausa(){if(!sonando)return;if(pausado){pausado=false;marcar();seguir()}else{pausado=true;clearTimeout(tm);gen++;SS.cancel();marcar()}}
 
   arts.forEach((a,i)=>{const h=a.querySelector(".c-h");if(!h||h.querySelector(".voz-b"))return;
-    const b=document.createElement("button");b.type="button";b.className="voz-b";b.setAttribute("aria-pressed","false");b.textContent="🔊 Escuchar";
+    const b=document.createElement("button");b.type="button";b.className="voz-b";b.setAttribute("aria-pressed","false");b.innerHTML=ICO("altavoz")+"Escuchar";
     b.setAttribute("aria-label","Escuchar el concepto "+(a.querySelector(".c-n")?.textContent||i+1));
     b.addEventListener("click",ev=>{ev.stopPropagation();if(sonando&&actual===i)parar();else empezar(i)});h.appendChild(b)});
   bar.addEventListener("click",ev=>{const k=ev.target.closest&&ev.target.closest("[data-voz]");if(!k)return;const c=k.getAttribute("data-voz");

@@ -699,8 +699,8 @@
      "imgs": [
       {
        "src": "img/009.jpg",
-       "alt": "Fig. 5.21-5.22 Oído hacia el suelo; nariz: cabeza hacia delante ✅, hacia atrás ❌ (diap. 9)",
-       "img": "<img src=\"img/009.jpg\" width=\"314\" height=\"900\" loading=\"lazy\" decoding=\"async\" alt=\"Fig. 5.21-5.22 Oído hacia el suelo; nariz: cabeza hacia delante ✅, hacia atrás ❌ (diap. 9)\" loading=\"lazy\">"
+       "alt": "Fig. 5.21-5.22 Oído hacia el suelo; nariz: cabeza hacia delante (correcto), hacia atrás (incorrecto) (diap. 9)",
+       "img": "<img src=\"img/009.jpg\" width=\"314\" height=\"900\" loading=\"lazy\" decoding=\"async\" alt=\"Fig. 5.21-5.22 Oído hacia el suelo; nariz: cabeza hacia delante (correcto), hacia atrás (incorrecto) (diap. 9)\" loading=\"lazy\">"
       }
      ],
      "entiende": "Si echas la cabeza <strong>hacia atrás</strong>, la sangre <strong>se va a la garganta</strong> y la persona se la traga o se atraganta. <strong>Hacia delante</strong>, la sangre sale y puedes apretar. El oído hacia el suelo es para que <strong>la sangre salga</strong> y no se quede dentro.",

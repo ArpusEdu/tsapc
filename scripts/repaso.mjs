@@ -128,6 +128,44 @@ if (P.ultimoDia) cambia(/\(rng\?rng\+"[^"]*":"[^"]*"\):rng/, () => '(rng?rng+"' 
 /* lupa de término: lee ./lupa.json (scripts/glosario.mjs); va al final para no tocar lo que leen las tarjetas al cargar */
 cambia(/<script src="\.\.\/\.\.\/assets\/repaso\.js"><\/script>/, (m) => m + '\n<script src="../../assets/lupa.js"></script>', "repaso.js");
 
+/* ---------- el resto del texto: ningún emoji ni símbolo-icono a la vista (decisión del usuario, 2026-12-08) ----------
+   Lo que no cogen las piezas de arriba (explicaciones, notas, tablas, títulos) pasa por aquí, menos lo de la profe
+   (.prof-t), que va tal cual. Cada uno se queda en el texto dentro de <i hidden> y a la vista pasa a icono del sprite,
+   a marca de color dibujada con CSS (con su nombre) o a nada si solo adornaba. Lo mismo hace assets/sin-emoji.js con lo
+   que se pinta después. */
+const SIMB = /(?:\p{Emoji_Presentation}|\p{Extended_Pictographic}️|(?=\p{Extended_Pictographic})[\u{1F000}-\u{1FAFF}]|[✓✔✗✘★☆⚠▶✕✖☰✎▾])(?:️|‍\p{Extended_Pictographic}️?)*[  ]?/gu;
+const ICONO_TXT = { "⚠": ["alerta", "atención"], "✅": ["check", "sí"], "✔": ["check", "sí"], "✓": ["check", "sí"], "❌": ["cerrar", "no"],
+  "✗": ["cerrar", "no"], "✘": ["cerrar", "no"], "✖": ["cerrar", "no"], "✕": ["cerrar", "no"], "🔑": ["llave", "pregunta llave"], "🗝": ["llave", "pregunta llave"],
+  "📍": ["diapositiva", "diapositiva"], "★": ["estrella", "destacado"], "☆": ["estrella", "destacado"], "⭐": ["estrella", "destacado"],
+  "🔊": ["altavoz", "escuchar"], "📅": ["calendario", "fecha"], "⏱": ["reloj", "tiempo"], "🔎": ["buscar", "buscar"], "▶": ["play", "empezar"], "☰": ["menu", "menú"], "✎": ["editar", "escribe"] };
+const NIVEL_TXT = { "🔴": [1, "imprescindible"], "🟠": [2, "importante"], "🔵": [3, "leer una vez"] };
+const COLOR_TXT = { "🟥": ["var(--c-error)", "2px", "rojo"], "🟡": ["var(--c-aviso)", "50%", "amarillo"], "🟨": ["var(--c-aviso)", "2px", "amarillo"],
+  "🟢": ["var(--c-ok)", "50%", "verde"], "🟩": ["var(--c-ok)", "2px", "verde"], "⚫": ["var(--c-tinta)", "50%", "negro"], "🟧": ["var(--c-aviso)", "2px", "naranja"] };
+const VACIOS = new Set(["area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr", "use", "path", "circle", "rect"]);
+function piezaTxt(m) {
+  const e = m.trim().replace(/️/g, ""), sp = m !== m.trimEnd() ? " " : "", h = "<i hidden>" + m.trim() + "</i>";
+  if (NIVEL_TXT[e]) return '<i class="nv nv' + NIVEL_TXT[e][0] + '" role="img" aria-label="' + NIVEL_TXT[e][1] + '">' + h + "</i>" + sp;
+  if (ICONO_TXT[e]) return h + '<svg class="ico" role="img" aria-label="' + ICONO_TXT[e][1] + '" focusable="false"><use href="' + SPR + ICONO_TXT[e][0] + '"/></svg>' + sp;
+  const c = COLOR_TXT[e];
+  if (c) return h + '<i class="marca-color" role="img" aria-label="' + c[2] + '" style="border-radius:' + c[1] + ";background:" + c[0] + '"></i>' + sp;
+  return "<i hidden>" + m + "</i>";
+}
+function resto(t) {
+  const pila = [];
+  let quieto = 0;   /* dentro de lo de la profe, de un <i hidden>, de un <option>, de un <svg>… no se toca */
+  return t.split(/(<[^>]*>)/).map((p, i) => {
+    if (!(i % 2)) return quieto ? p : p.replace(SIMB, piezaTxt);
+    const m = p.match(/^<(\/)?([a-zA-Z][a-zA-Z0-9]*)/);
+    if (!m) return p;
+    const tag = m[2].toLowerCase();
+    if (m[1]) { while (pila.length) { const x = pila.pop(); if (x.q) quieto--; if (x.tag === tag) break; } return p; }
+    if (VACIOS.has(tag) || p.endsWith("/>")) return p;
+    const q = /\bclass="[^"]*\bprof-t\b/.test(p) || /^<i hidden>?/.test(p) || /^<i hidden\b/.test(p) || ["option", "textarea", "title", "svg", "style", "script"].includes(tag);
+    pila.push({ tag, q }); if (q) quieto++;
+    return p;
+  }).join("");
+}
+
 h = conSeguridad(enfoque(h));
 
 /* ---------- los emojis de las piezas fijas: fuera de la vista, dentro del texto ----------
@@ -161,9 +199,11 @@ function enfoque(html) {
     en(/(<details class="how">)([\s\S]*?)(<\/details>)/g, false);
     en(/(<span class="pn">)([^<]*)(<\/span>)/g, false);
     en(/(<a class="dl[^"]*"[^>]*>)([\s\S]*?)(<\/a>)/g, true);
-    return t.replace(/(<option[^>]*>)([^<]*)(<\/option>)/g, (m, a, b, c) => a + b.replace(EMO, "") + c);
+    t = t.replace(/(<option[^>]*>)([^<]*)(<\/option>)/g, (m, a, b, c) => a + b.replace(EMO, "") + c);
+    return resto(t);
   }).join("");
 }
+
 
 const dest = opcion("--salida") ? path.join(path.resolve(opcion("--salida")), u + ".html") : path.join(RAIZ, u, "repaso", "index.html");
 if (args.includes("--comprobar")) {
