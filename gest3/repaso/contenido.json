@@ -500,7 +500,7 @@
     },
     {
      "titulo": "Diapositiva 37",
-     "lv": 3,
+     "lv": 2,
      "fuente": "Diapositiva 37",
      "prof": "<div class=\"tw\"><table><tbody><tr><td>Declaración / Código</td><td>Año</td><td>Aspectos más relevantes</td></tr><tr><td>Declaración Universal sobre el Genoma Humano y los Derechos Humanos</td><td>1997</td><td>Basada en la dignidad humana Prohibición de la discriminación por material genético Prohibición de la alteración y manipulación genética sin control Precaución en procedimientos, intervenciones y diagnósticos Consentimiento previo, libre e informado para investigación</td></tr><tr><td>Guías Éticas Internacionales para la Investigación Biomédica en Seres Humanos (CIOMS)</td><td>2016</td><td>Justificación ética y validez científica de la investigación Formación de comités de evaluación ética Elaboración de consentimientos informados Consideración de beneficios y riesgos Protección de las personas vulnerables, niños… Protección de la mujer y confidencialidad Derecho al tratamiento y compensación por daños Evaluación ética y científica de los estudios</td></tr><tr><td>Declaración Internacional sobre los Datos Genéticos Humanos</td><td>2003</td><td>Documento elaborado por la UNESCO Se protegen principios como la dignidad de la persona Dentro de los derechos humanos, la libertad de la persona, la autonomía y la igualdad, así como la protección de la vida privada, asegurando la confidencialidad</td></tr><tr><td>Declaración Universal sobre Bioética y Derechos Humanos</td><td>2005</td><td>Define el marco para el desarrollo de los derechos humanos en bioética Marca límites de actuación mediante consenso global La legislación interna de cada país decide la aplicación concreta</td></tr><tr><td>Declaración de Helsinki</td><td>1964</td><td>Regulación de la investigación biomédica Establecimiento de comités de bioética multidisciplinares Evaluación crítica y aprobación de protocolos de investigación Información obligatoria de incidentes adversos</td></tr><tr><td>Código de Núremberg</td><td>1947</td><td>Protección de la integridad de los sujetos de investigación Condiciones necesarias para la investigación ética Consentimiento informado obligatorio</td></tr></tbody></table></div>",
      "q": "Sin mirar: ¿qué dice la diapositiva 37 (Diapositiva 37)?"
@@ -564,7 +564,7 @@
     },
     {
      "titulo": "Un resumen de lo que tratan estas leyes es",
-     "lv": 3,
+     "lv": 2,
      "fuente": "Diapositiva 42",
      "prof": "<p>Un resumen de lo que tratan estas leyes es:</p><p>Los derechos fundamentales de la persona</p><p>Los datos pertenecen al titular de los mismos</p><p>No se prohíbe su manejo, solo su manipulación</p><p>Todo debe llevar la firma de consentimiento</p><p>El titular debe estar informado</p><p>No se pueden ceder los datos</p>",
      "q": "Sin mirar: ¿qué dice la diapositiva 42 (Un resumen de lo que tratan estas leyes es)?"
@@ -908,7 +908,7 @@
     },
     {
      "titulo": "Diapositiva 66",
-     "lv": 3,
+     "lv": 2,
      "fuente": "Diapositiva 66",
      "prof": "<div class=\"tw\"><table><tbody><tr><td>Sistema</td><td>Significado</td><td>¿Se usa en muestras?</td><td>¿Es seguro?</td></tr><tr><td>FIFO Primero en entrar, primero en salir</td><td>La primera muestra que entra en el almacén es la primera que debe salir o procesarse.</td><td>SÍ Ejemplo en Anatomía Patológica: Una biopsia llega el lunes. Otra llega el martes. Se debe procesar primero la del lunes.</td><td>Evita que las muestras se deterioren Reduce errores Mantiene la trazabilidad correcta Garantiza diagnósticos fiables Es el sistema recomendado para muestras biológicas.</td></tr><tr><td>LIFO Último en entrar, primero en salir</td><td>La última muestra que entra es la primera que se utiliza.</td><td>NO Ejemplo: Entran 3 muestras. Se empieza a usar la última que llegó.</td><td>Puede provocar: Caducidad de muestras antiguas Pérdida de valor diagnóstico Errores graves No es recomendable para muestras biológicas.</td></tr><tr><td>FEFO El primero que caduca es el primero que sale</td><td>El material que antes caduca es el primero que se usa, aunque no sea el más antiguo.</td><td>NO En Anatomía Patológica se usa mucho para productos químicos y consumibles. Ejemplo: Dos reactivos: uno caduca en marzo y otro en junio. Se usa primero el de marzo.</td><td>Muy usado en: Reactivos Tintes Formol Material de laboratorio No es seguro para muestras biológicas.</td></tr></tbody></table></div>",
      "q": "Sin mirar: ¿qué dice la diapositiva 66 (Diapositiva 66)?"
