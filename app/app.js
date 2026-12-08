@@ -1004,7 +1004,6 @@
       '<p class="sub">Después de la primera visita funciona sin conexión.</p></section>' +
       (G ? '<section aria-labelledby="hGu"><h2 id="hGu">La guía</h2><p class="sub">Tres pasos en Hoy: lo siguiente, tu examen y lo pendiente. Las demás pantallas traen una pista la primera vez que entras.</p><p><a class="boton secundario" href="#/guia">' + ico("info") + "Ver la guía otra vez</a></p></section>" : "") +
       '<section aria-labelledby="hCr"><h2 id="hCr">Letras</h2><ul class="creditos"><li><b class="f-fraunces">Fraunces</b> · The Fraunces Project Authors (Undercase Type)</li><li><b>Atkinson Hyperlegible</b> · Braille Institute of America</li><li><b class="num">Atkinson Hyperlegible Mono</b> · The Atkinson Hyperlegible Mono Project Authors</li><li><b class="mano">Caveat</b> · The Caveat Project Authors</li></ul><p class="sub">Todas con licencia SIL Open Font License 1.1. <a href="../assets/corte/fuentes/OFL.txt">Leer la licencia</a>.</p></section>' +
-      '<section aria-labelledby="hWe"><h2 id="hWe">La web de siempre</h2><p>La portada de antes sigue igual, con todos los repasos y simulacros.</p><p><a class="boton secundario" href="../">Ir a la portada de siempre</a></p></section>' +
       "</div>";
     return {
       sec: "mesa", titulo: "Mi mesa", html: html, montar: function () {
