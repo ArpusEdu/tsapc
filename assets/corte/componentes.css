@@ -154,6 +154,15 @@
 :root[data-theme="noche"] .logo-noche{display:block}
 @media (prefers-color-scheme:dark){ :root:not([data-theme="papel"]) .logo-papel{display:none} :root:not([data-theme="papel"]) .logo-noche{display:block} }
 
+/* ---------- desplegables: una sola señal para todo <details> ----------
+   i-siguiente (el trazo del sprite, como máscara) que gira 90° al abrir, como «Más para hoy» (que lo lleva en el HTML: .pl-ico). */
+summary{list-style:none;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary:not(:has(.pl-ico))::before{content:"";display:inline-block;flex:none;align-self:center;width:1.1em;height:1.1em;margin-right:.4em;vertical-align:-.18em;background:currentColor;
+  -webkit-mask:var(--ico-siguiente) center/contain no-repeat;mask:var(--ico-siguiente) center/contain no-repeat;transition:transform var(--d-media) var(--ease-salida)}
+details[open]>summary:not(:has(.pl-ico))::before{transform:rotate(90deg)}
+@media (forced-colors:active){ summary:not(:has(.pl-ico))::before{background:CanvasText} }
+
 /* ---------- tarjeta y lista de bloques ---------- */
 .tarjeta{position:relative;min-width:0;padding:var(--e-4) var(--e-4) 18px;background:var(--c-tarjeta);border:1.5px solid var(--c-linea);border-radius:var(--r-mano);color:var(--c-tinta)}
 .tarjeta>h3{margin-bottom:var(--e-2)}
