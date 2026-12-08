@@ -2,7 +2,7 @@
 <html lang="es" data-unit="bio3" data-subject="bio">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Tivb/WG9tIoFRCYvCa68/n1NC5U+D99AGSwbXl5ukpo='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-nleJEOv3BpghjqNbfA1UY3AejsoKQyr3yKmNjLeXV2A='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Bio 3 · Entender los ácidos nucleicos</title>
@@ -41,7 +41,7 @@ h2{font-size:var(--t-xl)}
 h3{font-size:var(--t-lg)}
 
 /* nivel: insignias con texto y forma (rombo, círculo, anillo): no se lee solo por el color */
-.lv{display:inline-flex;align-items:center;gap:7px;font:700 var(--t-min)/1.3 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;
+.lv{display:inline-flex;align-items:center;gap:7px;font:700 var(--t-min)/1.3 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;white-space:normal;max-width:100%;
   color:var(--tc);background:var(--tb);border:1px solid color-mix(in srgb,var(--tc) 40%,transparent);border-radius:var(--r-pildora);padding:4px 10px}
 .lv::before{content:"";flex:none;width:.6rem;height:.6rem;border-radius:50%;background:currentColor}
 .lv.r{--tc:var(--lv-r);--tb:var(--tinte-r)} .lv.r::before{border-radius:1px;transform:rotate(45deg) scale(.88)}
@@ -69,7 +69,7 @@ select{font:inherit;font-size:16px;min-height:var(--toque);padding:0 12px;border
 .toc li{margin:0}
 .toc a{display:flex;justify-content:space-between;align-items:center;gap:var(--e-3);min-height:var(--toque);padding:var(--e-2) var(--e-3);border-radius:var(--r-2);
   background:var(--c-hoja);color:var(--c-tinta);text-decoration:none;font-weight:700;font-size:var(--t-base);line-height:1.3}
-.toc a span{flex:0 1 auto;max-width:45%;text-align:right;font:500 var(--t-xs)/1.3 var(--f-mono);color:var(--c-tinta-2)}
+.toc a span{flex:0 1 auto;max-width:50%;text-wrap:balance;text-align:right;font:500 var(--t-xs)/1.3 var(--f-mono);color:var(--c-tinta-2)}
 @media (hover:hover){.toc a:hover{background:var(--c-hoja-2);box-shadow:inset 0 0 0 1px var(--c-linea-suave)}}
 .toc a.done{color:var(--c-tinta-2)}
 .toc a.done::after{content:"✓";color:var(--c-ok);font-weight:700}
@@ -150,9 +150,9 @@ th{background:var(--c-hoja-2);font-weight:700}
 <section class="box">
   <h2>Cómo usar esta página</h2>
   <ul class="legend">
-    <li><span class="lv r"><i hidden>🔴 </i>Rojo de la profe</span> Lo marca en rojo: suele salir en el examen.</li>
-    <li><span class="lv o"><i hidden>🟠 </i>Clave</span> Base para entender el resto del tema.</li>
-    <li><span class="lv b"><i hidden>🔵 </i>Contexto</span> Ayuda a entender; menos probable que salga tal cual.</li>
+    <li><span class="lv r"><i hidden>🔴 </i>Imprescindible</span> Lo marca en rojo: suele salir en el examen.</li>
+    <li><span class="lv o"><i hidden>🟠 </i>Importante</span> Base para entender el resto del tema.</li>
+    <li><span class="lv b"><i hidden>🔵 </i>Leer una vez</span> Ayuda a entender; menos probable que salga tal cual.</li>
   </ul>
   <p>En cada concepto encontrarás, en este orden:</p>
   <ul class="legend2">
@@ -184,7 +184,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c o">
 <h3>ADN y ARN: el original y la fotocopia</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 6–7</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 6–7</span></div>
 <div class="p und"><b><i hidden>💡 </i>Para entenderlo</b>El <span class="t">ADN</span> es el libro de recetas original de la célula: está guardado en la biblioteca (el núcleo) y nunca se presta. Cuando hace falta una receta, se saca una fotocopia, que es el <span class="t">ARN</span>. Esa copia sale a la cocina y allí se prepara el plato: la proteína.</div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué hay dos moléculas y no una sola?</b>Para <b>proteger el original</b>. Lo que sale a trabajar se gasta y se rompe. Si se rompe una fotocopia (un ARN), se hace otra y no pasa nada. Si se estropea el original (el ADN), el error se queda para siempre y se copia en todas las células hijas.</div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 6)</b>Los ácidos nucleicos son <q>macromoléculas encargadas de almacenar, transmitir y expresar la información genética de los seres vivos</q>. Hay 2 tipos: ADN (ácido desoxirribonucleico) y ARN (ácido ribonucleico).
@@ -195,7 +195,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c o">
 <h3>El nucleótido: la pieza que se repite</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 8</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 8</span></div>
 <div class="p und"><b><i hidden>💡 </i>Para entenderlo</b>Un ácido nucleico es un collar, y cada cuenta del collar es un <span class="t">nucleótido</span>. Cada cuenta tiene 3 partes: un <b>fosfato</b>, un <b>azúcar</b> (la pentosa) y una <b>base nitrogenada</b>, que es la "letra".</div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué con piezas tan simples se guarda tanta información?</b>Porque la información no está en las piezas, sino en <b>el orden</b> en que se colocan. Pasa lo mismo con el ordenador: solo usa 0 y 1, y con eso guarda películas enteras. Con 4 letras en orden se escribe cualquier gen.</div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 8)</b>Los nucleótidos <q>son las unidades estructurales que forman los ácidos nucleicos y hacen posible el almacenamiento y transmisión de la información genética</q>. Los ácidos nucleicos están formados por largas cadenas de nucleótidos.</div>
@@ -203,7 +203,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c b">
 <h3>Grupo fosfato: la razón de que sean "ácidos"</h3>
-<div class="meta"><span class="lv b"><i hidden>🔵 </i>Contexto</span><span class="dp"><i hidden>📍 </i>diap. 9</span></div>
+<div class="meta"><span class="lv b"><i hidden>🔵 </i>Leer una vez</span><span class="dp"><i hidden>📍 </i>diap. 9</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 9)</b>Grupo fosfato: <q>1 átomo de fósforo (centro) y 4 átomos de oxígeno (vértices)</q>.</div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué importa?</b>En el agua, el fosfato suelta protones (H⁺) y se queda con <b>carga negativa</b>. Por eso el ADN y el ARN son <b>ácidos</b> y tienen carga negativa en toda la cadena. De aquí salen tres cosas del tema: las histonas (que son positivas) se pegan al ADN, el ADN se mueve en un campo eléctrico y se tiñe con colorantes básicos.</div>
 <div class="p lab"><b><i hidden>🔬 </i>En el laboratorio</b><ul><li><b>Electroforesis</b> (separar ADN en un gel con corriente eléctrica): como el ADN es negativo, <b>corre hacia el polo positivo</b>. Los trozos pequeños corren más que los grandes. Así se comprueba si una PCR ha salido bien.</li><li><b>Tinción H-E</b> (hematoxilina-eosina): la hematoxilina tiñe lo ácido de azul-morado. Por eso el núcleo, lleno de ADN, sale morado: se dice que es <b>basófilo</b>, que significa "que atrae colorantes básicos".</li></ul></div>
@@ -212,7 +212,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c o">
 <h3>La pentosa: ribosa y desoxirribosa</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 10, 18, 19</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 10, 18, 19</span></div>
 <div class="p und"><b><i hidden>💡 </i>Para entenderlo</b><span class="t">Pentosa</span> = azúcar de 5 carbonos. El ARN lleva <b>ribosa</b> y el ADN lleva <b>desoxirribosa</b>. "Desoxi" significa "sin oxígeno": a la desoxirribosa le falta un oxígeno (el grupo OH del carbono 2').</div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué el ADN usa el azúcar al que le falta un oxígeno?</b>Ese OH que tiene la ribosa hace que el ARN sea <b>reactivo: se rompe solo con facilidad</b>. Al ADN le conviene ser estable porque tiene que durar toda la vida de la célula. Al ARN le conviene durar poco: es una fotocopia que se usa y se tira. Así la célula deja de fabricar una proteína en cuanto deja de necesitarla.</div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 10)</b>Pentosa (azúcar): en el ARN es la <b>ribosa</b> y en el ADN, la <b>desoxirribosa</b>.</div>
@@ -222,7 +222,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c o">
 <h3>Las 5 bases nitrogenadas</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 11–12</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 11–12</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 11)</b><div class="tw"><table><tr><th>Tipo</th><th>Base</th><th>Dónde</th></tr>
 <tr><td rowspan="2"><b>Púricas</b></td><td>Adenina (A)</td><td>ADN y ARN</td></tr><tr><td>Guanina (G)</td><td>ADN y ARN</td></tr>
 <tr><td rowspan="3"><b>Pirimidínicas</b></td><td>Citosina (C)</td><td>ADN y ARN</td></tr><tr><td>Timina (T)</td><td>solo ADN</td></tr><tr><td>Uracilo (U)</td><td>solo ARN</td></tr></table></div></div>
@@ -235,7 +235,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c o">
 <h3>Enlace fosfodiéster: cómo se unen las cuentas</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 13–14</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 13–14</span></div>
 <div class="p und"><b><i hidden>💡 </i>Para entenderlo</b>El fosfato de un nucleótido (que está en el carbono 5' de su azúcar) se une al carbono 3' del azúcar del nucleótido anterior. Al unirse <b>se libera una molécula de agua (H₂O)</b>. La cadena queda como un esqueleto que alterna azúcar-fosfato-azúcar-fosfato, con las bases saliendo hacia un lado.</div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué esto le da dirección a la cadena?</b>Porque los dos extremos de la cadena son diferentes. En un extremo queda un fosfato libre (es el <b>5'</b>) y en el otro un azúcar con su OH libre (es el <b>3'</b>). Pasa como con una frase: tiene principio y final, y se lee en un sentido. Además, es un <b>enlace fuerte</b> (covalente): por eso el calor separa las dos hebras del ADN sin romper cada hebra.</div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 14)</b>Enlace fosfodiéster: une los nucleótidos de la cadena en sentido <b>5' → 3'</b>.</div>
@@ -250,7 +250,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c o">
 <h3>Ácidos y viscosos</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 20</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 20</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 20)</b>1. Son <q>fuertemente ácidos en solución acuosa (por los grupos fosfato)</q>. 2. Tienen <q>elevada viscosidad</q>.</div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué son viscosos?</b>Porque son moléculas <b>larguísimas</b>, y en el agua se enredan unas con otras como los espaguetis. Por eso una solución de ADN es espesa.</div>
 <div class="p lab"><b><i hidden>🔬 </i>En el laboratorio</b><ul><li>Cuando extraes ADN, la solución se pone espesa. Al añadir etanol frío, el ADN aparece como unos hilos blancos que se pueden enrollar en una varilla.</li><li>El ADN largo se rompe si lo agitas fuerte o lo pipeteas con brusquedad. Por eso se mezcla suave, dando la vuelta al tubo.</li><li>El <b>formol</b> que usamos para fijar las biopsias (y la parafina) rompe y entrecruza los ácidos nucleicos. Por eso el ADN de un bloque de parafina sale en trozos cortos, y por eso las pruebas moleculares de anatomía patológica se diseñan para trozos pequeños. Fijar de más empeora el resultado.</li></ul></div>
@@ -258,7 +258,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c o">
 <h3>Hibridación: las hebras se buscan solas</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 20</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 20</span></div>
 <div class="p und"><b><i hidden>💡 </i>Para entenderlo</b>Dos cadenas complementarias son como las dos mitades de una cremallera: si encajan, se cierran solas. Eso se llama <span class="t">hibridación</span>.</div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué es tan importante?</b>Porque <b>solo se pegan las secuencias que encajan</b>. Si fabricas una cadena corta con la secuencia que buscas, ella sola encontrará su pareja entre millones de secuencias distintas. Es como un imán que solo atrae una pieza concreta.</div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 20)</b><q>La unión de dos cadenas complementarias de ácidos nucleicos se unen mediante puentes de hidrógeno entre las bases nitrogenadas → hibridación</q>. <q>Esto puede ocurrir tanto en ADN como en ARN</q>.</div>
@@ -267,7 +267,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c o">
 <h3>Desnaturalización y renaturalización</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 21</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 21</span></div>
 <div class="p und"><b><i hidden>💡 </i>Para entenderlo</b>Si calientas el ADN, la cremallera se abre: las dos hebras se separan. Eso es la <span class="t">desnaturalización</span>. Si lo enfrías, se vuelve a cerrar: eso es la <span class="t">renaturalización</span>.</div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué el calor separa las hebras sin destruirlas?</b>Porque el calor rompe los <b>puentes de hidrógeno</b>, que son débiles, pero no los <b>enlaces fosfodiéster</b>, que son fuertes. Cada hebra sigue entera, solo se separa de su pareja. Por eso es <b>reversible</b>: al bajar la temperatura, las bases se vuelven a encontrar. Subir mucho el pH produce el mismo efecto.</div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 21)</b><q>Las dos cadenas de la doble hélice de ADN se pueden separar elevando la temperatura o el pH → desnaturalización</q>: <q>rompen los puentes de H entre las bases nitrogenadas complementarias</q>. <q>La desnaturalización es reversible si se baja de nuevo la temperatura o el pH → renaturalización</q>.</div>
@@ -283,14 +283,14 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c b">
 <h3>Características del ADN</h3>
-<div class="meta"><span class="lv b"><i hidden>🔵 </i>Contexto</span><span class="dp"><i hidden>📍 </i>diap. 15</span></div>
+<div class="meta"><span class="lv b"><i hidden>🔵 </i>Leer una vez</span><span class="dp"><i hidden>📍 </i>diap. 15</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 15)</b><ol><li><q>Largas cadenas de desoxirribonucleótidos formados por el grupo fosfato, una desoxirribosa y 4 tipos de bases nitrogenadas (A, T, G y C)</q>.</li><li>Tamaño: depende del número de nucleótidos. El ADN de los cromosomas es enorme (millones de pares de bases).</li><li>La secuencia (el orden y la proporción de bases) depende de cada especie.</li></ol></div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué cada especie tiene una secuencia distinta, si todas usan las mismas 4 bases?</b>Con las mismas 27 letras del abecedario se escribe tanto el Quijote como una receta de cocina. La información es <b>el orden</b>, no las letras.</div>
 </article>
 
 <article class="c o">
 <h3>Estructura primaria: el texto</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 16</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 16</span></div>
 <div class="p und"><b><i hidden>💡 </i>Para entenderlo</b>Es simplemente <b>la secuencia de letras</b> de una hebra, leída siempre desde el extremo 5' hasta el 3'.</div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 16)</b><q>Es la secuencia de bases nitrogenadas de la cadena de nucleótidos leídas en dirección 5' → 3'</q>. El 5' es el extremo del fosfato y el 3' es el extremo de la pentosa. Ejemplo: (5') A C T G (3').</div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué siempre de 5' a 3'?</b>Porque es el sentido en el que <b>trabaja toda la maquinaria de la célula</b>: las polimerasas fabrican en ese sentido y el ribosoma lee en ese sentido. Escribir las secuencias así es como escribir siempre de izquierda a derecha: todo el mundo lo entiende igual.</div>
@@ -298,7 +298,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c o">
 <h3>Complementariedad: A con T y C con G</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 17</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 17</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 17)</b>Principio de complementariedad: <q>las bases nitrogenadas complementarias se unen mediante puentes de H en función de su tamaño y estructura</q>. <b>A-T: 2 puentes de H. C-G: 3 puentes de H.</b> Para que la unión sea estable, los nucleótidos de cada pareja tienen sus fosfatos en posiciones opuestas.
 <div class="seq">(5') A C T G (3')
 (3') T G A C (5')  ← complementaria</div></div>
@@ -310,7 +310,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c o">
 <h3>Estructura secundaria: la doble hélice</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 22–24</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 22–24</span></div>
 <div class="p und"><b><i hidden>💡 </i>Para entenderlo</b>Imagina una escalera de caracol. Las barandillas son el azúcar y el fosfato; los peldaños son las parejas de bases.</div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 23–24)</b><q>Es la doble hélice del ADN formada por las dos cadenas complementarias de nucleótidos</q>. La propusieron <b>Watson y Crick en 1953</b>, con los resultados de <b>Wilkins y Rosalind Franklin</b> (diap. 22). Sus características son:<ul><li>Se enrolla alrededor de un eje central.</li><li>Las 2 cadenas son <b>antiparalelas</b>: una va 5'→3' y la otra 3'→5'.</li><li>Las secuencias son <b>complementarias</b>: si conoces una, puedes deducir la otra.</li><li>Las hebras están unidas por <b>puentes de H</b>.</li><li>Las <b>bases están dentro</b>; el fosfato y la desoxirribosa están <b>fuera</b>.</li><li><b>Una vuelta completa (360°) = 10 nucleótidos.</b> La diapositiva pone "360 ºC", pero es una errata: son grados, no temperatura.</li></ul></div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué las bases van dentro y el fosfato fuera?</b>Las bases <b>no se llevan bien con el agua</b> (son hidrófobas) y además son la información, así que conviene que estén protegidas en el centro. El fosfato y el azúcar sí se llevan bien con el agua y tienen carga, así que quedan por fuera, en contacto con el líquido de la célula.<p><b>¿Y por qué antiparalelas?</b> Porque solo así encajan las bases cara a cara y se pueden formar los puentes de H.</p></div>
@@ -326,7 +326,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c o">
 <h3>ADN unido a proteínas: histonas y no histonas</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 26</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 26</span></div>
 <div class="p und"><b><i hidden>💡 </i>Para entenderlo</b>Cada célula humana tiene unos <b>2 metros de ADN</b> dentro de un núcleo de unas pocas milésimas de milímetro. Es como meter 40 km de hilo en una pelota de tenis. Para que quepa, el ADN se enrolla en unas proteínas que hacen de carrete.</div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 26)</b>La mayor parte del ADN de las células eucariotas está en el núcleo. <q>El ADN no se encuentra libre, sino que está asociado a proteínas básicas que compactan el ADN</q>. Son de dos tipos:<ul><li><b>Histonas</b>: <q>proteínas con una función estructural y reguladora</q>.</li><li><b>No histonas</b>: <q>proteínas muy heterogéneas con funciones estructurales, enzimáticas y reguladoras</q>.</li></ul></div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué las histonas se pegan tan bien al ADN?</b>Porque son proteínas <b>básicas</b>, es decir, con <b>carga positiva</b>, y el ADN es <b>negativo</b> por sus fosfatos. Se atraen como los dos polos de un imán. Además, al tapar las cargas negativas, el ADN deja de repelerse a sí mismo y se puede doblar mucho más.</div>
@@ -335,7 +335,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c o">
 <h3>Nucleosoma y fibra de cromatina ("collar de perlas")</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 27–29</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 27–29</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 27–28)</b><ol><li><q>Un nucleosoma es la estructura cilíndrica formada por un octámero de histonas (8 histonas) sobre la que se enrolla la doble hélice de ADN</q>.</li><li><q>La molécula de ADN asociada a las histonas se denomina fibra de cromatina</q>. Su aspecto es de <b>"collar de perlas"</b>.</li></ol></div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué enrollarlo en carretes y no en una bola sin más?</b>Porque un carrete se puede <b>desenrollar por trozos</b>. Cuando la célula necesita leer un gen, afloja solo los nucleosomas de esa zona y el resto sigue guardado. Una bola sin orden se enredaría y no se podría leer.</div>
 <div class="p tip"><b><i hidden>🧠 </i>Truco</b>Nucleo<b>SOMA</b> = "cuerpo" con <b>8</b> histonas. Piensa en el 8 como dos rosquillas una encima de otra, y el ADN dando vueltas alrededor.</div>
@@ -343,7 +343,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c o">
 <h3>Solenoide y cromosoma metafásico</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 30–33</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 30–33</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 30–33)</b><ol start="3"><li><q>La fibra de cromatina, a su vez, se enrolla sobre sí misma formando el solenoide</q>. <b>Cada vuelta del solenoide tiene 6 nucleosomas con 6 histonas H1.</b> <q>Es el nivel de empaquetamiento más bajo de los cromosomas</q>.</li><li><q>En el momento de la división celular (MITOSIS), las fibras de cromatina se ordenan y experimentan varios niveles de superenrollamiento hasta formar el cromosoma metafásico</q>.</li></ol>Cuando la célula no se va a dividir, el ADN está como cromatina (diap. 33).</div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué se compacta al máximo justo al dividirse?</b>Para <b>repartirlo sin que se enrede ni se rompa</b>. Es como meter los cables en cajas antes de una mudanza. Pero tiene un precio: lo que está tan compactado <b>no se puede leer</b>. Por eso, durante la división, la célula casi deja de fabricar ARN.</div>
 <div class="p lab"><b><i hidden>🔬 </i>En el laboratorio</b>Esto enlaza con el Tema 3 (citogenética). Los <b>cariotipos</b> se hacen con cromosomas metafásicos, porque es cuando se ven mejor. Por eso se usa <b>colchicina</b>: deja las células paradas en metafase.</div>
@@ -352,7 +352,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c o">
 <h3>Eucromatina y heterocromatina</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 34</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 34</span></div>
 <div class="p und"><b><i hidden>💡 </i>Para entenderlo</b>Piensa en la ropa de tu casa. La <b>eucromatina</b> es la ropa del armario abierto: está a mano y la usas a diario. La <b>heterocromatina</b> es la ropa guardada en cajas en el trastero: está apretada y no la usas.</div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 34)</b><ul><li><b>Eucromatina</b>: <q>cromatina poco compactada y que presenta una gran concentración de genes</q>. Normalmente (aunque no siempre) esos genes se están transcribiendo.</li><li><b>Heterocromatina</b>: <q>cromatina más compacta y condensada, por lo que no se puede dar la transcripción</q>.</li><li>La eucromatina se replica <b>al inicio de la fase S</b>; la heterocromatina, <b>hacia el final</b>.</li></ul></div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué la eucromatina se replica primero?</b>Porque está <b>abierta</b> y la maquinaria llega a ella fácilmente. La heterocromatina primero hay que desempaquetarla, y eso tarda más.</div>
@@ -367,13 +367,13 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c b">
 <h3>ADN cromosómico (nuclear)</h3>
-<div class="meta"><span class="lv b"><i hidden>🔵 </i>Contexto</span><span class="dp"><i hidden>📍 </i>diap. 34</span></div>
+<div class="meta"><span class="lv b"><i hidden>🔵 </i>Leer una vez</span><span class="dp"><i hidden>📍 </i>diap. 34</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 34)</b>En los eucariotas está en el núcleo. En humanos tiene <b>20.000–25.000 genes</b>.</div>
 </article>
 
 <article class="c o">
 <h3>ADN mitocondrial (ADNmt)</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 35–36</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 35–36</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 36)</b><q>ADN bicatenario (doble hélice) y circular de 16,5 kb (en humanos)</q>. Está en todos los eucariotas. Sus características:<ul><li>Suele haber <b>varias copias</b> en cada mitocondria.</li><li>Tiene <b>37 genes</b>, que codifican ARN ribosómico, ARN de transferencia y proteínas de los procesos de la mitocondria, como la respiración celular.</li><li>Se replica <b>de forma independiente</b> del ADN nuclear.</li></ul><p class="note">kb = kilobase = 1.000 pares de bases. Bicatenario = de dos cadenas.</p></div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué la mitocondria tiene su propio ADN, y además circular como el de una bacteria?</b>Porque, según la teoría endosimbiótica, hace muchísimo tiempo <b>las mitocondrias eran bacterias</b> que vivían libres, hasta que otra célula las "adoptó". Conservaron su ADN circular y su forma de copiarlo por su cuenta. (Esto no viene en las diapositivas, pero explica por qué se parece al de las bacterias.)</div>
 <div class="p lab"><b><i hidden>🔬 </i>En el laboratorio</b>Como hay <b>muchas copias por célula</b>, el ADNmt se puede recuperar incluso de muestras muy degradadas, como un pelo o un hueso antiguo. Por eso se usa en genética forense. Además, se hereda solo de la madre.</div>
@@ -381,14 +381,14 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c b">
 <h3>ADN de cloroplastos (ADNcp)</h3>
-<div class="meta"><span class="lv b"><i hidden>🔵 </i>Contexto</span><span class="dp"><i hidden>📍 </i>diap. 35, 37</span></div>
+<div class="meta"><span class="lv b"><i hidden>🔵 </i>Leer una vez</span><span class="dp"><i hidden>📍 </i>diap. 35, 37</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 37)</b>Solo en organismos fotosintéticos. Es bicatenario y circular, de <b>120 a 160 kb</b>. Suele haber varias moléculas en cada cloroplasto. Tiene unos <b>150 genes</b> (depende de la especie), para ARNr, ARNt y proteínas del cloroplasto, sobre todo de la <b>fotosíntesis</b>. Se replica de forma independiente del ADN nuclear.</div>
 <div class="p tip"><b><i hidden>🧠 </i>Truco para no mezclar los números</b>Mitocondria = <b>16,5 kb y 37 genes</b> (los números pequeños, como la mitocondria). Cloroplasto = <b>120–160 kb y ~150 genes</b> (todo en "cientos").</div>
 </article>
 
 <article class="c o">
 <h3>ADN de procariotas (bacterias) y plásmidos</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 38</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 38</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 38)</b>Es bicatenario y circular:<ul><li><b>Un solo cromosoma circular, libre en el citoplasma.</b></li><li><b>No está unido a proteínas, así que no forma cromatina.</b></li><li>Muchas bacterias tienen además pequeñas moléculas de ADN circular llamadas <b>plásmidos</b>.</li></ul></div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué una bacteria no tiene cromatina?</b>Porque la cromatina es el ADN unido a histonas, y las bacterias no tienen histonas. Su ADN es pequeño y no necesita tanto empaquetamiento. Y no tiene núcleo, así que su ADN flota en el citoplasma.</div>
 <div class="p lab"><b><i hidden>🔬 </i>En el laboratorio</b><ul><li>Los plásmidos suelen llevar <b>genes de resistencia a antibióticos</b>, y las bacterias se los pasan entre ellas. Así aparecen las bacterias multirresistentes en los hospitales.</li><li>En biotecnología se meten genes humanos en plásmidos para que las bacterias fabriquen proteínas. Así se produce, por ejemplo, la insulina.</li></ul></div>
@@ -402,14 +402,14 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c o">
 <h3>Características del ARN</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 39</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 39</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 39)</b><ol><li><q>Cadenas de ribonucleótidos formados por el grupo fosfato, una ribosa y 4 tipos de bases nitrogenadas (A, U, G y C)</q>.</li><li>Tamaño: depende del número de nucleótidos, pero son <b>mucho más pequeñas</b> que el ADN (cientos o miles de bases).</li><li>Función: <q>controla la síntesis de proteínas a partir de la información contenida en el ADN</q>.</li></ol></div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué es mucho más pequeño que el ADN?</b>Porque el ADN es el libro entero, y cada ARN es la fotocopia de <b>una sola receta</b> (un gen). Y como es una sola cadena, se puede doblar y tomar formas distintas para hacer distintos trabajos, como los ARNt o los ARNr.</div>
 </article>
 
 <article class="c r">
 <h3>Estructuras primaria, secundaria y terciaria del ARN</h3>
-<div class="meta"><span class="lv r"><i hidden>🔴 </i>Rojo de la profe (G-U)</span><span class="dp"><i hidden>📍 </i>diap. 40–43</span></div>
+<div class="meta"><span class="lv r"><i hidden>🔴 </i>Imprescindible (G-U)</span><span class="dp"><i hidden>📍 </i>diap. 40–43</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal</b><ul><li><b>Primaria (diap. 40)</b>: <q>es la secuencia de bases nitrogenadas de la cadena simple de nucleótidos leídas en dirección 5' → 3'</q>.</li><li><b>Secundaria (diap. 41)</b>: <q>la cadena simple de ARN puede plegarse y presentar regiones con bases apareadas</q> (por ejemplo, el ARN de transferencia). Las bases <b>no siempre serán complementarias</b>: se forman A-U, G-C y <b><i hidden>🔴 </i>G-U</b>. Aunque haya zonas apareadas, los extremos 5' y 3' quedan libres.</li><li><b>Terciaria (diap. 42)</b>: <q>consiste en un plegamiento de la estructura secundaria, normalmente por asociación con proteínas</q>. Por ejemplo, el ARN ribosomal y el ARN transferente.</li></ul></div>
 <div class="p und"><b><i hidden>💡 </i>Para entenderlo</b>Coge un cordón y dóblalo sobre sí mismo: algunos trozos quedan pegados unos con otros y forman horquillas y bucles. Eso es la estructura secundaria. Si después ese cordón doblado se aprieta más y se pega a unas proteínas, es la terciaria.</div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué en el ARN vale la pareja G-U, que en el ADN no existe?</b>En el ADN, dos hebras enteras tienen que encajar a la perfección a lo largo de toda la molécula. En el ARN, una sola cadena se dobla sobre sí misma, y un pliegue <b>admite parejas imperfectas</b>. Y en el ARN eso importa poco, porque lo que cuenta es la <b>forma</b>: la forma es lo que le permite hacer su trabajo, igual que la forma de una llave es lo que le permite abrir una cerradura.</div>
@@ -424,14 +424,14 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c o">
 <h3>ARN mensajero (ARNm)</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 44</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 44</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 44)</b>En eucariotas: 1. <q>Es una copia exacta de la secuencia de un gen de ADN</q>. 2. <q>Porta la información para la síntesis de una proteína</q>.</div>
 <div class="p und"><b><i hidden>💡 </i>Para entenderlo</b>Es la fotocopia de una receta que sale del núcleo hacia la cocina (el ribosoma).</div>
 </article>
 
 <article class="c o">
 <h3>ARN transferente (ARNt): el traductor bilingüe</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 45–46, 97–98</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 45–46, 97–98</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 45–46)</b><ol><li><q>Transportan los aminoácidos hasta los ribosomas</q> para formar la cadena de la proteína.</li><li>Su estructura secundaria tiene <b>forma de trébol</b>, que se pliega en una terciaria con <b>forma de L</b>.</li></ol>Tiene dos partes clave:<ul><li><b>Brazo aceptor</b>: el sitio de unión del aminoácido, en el extremo <b>CCA-3'</b>.</li><li><b>Brazo anticodón</b>: tiene el <b>anticodón</b>, 3 bases que reconocen el <b>codón</b> del ARNm que indica qué aminoácido toca añadir.</li></ul></div>
 <div class="p und"><b><i hidden>💡 </i>Para entenderlo</b>Es un intérprete que habla dos idiomas a la vez. Por un extremo "habla nucleótidos" (con el anticodón lee el ARNm) y por el otro lleva el aminoácido.</div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué hace falta el ARNt? ¿No podrían los aminoácidos pegarse solos al ARNm?</b>No, porque <b>un aminoácido no tiene forma de reconocer bases</b>: son idiomas distintos. Hace falta una molécula que tenga un pie en cada idioma, y eso es el ARNt. Sin él, el código genético no se podría leer.</div>
@@ -440,7 +440,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c o">
 <h3>ARN ribosomal (ARNr) y el ribosoma</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 47–48, 99</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 47–48, 99</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 47–48)</b><ol><li><q>Es el ARN mayoritario en las células (aproximadamente el 80 % del ARN)</q>.</li><li>Tiene una estructura secundaria <b>muy compleja</b>, con muchas horquillas y bucles.</li><li>Combinado con ciertas proteínas forma los <b>ribosomas</b>: <q>orgánulos citoplasmáticos responsables de la síntesis de proteínas</q>.<ul><li>Subunidad <b>60</b>: 3 moléculas de ARNr y 49 proteínas.</li><li>Subunidad <b>40</b>: 1 molécula de ARNr y 33 proteínas.</li></ul></li></ol></div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué el ARNr es el más abundante?</b>Porque una célula tiene <b>millones de ribosomas</b> trabajando a la vez, y cada uno está hecho de ARNr. Un ARNm se usa y desaparece; los ribosomas son la maquinaria fija de la fábrica.</div>
 <div class="p lab"><b><i hidden>🔬 </i>En el laboratorio y en la clínica</b>Los números 60 y 40 se miden en unidades "S" (Svedberg), que indican lo rápido que cae la pieza al centrifugarla. Por eso no se suman: el ribosoma humano completo es 80S, no 100S. Los ribosomas de las bacterias son distintos (70S). Muchos antibióticos (tetraciclinas, aminoglucósidos, macrólidos) <b>bloquean el ribosoma bacteriano sin tocar el humano</b>: por eso matan a la bacteria y no a ti.</div>
@@ -455,7 +455,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c o">
 <h3>El dogma central: del gen a la proteína</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 49, 52</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 49, 52</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 52)</b>El ADN almacena la información genética, la transmite a los descendientes y dirige la síntesis de proteínas. Para eso hay 3 procesos:<ul><li><b>Replicación</b>: duplicación del ADN, para la división celular (mitosis y meiosis).</li><li><b>Transcripción</b>: síntesis de ARNm a partir de ADN.</li><li><b>Traducción</b>: síntesis de proteínas a partir de ARNm.</li></ul></div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué todo acaba en proteínas?</b>Porque las proteínas son las que <b>hacen el trabajo</b>: son las enzimas que aceleran las reacciones, las estructuras (como el colágeno), los transportadores (como la hemoglobina) y las defensas (como los anticuerpos). El ADN solo guarda las instrucciones.</div>
 <div class="p tip"><b><i hidden>🧠 </i>Truco</b><b>Re</b>plicación = <b>re</b>petir el ADN. <b>Trans</b>cripción = <b>trans</b>cribir, es decir, copiar en el mismo idioma (letras a letras). <b>Tra</b>ducción = <b>tra</b>ducir a otro idioma (de letras a aminoácidos).</div>
@@ -463,7 +463,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c o">
 <h3>Replicación: qué es y cuándo ocurre</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 53</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 53</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 53)</b><q>Proceso por el cual una molécula de ADN se duplica para dar lugar a dos moléculas de ADN idénticas</q>. Ocurre en la <b>fase S de la interfase</b>, cuando la célula se prepara para dividirse por mitosis o meiosis.</div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué tiene que ser antes de dividirse?</b>Porque cada célula hija necesita <b>una copia completa</b> del libro. Si la célula se dividiera sin copiar antes, cada hija se llevaría solo la mitad.</div>
 <div class="p lab"><b><i hidden>🔬 </i>En el laboratorio</b>En anatomía patológica se usa la tinción <b>Ki-67</b> (una técnica de inmunohistoquímica), que marca las células que están en el ciclo celular, es decir, preparándose para dividirse o dividiéndose. Cuantas más células marcadas, más rápido crece un tumor. También se cuentan las <b>mitosis</b> para dar el grado del tumor.</div>
@@ -471,7 +471,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c o">
 <h3>Las 4 características de la replicación</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 54–57</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 54–57</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 54–57)</b><ol><li><b>Semiconservativa</b>: <q>una hebra viene de la molécula original y la otra se sintetiza</q>.</li><li><b>Comienza en un origen de replicación</b>, es decir, en puntos concretos. Los procariotas tienen <b>un único origen</b> y los eucariotas, <b>más de uno</b>.</li><li><b>Bidireccional</b>: las nuevas cadenas se fabrican <b>en ambos sentidos</b>, usando las 2 cadenas de ADN como molde. Así se forma la <b>burbuja de replicación</b>.</li><li><b>Semidiscontinua</b>: las cadenas nuevas se fabrican siempre en dirección 5' → 3', y como las hebras son antiparalelas:<ul><li>Una se fabrica de forma <b>continua</b>: es la <b>hebra líder, conductora o continua</b>.</li><li>La otra se fabrica <b>a trozos</b>, llamados <b>fragmentos de Okazaki</b>: es la <b>hebra retardada</b>.</li></ul></li></ol></div>
 <div class="p why"><b><i hidden>❓ </i>El porqué de cada una</b><ul>
 <li><b>Semiconservativa</b>: la hebra vieja hace de <b>molde y de referencia</b>. Si en la hebra nueva se cuela un error, la célula sabe cuál es la buena (la original) y corrige la nueva.</li>
@@ -482,7 +482,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c o">
 <h3>¿Por qué una hebra va seguida y la otra a trozos?</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave · lo que más se confunde</span><span class="dp"><i hidden>📍 </i>diap. 56–57, 68</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante · lo que más se confunde</span><span class="dp"><i hidden>📍 </i>diap. 56–57, 68</span></div>
 <div class="p und"><b><i hidden>💡 </i>Para entenderlo, paso a paso</b><ol><li>La ADN polimerasa <b>solo sabe escribir en un sentido</b>: de 5' a 3'. Únicamente puede añadir nucleótidos al extremo 3' de la cadena que está fabricando.</li><li>Las dos hebras del ADN van en <b>sentidos contrarios</b> (son antiparalelas).</li><li>La helicasa va abriendo la doble hélice como una cremallera que avanza.</li><li>En una de las hebras, la dirección en la que la polimerasa puede escribir coincide con la dirección en la que se abre la cremallera. Así que va <b>detrás de la helicasa sin parar</b>: es la <b>conductora</b>.</li><li>En la otra hebra, la polimerasa tiene que escribir <b>hacia atrás</b>, alejándose de la cremallera. Así que espera a que se abra un trozo, lo copia hacia atrás, vuelve a esperar, y empieza otro trozo. Esos trozos son los <b>fragmentos de Okazaki</b>, y esa es la <b>retardada</b>.</li></ol></div>
 <div class="p why"><b><i hidden>❓ </i>¿Y por qué la polimerasa no puede escribir en los dos sentidos?</b>Porque la <b>energía</b> para pegar cada nucleótido la trae el propio nucleótido que llega: viene con 3 fosfatos y suelta 2 al unirse. Este mecanismo solo funciona si se pega al extremo 3' de la cadena. (Esto no viene en las diapositivas; es para que entiendas que no es una regla caprichosa.)</div>
 <div class="p tip"><b><i hidden>🧠 </i>Pista de examen (diap. 68)</b><b>La hebra nueva que va en el mismo sentido que la helicasa es la continua. La que va en sentido contrario es la retardada.</b></div>
@@ -497,7 +497,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c r">
 <h3>Fase 1 · Iniciación: se abre la burbuja</h3>
-<div class="meta"><span class="lv r"><i hidden>🔴 </i>Rojo de la profe</span><span class="dp"><i hidden>📍 </i>diap. 59–63</span></div>
+<div class="meta"><span class="lv r"><i hidden>🔴 </i>Imprescindible</span><span class="dp"><i hidden>📍 </i>diap. 59–63</span></div>
 <div class="p def"><b><i hidden>📌 </i>Los pasos tal como vienen (diap. 60–63)</b><ol>
 <li>La replicación empieza en una secuencia de nucleótidos llamada <b>origen de replicación</b>.</li>
 <li>Unas <b>proteínas específicas</b> reconocen el origen y se unen a él. Esa unión <b>activa las helicasas</b>.</li>
@@ -514,7 +514,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c r">
 <h3>Fase 2 · Elongación: se fabrican las hebras nuevas</h3>
-<div class="meta"><span class="lv r"><i hidden>🔴 </i>Rojo de la profe</span><span class="dp"><i hidden>📍 </i>diap. 64–66</span></div>
+<div class="meta"><span class="lv r"><i hidden>🔴 </i>Imprescindible</span><span class="dp"><i hidden>📍 </i>diap. 64–66</span></div>
 <div class="p def"><b><i hidden>📌 </i>Los pasos tal como vienen (diap. 64–66)</b><ol>
 <li>La <b>primasa</b> (que es una ARN polimerasa) fabrica los <b>primers o cebadores</b> en dirección 5' → 3'.<ul><li>Hebra conductora: <b>un único primer</b>, en el origen de replicación.</li><li>Hebra retardada: <b>varios primers</b>. A medida que avanza la horquilla, se van poniendo primers nuevos, que darán lugar a los fragmentos de Okazaki.</li></ul></li>
 <li>Una vez puestos los primers, la <b>ADN polimerasa III</b> fabrica las hebras nuevas en dirección 5' → 3'. En la conductora, de forma continua. En la retardada, de forma discontinua: fabrica cada fragmento de Okazaki hasta que llega al primer siguiente.</li>
@@ -550,14 +550,14 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c o">
 <h3>Lo propio de los eucariotas</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 76</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 76</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 76)</b><ul><li><b>Múltiples orígenes</b> de replicación.</li><li><b>Varios tipos de ADN polimerasas</b>, que se reparten las tareas.</li><li>Durante la replicación también se unen las <b>histonas</b> y se forman los <b>nucleosomas</b>.</li><li><b>Reducción de los telómeros.</b></li></ul></div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué hay que colocar histonas durante la replicación?</b>Porque el ADN nuevo también tiene que quedar <b>empaquetado</b>. Si no se le ponen sus carretes, no cabría en el núcleo. Las bacterias no tienen histonas, así que no hacen este paso.</div>
 </article>
 
 <article class="c o">
 <h3>Acortamiento de los telómeros</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 76–77</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 76–77</span></div>
 <div class="p und"><b><i hidden>💡 </i>Para entenderlo</b>Los <span class="t">telómeros</span> son los extremos de los cromosomas. Son como el plástico de la punta de los cordones: no llevan información, pero protegen. Están hechos de una secuencia que se repite muchas veces: TTAGGG. En cada división se pierde un trocito.</div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué se pierde ese trozo?</b>En la punta del cromosoma, el <b>último primer</b> de la hebra retardada se quita, y en su lugar no se puede poner ADN: no queda ningún extremo 3' delante desde el que la polimerasa pueda rellenar. Así que ese <b>trozo no se puede copiar y se pierde</b>. Por eso los telómeros se van acortando con cada división. Las bacterias no tienen este problema porque su ADN es circular, sin puntas.</div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 77)</b>Al final del telómero hay un <q>fragmento que se pierde porque no se puede copiar</q>: es donde estaba el primer. Con cada división celular, disminuye la longitud de los telómeros.</div>
@@ -573,14 +573,14 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c o">
 <h3>Qué es y en qué se diferencian procariotas y eucariotas</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 78</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 78</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 78)</b><q>La transcripción es el proceso por el cual se sintetiza una molécula de ARN utilizando como molde una cadena de ADN</q>. Tiene 3 fases: iniciación, elongación y terminación.<ul><li>En <b>procariotas</b> se obtienen directamente moléculas de ARN <b>maduras</b>.</li><li>En <b>eucariotas</b> se obtienen moléculas de ARN que tienen que sufrir <b>modificaciones para madurar</b>.</li></ul></div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué se copia solo una hebra, y solo un gen?</b>Porque de una receta solo necesitas el texto de esa receta, no el libro entero. Y basta con una hebra, porque la otra solo es su "negativo".</div>
 </article>
 
 <article class="c o">
 <h3>Las ARN polimerasas</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 79</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 79</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 79)</b>La enzima principal es la <b>ARN polimerasa</b>: <q>síntesis de ARN usando una cadena de ADN como molde</q>. Fabrica la copia de ARN en dirección <b>5' → 3'</b>.<ul><li>Células procariotas: <b>un único tipo</b> de ARN polimerasa.</li><li>Células eucariotas: <b>3 tipos</b>:<ul><li><b>ARN polimerasa I</b> → la mayor parte del <b>ARNr</b>.</li><li><b>ARN polimerasa II</b> → el <b>ARNm</b>.</li><li><b>ARN polimerasa III</b> → el <b>ARNt</b> y una parte del ARNr.</li></ul></li></ul></div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué no necesita primer, si la ADN polimerasa sí?</b>Porque las ARN polimerasas <b>sí saben empezar de cero</b>. Por eso mismo la primasa, que es una ARN polimerasa, es la que pone los primers en la replicación. Todo encaja.</div>
 <div class="p lab"><b><i hidden>🔬 </i>En la clínica</b>La seta <i>Amanita phalloides</i> lleva una toxina, la α-amanitina, que <b>bloquea la ARN polimerasa II</b>. El hígado deja de fabricar ARNm, y por tanto proteínas, y puede llegar al fallo hepático.</div>
@@ -589,14 +589,14 @@ th{background:var(--c-hoja-2);font-weight:700}
 
 <article class="c r">
 <h3>Iniciación: el promotor</h3>
-<div class="meta"><span class="lv r"><i hidden>🔴 </i>Rojo de la profe</span><span class="dp"><i hidden>📍 </i>diap. 80</span></div>
+<div class="meta"><span class="lv r"><i hidden>🔴 </i>Imprescindible</span><span class="dp"><i hidden>📍 </i>diap. 80</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 80)</b><ol><li>La ARN polimerasa reconoce una secuencia específica de bases llamada <b>promotor</b>, que está al inicio de un gen. <b>Cada gen tiene su propio promotor.</b></li><li>Después de unirse al promotor, las dos hebras de ADN se separan y empieza la síntesis de ARN.</li></ol></div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué cada gen tiene su propio promotor?</b>Porque el promotor es como el <b>interruptor</b> de cada gen y la señal de "empieza aquí". Gracias a eso, cada célula enciende solo los genes que necesita. Una neurona y una célula del hígado tienen <b>exactamente el mismo ADN</b>, pero encienden genes distintos: por eso son tan diferentes.</div>
 </article>
 
 <article class="c r">
 <h3>Elongación: hebra molde y hebra codificante</h3>
-<div class="meta"><span class="lv r"><i hidden>🔴 </i>Rojo de la profe</span><span class="dp"><i hidden>📍 </i>diap. 81–82</span></div>
+<div class="meta"><span class="lv r"><i hidden>🔴 </i>Imprescindible</span><span class="dp"><i hidden>📍 </i>diap. 81–82</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 81)</b><ol start="3"><li>La ARN polimerasa añade ribonucleótidos en dirección 5' → 3', usando como molde una hebra de ADN: la <b>cadena molde</b> (3' → 5'). El <b>transcrito de ARN</b> tiene la misma información que la hebra de ADN contraria a la molde, la <b>cadena codificante</b>, pero lleva <b>uracilo (U) en lugar de timina (T)</b>.</li></ol>En la replicación, los nucleótidos se unen de forma parecida (diap. 82).</div>
 <div class="p und"><b><i hidden>💡 </i>Para entenderlo</b>La hebra <b>molde</b> es como el negativo de una foto: la polimerasa la "lee". El ARN que sale es como la foto revelada: queda igual que la otra hebra, la <b>codificante</b>, solo que cambiando T por U.</div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué se llama "codificante" la hebra que no se lee?</b>Porque su secuencia es <b>la misma que la del ARNm</b>, es decir, el "texto" de la receta que se va a traducir. La molde es la que se lee, pero su secuencia es la complementaria.</div>
@@ -608,7 +608,7 @@ ARNm        5' AUG AAA UUU 3'</div>El ARNm es igual que la codificante, cambiand
 
 <article class="c r">
 <h3>Terminación (y por qué en las bacterias es todo más rápido)</h3>
-<div class="meta"><span class="lv r"><i hidden>🔴 </i>Rojo de la profe</span><span class="dp"><i hidden>📍 </i>diap. 83</span></div>
+<div class="meta"><span class="lv r"><i hidden>🔴 </i>Imprescindible</span><span class="dp"><i hidden>📍 </i>diap. 83</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 83)</b><ol start="4"><li>La síntesis de ARN termina cuando la ARN polimerasa llega a una secuencia específica llamada <b>terminador</b>.</li><li>En ese punto, el ARN se separa de la cadena de ADN y de la ARN polimerasa.</li><li>La transcripción ha terminado. El resultado es un transcrito de ARN listo para la traducción: el ARNm.</li></ol>En <b>procariotas</b>, el ARNm está listo para traducirse justo después de la transcripción. Y como no hay núcleo, los ribosomas empiezan a fabricar la proteína directamente.</div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué en las bacterias la traducción empieza enseguida?</b>Porque <b>no hay una membrana nuclear</b> que separe el ADN de los ribosomas: todo está en el mismo citoplasma. Los ribosomas se enganchan al ARNm incluso antes de que termine de fabricarse. En nuestras células, el ARN primero tiene que madurar y salir del núcleo.</div>
 <div class="p tip"><b><i hidden>🧠 </i>Truco</b><b>P</b>romotor = <b>P</b>rincipio. <b>T</b>erminador = <b>T</b>érmino.</div>
@@ -622,14 +622,14 @@ ARNm        5' AUG AAA UUU 3'</div>El ARNm es igual que la codificante, cambiand
 
 <article class="c r">
 <h3>¿Por qué tiene que madurar el ARN?</h3>
-<div class="meta"><span class="lv r"><i hidden>🔴 </i>Rojo de la profe</span><span class="dp"><i hidden>📍 </i>diap. 84</span></div>
+<div class="meta"><span class="lv r"><i hidden>🔴 </i>Imprescindible</span><span class="dp"><i hidden>📍 </i>diap. 84</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 84)</b>En eucariotas, el ARN necesita modificaciones para dar las moléculas maduras (ARNm, ARNt y ARNr): es la <b>maduración del ARN</b>. Hay 3 razones:<ol type="A"><li>El ARN, al ser monocatenario (de una sola cadena), <b>se degrada con mucha facilidad</b>. Se modifica para evitar que se degrade.</li><li>El ARN se fabrica en el núcleo, y para <b>salir al citoplasma</b> necesita modificar un poco su estructura y así poder atravesar la membrana del núcleo.</li><li>Los genes tienen regiones con información para fabricar proteínas (<b>exones</b>) y regiones sin esa información (<b>intrones</b>). Al producir el ARNm, hay que <b>eliminar los intrones</b>.</li></ol></div>
 <div class="p und"><b><i hidden>💡 </i>Para entenderlo</b>Antes de enviar una carta importante: la metes en un sobre resistente (para que no se estropee), le pones sello y dirección (para que pueda salir) y quitas las páginas que no tocan (para que solo lleve lo que importa). Esas son las 3 modificaciones de abajo.</div>
 </article>
 
 <article class="c r">
 <h3>1 · CAP-5' y 2 · cola poliA</h3>
-<div class="meta"><span class="lv r"><i hidden>🔴 </i>Rojo de la profe</span><span class="dp"><i hidden>📍 </i>diap. 85</span></div>
+<div class="meta"><span class="lv r"><i hidden>🔴 </i>Imprescindible</span><span class="dp"><i hidden>📍 </i>diap. 85</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 85)</b><ul><li><b>CAP-5'</b>: se añade una <b>caperuza de metilguanosina en el extremo 5'</b>, es decir, al inicio del transcrito. Es un nucleótido de guanina (G) modificado, que se añade al primer nucleótido durante la transcripción. El cap 5':<ol><li><b>Evita que el ARN se degrade</b> durante la elongación.</li><li><b>Ayuda al ribosoma a unirse</b> al ARNm y a empezar a leerlo.</li></ol></li><li><b>Cola poliA</b>: se añade una <b>cola de adeninas en el extremo 3'</b>, al final del transcrito: <b>entre 100 y 200 adeninas</b>. La cola poliA <b>permite al ARN maduro salir al citoplasma</b>.</li></ul></div>
 <div class="p und"><b><i hidden>💡 </i>Para entenderlo</b>El <b>CAP</b> es un casco en la cabeza (el extremo 5'): protege y además funciona como un cartel de "empieza a leer aquí" para el ribosoma. La <b>cola poliA</b> es el pasaporte en los pies (el extremo 3'): sin ella, el ARN no puede salir del núcleo.</div>
 <div class="p lab"><b><i hidden>🔬 </i>En el laboratorio</b>Se aprovecha la cola poliA para <b>"pescar" solo los ARNm</b>: se usan cadenas cortas de T (oligo-dT), que se pegan a las A de la cola. También sirven como punto de partida para fabricar <b>ADNc</b> (ADN complementario: una copia en ADN de un ARNm, que se hace con la enzima transcriptasa inversa). Es lo primero que se hace en una RT-PCR, la técnica con la que se detectan virus de ARN o la expresión de un gen.</div>
@@ -638,7 +638,7 @@ ARNm        5' AUG AAA UUU 3'</div>El ARNm es igual que la codificante, cambiand
 
 <article class="c r">
 <h3>3 · Splicing: eliminar los intrones</h3>
-<div class="meta"><span class="lv r"><i hidden>🔴 </i>Rojo de la profe</span><span class="dp"><i hidden>📍 </i>diap. 86–87</span></div>
+<div class="meta"><span class="lv r"><i hidden>🔴 </i>Imprescindible</span><span class="dp"><i hidden>📍 </i>diap. 86–87</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 86)</b>La eliminación de los intrones se hace mediante un proceso de corte y empalme llamado <b>splicing</b>, en el que interviene un complejo de proteínas llamado <b>spliceosoma</b>:<ol><li>Las proteínas se unen en el extremo de los intrones.</li><li>El intrón forma un <b>bucle</b>.</li><li>El spliceosoma corta en la base del bucle y <b>empalma los exones</b>.</li></ol></div>
 <div class="p und"><b><i hidden>💡 </i>Para entenderlo</b>Es como editar un vídeo quitando los anuncios: cortas los anuncios (los intrones) y pegas las escenas (los exones) para que se vean seguidas.</div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué se forma un bucle?</b>Porque, al juntar los dos extremos del intrón, este se dobla y queda como una lazada. Así los dos exones quedan uno al lado del otro y se pueden cortar y pegar de un solo golpe.</div>
@@ -648,7 +648,7 @@ ARNm        5' AUG AAA UUU 3'</div>El ARNm es igual que la codificante, cambiand
 
 <article class="c o">
 <h3>Splicing alternativo: un gen, varias proteínas</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 88–89</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 88–89</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 88)</b>En el splicing hay que eliminar todos los intrones y juntar los exones, pero puede ocurrir que <b>también se eliminen algunos exones</b>. Eso hace que <b>de la misma secuencia de ADN se puedan formar diferentes ARNm</b>, y por tanto distintas proteínas. Así se pueden codificar <b>más proteínas que genes</b> tenemos en el ADN.</div>
 <div class="p und"><b><i hidden>💡 </i>Para entenderlo</b>Con las mismas fotos de un viaje puedes montar dos álbumes distintos, eligiendo unas u otras. El gen son las fotos; cada ARNm es un álbum.</div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué esto es tan útil?</b>Porque con unos 20.000–25.000 genes fabricamos muchísimas más proteínas distintas. Es una forma de <b>ahorrar ADN</b>.</div>
@@ -662,14 +662,14 @@ ARNm        5' AUG AAA UUU 3'</div>El ARNm es igual que la codificante, cambiand
 
 <article class="c r">
 <h3>Las proteínas están hechas de aminoácidos</h3>
-<div class="meta"><span class="lv r"><i hidden>🔴 </i>Rojo de la profe</span><span class="dp"><i hidden>📍 </i>diap. 90–91</span></div>
+<div class="meta"><span class="lv r"><i hidden>🔴 </i>Imprescindible</span><span class="dp"><i hidden>📍 </i>diap. 90–91</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 90–91)</b><q>La traducción es el proceso por el cual se sintetiza una proteína a partir de una molécula de ARNm</q>. <b>¡Los genes codifican proteínas!</b> Las proteínas están formadas por <b>aminoácidos (AA)</b>. Cada aminoácido tiene una <b>R</b>, que es una cadena variable y específica de cada AA. Hay <b>20 aminoácidos estándar</b> (y algunos más raros). Cada uno tiene una abreviatura de 3 letras y otra de 1: Met / M, Lys / K, Phe / F, Gly / G…</div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué 20 aminoácidos dan para tanto?</b>Porque cada R tiene propiedades químicas distintas: unas son grandes, otras pequeñas, unas tienen carga y otras repelen el agua. Combinando 20 piezas distintas en cadenas de cientos, salen formas prácticamente infinitas, y <b>la forma de una proteína es lo que decide su función</b>.</div>
 </article>
 
 <article class="c o">
 <h3>¿Por qué el código va de 3 en 3?</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 92–93</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 92–93</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 93)</b><q>El código genético es el diccionario que permite traducir una secuencia de nucleótidos a una secuencia de aminoácidos</q>. Se basa en que <b>una secuencia de 3 nucleótidos codifica un aminoácido</b>. Cada triplete se llama <b>codón</b>. Hay 4 bases (A, C, G, U), así que hay <b>4³ = 64 codones</b>: <b>61 codifican aminoácidos</b> y <b>3 son de terminación</b>.</div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué 3 letras y no 2?</b>Haz la cuenta. Con codones de <b>1 letra</b> solo habría 4 combinaciones: no llega para 20 aminoácidos. Con <b>2 letras</b>, 4 × 4 = 16: tampoco llega. Con <b>3 letras</b>, 4 × 4 × 4 = <b>64</b>: llega y sobra. Por eso el código es de tripletes, y por eso sobran codones (lo verás en "degenerado").</div>
 <details class="chk"><summary>¿Cuántos codones hay en total, cuántos dan aminoácido y cuántos son STOP?</summary><div>64 en total (4³) · 61 dan aminoácido · 3 son STOP.</div></details>
@@ -677,7 +677,7 @@ ARNm        5' AUG AAA UUU 3'</div>El ARNm es igual que la codificante, cambiand
 
 <article class="c o">
 <h3>Las 4 características del código genético</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 94</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 94</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 94)</b><ul><li><b>Universal</b> → es el mismo para todos los organismos.</li><li><b>No ambiguo</b> → cada codón codifica un único aminoácido.</li><li><b>Degenerado</b> → hay 20 aminoácidos y 61 codones, así que la mayoría de los aminoácidos están codificados por más de un codón (son <b>codones sinónimos</b>).</li><li><b>Continuo y no solapado</b> → en el ARNm, los codones van uno detrás de otro, sin saltos y sin compartir letras.</li></ul></div>
 <div class="p why"><b><i hidden>❓ </i>Para qué sirve cada característica</b><ul>
 <li><b>Universal</b>: por eso una bacteria puede leer un gen humano y fabricar, por ejemplo, insulina humana.</li>
@@ -690,7 +690,7 @@ ARNm        5' AUG AAA UUU 3'</div>El ARNm es igual que la codificante, cambiand
 
 <article class="c r">
 <h3>Codón de inicio y codones STOP</h3>
-<div class="meta"><span class="lv r"><i hidden>🔴 </i>Rojo de la profe</span><span class="dp"><i hidden>📍 </i>diap. 95</span></div>
+<div class="meta"><span class="lv r"><i hidden>🔴 </i>Imprescindible</span><span class="dp"><i hidden>📍 </i>diap. 95</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 95)</b><ul><li>Todas las secuencias de ARNm que se traducen <b>empiezan con el codón AUG</b>, que codifica la <b>Metionina (Met)</b>.</li><li>Los codones <b>UAA, UAG y UGA</b> son codones de terminación o <b>codones STOP</b>.</li></ul></div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué los STOP no dan ningún aminoácido?</b>Porque son <b>señales</b>, no palabras: equivalen al punto final de la frase. No existe ningún ARNt que los reconozca, y por eso el ribosoma se detiene ahí (lo verás en la terminación).</div>
 <div class="p tip"><b><i hidden>🧠 </i>Truco para los STOP</b>"<b>U</b> <b>A</b>re <b>A</b>way, <b>U</b> <b>A</b>re <b>G</b>one, <b>U</b> <b>G</b>o <b>A</b>way" → UAA, UAG, UGA. Los tres empiezan por U.</div>
@@ -704,7 +704,7 @@ ARNm        5' AUG AAA UUU 3'</div>El ARNm es igual que la codificante, cambiand
 
 <article class="c o">
 <h3>Lo que hace falta y los 3 sitios del ribosoma</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 96–99</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 96–99</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 96)</b>Para fabricar una proteína hace falta: <b>1 molécula de ARNm</b>, <b>los 20 aminoácidos</b>, <b>los ribosomas</b> (ARNr y proteínas), <b>los ARNt</b> que llevan los aminoácidos y la enzima <b>peptidil transferasa</b>, que une un aminoácido con el siguiente.<p>El ribosoma tiene 2 subunidades:</p><ul><li><b>Subunidad menor</b>: tiene 1 sitio de unión al ARNm (por el cap 5').</li><li><b>Subunidad mayor</b>: tiene 3 sitios de unión al ARNt:<ul><li><b>Sitio A (aminoacil)</b>: ahí se coloca el ARNt que trae el <b>siguiente</b> aminoácido.</li><li><b>Sitio P (peptidil)</b>: ahí está el ARNt que lleva la <b>cadena de proteína que va creciendo</b>.</li><li><b>Sitio E (exit, salida)</b>: ahí va el ARNt que acaba de pasar la cadena al siguiente ARNt, y por ahí <b>se va</b>.</li></ul></li></ul></div>
 <div class="p und"><b><i hidden>💡 </i>Para entenderlo</b>Imagina una cadena de montaje con tres puestos seguidos. En el puesto A llega la pieza nueva. En el puesto P está el producto a medio montar. Por el puesto E sale la caja vacía.</div>
 <div class="p tip"><b><i hidden>🧠 </i>Truco</b>El orden es <b>A-P-E</b>: el ARNt <b>A</b>terriza, <b>P</b>asa la cadena y sale por la <b>E</b>xit. También: <b>A</b> = <b>A</b>minoácido nuevo, <b>P</b> = <b>P</b>éptido (la cadena), <b>E</b> = <b>E</b>xit.</div>
@@ -712,14 +712,14 @@ ARNm        5' AUG AAA UUU 3'</div>El ARNm es igual que la codificante, cambiand
 
 <article class="c r">
 <h3>Fase 1 · Iniciación</h3>
-<div class="meta"><span class="lv r"><i hidden>🔴 </i>Rojo de la profe</span><span class="dp"><i hidden>📍 </i>diap. 100</span></div>
+<div class="meta"><span class="lv r"><i hidden>🔴 </i>Imprescindible</span><span class="dp"><i hidden>📍 </i>diap. 100</span></div>
 <div class="p def"><b><i hidden>📌 </i>Los pasos (diap. 100)</b><ol><li>El <b>ARNt iniciador</b> (el que lleva la Metionina) se une a la <b>subunidad menor</b> del ribosoma, y juntos se colocan en el <b>CAP-5'</b> del ARNm.</li><li>Este complejo recorre el ARNm hasta encontrar el <b>codón de inicio (AUG)</b>.</li><li><b>El ARNt iniciador se une al codón de inicio.</b></li><li>Se une la <b>subunidad mayor</b> y se forma el <b>complejo de iniciación</b>. El ARNt queda en el <b>sitio P</b>.</li></ol></div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué el primer ARNt va directamente al sitio P y no al A?</b>Porque el sitio P es el de "la cadena que crece", y la Met <b>es</b> el principio de esa cadena. Así el sitio A queda libre para el segundo aminoácido. Y fíjate en por qué importa el CAP: es el punto donde el ribosoma "aterriza" (lo viste en la maduración).</div>
 </article>
 
 <article class="c r">
 <h3>Fase 2 · Elongación</h3>
-<div class="meta"><span class="lv r"><i hidden>🔴 </i>Rojo de la profe</span><span class="dp"><i hidden>📍 </i>diap. 101–102</span></div>
+<div class="meta"><span class="lv r"><i hidden>🔴 </i>Imprescindible</span><span class="dp"><i hidden>📍 </i>diap. 101–102</span></div>
 <div class="p def"><b><i hidden>📌 </i>Los pasos (diap. 101–102)</b><ol><li>Empieza cuando en el <b>sitio A</b> se coloca el segundo aminoacil-ARNt (un ARNt con su aminoácido), cuyo anticodón es complementario al segundo codón del ARNm.</li><li>La <b>peptidil transferasa</b> forma el <b>enlace peptídico</b> entre la Met y el segundo aminoácido. Así, el ARNt del sitio P se queda sin aminoácido, y el ARNt del sitio A lleva la cadena que crece.</li><li>Una vez formado el enlace, el ribosoma <b>avanza</b> por el ARNm en dirección 5' → 3'.</li><li>El ARNt iniciador, ya vacío, queda en el <b>sitio E</b> y se separa. El ARNt que lleva 2 aminoácidos pasa al <b>sitio P</b>, y el sitio A queda libre para el siguiente.</li></ol></div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué la cadena se pasa siempre al ARNt nuevo?</b>Así la proteína <b>siempre está colgada del último que ha llegado</b> y nunca se suelta antes de tiempo. Es como una carrera de relevos: el testigo (la cadena) pasa al corredor nuevo, y el anterior, ya sin testigo, sale de la pista por el sitio E.</div>
 <div class="p tip"><b><i hidden>🧠 </i>Ciclo para repetir en voz alta</b>"Entra en A → enlace (peptidil transferasa) → el ribosoma avanza → el vacío sale por E" … y vuelta a empezar.</div>
@@ -727,7 +727,7 @@ ARNm        5' AUG AAA UUU 3'</div>El ARNm es igual que la codificante, cambiand
 
 <article class="c r">
 <h3>Fase 3 · Terminación</h3>
-<div class="meta"><span class="lv r"><i hidden>🔴 </i>Rojo de la profe</span><span class="dp"><i hidden>📍 </i>diap. 103–104</span></div>
+<div class="meta"><span class="lv r"><i hidden>🔴 </i>Imprescindible</span><span class="dp"><i hidden>📍 </i>diap. 103–104</span></div>
 <div class="p def"><b><i hidden>📌 </i>Los pasos (diap. 103–104)</b><ol><li>Ocurre cuando el ribosoma llega a un <b>codón STOP</b> (UAA, UGA o UAG).</li><li><b>No existe ningún ARNt</b> con un anticodón complementario a esos codones.</li><li>Los <b>factores de liberación</b> reconocen los codones STOP, se colocan en el sitio A y hacen que la peptidil transferasa <b>corte la unión</b> entre la proteína y el ARNt que la lleva.</li><li>La proteína se libera, y todo el complejo de traducción se separa.</li></ol></div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué hacen falta los factores de liberación?</b>Porque ningún ARNt reconoce el STOP, así que el sitio A se queda vacío. Los factores de liberación ocupan ese hueco y dan la orden de "suelta la proteína". Sin ellos, el ribosoma se quedaría atascado con la proteína colgando.</div>
 <div class="p lab"><b><i hidden>🔬 </i>En el laboratorio</b>La <b>inmunohistoquímica</b> usa anticuerpos que se pegan a una proteína concreta y la tiñen. Es decir, en el laboratorio vemos el <b>producto final</b> de todo este tema. Si un gen está mutado, la proteína puede no aparecer. Por ejemplo, en cáncer de colon se tiñen las proteínas de reparación del ADN (MLH1, MSH2…), y que falten en la tinción es una pista de que su gen está dañado.</div>
@@ -749,7 +749,7 @@ Met  Lys  Phe  Gly  STOP</div>Es la proteína "normal" (wild type) del ejemplo d
 
 <article class="c o">
 <h3>Qué es una mutación y sus tipos según el tamaño</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 106</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 106</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 106)</b><b>Mutación</b>: <q>cambio en la secuencia o estructura de ADN que ocurre de manera espontánea</q>.<ul><li>Cambia la información genética, y puede tener consecuencias (positivas o negativas) o no tenerlas.</li><li>En <b>células somáticas</b> (las del cuerpo): la mutación la heredan las células hijas.</li><li>En <b>células sexuales</b> (óvulos y espermatozoides): la mutación puede pasar a la siguiente generación.</li></ul>Tipos de mutaciones:<ul><li><b>Cromosómicas</b>: de gran extensión, afectan a muchos genes. Por ejemplo: deleciones, inserciones, translocaciones…</li><li><b>Génicas</b>: de menor extensión, afectan a un gen y, por tanto, a la proteína que codifica ese gen.</li></ul></div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué una mutación en la piel no la heredan tus hijos?</b>Porque a los hijos solo les llega el ADN de las <b>células sexuales</b>. Una mutación en una célula de la piel se queda en las células de piel que salgan de ella, pero no viaja al óvulo ni al espermatozoide.</div>
 <div class="p lab"><b><i hidden>🔬 </i>En el laboratorio</b>Un cáncer es una acumulación de mutaciones somáticas. En anatomía patológica se buscan algunas mutaciones concretas porque deciden el tratamiento: BRAF en el melanoma, EGFR en el pulmón, KRAS en el colon…</div>
@@ -757,7 +757,7 @@ Met  Lys  Phe  Gly  STOP</div>Es la proteína "normal" (wild type) del ejemplo d
 
 <article class="c r">
 <h3>Inserciones y deleciones: el marco de lectura</h3>
-<div class="meta"><span class="lv r"><i hidden>🔴 </i>Rojo de la profe</span><span class="dp"><i hidden>📍 </i>diap. 107–108</span></div>
+<div class="meta"><span class="lv r"><i hidden>🔴 </i>Imprescindible</span><span class="dp"><i hidden>📍 </i>diap. 107–108</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 107–108)</b>Las mutaciones génicas afectan a uno o varios nucleótidos. Hay <b>3 tipos</b>: <b>inserciones, deleciones y sustituciones</b>.<ul><li><b>Inserción</b>: ganancia de uno o varios nucleótidos. Si ocurre en una región codificante (un exón), puede <b>cambiar el marco de lectura</b>, lo que afecta al ARNm y a la proteína.</li><li><b>Deleción</b>: pérdida de uno o varios nucleótidos. También puede cambiar el marco de lectura.</li><li><i hidden>🔴 </i>Si la inserción o deleción es de <b>3 nucleótidos o un múltiplo de 3</b>: <b>no cambia el marco de lectura</b>, pero <b>se añaden o se pierden aminoácidos</b>.</li></ul></div>
 <div class="p und"><b><i hidden>💡 </i>Para entenderlo con una frase de palabras de 3 letras</b><div class="seq">Normal:        SOL MAR SAL PAN
 Inserción (X): SOL XMA RSA LPA N   ← todo descolocado
@@ -770,7 +770,7 @@ Inserción XXX: SOL XXX MAR SAL PAN ← una palabra de más, el resto bien</div>
 
 <article class="c r">
 <h3>Sustituciones: silenciosa, errónea y sin sentido</h3>
-<div class="meta"><span class="lv r"><i hidden>🔴 </i>Rojo de la profe (sustituciones)</span><span class="dp"><i hidden>📍 </i>diap. 107, 109</span></div>
+<div class="meta"><span class="lv r"><i hidden>🔴 </i>Imprescindible (sustituciones)</span><span class="dp"><i hidden>📍 </i>diap. 107, 109</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 109)</b><b>Sustitución</b>: se sustituye un nucleótido por otro. Cuando ocurre en una <b>región codificante</b> (un exón), hay 3 tipos según cómo cambia la proteína. Si ocurre en una región no codificante, no debería tener consecuencias.<div class="tw"><table><tr><th>Tipo</th><th>Qué pasa</th><th>Ejemplo de la profe</th></tr>
 <tr><td><b>Silenciosa</b></td><td>El codón nuevo codifica <b>el mismo aminoácido</b>. La proteína NO cambia.</td><td>AAG → AAA: los dos son Lys</td></tr>
 <tr><td><b>Errónea</b> (de cambio de sentido)</td><td>El codón nuevo codifica <b>otro aminoácido</b>. La proteína SÍ cambia.</td><td>UUU (Phe) → UUA (Leu)</td></tr>
@@ -783,7 +783,7 @@ Inserción XXX: SOL XXX MAR SAL PAN ← una palabra de más, el resto bien</div>
 
 <article class="c o">
 <h3>¿De qué depende que una mutación sea grave?</h3>
-<div class="meta"><span class="lv o"><i hidden>🟠 </i>Clave</span><span class="dp"><i hidden>📍 </i>diap. 110</span></div>
+<div class="meta"><span class="lv o"><i hidden>🟠 </i>Importante</span><span class="dp"><i hidden>📍 </i>diap. 110</span></div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 110)</b>Estas mutaciones afectarán más o menos a la proteína que se forma a partir del ARNm según <b>qué aminoácido afecten</b>, es decir, según el <b>papel que tenga ese aminoácido en la estructura y la función</b> de la proteína.</div>
 <div class="p und"><b><i hidden>💡 </i>Para entenderlo</b>En una llave, si rayas el mango no pasa nada, pero si cambias un diente, ya no abre. En una proteína pasa igual: hay aminoácidos que son "dientes" (los de la zona activa) y otros que son "mango".</div>
 </article>
@@ -996,7 +996,7 @@ Inserción XXX: SOL XXX MAR SAL PAN ← una palabra de más, el resto bien</div>
   if(pdf){document.querySelectorAll("details").forEach(function(d){d.open=true})}
   var blks=[].slice.call(document.querySelectorAll(".blk[data-t]"));
   var toc=document.getElementById("toc");
-  function renderToc(){toc.innerHTML=blks.map(function(s){var n=s.querySelector(".n");var dp=n?n.textContent.replace(/^[^·]*·\s*/,""):"";return '<li><a href="#'+s.id+'" class="'+(st[s.id]?"done":"")+'">'+s.dataset.t+' <span>'+dp+'</span></a></li>'}).join("")}
+  function renderToc(){toc.innerHTML=blks.map(function(s){var n=s.querySelector(".n");var dp=n?n.textContent.replace(/^[^·]*·\s*/,"").replace(/diap\. /g,"diap.\u00a0").replace(/[–-]/g,"\u2011"):"";return '<li><a href="#'+s.id+'" class="'+(st[s.id]?"done":"")+'">'+s.dataset.t+' <span>'+dp+'</span></a></li>'}).join("")}
   document.querySelectorAll(".donebtn").forEach(function(btn){
     var id=btn.dataset.b;function ui(){btn.setAttribute("aria-pressed",st[id]?"true":"false");btn.textContent=(st[id]?"✓ Entendido · pulsa para desmarcar":btn.dataset.l)}
     btn.dataset.l=btn.textContent;ui();
@@ -1008,7 +1008,7 @@ Inserción XXX: SOL XXX MAR SAL PAN ← una palabra de más, el resto bien</div>
   function renderPlan(){
     var d=+sel.value;try{localStorage.setItem(KEY+":dias",d)}catch(e){}
     var days=[];
-    if(d===1){days=[{t:"Día 1 (único)",items:study.map(function(s){return s.dataset.t}).concat(["🔑 Preguntas llave","⚠️ Trampas"]),rev:true}]}
+    if(d===1){days=[{t:"Día 1 (único)",items:study.map(function(s){return s.dataset.t}).concat(["Preguntas llave","Trampas"]),rev:true}]}
     else{
       var n=d-1,total=study.reduce(function(a,s){return a+(+s.dataset.w)},0),per=total/n,acc=0,cur=[],groups=[];
       var lab=function(x){return (st[x.id]?"✓ ":"")+x.dataset.t+" ("+x.querySelector(".n").textContent.replace(/^[^·]*·\s*/,"")+")"};
@@ -1019,7 +1019,7 @@ Inserción XXX: SOL XXX MAR SAL PAN ← una palabra de más, el resto bien</div>
       });
       if(cur.length)groups.push(cur);
       days=groups.map(function(g,i){return {t:"Día "+(i+1),items:g.map(lab)}});
-      days.push({t:"Día "+d+" · Repaso final",items:["🔑 Preguntas llave (Bloque 17): respóndelas en voz alta sin mirar","⚠️ Trampas (Bloque 18)","Abre todas las 🤔 y vuelve al bloque de las que falles","Haz el simulacro del tema"],rev:true});
+      days.push({t:"Día "+d+" · Repaso final",items:["Preguntas llave (Bloque 17): respóndelas en voz alta sin mirar","Trampas (Bloque 18)","Abre todas las preguntas «Piénsalo antes de abrir» y vuelve al bloque de las que falles","Haz el simulacro del tema"],rev:true});
     }
     out.innerHTML=days.map(function(x){return '<div class="day'+(x.rev?" rev":"")+'"><b>'+x.t+'</b><ul>'+x.items.map(function(i){return "<li>"+i+"</li>"}).join("")+"</ul></div>"}).join("");
   }
