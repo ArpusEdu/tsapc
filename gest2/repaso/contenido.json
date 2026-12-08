@@ -33,7 +33,7 @@
    "conceptos": [
     {
      "titulo": "Funciones del TSLCB",
-     "lv": 1,
+     "lv": 2,
      "fuente": "Diapositiva 2",
      "prof": "<ul>\n<li>Sus funciones son de <strong>diagnóstico, tratamiento, seguimiento e investigación</strong>, siempre <strong>bajo supervisión y dirección del titulado universitario</strong>.</li>\n<li>Debe aplicar las técnicas garantizando la <strong>máxima fiabilidad, reproducibilidad y calidad</strong>.</li>\n<li><strong>Competencia general:</strong> <strong>realizar estudios analíticos de muestras biológicas</strong> (fluidos, tejidos, células…) mediante <strong>protocolos normalizados de trabajo</strong>, aplicando las <strong>normas de calidad, seguridad y medioambientales vigentes</strong>.</li>\n</ul>",
      "q": "¿Cuáles son las funciones del TSLCB, bajo qué supervisión trabaja y cuál es su competencia general?",
@@ -193,7 +193,7 @@
    "conceptos": [
     {
      "titulo": "Funciones del TSAPC",
-     "lv": 1,
+     "lv": 2,
      "fuente": "Diapositiva 18",
      "prof": "<ul>\n<li>Son <strong>funciones de AYUDA</strong> en el <strong>diagnóstico, tratamiento, seguimiento e investigación</strong>, siempre <strong>bajo supervisión y dirección del titulado universitario</strong>.</li>\n<li>Garantizar la <strong>máxima fiabilidad, reproducibilidad y calidad</strong> de las técnicas.\n<strong>Diferencia clave con el TSLCB:</strong> el TSAPC hace funciones \"<strong>de ayuda</strong>\" en el diagnóstico.</li>\n</ul>",
      "q": "¿Qué funciones tiene el TSAPC y en qué se diferencian de las del TSLCB?",
@@ -201,7 +201,7 @@
     },
     {
      "titulo": "Competencia general del TSAPC (5 cajas)",
-     "lv": 1,
+     "lv": 2,
      "fuente": "Diapositiva 19",
      "prof": "<ol>\n<li><strong>Procesar muestras histológicas y citológicas.</strong></li>\n<li><strong>Seleccionar citologías ginecológicas y generales.</strong></li>\n<li><strong>Colaborar en las necropsias clínicas y forenses.</strong></li>\n<li><strong>Organizar el trabajo y cumplir los criterios de calidad.</strong></li>\n<li><strong>Optimizar los recursos.</strong>\nTruco: <strong>\"Pro-Se-Ne-Or-Op\"</strong> (Procesar, Seleccionar, Necropsias, Organizar, Optimizar).</li>\n</ol>",
      "q": "¿Cuáles son las 5 funciones basadas en la competencia general del TSAPC?",
@@ -218,7 +218,7 @@
     },
     {
      "titulo": "Funciones específicas del TSAPC (8 cajas)",
-     "lv": 1,
+     "lv": 2,
      "fuente": "Diapositiva 22",
      "prof": "<ol>\n<li><strong>Técnicas de análisis genético</strong> a muestras biológicas y cultivos celulares.</li>\n<li>Relacionar el resultado de <strong>citologías ginecológicas</strong> con un <strong>patrón control</strong>.</li>\n<li>Relacionar el resultado de <strong>citologías no ginecológicas</strong> con un <strong>patrón control</strong>.</li>\n<li><strong>Procesado de muestras histológicas y citológicas</strong> para el microscopio.</li>\n<li><strong>Técnicas inmunohistoquímicas y de biología molecular.</strong></li>\n<li><strong>Protocolos en preparación de necropsias</strong> clínicas o médico-legales.</li>\n<li><strong>Registrar los datos de necropsias</strong> clínicas legales.</li>\n<li>Procedimientos técnicos necrópsicos <strong>bajo la supervisión siempre del patólogo</strong>.</li>\n</ol>",
      "q": "Di las funciones específicas del TSAPC. ¿Bajo la supervisión de quién hace las técnicas necrópsicas?",
@@ -256,7 +256,7 @@
     },
     {
      "titulo": "Comparativa de puestos TSLCB vs TSAPC",
-     "lv": 1,
+     "lv": 2,
      "fuente": "Bloque 6 · TSAPC: áreas, puestos, ambiente y calidad",
      "prof": "<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>TSLCB (5 puestos)</th>\n<th>TSAPC (8 puestos)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>TS en laboratorio de diagnóstico clínico</td>\n<td>TS en anatomía patológica y citología</td>\n</tr>\n<tr>\n<td>Técnico especialista en laboratorio</td>\n<td>Técnico especialista en AP y citología</td>\n</tr>\n<tr>\n<td>Ayudante técnico en laboratorio de investigación y experimentación</td>\n<td>Citotécnico</td>\n</tr>\n<tr>\n<td>Ayudante técnico de toxicología</td>\n<td>Ayudante de forense</td>\n</tr>\n<tr>\n<td>Delegado comercial de productos hospitalarios y farmacéuticos</td>\n<td>Prosector de autopsias · Tanatopractor · Colaborador en biología molecular · Colaborador de investigación</td>\n</tr>\n</tbody>\n</table></div>\n<p>Truco: <strong>forense, autopsias, tanatopractor y citotécnico → solo TSAPC. Toxicología y delegado comercial → solo TSLCB.</strong></p>",
      "q": "¿De qué título son el citotécnico, el tanatopractor, el ayudante de toxicología y el delegado comercial?",
@@ -288,7 +288,7 @@
    "conceptos": [
     {
      "titulo": "Objetivos relacionados con la patología",
-     "lv": 1,
+     "lv": 2,
      "fuente": "Diapositiva 31",
      "prof": "<ol>\n<li>Conocer la patología y saber <strong>fisiopatología</strong>.</li>\n<li>Relacionar con el <strong>proceso fisiológico</strong>.</li>\n<li>Relacionar con el <strong>patrón morfológico y bioquímico</strong>.</li>\n<li><strong>Pasos que deben ser dados por el TSAPC.</strong></li>\n</ol>",
      "q": "¿Cuáles son los objetivos del TSAPC relacionados con la patología?",
@@ -296,7 +296,7 @@
     },
     {
      "titulo": "Objetivos relacionados con la gestión (6)",
-     "lv": 1,
+     "lv": 2,
      "fuente": "Diapositiva 32",
      "prof": "<ol>\n<li>Aplicaciones informáticas para <strong>gestión de documentos</strong>.</li>\n<li>Aplicaciones informáticas para <strong>gestión de existencias</strong>.</li>\n<li>Aplicaciones informáticas para <strong>organización y gestión del área de trabajo</strong>.</li>\n<li><strong>Procesamiento de muestras: codificación y registro sin perder la trazabilidad.</strong></li>\n<li><strong>Reactivos y equipos</strong> en condiciones óptimas.</li>\n<li><strong>Distribución de muestras de interés biológico</strong> con protocolos de calidad.\n(Son los mismos que los \"objetivos personales\" del TSLCB.)</li>\n</ol>",
      "q": "Di los objetivos de gestión del TSAPC.",
@@ -304,7 +304,7 @@
     },
     {
      "titulo": "Objetivos de análisis: específicos y post analíticos",
-     "lv": 1,
+     "lv": 2,
      "fuente": "Diapositiva 33",
      "prof": "<div class=\"tw\"><table>\n<thead>\n<tr>\n<th><strong>Específicos (5)</strong></th>\n<th><strong>Fase post analítica (6)</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Tinción</strong></td>\n<td>Aplicar protocolos</td>\n</tr>\n<tr>\n<td><strong>Extensión</strong></td>\n<td>Supervisar procedimientos de calidad</td>\n</tr>\n<tr>\n<td><strong>Disección</strong></td>\n<td>Realizar el tratamiento de datos</td>\n</tr>\n<tr>\n<td><strong>Extracción</strong></td>\n<td>Programas informáticos de tratamiento de datos</td>\n</tr>\n<tr>\n<td><strong>Detección</strong></td>\n<td>Informe verídico de los resultados</td>\n</tr>\n<tr>\n<td></td>\n<td>Aceptar los riesgos y la posibilidad de error</td>\n</tr>\n</tbody>\n</table></div>\n<p>Truco de los específicos: <strong>\"TEDED\"</strong> → <strong>T</strong>inción, <strong>E</strong>xtensión, <strong>D</strong>isección, <strong>E</strong>xtracción, <strong>D</strong>etección.</p>",
      "q": "¿Cuáles son los 5 objetivos específicos de análisis y los 6 de la fase post analítica?",
@@ -312,7 +312,7 @@
     },
     {
      "titulo": "Objetivos de desarrollo personal (8)",
-     "lv": 1,
+     "lv": 2,
      "fuente": "Diapositiva 34",
      "prof": "<ol>\n<li><strong>Liderazgo</strong> para facilitar la <strong>coordinación</strong> de equipos.</li>\n<li><strong>Motivación</strong> para facilitar la <strong>organización</strong> de equipos.</li>\n<li><strong>Comunicación</strong> en contextos de trabajo en grupo.</li>\n<li><strong>Identificar situaciones de riesgo</strong> y aplicar protocolos de <strong>prevención de riesgos y protección ambiental</strong>.</li>\n<li><strong>Actividad emprendedora, empresarial y de iniciativa profesional.</strong></li>\n<li><strong>Marco legal</strong> como <strong>ciudadano democrático</strong> y profesional.</li>\n<li><strong>Aprendizaje y evolución científica y tecnológica.</strong></li>\n<li><strong>Creatividad para poder innovar.</strong>\nOjo: <strong>liderazgo → coordinación</strong>; <strong>motivación → organización</strong>.</li>\n</ol>",
      "q": "Enumera los objetivos de desarrollo personal. ¿Para qué sirve el liderazgo y para qué la motivación?",
@@ -320,7 +320,7 @@
     },
     {
      "titulo": "Comparativa de objetivos TSLCB vs TSAPC",
-     "lv": 1,
+     "lv": 2,
      "fuente": "Bloque 7 · TSAPC: objetivos (4 grupos)",
      "prof": "<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>TSLCB</th>\n<th>TSAPC</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1. Relacionados con la patología</td>\n<td>1. Relacionados con la patología</td>\n</tr>\n<tr>\n<td>Objetivos personales (= gestión)</td>\n<td>2. Relacionados con la gestión</td>\n</tr>\n<tr>\n<td>Objetivos de análisis</td>\n<td>3. De análisis (específicos + post analítica)</td>\n</tr>\n<tr>\n<td>Objetivos de la fase post analítica</td>\n<td>4. De desarrollo personal</td>\n</tr>\n</tbody>\n</table></div>",
      "q": "¿Qué grupos de objetivos tiene cada título?",

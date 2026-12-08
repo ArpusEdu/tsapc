@@ -219,7 +219,7 @@
     },
     {
      "titulo": "Ventajas e inconvenientes del modelo social",
-     "lv": 2,
+     "lv": 1,
      "fuente": "Diapositivas 27 y 28",
      "prof": "<ul>\n<li>Ventajas: universalidad real; <strong>campañas masivas de vacunación o cribado</strong>; Cuba tiene <strong>una de las tasas de médicos por habitante más altas</strong>; igualdad.</li>\n<li>Inconvenientes: falta de recursos y tecnología, burocracia, <strong>nula libertad de elección</strong>, poca motivación, <strong>vinculado a regímenes no democráticos</strong> (datos poco fiables).</li>\n</ul>",
      "q": "Cita dos ventajas y dos inconvenientes del modelo social.",
@@ -336,7 +336,7 @@
     },
     {
      "titulo": "Funciones de atención primaria",
-     "lv": 1,
+     "lv": 2,
      "fuente": "Diapositiva 48",
      "prof": "<p>Coordinación (horizontal con su equipo y vertical con el sistema), accesibilidad (el paciente acude a su médico cuando lo necesita), <strong>continuidad</strong> (sigue al paciente aunque lo deriven), labor asistencial, labor docente, investigación y atención integral de la persona.</p>",
      "q": "Cita las funciones de la atención primaria.",
@@ -344,7 +344,7 @@
     },
     {
      "titulo": "Funciones de atención especializada",
-     "lv": 1,
+     "lv": 2,
      "fuente": "Diapositiva 49",
      "prof": "<p>Coordinación (por <strong>áreas de salud</strong>), accesibilidad (llega <strong>derivado por su médico de primaria</strong> y vuelve a él), <strong>servicio de medios</strong> (más tecnología y métodos diagnósticos), labor asistencial, docente, investigación (completa a la primaria) y atención integral.</p>",
      "q": "¿Qué función tiene la especializada que no tiene la primaria?* (servicio de medios)",
@@ -408,7 +408,7 @@
     },
     {
      "titulo": "Dietéticos, ortoprótesis y transporte",
-     "lv": 2,
+     "lv": 1,
      "fuente": "Diapositivas 78 a 80",
      "prof": "<ul>\n<li><strong>Productos dietéticos:</strong> para quien necesita <strong>alimentación especial</strong> (trastornos metabólicos congénitos, <strong>nutrición enteral</strong>, también domiciliaria).</li>\n<li><strong>Ortoprotésica:</strong> <strong>prótesis</strong> (sustituyen una parte del cuerpo: cadera, mama), <strong>ortesis</strong> (corrigen o apoyan: férulas, corsés), sillas de ruedas. Algunas con aportación.</li>\n<li><strong>Transporte sanitario:</strong> urgente (ambulancias) y no urgente (por motivos clínicos: diálisis, radioterapia). Siempre con prescripción.</li>\n</ul>",
      "q": "¿Qué diferencia hay entre prótesis y ortesis?",
@@ -438,7 +438,7 @@
     },
     {
      "titulo": "Principios de la bioética",
-     "lv": 1,
+     "lv": 2,
      "fuente": "Diapositiva 53",
      "tituloHtml": "Principios de la bioética <span class=\"note\">**Tom Beauchamp y James Childress**</span>",
      "prof": "<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Principio</th>\n<th>Significado</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Autonomía</td>\n<td>Respetar la capacidad de decidir de forma informada y libre: <strong>consentimiento informado</strong> (Ley 41/2002, 14 de noviembre)</td>\n</tr>\n<tr>\n<td>Justicia</td>\n<td>Equidad e imparcialidad: acceso a la atención <strong>sin discriminación</strong></td>\n</tr>\n<tr>\n<td>Beneficencia</td>\n<td>Obligación de <strong>actuar en beneficio</strong> del paciente</td>\n</tr>\n<tr>\n<td>No maleficencia</td>\n<td><strong>No causar daño</strong> intencionado (\"primero, no hacer daño\", principio hipocrático)</td>\n</tr>\n</tbody>\n</table></div>",
@@ -486,7 +486,7 @@
     },
     {
      "titulo": "Principios del ejercicio profesional",
-     "lv": 2,
+     "lv": 1,
      "fuente": "Diapositiva 63",
      "prof": "<p>Ejercer solo con la <strong>titulación</strong> · actuar según la <strong>evidencia científica</strong>, <strong>siguiendo guías y protocolos</strong> · respetar <strong>autonomía, intimidad y dignidad</strong> · <strong>formación continuada</strong> · <strong>trabajo coordinado en equipo</strong>: <strong>interdisciplinar, basado en la cooperación y no en la jerarquía rígida</strong>.</p>",
      "q": "¿Qué principios del ejercicio profesional fija la LOPS?",
@@ -557,7 +557,7 @@
     },
     {
      "titulo": "Causas del aumento del gasto",
-     "lv": 2,
+     "lv": 1,
      "fuente": "Diapositivas 87 y 88",
      "prof": "<p><strong>Envejecimiento</strong> (más de 1 de cada 5 españoles tiene más de 65) · <strong>descenso de la natalidad</strong> · <strong>cronicidad</strong> · tecnologías y fármacos caros (inmunoterapia, terapias génicas) · <strong>mayores expectativas de la población</strong>.\nEl envejecimiento es un logro, pero <strong>obliga a replantear el modelo</strong> (crónicos, servicios sociales, atención domiciliaria, prevención). Objetivo: <strong>mejor calidad de vida de los mayores sin poner en riesgo el sistema</strong>.</p>",
      "q": "Cita cinco causas del aumento del gasto sanitario.",
@@ -565,7 +565,7 @@
     },
     {
      "titulo": "En qué se gasta el dinero",
-     "lv": 2,
+     "lv": 1,
      "fuente": "Diapositivas 89 y 90",
      "prof": "<p><strong>Personal sanitario: la partida más importante</strong> (casi la mitad del gasto público) · infraestructuras · alta tecnología · quirófanos y material estéril · fármacos · prevención · vigilancia epidemiológica · investigación · reducción de listas de espera · trasplantes.\n<strong>España es líder mundial en donación de órganos (ONT).</strong></p>",
      "q": "¿Cuál es la mayor partida del gasto sanitario y en qué es líder mundial España?",
@@ -667,7 +667,7 @@
     },
     {
      "titulo": "Modelo Deming (ciclo PDCA)",
-     "lv": 1,
+     "lv": 2,
      "fuente": "Diapositiva 105",
      "prof": "<p>Ciclo de 4 fases que se repite: <strong>Planificar</strong> (objetivos, recursos) → <strong>Hacer</strong> (procesos, actividades) → <strong>Verificar</strong> (análisis, medidas) → <strong>Actuar</strong> (acciones correctivas, nuevo estándar).</p>",
      "q": "¿Cuáles son las cuatro fases del ciclo de Deming?",
@@ -675,7 +675,7 @@
     },
     {
      "titulo": "Modelo EFQM y Euskalit",
-     "lv": 1,
+     "lv": 2,
      "fuente": "Diapositivas 106 a 108",
      "prof": "<ul>\n<li><strong>EFQM:</strong> liderazgo → personas, política y estrategia, alianzas y recursos → procesos → resultados en personas, clientes y sociedad → <strong>resultados clave</strong>. Se divide en <strong>agentes</strong> (lo que se hace) y <strong>resultados</strong> (lo que se logra). Versión actual: dirección, ejecución y resultados.</li>\n<li><strong>Euskalit:</strong> <strong>resultados</strong> en el centro, rodeados de <strong>estrategia, clientes, personas, sociedad e innovación</strong>.</li>\n</ul>",
      "q": "¿En qué dos grandes partes se divide el modelo EFQM y qué hay en el centro del modelo Euskalit?",
