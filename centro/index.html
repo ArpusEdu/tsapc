@@ -91,8 +91,17 @@ button{cursor:pointer}
 html.flat #stage::after{display:none}
 #gl.frozen{filter:blur(7px) brightness(.62) saturate(.9)}
 #boot{position:fixed;inset:0;z-index:2;display:grid;place-items:center;pointer-events:none;font-family:var(--f-head);font-style:italic;font-weight:300;color:var(--ink-n3);font-size:18px;letter-spacing:.01em}
-#boot span{display:inline-block;animation:breathe 1.6s ease-in-out infinite}
-@keyframes breathe{50%{opacity:.35}}
+/* cargando: las líneas de .estado.cargando (componentes.css) sobre el fondo oscuro de la escena; el texto, solo para el lector */
+#boot{grid-template-rows:auto;align-content:center;justify-items:center;gap:12px}
+#boot .linea-carga{display:block;width:min(60vw,320px);height:14px;border-radius:7px;background:linear-gradient(90deg,rgba(255,255,255,.07) 0 30%,rgba(255,255,255,.18) 50%,rgba(255,255,255,.07) 70%) 0 0/300% 100%;animation:carga 1.4s ease-in-out infinite}
+#boot .linea-carga+.linea-carga{width:min(42vw,220px)}
+@keyframes carga{from{background-position:100% 0}to{background-position:0 0}}
+/* la píldora «Hoy» y la tarjeta de abajo, mientras no tienen nada: líneas de carga, no «…» ni un botón vacío */
+.hoy-pill .what:empty::before{content:"";display:block;width:8em;height:10px;border-radius:5px;background:linear-gradient(90deg,rgba(255,255,255,.07) 0 30%,rgba(255,255,255,.18) 50%,rgba(255,255,255,.07) 70%) 0 0/300% 100%;animation:carga 1.4s ease-in-out infinite}
+.card:has(#cardT:empty) .row{display:none}
+.card:has(#cardT:empty) #cardK::before,.card:has(#cardT:empty) #cardT::before{content:"";display:block;width:40%;height:12px;border-radius:6px;background:linear-gradient(90deg,rgba(255,255,255,.07) 0 30%,rgba(255,255,255,.18) 50%,rgba(255,255,255,.07) 70%) 0 0/300% 100%;animation:carga 1.4s ease-in-out infinite}
+.card:has(#cardT:empty) #cardT::before{width:75%;height:22px;margin-top:10px}
+@media (prefers-reduced-motion:reduce){#boot .linea-carga,.hoy-pill .what:empty::before,.card:has(#cardT:empty) #cardK::before,.card:has(#cardT:empty) #cardT::before{animation:none}}
 html.flat #gl, html.flat #boot, html.flat #hot, html.flat #dock{display:none}
 html.ready #boot{display:none}
 
@@ -561,7 +570,7 @@ html.flat.in-room .fhall{display:none}
 <body>
 
 <div id="stage" aria-hidden="true"><canvas id="gl" tabindex="-1"></canvas></div>
-<p id="boot" aria-hidden="true"><span>Abriendo el centro…</span></p>
+<p id="boot" role="status"><span class="sr">Abriendo el centro…</span><i class="linea-carga" aria-hidden="true"></i><i class="linea-carga" aria-hidden="true"></i></p>
 
 <!-- Pasillo ilustrado: sin WebGL o con movimiento reducido. La misma navegación. -->
 <main id="flat" aria-label="Pasillo del centro">
@@ -595,7 +604,7 @@ html.flat.in-room .fhall{display:none}
   <a class="btn-home" id="brand" href="../app/#/hoy" style="text-decoration:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>Hoy</span><span class="sr">: volver a la app</span></a>
   <button class="vista-btn" id="vistaBtn" type="button">Ver sin 3D</button>
   <button class="hoy-pill" id="hoyPill" type="button" aria-label="Abrir la página de hoy">
-    <span class="dot" aria-hidden="true"></span><span class="lbl">Hoy</span><span class="what" id="pillWhat">…</span><span class="cd" id="pillCd"></span>
+    <span class="dot" aria-hidden="true"></span><span class="lbl">Hoy</span><span class="what" id="pillWhat"></span><span class="cd" id="pillCd"></span>
   </button>
 </header>
 
