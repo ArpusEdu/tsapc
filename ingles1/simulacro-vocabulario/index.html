@@ -2,7 +2,7 @@
 <html lang="es" data-unit="ingles1" data-subject="ing">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-qrGgB82vQWjLw0LbcX+WMEShefTQvgq4r1zHCpWBFRA='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-wFaBMWsmWOYwiOkkrWGZwVtHUhf3q3AGRHgibhFw6G4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script src="../../assets/tema.js"></script>
@@ -66,7 +66,7 @@ function build(){
   EX.forEach((ex,si)=>{
     const sec=document.createElement("section");sec.className="ex";
     const n=ex.type==="table"||ex.type==="pair"?ex.items.length*2:ex.items.length; total+=n; ex.n=n;
-    sec.innerHTML='<div class="ex-h"><h2><span>'+(si+1)+'.</span> '+ex.t+'</h2><span class="pts" id="pts'+si+'">/ '+n+' pts</span></div><p class="inst">'+ex.es+'</p>';
+    sec.innerHTML='<div class="ex-h"><h2><span>'+(si+1)+'.</span> '+ex.t+'</h2><span class="pts" id="pts'+si+'">'+n+(n===1?' respuesta':' respuestas')+'</span></div><p class="inst">'+ex.es+'</p>';
     if(ex.type==="mc"){
       const ol=document.createElement("ol");ol.className="items";
       ex.items.forEach((it,i)=>{
@@ -131,7 +131,7 @@ function build(){
 function grade(){
   const per=EX.map(()=>0);let got=0;
   checks.forEach(c=>{const ok=c.test();c.show(ok);if(ok){per[c.si]++;got++}});
-  EX.forEach((ex,si)=>{const p=document.getElementById("pts"+si);p.textContent=per[si]+" / "+ex.n+" pts";p.classList.add("got")});
+  EX.forEach((ex,si)=>{const p=document.getElementById("pts"+si);p.textContent=per[si]+" de "+ex.n+" bien";p.classList.add("got")});
   const mark=Math.round(got/EX.total*100)/10;
   const r=document.getElementById("result");r.hidden=false;
   const v=mark>=9?"Excellent! Estás muy preparado.":mark>=7?"Very good. Repasa solo los ejercicios con fallos.":mark>=5?"Pass. Repasa en el Repaso los apartados donde más fallaste y vuelve a intentarlo.":"Not yet. Lee el Repaso breve y vuelve a hacer el examen.";
@@ -141,7 +141,7 @@ function grade(){
   r.scrollIntoView({behavior:"smooth",block:"start"});
 }
 document.getElementById("check").onclick=grade;
-document.getElementById("retry").onclick=()=>{checks.forEach(c=>{if(!c.test())c.wipe();c.clear()});EX.forEach((ex,si)=>{const p=document.getElementById("pts"+si);p.textContent="/ "+ex.n+" pts";p.classList.remove("got")});document.getElementById("result").hidden=true;document.getElementById("retry").hidden=true;store();window.scrollTo({top:0})};
+document.getElementById("retry").onclick=()=>{checks.forEach(c=>{if(!c.test())c.wipe();c.clear()});EX.forEach((ex,si)=>{const p=document.getElementById("pts"+si);p.textContent=ex.n+(ex.n===1?" respuesta":" respuestas");p.classList.remove("got")});document.getElementById("result").hidden=true;document.getElementById("retry").hidden=true;store();window.scrollTo({top:0})};
 let armed=false;
 document.getElementById("reset").onclick=()=>{const m=document.getElementById("msg");if(!armed){armed=true;m.hidden=false;m.textContent="Pulsa otra vez «Start a new attempt» para borrar todas tus respuestas.";return}
   armed=false;m.hidden=true;try{localStorage.removeItem(KEY)}catch(e){};saved={};checks.length=0;build();document.getElementById("result").hidden=true;document.getElementById("retry").hidden=true;window.scrollTo({top:0})};

@@ -137,7 +137,7 @@
   .portaobjetos:not(.lateral){grid-template-columns:minmax(0,1fr)}
   .portaobjetos:not(.lateral) .porta-etq{min-height:0;grid-auto-flow:column;justify-content:space-between;align-items:baseline;padding:var(--e-2) var(--e-3)}
   .portaobjetos:not(.lateral) .porta-etq::after{top:auto;left:0;width:auto;height:1px}
-  .portaobjetos:not(.lateral) .porta-diap{text-align:right}
+  .portaobjetos:not(.lateral) .porta-diap{text-align:right;white-space:nowrap}   /* «3.er examen» no se parte */
   .portaobjetos:not(.lateral) .porta-muestra{padding:var(--e-3) var(--e-4) var(--e-4)}
 }
 
