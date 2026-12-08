@@ -2,11 +2,12 @@
 <html lang="es" data-unit="lab1" data-subject="lab">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+rPyVDK+4yi7uhNPhaD/zBto9ep7NgadbmWp9brNyW4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-U5ev0rJeFBNP2ckHz92QZ5ygX5d/5Xt49zC0DM7jI3M='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script src="../../assets/tema.js"></script>
 <link rel="stylesheet" href="../../assets/corte/tokens.css">
+<link rel="stylesheet" href="../../assets/corte/base.css">
 <link rel="stylesheet" href="../../assets/antiguas-enfoque.css">
 <script src="../../assets/volver-repaso.js"></script>
 <title>Alcalinos y gases nobles · Lab</title>
@@ -74,14 +75,14 @@ thead th{font:600 .75rem var(--mono);letter-spacing:.06em;text-transform:upperca
 thead th:nth-child(2){color:var(--alc)} thead th:nth-child(3){color:var(--nob)}
 td:first-child{color:var(--muted)}
 
-ul.lab{margin:0;padding-left:1.2em;display:grid;gap:8px}
+ul.lab{margin:0;padding-left:1.2em;display:grid;gap:8px;list-style:disc}
+.top-barra{margin-bottom:-12px}
 .llama{display:inline-block;width:.8em;height:.8em;border-radius:50%;vertical-align:-.05em;margin-right:4px}
 
 /* prueba */
 .prueba{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;gap:16px}
 .modos{display:flex;flex-wrap:wrap;gap:8px}
-button{font:inherit;cursor:pointer;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--fg);padding:8px 14px}
-button:focus-visible,input:focus-visible{outline:2px solid var(--nob);outline-offset:2px}
+button{font:inherit;cursor:pointer;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--fg);padding:8px 14px;min-height:var(--toque)}
 .modos button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
 .preg{font-size:1.15rem;min-height:1.6em}
 .preg .grande{font:600 2rem var(--mono)}
@@ -97,8 +98,9 @@ input{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--l
 </style>
 
 <main>
+  <div class="top-barra"><a class="mc-back" href="../../app/#/unidad/lab1"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-volver"/></svg>Volver a la unidad</a><a class="top-marca" href="../../app/#/hoy" aria-label="Enfoque: ir a Hoy"><img class="logo-papel" src="../../assets/enfoque/logo.svg" width="120" height="32" alt=""><img class="logo-noche" src="../../assets/enfoque/logo-noche.svg" width="120" height="32" alt=""></a></div>
   <header>
-    <div class="eyebrow">Química para el laboratorio · grupos 1 y 18</div>
+    <div class="eyebrow">Química para el laboratorio · grupos 1&nbsp;y&nbsp;18</div>
     <h1>Metales alcalinos y gases nobles</h1>
     <p class="lead">Se aprenden mejor juntos: cada metal alcalino va justo después de un gas noble en la tabla. Si sabes uno, sabes el otro.</p>
   </header>
@@ -106,7 +108,7 @@ input{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--l
   <section aria-labelledby="t-pares">
     <h2 id="t-pares">Las dos columnas, emparejadas</h2>
     <div class="pares" role="table" aria-label="Gases nobles y metales alcalinos con su número atómico">
-      <div class="cab" role="row"><span class="a" role="columnheader">Gas noble · grupo 18</span><span role="columnheader"></span><span class="b" role="columnheader">Metal alcalino · grupo 1</span></div>
+      <div class="cab" role="row"><span class="a" role="columnheader">Gas noble · grupo&nbsp;18</span><span role="columnheader"></span><span class="b" role="columnheader">Metal alcalino · grupo&nbsp;1</span></div>
       <div id="pares"></div>
     </div>
     <p class="nota"><b>Regla:</b> número atómico del alcalino = el del gas noble <b>+1</b>. El hidrógeno (H) está en la columna 1, pero <b>no</b> es un metal alcalino.</p>
@@ -181,7 +183,7 @@ const TODOS=[...NOB.map(e=>[...e,"n"]),...ALC.map(e=>[...e,"a"])];
 const sin=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").trim().toLowerCase();
 let modo="nombre",act=null,bien=0,total=0,respondida=false;
 const $=id=>document.getElementById(id);
-function nueva(){
+function nueva(foco){
   let n; do{n=TODOS[Math.floor(Math.random()*TODOS.length)]}while(n===act&&TODOS.length>1);
   act=n;respondida=false;$("fb").textContent="";$("fb").className="fb";$("resp").value="";
   const g=modo==="grupo";$("form").hidden=g;$("botonesGrupo").hidden=!g;
@@ -189,7 +191,7 @@ function nueva(){
   if(modo==="simbolo")$("preg").innerHTML=`¿Cuál es el símbolo del <b>${n[1]}</b>?`;
   if(modo==="grupo")$("preg").innerHTML=`<span class="grande">${n[0]}</span> · ${n[1]}: ¿de qué grupo es?`;
   if(modo==="z")$("preg").innerHTML=`¿Qué número atómico tiene el <b>${n[1]}</b> (${n[0]})?`;
-  if(!g)$("resp").focus({preventScroll:true});
+  if(!g&&foco!==false)$("resp").focus({preventScroll:true});
 }
 function corregir(ok,txt){
   if(respondida)return;respondida=true;total++;if(ok)bien++;
@@ -212,7 +214,7 @@ $("sig").addEventListener("click",nueva);
 document.querySelectorAll("[data-modo]").forEach(b=>b.addEventListener("click",()=>{
   modo=b.dataset.modo;document.querySelectorAll("[data-modo]").forEach(x=>x.setAttribute("aria-pressed",x===b));nueva();
 }));
-nueva();
+nueva(false);
 </script>
 
 </body>
