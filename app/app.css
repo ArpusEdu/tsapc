@@ -421,7 +421,7 @@ body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
 .tj-botones .boton{flex-direction:column;gap:2px;min-height:60px;padding:6px 8px;line-height:1.15}
 .tj-botones .boton:only-child{grid-column:1/-1;flex-direction:row}
 .tj-botones small{font-weight:400;font-size:12px}
-.tj-botones kbd{font-size:11px;opacity:.75}
+.tj-botones kbd{margin-left:.3em;font-size:var(--t-min)}
 @media (hover:none){ .tj-botones kbd{display:none} }
 .tj-cajas{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--e-2)}
 .tj-caja{display:grid;justify-items:center;gap:2px;padding:var(--e-3) 4px var(--e-2);text-align:center;border:1.5px solid var(--c-tinta);border-radius:var(--r-2);background:var(--c-hoja-2);font-size:12px}
@@ -449,7 +449,7 @@ body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
 @media (prefers-reduced-motion:reduce){ .qz-circulo{animation:none;stroke-dashoffset:0} .tj-ficha.vuelta .tj-dorso{animation:none} }
 
 /* ---------- Fase 5 · colección de pegatinas (Mi mesa) ---------- */
-.album{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:var(--e-3);margin-top:var(--e-4);padding:0;list-style:none}
+.album{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));align-items:start;gap:var(--e-3);margin-top:var(--e-4);padding:0;list-style:none}
 .album li{position:relative;display:grid;min-height:112px}
 .album a,.album .hueco{display:grid;justify-items:center;align-content:center;gap:4px;padding:var(--e-2) 4px;border-radius:var(--r-mano);color:var(--c-tinta);text-decoration:none}
 .album a{transition:filter var(--d-lenta) ease}
@@ -458,11 +458,12 @@ body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
 .album .alb-cod{font:700 var(--t-min)/1.2 var(--f-mono);letter-spacing:.02em;text-transform:uppercase;color:var(--asig-texto)}
 .album .alb-pal{font-size:var(--t-min);color:var(--c-tinta-2)}
 .hueco-marco{width:58px;height:58px;border:2px dashed var(--c-cuadricula-2);border-radius:50%}
-.album .hueco .alb-cod{color:var(--c-tinta-2);opacity:.7}
+.album .hueco .alb-cod{color:var(--c-tinta-2)}
 /* palidez: 1 (7–13 días), 2 (14–29), 3 (30 o más). Nunca desaparece. El texto «hace N días» lo dice también sin color. */
-.album [data-palidez="1"] a{filter:saturate(.65) opacity(.92)}
-.album [data-palidez="2"] a{filter:saturate(.35) opacity(.8)}
-.album [data-palidez="3"] a{filter:saturate(.1) opacity(.66)}
+/* palidez solo en la pegatina: el código y «hace N días» siguen con contraste AA */
+.album [data-palidez="1"] a .pegatina{filter:saturate(.65) opacity(.92)}
+.album [data-palidez="2"] a .pegatina{filter:saturate(.35) opacity(.8)}
+.album [data-palidez="3"] a .pegatina{filter:saturate(.1) opacity(.66)}
 @media (hover:hover){ .album .ganada a:hover{filter:none} }
 
 /* ---------- Fase 5 · tarjetas: deslizar la ficha girada ---------- */

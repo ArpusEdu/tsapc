@@ -971,16 +971,18 @@
   var PALIDEZ = ["", "algo pálida", "pálida", "muy pálida"];
   function hace(dias) { return dias <= 0 ? "hoy" : dias === 1 ? "ayer" : "hace " + dias + " días"; }
   function fechaCorta(k) { var d = L.parseDia(k); return d.getDate() + " " + L.MESES[d.getMonth()].slice(0, 3); }
+  /* en la colección cabe poco: «IPE · Tema 3» se queda en «IPE 3» */
+  function codCorto(u) { return String(u.codigo).replace(/ · Tema /, " "); }
   function albumHTML(col) {
     var hoy = L.clave(ahora()), n = 0;
     var li = D.UNIDADES.map(function (u) {
       var e = col[u.id];
-      if (!e) return '<li class="hueco" data-subject="' + u.s + '"><span class="hueco-marco" aria-hidden="true"></span><span class="alb-cod">' + esc(u.codigo) + '</span><span class="sr">' + esc(u.codigo + " · " + u.titulo) + ": todavía sin pegatina</span></li>";
+      if (!e) return '<li class="hueco" data-subject="' + u.s + '"><span class="hueco-marco" aria-hidden="true"></span><span class="alb-cod">' + esc(codCorto(u)) + '</span><span class="sr">' + esc(u.codigo + " · " + u.titulo) + ": todavía sin pegatina</span></li>";
       n++;
       var pz = L.palidez(e, hoy), dias = L.difDias(L.parseDia(hoy), L.parseDia(e.ultimo));
       return '<li class="ganada' + (e.vista ? "" : " nueva") + '" data-subject="' + u.s + '" data-palidez="' + pz + '" data-unidad="' + esc(u.id) + '">' +
         '<a href="#/unidad/' + esc(u.id) + '" aria-label="' + esc(u.codigo + " · " + u.titulo + ": dominada desde el " + fechaCorta(e.desde) + ", repasada " + hace(dias) + (pz ? ", " + PALIDEZ[pz] : "")) + '">' +
-        pegatina(u.pegatina, u.s, "quieta") + '<span class="alb-cod" aria-hidden="true">' + esc(u.codigo) + "</span>" + (pz ? '<span class="alb-pal" aria-hidden="true">' + hace(dias) + "</span>" : "") + "</a></li>";
+        pegatina(u.pegatina, u.s, "quieta") + '<span class="alb-cod" aria-hidden="true">' + esc(codCorto(u)) + "</span>" + (pz ? '<span class="alb-pal" aria-hidden="true">' + hace(dias) + "</span>" : "") + "</a></li>";
     }).join("");
     return '<section class="ancho" aria-labelledby="hCol"><div class="sec-cab"><h2 id="hCol">Tu colección</h2><span class="mano">' + n + " de " + D.UNIDADES.length + "</span></div>" +
       '<p class="sub">Cuando dominas una unidad entera en su repaso, ganas su pegatina. Si pasa una semana sin repasarla (tarjetas o práctica), se va poniendo pálida; nunca se pierde y recupera el color al volver.</p>' +
