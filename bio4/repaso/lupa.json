@@ -1,0 +1,29 @@
+{
+ "unidad": "bio4",
+ "terminos": [
+  {
+   "t": "membranas celulares",
+   "def": "Las membranas celulares son las estructuras que limitan las células y los orgánulos.",
+   "n": 3,
+   "diapo": 4
+  },
+  {
+   "t": "Pretratamiento",
+   "def": "recolección de las células, antes de seguir con la extracción de los ácidos nucleicos.",
+   "n": 10,
+   "diapo": 11
+  },
+  {
+   "t": "EDTA",
+   "def": "El EDTA es un agente quelante de cationes divalentes como el calcio (Ca2+) y el magnesio (Mg2+).",
+   "n": 25,
+   "diapo": 26
+  },
+  {
+   "t": "CTAB",
+   "def": "El CTAB es una molécula que facilita la eliminación de polisacáridos abundantes en la pared celular (por ejemplo, la celulosa de las paredes vegetales).",
+   "n": 32,
+   "diapo": 33
+  }
+ ]
+}

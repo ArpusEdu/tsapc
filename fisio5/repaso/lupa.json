@@ -1,0 +1,131 @@
+{
+ "unidad": "fisio5",
+ "terminos": [
+  {
+   "t": "neurotransmisores (NT)",
+   "def": "neuronas transmiten impulso nervioso sin contacto directo entre ellas.",
+   "n": 4,
+   "diapo": 5
+  },
+  {
+   "t": "Cuerpo calloso",
+   "def": "haz de fibras, comunica hemisferios.",
+   "n": 10,
+   "diapo": 11
+  },
+  {
+   "t": "Tálamo",
+   "def": "recibe estímulos sensoriales (excepto olfato).",
+   "n": 10,
+   "diapo": 11
+  },
+  {
+   "t": "Hipotálamo",
+   "def": "conexión SN/S endocrino.",
+   "n": 10,
+   "diapo": 11
+  },
+  {
+   "t": "Nervios espinales o raquídeos",
+   "def": "nacen en médula espinal o llegan a ella.",
+   "n": 16,
+   "diapo": 17
+  },
+  {
+   "t": "Ganglios vegetativos",
+   "def": "sistema nervioso autónomo, funciones involuntarias del organismo.",
+   "n": 17,
+   "diapo": 18
+  },
+  {
+   "t": "Sistema simpático",
+   "def": "desencadena respuesta ante situación de peligro.",
+   "n": 20,
+   "diapo": 21
+  },
+  {
+   "t": "Úvea",
+   "def": "formada por la coroides y el iris que regula entrada de luz a través de pupila.",
+   "n": 23,
+   "diapo": 24
+  },
+  {
+   "t": "Retina",
+   "def": "capa interna, en ella se encuentran fotorreceptores.",
+   "n": 23,
+   "diapo": 24
+  },
+  {
+   "t": "Esclerosis lateral amiotrófica (ELA)",
+   "def": "afecta a neuronas motoras del cerebro y la médula espinal.",
+   "n": 39,
+   "diapo": 40
+  },
+  {
+   "t": "Esclerosis múltiple (EM)",
+   "def": "enfermedad autoinmune, deteriora la mielina del cerebro y la médula, provocando la aparición de placas escleróticas que impiden funcionamiento normal.",
+   "n": 39,
+   "diapo": 40
+  },
+  {
+   "t": "Atrofia muscular espinal (AME)",
+   "def": "enfermedades genéticas que causan daños y muerte de neuronas motoras de la médula espinal.",
+   "n": 40,
+   "diapo": 41
+  },
+  {
+   "t": "Vírica",
+   "def": "normalmente vía sanguínea, algunos por nervios",
+   "n": 43,
+   "diapo": 44
+  },
+  {
+   "t": "Alucinaciones",
+   "def": "percepciones sensoriales falsas.",
+   "n": 47,
+   "diapo": 48
+  },
+  {
+   "t": "Ilusiones",
+   "def": "Interpretaciones falsas de la realidad.",
+   "n": 47,
+   "diapo": 48
+  },
+  {
+   "t": "Hormona",
+   "def": "mensajeros químicos que llegan por la sangre a los tejidos y órganos sobre los que deben actuar (dianas).",
+   "n": 49,
+   "diapo": 50
+  },
+  {
+   "t": "Estímulos externos",
+   "def": "Tª, luz, P atmosférica… captadas por SN que estimula o inhibe síntesis en hipotálamo.",
+   "n": 50,
+   "diapo": 51
+  },
+  {
+   "t": "Mecanismos de feedback",
+   "def": "respuesta conseguida condiciona la secreción de la hormona que la ha provocado.",
+   "n": 51,
+   "diapo": 52
+  },
+  {
+   "t": "Feedback negativo",
+   "def": "limita respuesta, mantenimiento de equilibrio.",
+   "n": 51,
+   "diapo": 52
+  },
+  {
+   "t": "Feedback positivo",
+   "def": "mecanismo amplifica la respuesta",
+   "n": 52,
+   "diapo": 53
+  },
+  {
+   "t": "Hipófisis o pituitaria",
+   "def": "parte más importante del SE.",
+   "n": 55,
+   "diapo": 56
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "unidad": "fisio3",
+ "terminos": [
+  {
+   "t": "Proceso patológico",
+   "def": "proceso que provoca cambios estructurales, bioquímicos o funcionales del organismo.",
+   "n": 1
+  },
+  {
+   "t": "Radicales libres",
+   "def": "sustancias químicas muy reactivas que introducen oxígeno en las células, produciendo oxidación y alteraciones en el ADN.",
+   "n": 12
+  },
+  {
+   "t": "Respiración celular",
+   "def": "bloqueo del metabolismo (falta energía).",
+   "n": 20,
+   "diapo": 23
+  },
+  {
+   "t": "Picnosis",
+   "def": "retracción del núcleo con condensación de la cromatina.",
+   "n": 23
+  },
+  {
+   "t": "Cariolisis",
+   "def": "fragmentación de la cromatina.",
+   "n": 23
+  },
+  {
+   "t": "Cariorrexis",
+   "def": "desaparición del núcleo.",
+   "n": 23
+  },
+  {
+   "t": "Heterólisis",
+   "def": "enzimas de otras células.",
+   "n": 24,
+   "diapo": 28
+  },
+  {
+   "t": "Atrofia",
+   "def": "disminución de tamaño y de función celular por pérdida de sustancia.",
+   "n": 27,
+   "diapo": 31
+  },
+  {
+   "t": "Hipertrofia",
+   "def": "aumento de tamaño celular por aumento de masa protoplasmática, con incremento de función.",
+   "n": 28,
+   "diapo": 32
+  },
+  {
+   "t": "Metaplasia",
+   "def": "transformación de un tipo celular adulto en otro.",
+   "n": 29,
+   "diapo": 33
+  },
+  {
+   "t": "Necrosis coagulativa",
+   "def": "coagulación de proteínas intracelulares por isquemia tisular.",
+   "n": 33,
+   "diapo": 37
+  },
+  {
+   "t": "Pseudoatrofia",
+   "def": "parte del tejido necrosado.",
+   "n": 37,
+   "diapo": 41
+  },
+  {
+   "t": "Pseudohipertrofia",
+   "def": "invasión de grasa o líquido (edema) o células neoplásicas.",
+   "n": 38
+  },
+  {
+   "t": "Tumoración",
+   "def": "crecimiento anormal de tejido.",
+   "n": 41
+  },
+  {
+   "t": "Ulceración",
+   "def": "lesión abierta con pérdida de sustancia en piel o mucosas.",
+   "n": 41
+  },
+  {
+   "t": "Proliferación celular",
+   "def": "nuevas células sustituyen a las necrosadas.",
+   "n": 42
+  },
+  {
+   "t": "Patología",
+   "def": "rama de la medicina encargada de los procesos patológicos.",
+   "n": 47,
+   "diapo": 56
+  },
+  {
+   "t": "Etiología",
+   "def": "causa u origen del proceso.",
+   "n": 48,
+   "diapo": 57
+  },
+  {
+   "t": "Patogenia",
+   "def": "mecanismo de acción del agente.",
+   "n": 48,
+   "diapo": 57
+  },
+  {
+   "t": "Anatomía patológica",
+   "def": "estudia alteraciones estructurales y orgánicas provocadas por el proceso.",
+   "n": 48,
+   "diapo": 57
+  },
+  {
+   "t": "Fisiopatología",
+   "def": "estudia alteraciones en funciones fisiológicas.",
+   "n": 48,
+   "diapo": 57
+  },
+  {
+   "t": "Raíces",
+   "def": "estructuras anatómicas o funciones fisiológicas, también al nivel celular o molecular.",
+   "n": 53,
+   "diapo": 62
+  },
+  {
+   "t": "Epónimos",
+   "def": "términos que se asocian a un nombre de persona o lugar.",
+   "n": 54,
+   "diapo": 63
+  },
+  {
+   "t": "Nosología",
+   "def": "parte de la medicina que describe, explica, diferencia y clasifica las enfermedades.",
+   "n": 57,
+   "diapo": 66
+  },
+  {
+   "t": "Periodo de resolución",
+   "def": "etapa final; desaparición, cronificación o muerte.",
+   "n": 63,
+   "diapo": 72
+  },
+  {
+   "t": "Biopsias",
+   "def": "fragmentos de tejidos.",
+   "n": 71,
+   "diapo": 83
+  },
+  {
+   "t": "Resonancias magnéticas (RM)",
+   "def": "utiliza imanes y ondas de radio para generar imágenes 2D y 3D.",
+   "n": 75,
+   "diapo": 89
+  },
+  {
+   "t": "Farmacoterapia",
+   "def": "tratamiento con medicamentos.",
+   "n": 85,
+   "diapo": 101
+  },
+  {
+   "t": "Quimioterapia",
+   "def": "tratamiento farmacológico que consiste en la administración de medicamentos antineoplásicos.",
+   "n": 86,
+   "diapo": 102
+  },
+  {
+   "t": "Radioterapia",
+   "def": "radiaciones ionizantes (pilar del tratamiento del cáncer).",
+   "n": 87,
+   "diapo": 103
+  },
+  {
+   "t": "Dietoterapia",
+   "def": "dietas terapéuticas para personas con trastornos metabólicos congénitos.",
+   "n": 88,
+   "diapo": 104
+  },
+  {
+   "t": "Cirugía",
+   "def": "manipulación mecánica de las estructuras anatómicas con fin médico.",
+   "n": 89,
+   "diapo": 105
+  }
+ ]
+}

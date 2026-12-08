@@ -1,0 +1,28 @@
+{
+ "unidad": "fisio2",
+ "terminos": [
+  {
+   "t": "Soma",
+   "def": "núcleo y orgánulos.",
+   "n": 32,
+   "diapo": 40
+  },
+  {
+   "t": "Dendritas",
+   "def": "canal de entrada.",
+   "n": 32,
+   "diapo": 40
+  },
+  {
+   "t": "Astrocitos",
+   "def": "sostén, barrera hematoencefálica",
+   "n": 34
+  },
+  {
+   "t": "Anatomía",
+   "def": "ciencia que estudia la estructura del organismo.",
+   "n": 67,
+   "diapo": 99
+  }
+ ]
+}

@@ -1,0 +1,407 @@
+{
+ "unidad": "fisio4",
+ "terminos": [
+  {
+   "t": "corazón",
+   "def": "Órgano que se contrae y se relaja alternativamente para impulsar la sangre por todo el organismo.",
+   "n": 1,
+   "diapo": 3
+  },
+  {
+   "t": "Pericardio",
+   "def": "membrana serosa, envuelve corazón.",
+   "n": 2,
+   "diapo": 4
+  },
+  {
+   "t": "Endocardio",
+   "def": "membrana que recubre las paredes internas del corazón",
+   "n": 2,
+   "diapo": 4
+  },
+  {
+   "t": "Ciclo cardiaco",
+   "def": "fenómenos físicos que suceden en las cavidades cardiacas y en los grandes vasos durante las fases de contracción y relajación del corazón.",
+   "n": 6,
+   "diapo": 9
+  },
+  {
+   "t": "Contractilidad",
+   "def": "fuerza del miocardio",
+   "n": 6,
+   "diapo": 9
+  },
+  {
+   "t": "Precarga",
+   "def": "cantidad de sangre que recibe el corazón a través de venas cavas",
+   "n": 6,
+   "diapo": 9
+  },
+  {
+   "t": "Poscarga",
+   "def": "resistencia a salir del VI",
+   "n": 6,
+   "diapo": 9
+  },
+  {
+   "t": "Sístole",
+   "def": "contracción de ventrículos.",
+   "n": 7,
+   "diapo": 10
+  },
+  {
+   "t": "sistema vascular",
+   "def": "Conjunto de vasos sanguíneos del organismo",
+   "n": 10,
+   "diapo": 15
+  },
+  {
+   "t": "Arterias",
+   "def": "salen del corazón y se ramifican hasta arteriolas.",
+   "n": 10,
+   "diapo": 15
+  },
+  {
+   "t": "Venas",
+   "def": "conducen sangre hacia el corazón.",
+   "n": 10,
+   "diapo": 15
+  },
+  {
+   "t": "Capilares",
+   "def": "vasos de pequeño calibre, en ellos ocurre intercambio de sustancias.",
+   "n": 10,
+   "diapo": 16
+  },
+  {
+   "t": "Circuito menor o pulmonar",
+   "def": "sangre del corazón a los pulmones y la devuelve al corazón oxigenada",
+   "n": 12,
+   "diapo": 18
+  },
+  {
+   "t": "Circuito mayor o sistémico",
+   "def": "sangre oxigenada desde el corazón hasta el resto del organismo y de vuelta desoxigenada",
+   "n": 12,
+   "diapo": 18
+  },
+  {
+   "t": "sangre",
+   "def": "Tejido conectivo con ME líquida (plasma) y células sanguíneas (eritrocitos y leucocitos) y fragmentos celulares (plaquetas).",
+   "n": 15,
+   "diapo": 23
+  },
+  {
+   "t": "Hemodinámica",
+   "def": "Estudio de la dinámica de la sangre en el interior de los vasos.",
+   "n": 15,
+   "diapo": 24
+  },
+  {
+   "t": "Sistema endocrino",
+   "def": "hormonas que aumentan o reducen la volemia (Antidiurética y aldosterona)",
+   "n": 17,
+   "diapo": 26
+  },
+  {
+   "t": "Aparato urinario",
+   "def": "regulación de la cantidad de iones y H2O que se retiran de la sangre y se eliminan con la orina",
+   "n": 17,
+   "diapo": 26
+  },
+  {
+   "t": "Volemia",
+   "def": "Volumen total de sangre circulante (5-6 litros en adultos).",
+   "n": 18,
+   "diapo": 27
+  },
+  {
+   "t": "Vasoconstricción local",
+   "def": "rotura del endotelio detectada por plaquetas, liberan sustancias que provocan vasoconstricción.",
+   "n": 19,
+   "diapo": 29
+  },
+  {
+   "t": "Formación de agregado plaquetario",
+   "def": "estrechamiento del vaso por vasoconstricción favorece aglomeración de las plaquetas, agregado tapona zona lesionada.",
+   "n": 19,
+   "diapo": 29
+  },
+  {
+   "t": "Formación del coágulo",
+   "def": "agregado se transforma en coágulo (coagulación)",
+   "n": 19,
+   "diapo": 29
+  },
+  {
+   "t": "Vía intrínseca",
+   "def": "activada por lesión vascular.",
+   "n": 21,
+   "diapo": 31
+  },
+  {
+   "t": "Vía extrínseca",
+   "def": "lesión tisular libera factor de coagulación que desencadena cascada de coagulación.",
+   "n": 21,
+   "diapo": 31
+  },
+  {
+   "t": "Flujo sanguíneo normal",
+   "def": "arrastra parte de los factores activados, diluyendo su acción.",
+   "n": 25,
+   "diapo": 36
+  },
+  {
+   "t": "Hígado",
+   "def": "actúa como filtro, retirando de la sangre en circulación los factores activados e inactivándolos.",
+   "n": 25,
+   "diapo": 36
+  },
+  {
+   "t": "Proteína C",
+   "def": "proteína plasmática de síntesis hepática, dependiente de vit. K.",
+   "n": 26,
+   "diapo": 37
+  },
+  {
+   "t": "Proteína S",
+   "def": "plasmática hepática, cofactor de proteína C",
+   "n": 26,
+   "diapo": 37
+  },
+  {
+   "t": "Isquemia",
+   "def": "reducción del flujo sanguíneo en una zona del organismo, provocando que sus células no reciban oxígeno y sufran lesiones graves, incluso irreversibles.",
+   "n": 29,
+   "diapo": 42
+  },
+  {
+   "t": "Varices",
+   "def": "Dilataciones venosas, generalmente en extremidades inferiores.",
+   "n": 32,
+   "diapo": 46
+  },
+  {
+   "t": "Aterosclerosis",
+   "def": "Depósito de placas (ateromas) en la pared interna de las arterias.",
+   "n": 33,
+   "diapo": 48
+  },
+  {
+   "t": "Trombosis",
+   "def": "Formación de un coágulo (trombo) en el interior de un vaso sanguíneo.",
+   "n": 34,
+   "diapo": 50
+  },
+  {
+   "t": "Embolias",
+   "def": "Oclusión parcial o total de un vaso debido a una partícula extraña circulante (émbolo) que se encaja en un vaso de pequeño calibre.",
+   "n": 38,
+   "diapo": 56
+  },
+  {
+   "t": "Embolia grasa",
+   "def": "infiltración de tejido adiposo en vasos tras fractura ósea.",
+   "n": 39,
+   "diapo": 57
+  },
+  {
+   "t": "Embolia séptica",
+   "def": "pus, puede contener bacterias",
+   "n": 39,
+   "diapo": 57
+  },
+  {
+   "t": "Embolia tisular",
+   "def": "fragmentos de tejido",
+   "n": 39,
+   "diapo": 57
+  },
+  {
+   "t": "Embolia de cuerpo extraño",
+   "def": "materiales extraños al organismo.",
+   "n": 39,
+   "diapo": 57
+  },
+  {
+   "t": "Embólico",
+   "def": "émbolo llega por la circulación.",
+   "n": 41,
+   "diapo": 59
+  },
+  {
+   "t": "AVC hemorrágicos",
+   "def": "hemorragia cerebral o apoplejía (20% de los AVC).",
+   "n": 42,
+   "diapo": 60
+  },
+  {
+   "t": "Arritmias",
+   "def": "Trastorno en los latidos o en el ritmo del corazón.",
+   "n": 46,
+   "diapo": 64
+  },
+  {
+   "t": "Cardiopatías isquémicas",
+   "def": "Obstrucción en arterias coronarias o en sus ramificaciones provocará isquemia, que causará hipoxia del miocardio afectada.",
+   "n": 47,
+   "diapo": 65
+  },
+  {
+   "t": "Síndrome coronario agudo (SCA)",
+   "def": "conjunto de síntomas clínicos compatibles con cardiopatía isquémica aguda.",
+   "n": 47,
+   "diapo": 65
+  },
+  {
+   "t": "Infarto agudo de miocardio",
+   "def": "cuadro de dolor más intenso debido a necrosis de tejido cardiaco por falta de irrigación, que se mantiene más de 20 minutos.",
+   "n": 49,
+   "diapo": 67
+  },
+  {
+   "t": "Valvulopatías",
+   "def": "Alteraciones en 1 ó varias de las válvulas del corazón, que impiden apertura o cierre completo, quitando efectividad al bombeo.",
+   "n": 50,
+   "diapo": 68
+  },
+  {
+   "t": "Hipotensión arterial",
+   "def": "Presión muy baja.",
+   "n": 53,
+   "diapo": 72
+  },
+  {
+   "t": "Edemas",
+   "def": "Acumulación de líquido en el espacio intercelular o intersticial o en cavidades del organismo.",
+   "n": 54,
+   "diapo": 73
+  },
+  {
+   "t": "Ascitis",
+   "def": "Acúmulo de líquido en la cavidad peritoneal o abdominal.",
+   "n": 55,
+   "diapo": 74
+  },
+  {
+   "t": "Generalizado",
+   "def": "hinchazón difusa de todos los tejidos y órganos del cuerpo.",
+   "n": 57,
+   "diapo": 76
+  },
+  {
+   "t": "Hemofilia",
+   "def": "deficiencias factores VIII y IX.",
+   "n": 59,
+   "diapo": 79
+  },
+  {
+   "t": "Trombocitopenia",
+   "def": "deficiencia de plaquetas en sistema vascular.",
+   "n": 60,
+   "diapo": 80
+  },
+  {
+   "t": "Riñones",
+   "def": "Encargados de la filtración de sangre y formación de orina.",
+   "n": 61,
+   "diapo": 82
+  },
+  {
+   "t": "nefrona",
+   "def": "La nefrona es la unidad estructural y funcional del riñón.",
+   "n": 61,
+   "diapo": 82
+  },
+  {
+   "t": "Cápsula renal",
+   "def": "externa, formada por tejido conjuntivo fibroso",
+   "n": 63,
+   "diapo": 85
+  },
+  {
+   "t": "Zona medular",
+   "def": "dividida en pirámides renales.",
+   "n": 63,
+   "diapo": 85
+  },
+  {
+   "t": "Hilio renal",
+   "def": "depresión en puntos de entrada y salida.",
+   "n": 63,
+   "diapo": 85
+  },
+  {
+   "t": "vías urinarias",
+   "def": "Conducen orina al exterior del cuerpo.",
+   "n": 64,
+   "diapo": 86
+  },
+  {
+   "t": "Secreción activa",
+   "def": "expulsión de sustancias tóxicas a red tubular.",
+   "n": 66,
+   "diapo": 89
+  },
+  {
+   "t": "micción",
+   "def": "Proceso de vaciado de la vejiga urinaria.",
+   "n": 67,
+   "diapo": 90
+  },
+  {
+   "t": "Polaquiuria",
+   "def": "aumento en nº de micciones diarias, sin aumento del volumen",
+   "n": 72,
+   "diapo": 97
+  },
+  {
+   "t": "Disuria",
+   "def": "molestias y dificultad al orinar",
+   "n": 72,
+   "diapo": 97
+  },
+  {
+   "t": "Retención urinaria",
+   "def": "acumulación de orina en la vejiga, incapacidad para expulsarla.",
+   "n": 72,
+   "diapo": 97
+  },
+  {
+   "t": "Nicturia",
+   "def": "aumento de emisión de orina por la noche",
+   "n": 72,
+   "diapo": 97
+  },
+  {
+   "t": "Cólico nefrítico",
+   "def": "cuadro de dolor producido como consecuencia de una obstrucción en el paso de la orina.",
+   "n": 73,
+   "diapo": 99
+  },
+  {
+   "t": "Infecciones del tracto urinario (ITU)",
+   "def": "Debidas a la colonización y multiplicación de microorganismos (bacterias) en aparato urinario.",
+   "n": 74,
+   "diapo": 100
+  },
+  {
+   "t": "Pielonefritis",
+   "def": "microorganismos ascienden hasta parénquima renal.",
+   "n": 74,
+   "diapo": 101
+  },
+  {
+   "t": "Síndrome nefrótico",
+   "def": "Aumento permeabilidad glomérulos renales.",
+   "n": 76,
+   "diapo": 103
+  },
+  {
+   "t": "Insuficiencia renal",
+   "def": "Pérdida de la capacidad de los riñones para eliminar residuos y ayudar con el equilibrio de líquidos y electrolitos en el cuerpo.",
+   "n": 77,
+   "diapo": 104
+  }
+ ]
+}

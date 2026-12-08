@@ -1,0 +1,23 @@
+{
+ "unidad": "ipe-tema2",
+ "terminos": [
+  {
+   "t": "plan de prevención",
+   "def": "El plan de prevención es el documento en el que se establece el sistema de gestión de la prevención de la empresa.",
+   "n": 5,
+   "diapo": 6
+  },
+  {
+   "t": "evaluación de riesgos laborales",
+   "def": "La evaluación de riesgos laborales es un proceso para valorar la magnitud de aquellos riesgos que no han podido evitarse.",
+   "n": 6,
+   "diapo": 7
+  },
+  {
+   "t": "evaluación de riesgos",
+   "def": "La evaluación de riesgos es un proceso que se debe realizar siguiendo unas etapas de acuerdo con el documento del Instituto Nacional de Seguridad y Salud en el Trabajo (INSST).",
+   "n": 6,
+   "diapo": 7
+  }
+ ]
+}

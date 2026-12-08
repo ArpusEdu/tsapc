@@ -1,0 +1,11 @@
+{
+ "unidad": "bio2",
+ "terminos": [
+  {
+   "t": "Cromosoma",
+   "def": "material genético organizado que se compone de una molécula de ADN en interacción con proteínas.",
+   "n": 2,
+   "diapo": 2
+  }
+ ]
+}

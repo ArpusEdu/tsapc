@@ -1,0 +1,23 @@
+{
+ "unidad": "gest3",
+ "terminos": [
+  {
+   "t": "FASE PREANALÍTICA",
+   "def": "abarca desde la solicitud de análisis hasta la recepción en el laboratorio",
+   "n": 2,
+   "diapo": 3
+  },
+  {
+   "t": "FASE POSTANALÍTICA",
+   "def": "interpretación y validación por los expertos de los resultados",
+   "n": 2,
+   "diapo": 3
+  },
+  {
+   "t": "Conspiración del silencio",
+   "def": "acuerdo implícito o explícito, por parte de familiares, amigos y/o profesionales, de alterar la información que se le da al paciente con el fin de ocultarle el diagnóstico y/o gravedad de la situación",
+   "n": 44,
+   "diapo": 45
+  }
+ ]
+}

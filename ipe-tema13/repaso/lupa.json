@@ -1,0 +1,17 @@
+{
+ "unidad": "ipe-tema13",
+ "terminos": [
+  {
+   "t": "salario",
+   "def": "El salario es la totalidad de las percepciones económicas que reciben las personas trabajadoras, sin discriminación por razón de sexo, en dinero o en especie (productos o servicios), por el desempeño de un trabajo por cuenta ajena.",
+   "n": 1,
+   "diapo": 3
+  },
+  {
+   "t": "FOGASA",
+   "def": "El FOGASA es un organismo que depende del Ministerio de Trabajo.",
+   "n": 3,
+   "diapo": 5
+  }
+ ]
+}

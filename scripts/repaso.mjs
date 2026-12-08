@@ -125,6 +125,9 @@ if (P.repaso) cambia(/const REVIEW=(\[[\s\S]*?\}\s*\]);/, () => "const REVIEW=" 
 if (P.unDia) cambia(/(else if\(N===1\)msg\.innerHTML=`<p class="note warn">)[\s\S]*?(<\/p>`)/, (m, a, b) => a + P.unDia + b, "aviso de 1 día");
 if (P.ultimoDia) cambia(/\(rng\?rng\+"[^"]*":"[^"]*"\):rng/, () => '(rng?rng+"' + P.ultimoDia[0] + '":"' + P.ultimoDia[1] + '"):rng', "último día");
 
+/* lupa de término: lee ./lupa.json (scripts/glosario.mjs); va al final para no tocar lo que leen las tarjetas al cargar */
+cambia(/<script src="\.\.\/\.\.\/assets\/repaso\.js"><\/script>/, (m) => m + '\n<script src="../../assets/lupa.js"></script>', "repaso.js");
+
 h = conSeguridad(enfoque(h));
 
 /* ---------- los emojis de las piezas fijas: fuera de la vista, dentro del texto ----------

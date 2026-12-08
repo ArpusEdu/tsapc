@@ -1,0 +1,149 @@
+{
+ "unidad": "bio3",
+ "terminos": [
+  {
+   "t": "Histonas",
+   "def": "Proteínas con una función estructural y reguladora.",
+   "n": 13,
+   "diapo": 26
+  },
+  {
+   "t": "nucleosoma",
+   "def": "Un nucleosoma es la estructura cilíndrica formada por un octámero de histonas (8 histonas) sobre la que se enrolla la doble hélice de ADN.",
+   "n": 14,
+   "diapo": 28
+  },
+  {
+   "t": "Eucromatina",
+   "def": "cromatina poco compactada y que presenta una gran concentración de genes.",
+   "n": 16,
+   "diapo": 34
+  },
+  {
+   "t": "Heterocromatina",
+   "def": "cromatina más compactas y condensadas, por lo que no se puede dar la transcripción.",
+   "n": 16,
+   "diapo": 34
+  },
+  {
+   "t": "ADN de cloroplastos",
+   "def": "Sólo en organismos fotosintéticos.",
+   "n": 17,
+   "diapo": 35
+  },
+  {
+   "t": "ESTRUCTURA TERCIARIA del ARN",
+   "def": "Consiste en un plegamiento de la estructura secundaria, normalmente por asociación con proteínas.",
+   "n": 20,
+   "diapo": 42
+  },
+  {
+   "t": "Brazo aceptor",
+   "def": "Sitio de unión para el aminoácido (CCA-3’)",
+   "n": 22,
+   "diapo": 46
+  },
+  {
+   "t": "Brazo anticodón",
+   "def": "Contiene el anticodón correspondiente al aminoácido que lleva.",
+   "n": 22,
+   "diapo": 46
+  },
+  {
+   "t": "Transcripción",
+   "def": "Síntesis de ARNm partiendo de ADN.",
+   "n": 24,
+   "diapo": 52
+  },
+  {
+   "t": "Traducción",
+   "def": "Síntesis de proteínas partiendo de ARNm.",
+   "n": 24,
+   "diapo": 52
+  },
+  {
+   "t": "Fase de iniciación",
+   "def": "formación de las horquillas de replicación",
+   "n": 28,
+   "diapo": 62
+  },
+  {
+   "t": "Fase de elongación",
+   "def": "síntesis de las nuevas hebras de ADN",
+   "n": 30,
+   "diapo": 64
+  },
+  {
+   "t": "Hebra conductora",
+   "def": "Elongación continua (5’-3’)",
+   "n": 31,
+   "diapo": 65
+  },
+  {
+   "t": "ADN polimerasa I",
+   "def": "Actividad exonucleasa para retirar los cebadores y actividad polimerasa para sustituirlos por ADN.",
+   "n": 32,
+   "diapo": 66
+  },
+  {
+   "t": "Helicasa",
+   "def": "Desenrolla y separa las 2 cadenas de la doble hélice en ambos sentidos.",
+   "n": 33,
+   "diapo": 68
+  },
+  {
+   "t": "Primasa",
+   "def": "sintetiza fragmentos cortos de ARN (10 nucleótidos), denominados cebadores o primers.",
+   "n": 33,
+   "diapo": 70
+  },
+  {
+   "t": "Ligasa",
+   "def": "Une los fragmentos de ADN entre sí.",
+   "n": 33,
+   "diapo": 74
+  },
+  {
+   "t": "ARN polimerasa I",
+   "def": "Síntesis de la mayor parte del ARNr.",
+   "n": 36,
+   "diapo": 79
+  },
+  {
+   "t": "ARN polimerasa II",
+   "def": "Síntesis de ARNm.",
+   "n": 36,
+   "diapo": 79
+  },
+  {
+   "t": "ARN polimerasa III",
+   "def": "Síntesis del ARNt y una parte del ARNr.",
+   "n": 36,
+   "diapo": 79
+  },
+  {
+   "t": "Código Genético",
+   "def": "El Código Genético es el diccionario que permite traducir una secuencia de nucleótidos a una secuencia de aminoácidos.",
+   "n": 45,
+   "diapo": 93
+  },
+  {
+   "t": "Mutación",
+   "def": "cambio en la secuencia o estructura de ADN que ocurre de manera espontánea.",
+   "n": 52,
+   "diapo": 106
+  },
+  {
+   "t": "Mutaciones CROMOSÓMICAS",
+   "def": "gran extensión (afectan a muchos genes).",
+   "n": 53,
+   "diapo": 106
+  },
+  {
+   "t": "Mutaciones GÉNICAS",
+   "def": "menor extensión (afectan a un gen y, por tanto, a la proteína que codifica ese gen).",
+   "n": 53,
+   "diapo": 106
+  }
+ ]
+}
