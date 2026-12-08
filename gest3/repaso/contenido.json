@@ -45,7 +45,7 @@
     },
     {
      "titulo": "1.1 FASE PREANALÍTICA",
-     "lv": 2,
+     "lv": 1,
      "fuente": "Diapositiva 4",
      "prof": "<p>1.1 FASE PREANALÍTICA</p><p>Es la fase del análisis que más está sometida a error, aunque se intente automatizarlo todo y reducir el tiempo que ocupa el proceso.</p><p>Desde la solicitud hasta el análisis, la muestra pasa por varias etapas:</p><p>SOLICITUD DE ANÁLISIS</p><p>OBTENCIÓN DE MUESTRA O MUESTREO</p><p>TRANSPORTE Y CONSERVACIÓN</p><p>RECEPCIÓN EN LABORATORIO</p><p>TRATAMIENTO ANALÍTICO</p>",
      "imgs": [
@@ -94,7 +94,7 @@
     },
     {
      "titulo": "Diapositiva 7",
-     "lv": 2,
+     "lv": 1,
      "fuente": "Diapositiva 7",
      "prof": "<ul><li>La muestra se toma y se registra informáticamente mediante un código de solicitud relacionado con el Número de Historia Clínica (NHC)</li><li>Normalmente, el sistema lo registra mediante un código de barras para su fácil lectura e introducción en el sistema mediante un escáner</li><li>Con ello también se persigue reducir el número de errores</li></ul>",
      "imgs": [
@@ -149,7 +149,7 @@
    "conceptos": [
     {
      "titulo": "1.2. FASE ANALÍTICA",
-     "lv": 2,
+     "lv": 1,
      "fuente": "Diapositiva 11",
      "prof": "<p>1.2. FASE ANALÍTICA</p><p>Una vez que tenemos la muestra alicuotada y tratada, se procede al análisis</p><p>La mayor parte de los análisis de laboratorio se realiza en robots automatizados y conectados al sistema electrónico mediante un código para que el envío de datos sea rápido</p><p>Hay ciertos procedimientos analíticos que necesitan personal especializado para su análisis y equipos especiales</p><p>EJEMPLO: Las muestras que van destinadas al servicio de anatomía patológica necesitan también ser tratadas y preparadas para su análisis por microscopio, por parte del patólogo</p><p>En los laboratorios existen protocolos establecidos para el análisis de puesta a punto que se realiza de forma rutinaria</p>",
      "imgs": [
@@ -231,7 +231,7 @@
    "conceptos": [
     {
      "titulo": "2- SISTEMAS INFORMÁTICOS DE GESTIÓN DE LA DOCUMENTACIÓN",
-     "lv": 2,
+     "lv": 1,
      "fuente": "Diapositiva 18",
      "prof": "<p>2- SISTEMAS INFORMÁTICOS DE GESTIÓN DE LA DOCUMENTACIÓN</p><p>La aparición de las nuevas tecnologías ha facilitado la vida de las personas en muchos aspectos y la clínica no deja de ser uno de ellos</p><p>En cuanto a la gestión de muestras de laboratorio, su análisis y posterior transferencia de resultados, la gestión de la información es fundamental</p><p>Entre las muchas ventajas que ofrece la rapidez en la comunicación están:</p><ul><li>La rápida interacción entre departamentos y servicios</li><li>La comodidad en la compra de productos</li><li>Presentar los resultados para que puedan ser consultados en cualquier parte y momento</li></ul>",
      "imgs": [
@@ -309,7 +309,7 @@
     },
     {
      "titulo": "b. Investigación biomédica como derecho",
-     "lv": 2,
+     "lv": 1,
      "fuente": "Diapositiva 23",
      "prof": "<p>b. Investigación biomédica como derecho</p><p>No debemos olvidar que la investigación es un derecho que tenemos como comunidad de personas que nos ayuda a progresar, a curar enfermedades, a retrasarlas, o a mejorar las condiciones de vida y el bienestar</p><p>Por ejemplo, durante la pandemia de COVID-19, los científicos investigaron rápidamente para crear vacunas seguras y efectivas. Esa investigación permitió proteger la salud pública y salvar muchas vidas, demostrando que investigar es un derecho y una necesidad social que impulsa el bienestar común.</p>",
      "imgs": [
@@ -322,7 +322,7 @@
     },
     {
      "titulo": "c. Evaluación beneficio-riesgo de la experimentación",
-     "lv": 2,
+     "lv": 1,
      "fuente": "Diapositiva 24",
      "prof": "<p>c. Evaluación beneficio-riesgo de la experimentación</p><p>Partimos de la base de que el beneficio de la experimentación tiene que ser mayor que el riesgo</p><p>En este principio también se contempla el uso de tratamientos, la experimentación o el uso de técnicas diagnósticas que, aun con riesgo, se apliquen cuando no queda otra alternativa para el paciente</p><p>Ejemplo:</p><p>Un servicio de Anatomía Patológica quiere probar una nueva técnica de biopsia por punción que obtiene mayor cantidad de tejido para diagnóstico.</p><p>Sin embargo, esta técnica implica mayor riesgo de sangrado o infección en el paciente. Beneficio: permite detectar el tipo exacto de tumor y elegir el tratamiento más adecuado. Riesgo: puede provocar una complicación médica durante o después del procedimiento</p>",
      "imgs": [
@@ -335,7 +335,7 @@
     },
     {
      "titulo": "d. Participación voluntaria",
-     "lv": 2,
+     "lv": 1,
      "fuente": "Diapositiva 25",
      "prof": "<p>d. Participación voluntaria</p><p>La participación en un estudio de investigación deberá ser libre después de informar al paciente debidamente de los riesgos, complicaciones o anomalías que pudieran surgir</p><p>El paciente debe ser informado de la finalidad del ensayo o estudio</p><p>Una vez informado el paciente debidamente, y para poder así participar en el estudio, debe firmar un consentimiento informado</p><p>Si se recibe retribución económica por ello, no debe ser una cantidad grande, de tal forma que la persona pudiera rechazarlo con libertad sin verse afectada por el dinero</p><p>Ejemplo:</p><p>Un hospital quiere estudiar un nuevo marcador molecular en pacientes con cáncer de colon.</p><p>Para ello, se solicita permiso a los pacientes para usar parte del tejido sobrante de su biopsia.</p><p>Se les explica el propósito del estudio, los posibles riesgos (por ejemplo, uso de datos personales o muestras biológicas), y se les entrega un consentimiento informado para firmar.</p><p>A algunos se les ofrece una pequeña compensación para cubrir gastos de transporte, pero no una suma grande que los motive a participar solo por el dinero</p>",
      "imgs": [
@@ -348,7 +348,7 @@
     },
     {
      "titulo": "e. Derecho a la intimidad",
-     "lv": 2,
+     "lv": 1,
      "fuente": "Diapositiva 26",
      "prof": "<p>e. Derecho a la intimidad</p><p>Se requiere confidencialidad por parte de todos los sujetos que ejecutan un estudio, ya sea de investigación o análisis de rutina, de las personas que participan en el estudio</p><p>La manera de gestionar datos, hoy en día informatizados, no deberá nunca comprometer esa intimidad.</p><p>No se debe permitir el acceso a los datos de personas no autorizadas en el estudio y para ello se dispondrá de las medidas de gestión adecuadas</p><p>Ejemplo: En el servicio de Anatomía Patológica, se realiza un estudio genético con muestras de pacientes para investigar mutaciones relacionadas con cáncer hereditario.</p><p>Los resultados se guardan en una base de datos protegida con contraseña y acceso restringido solo al personal autorizado.</p><p>Al publicar los resultados, los investigadores usan códigos en lugar de nombres para que nadie pueda identificar a los pacientes.</p><p>Si una persona ajena al estudio pide ver los datos, no se le permite el acceso sin autorización formal.</p>",
      "imgs": [
@@ -361,7 +361,7 @@
     },
     {
      "titulo": "f. Respeto a la dignidad de la persona",
-     "lv": 2,
+     "lv": 1,
      "fuente": "Diapositiva 27",
      "prof": "<p>f. Respeto a la dignidad de la persona:</p><p>Dentro de la intimidad se impondrá el derecho a preservar la dignidad, independientemente del origen cultural, sexo o cualquier otra convicción.</p><p>Ejemplo:</p><p>En una autopsia médico-legal o clínica, el personal del laboratorio debe tratar el cuerpo con respeto en todo momento, sin hacer comentarios inapropiados ni tomar fotos fuera del ámbito profesional.</p><p>No importa si el fallecido es una persona sin recursos, de otra cultura o con enfermedades estigmatizadas, su dignidad debe ser siempre preservada.</p><p>Del mismo modo, al trabajar con muestras o imágenes de pacientes, se evita cualquier identificación o trato diferente por motivos personales o culturales.</p>",
      "imgs": [
@@ -374,7 +374,7 @@
     },
     {
      "titulo": "g. Protección de las personas vulnerables",
-     "lv": 2,
+     "lv": 1,
      "fuente": "Diapositiva 28",
      "prof": "<p>g. Protección de las personas vulnerables</p><p>Se debe prestar especial atención a las personas que no pueden dar su consentimiento a la participación en un ensayo de forma libre. A este grupo de personas pertenecen: menores, ancianos, incapacitados, personas que sufren trastornos mentales, accidentados, enfermos, presos, o en situaciones especiales.</p><p>Ejemplo:</p><p>En un hospital se quiere estudiar un nuevo marcador para diagnosticar Alzheimer usando muestras de sangre de pacientes mayores con demencia.</p><p>Como muchos de estos pacientes no pueden comprender ni firmar el consentimiento informado, el permiso lo otorgan sus familiares o tutores legales.</p><p>Además, el estudio solo se autoriza si no pone en riesgo la salud del paciente y si puede aportar beneficios directos (como mejorar su diagnóstico o tratamiento).</p>",
      "imgs": [
@@ -400,7 +400,7 @@
     },
     {
      "titulo": "Diapositiva 30",
-     "lv": 2,
+     "lv": 1,
      "fuente": "Diapositiva 30",
      "prof": "<p>i. Prohibición del uso de partes del ser humano, muestras biológicas extraídas o la propia persona para fines lucrativos, fraudulentos o delictivos</p><p>En los consentimientos informados firmados por la persona que se ofrece a estudio, o paciente que se somete a tratamiento u otro tipo de estudio, deberá establecerse el fin específico para el que se requiere la muestra, no pudiendo derivar para otro estudio.</p><p>Si se quisiera realizar otro tipo de estudio diferente al especificado, deberá reflejarse en el consentimiento informado o en una ampliación del mismo. El uso para otros fines o un uso fraudulento de las muestras o personas está perseguido por la ley.</p><p>Ejemplo:</p><p>Un paciente autoriza el uso de su biopsia para confirmar un diagnóstico de cáncer. Posteriormente, un grupo de investigadores del hospital desea usar parte de esa muestra para un estudio genético experimental.</p><p>Como ese nuevo uso no estaba especificado en el consentimiento original, no pueden hacerlo sin pedir nuevamente el consentimiento del paciente o de su representante legal.</p><p>Si lo hicieran sin permiso, sería un uso fraudulento de la muestra, sancionado ética y legalmente.</p>",
      "imgs": [
@@ -413,7 +413,7 @@
     },
     {
      "titulo": "j. Protección del material genético humano",
-     "lv": 2,
+     "lv": 1,
      "fuente": "Diapositiva 31",
      "prof": "<p>j. Protección del material genético humano</p><p>En primer lugar, se prohíbe discriminar a una persona por su material genético.</p><p>Las pruebas genéticas están destinadas al diagnóstico o estudio de enfermedades.</p><p>En ningún caso se podrá utilizar la modificación del genoma con el fin de alterar el patrimonio genético de los descendientes</p><p>Ejemplo</p><p>Un laboratorio detecta, mediante una prueba genética, que una persona tiene una mutación hereditaria que aumenta el riesgo de cáncer de mama.</p><p>Esa información solo puede utilizarse para su diagnóstico o tratamiento médico.</p><p>No puede ser usada por una empresa de seguros o un empleador para negarle cobertura o trabajo.</p><p>Tampoco se permite modificar el ADN de sus óvulos o espermatozoides para “eliminar” esa mutación en sus futuros hijos, ya que esto alteraría el patrimonio genético humano, lo cual está prohibido por ley y ética médica.</p>",
      "imgs": [
@@ -457,7 +457,7 @@
     },
     {
      "titulo": "1.d. Declaración de Helsinki de 1964",
-     "lv": 2,
+     "lv": 1,
      "fuente": "Diapositiva 34",
      "prof": "<p>1.d. Declaración de Helsinki de 1964</p><p>Esta declaración está más enfocada a la regulación de la investigación.</p><p>En ella se especifican:</p><ul><li>El establecimiento de un comité de bioética formado por distintos expertos en diferentes disciplinas</li><li>El establecimiento de un protocolo sobre investigación que será sometido a la evaluación crítica por parte del comité de bioética. Después de deliberar sobre el protocolo de actuación del estudio será aprobado o no antes de su ejecución</li><li>Es obligado que el investigador proporcione la información apropiada al comité para la evaluación del proyecto. En el caso de que suceda un incidente adverso o circunstancia anómala, incluso durante la ejecución del mismo, se deberá informar al comité como expertos en la actuación en lo que se refiere a bioética</li></ul>",
      "imgs": [
@@ -470,7 +470,7 @@
     },
     {
      "titulo": "Diapositiva 35",
-     "lv": 2,
+     "lv": 1,
      "fuente": "Diapositiva 35",
      "prof": "<p>1.e. Guías Éticas Internacionales para la Investigación Biomédica en Seres Humanos (CIOMS, 2016)</p><p>Se elaboran unas guías éticas a nivel internacional donde se recoge lo siguiente:</p><ul><li>Justificación ética de la investigación biomédica en personas, o muestras de personas</li><li>Validez científica de la investigación biomédica en personas o muestras de personas</li><li>Formación de los comités de evaluación ética de estudios</li><li>Elaboración de los llamados “consentimientos informados”</li><li>Incentivos para participar en investigación</li><li>Posibles beneficios y riesgos de participar en un estudio</li><li>Limitaciones especiales del riesgo con personas que no poseen todas las capacidades para firmar el consentimiento informado</li><li>Limitaciones para la participación en estudios de las personas vulnerables, niños e individuos con trastornos mentales o conductuales</li><li>Protección de la mujer</li><li>Protección de la confidencialidad</li><li>Derecho a tratamiento y compensación de sujetos que pudieran verse perjudicados tras participar en un estudio</li><li>Capacidad de evaluación ética y científica de la investigación biomédica</li></ul>",
      "imgs": [
@@ -483,7 +483,7 @@
     },
     {
      "titulo": "Diapositiva 36",
-     "lv": 2,
+     "lv": 1,
      "fuente": "Diapositiva 36",
      "prof": "<p>1.f. Código de Núremberg de 1947, “Normas éticas acerca de la experimentación en seres humanos”</p><p>Fue redactado después de la Segunda Guerra Mundial y en él se recogen los siguientes principios básicos:</p><ul><li>Protección de la integridad de las personas que se someten a estudio</li><li>Establecimiento de las condiciones necesarias para la práctica en investigación con personas</li><li>Consentimiento informado para la persona que recibe el estudio</li></ul>",
      "imgs": [
@@ -533,7 +533,7 @@
     },
     {
      "titulo": "3.b. Real Decreto Legislativo 1/2015, de 24 de julio",
-     "lv": 2,
+     "lv": 1,
      "fuente": "Diapositiva 40",
      "prof": "<p>3.b. Real Decreto Legislativo 1/2015, de 24 de julio</p><p>Recoge:</p><ul><li>La protección de las personas que participan en el ensayo</li><li>La regulación de la figura de los Comités éticos de Investigación Clínica (CEIC), con el fin de facilitar el dictamen único que prevé la norma comunitaria</li><li>Las normas de buenas prácticas clínicas y acentúa su cumplimiento</li><li>La protección de los datos obtenidos de los ensayos clínicos y su uso</li></ul>",
      "imgs": [
