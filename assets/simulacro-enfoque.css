@@ -95,7 +95,7 @@ h1,h2,h3{font-family:var(--f-titulo);font-weight:500;margin:0;text-wrap:balance;
 .sec.open .sec-b{display:flex}
 .how{font-size:var(--t-sm);color:var(--c-tinta-2);margin:0}
 .how blockquote{margin:0;padding:var(--e-3) var(--e-4);background:var(--c-hoja-2);border-radius:var(--r-2);color:var(--c-tinta)}
-.ki{width:1.05em;height:1.05em;vertical-align:-.15em;margin-right:.3em;color:var(--c-aviso)}
+.ki,.ico-llave{width:1.05em;height:1.05em;vertical-align:-.15em;margin-right:.3em;color:var(--c-aviso)}
 
 /* ---------- preguntas ---------- */
 .it{display:flex;flex-direction:column;gap:var(--e-2);min-width:0;padding:var(--e-3) clamp(12px,3vw,18px);background:var(--c-hoja);border:1px solid var(--c-linea-suave);border-radius:var(--r-3)}
