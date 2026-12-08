@@ -2,7 +2,7 @@
 <html lang="es" data-unit="bio3" data-subject="bio">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-zryuB3v5F/Y8V9X1OnabMljjT843Krl1sxoDjgWvJww='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-HQvsgM5U5V3o3lu4iqfVQ7BrTMKnzTnXxoBNfazQuy4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Bio 3 · Entender los ácidos nucleicos</title>
@@ -1011,7 +1011,7 @@ Inserción XXX: SOL XXX MAR SAL PAN ← una palabra de más, el resto bien</div>
     if(d===1){days=[{t:"Día 1 (único)",items:study.map(function(s){return s.dataset.t}).concat(["Preguntas llave","Trampas"]),rev:true}]}
     else{
       var n=d-1,total=study.reduce(function(a,s){return a+(+s.dataset.w)},0),per=total/n,acc=0,cur=[],groups=[];
-      var lab=function(x){return (st[x.id]?'<svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>':"")+x.dataset.t+" ("+x.querySelector(".n").textContent.replace(/^[^·]*·\s*/,"")+")"};
+      var lab=function(x){return (st[x.id]?'<svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>':"")+x.dataset.t+" ("+x.querySelector(".n").textContent.replace(/^[^·]*·\s*/,"").replace(/diap\. /g,"diap.\u00a0").replace(/–/g,"\u2011")+")"};
       study.forEach(function(s,i){
         cur.push(s);acc+=+s.dataset.w;
         var left=study.length-i-1,daysLeft=n-groups.length-1;

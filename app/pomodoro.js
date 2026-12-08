@@ -130,7 +130,7 @@
         '<circle class="pomo-avance" id="pomoArco" cx="24" cy="24" r="' + R + '" stroke-dasharray="' + C.toFixed(2) + '" stroke-dashoffset="' + C.toFixed(2) + '" transform="rotate(-90 24 24)"/></svg>';
     }
     function controles(e) {
-      if (!e.fase) return '<button type="button" class="boton" data-pomo="empezar">' + ico("siguiente") + (e.hechos ? "Otro bloque de estudio" : "Empezar a estudiar") + "</button>";
+      if (!e.fase) return '<button type="button" class="boton" data-pomo="empezar">' + ico("play") + (e.hechos ? "Otro bloque de estudio" : "Empezar a estudiar") + "</button>";
       var b = e.pausa ? '<button type="button" class="boton" data-pomo="seguir">' + ico("siguiente") + "Seguir</button>" : '<button type="button" class="boton" data-pomo="pausar">Pausar</button>';
       return b + (e.fase === "estudio" ? '<button type="button" class="boton secundario" data-pomo="terminar">Terminar el bloque</button>' : '<button type="button" class="boton secundario" data-pomo="saltar">Saltar el descanso</button>');
     }
