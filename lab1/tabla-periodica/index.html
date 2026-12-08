@@ -1,40 +1,36 @@
 <!doctype html>
-<html lang="es" data-unit="lab1">
+<html lang="es" data-unit="lab1" data-subject="lab">
 <head>
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+rPyVDK+4yi7uhNPhaD/zBto9ep7NgadbmWp9brNyW4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
-<style>.mc-back{display:flex;align-items:center;gap:6px;width:max-content;margin:10px 0 0 max(12px,env(safe-area-inset-left,0px));padding:8px 14px;border-radius:999px;background:#7a1f3d;color:#fff!important;text-decoration:none;font:700 15px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 2px 6px rgba(0,0,0,.18);position:relative;z-index:5}
-.mc-float{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));left:max(10px,env(safe-area-inset-left,0px));z-index:30;margin:0;padding:7px 12px;font-size:14px;opacity:0;transform:translateY(-8px);pointer-events:none;transition:opacity .2s,transform .2s}
-.mc-back.mc-float{background:#fff;color:#7a1f3d!important;border:2px solid #7a1f3d;box-shadow:0 3px 10px rgba(0,0,0,.28)}
-.mc-float.on{opacity:1;transform:none;pointer-events:auto}
-@media (prefers-color-scheme:dark){.mc-back{background:#ff8fae;color:#1d1825!important}.mc-back.mc-float{background:#1d1825;color:#ff8fae!important;border-color:#ff8fae}}</style>
-<script src="../../assets/volver-antiguo.js"></script>
+<script src="../../assets/tema.js"></script>
+<link rel="stylesheet" href="../../assets/corte/tokens.css">
+<link rel="stylesheet" href="../../assets/antiguas-enfoque.css">
+<script src="../../assets/volver-repaso.js"></script>
 <title>Alcalinos y gases nobles · Lab</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="icon" href="../../assets/logo.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/enfoque/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="../../manifest.webmanifest">
-<link rel="apple-touch-icon" href="../../assets/icon-192.png">
-<meta name="theme-color" content="#21124f">
+<link rel="apple-touch-icon" href="../../assets/enfoque/apple-touch-icon-180.png">
+<meta name="theme-color" content="#fbf8f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14132a" media="(prefers-color-scheme: dark)">
 </head>
 <body>
-<link rel="stylesheet" href="../../assets/fuentes.css">
 <style>
 /* Layout: una columna de cuaderno de laboratorio; las dos columnas de la tabla periódica, lado a lado, como protagonistas */
+/* Enfoque: neutros, letra y verde/rojo de assets/corte/tokens.css; las dos familias conservan su naranja y su azul */
 :root{
-  --bg:#f5f7f6; --surface:#ffffff; --fg:#17201d; --muted:#56635e; --line:#d6dedb;
+  --bg:var(--c-hoja); --surface:var(--c-tarjeta); --fg:var(--c-tinta); --muted:var(--c-tinta-2); --line:var(--c-linea-suave);
   --alc:#b4471f; --alc-soft:#fbe9e1; --nob:#2f5fa8; --nob-soft:#e3ecf9;
-  --ok:#1f7a4a; --mal:#b3261e;
-  --display:"Fraunces",Georgia,serif; --body:"Atkinson Hyperlegible",system-ui,sans-serif; --mono:"Atkinson Hyperlegible Mono",ui-monospace,monospace;
+  --ok:var(--c-ok); --mal:var(--c-error);
+  --display:var(--f-titulo); --body:var(--f-texto); --mono:var(--f-mono);
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#111715; --surface:#1a2320; --fg:#e7eeeb; --muted:#9aa8a2; --line:#2e3a36;
-  --alc:#f08a62; --alc-soft:#3a2219; --nob:#8fb4f0; --nob-soft:#1c2840; --ok:#6fd39c; --mal:#ff8a80; color-scheme:dark}}
-:root[data-theme="dark"]{
-  --bg:#111715; --surface:#1a2320; --fg:#e7eeeb; --muted:#9aa8a2; --line:#2e3a36;
-  --alc:#f08a62; --alc-soft:#3a2219; --nob:#8fb4f0; --nob-soft:#1c2840; --ok:#6fd39c; --mal:#ff8a80; color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="papel"]){
+  --alc:#f08a62; --alc-soft:#3a2219; --nob:#8fb4f0; --nob-soft:#1c2840; color-scheme:dark}}
+:root[data-theme="noche"]{
+  --alc:#f08a62; --alc-soft:#3a2219; --nob:#8fb4f0; --nob-soft:#1c2840; color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--fg);font:16px/1.55 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 56px}
 main{max-width:760px;margin:18px auto 0;display:grid;gap:36px}
