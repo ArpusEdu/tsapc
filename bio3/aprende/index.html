@@ -2,7 +2,7 @@
 <html lang="es" data-unit="bio3" data-subject="bio">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-N6wO4jXcQiooYw/zoj9EJqZgpS4VgvvnuM5bhzbtniA='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6tQMMKW5k0KmlAqfIeyWqbIl84X0JyuuXnT/AOQ/nQA='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Bio 3 · Aprende el Tema 4 haciendo</title>
@@ -43,7 +43,8 @@ nav.tabs a[aria-current="page"]{color:var(--ac);background:var(--so)}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .tile{display:flex;flex-direction:column;gap:4px;text-align:left;background:var(--sf);border:1px solid var(--ln);border-radius:16px;padding:14px;min-height:118px;color:var(--ink)}
 .tile b{font-family:var(--fd);font-size:16.5px;line-height:1.2}.tile .e{font-size:28px}.tile.done{border-color:var(--ok);box-shadow:0 0 0 2px var(--oks) inset}
-.tile.done::after{content:"✓ hecho";color:var(--ok);font-weight:700;font-size:13px}
+.tile.done{position:relative}.tile.done::after{content:"hecho";margin-top:auto;padding-left:1.4em;color:var(--ok);font-weight:700;font-size:13px}.tile.done::before{content:"";position:absolute;left:14px;bottom:16px;width:15px;height:15px;background:var(--ok);-webkit-mask:var(--ico-check) center/contain no-repeat;mask:var(--ico-check) center/contain no-repeat}
+#app .ico{margin-right:.3em}#app .tag .ico{width:1.05em;height:1.05em;vertical-align:-.2em}.pt{display:inline-block;width:.75em;height:.75em;margin-right:.35em;border-radius:50%;background:var(--c-aviso);vertical-align:-.05em}.vacio{display:inline-block;width:.95em;height:.95em;margin-right:.3em;border:2px solid var(--ln);border-radius:4px;vertical-align:-.12em}
 .tile.act{background:var(--acts);border-color:var(--act)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:10px 16px;border-radius:14px;border:2px solid var(--ac);background:var(--ac);color:var(--aci);font-weight:700}
 .btn.ghost{background:transparent;color:var(--ac)}
@@ -135,12 +136,12 @@ nav.tabs a[aria-current="page"]{color:var(--c-tinta);background:var(--c-hoja-2);
 <header class="top cab"><div class="top-barra"><a class="mc-back" href="../../app/#/unidad/bio3"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-volver"/></svg>Volver a la unidad</a><a class="top-marca" href="../../app/#/hoy" aria-label="Enfoque: ir a Hoy"><img class="logo-papel" src="../../assets/enfoque/logo.svg" width="120" height="32" alt=""><img class="logo-noche" src="../../assets/enfoque/logo-noche.svg" width="120" height="32" alt=""></a></div></header>
 <main id="app" aria-live="polite"></main>
 <nav class="tabs" aria-label="Secciones">
-<a href="#inicio" data-v="inicio"><span>🏠</span>Inicio</a>
-<a href="#laboratorio" data-v="laboratorio"><span>🧪</span>Laboratorio</a>
-<a href="#historia" data-v="historia"><span>📖</span>Historia</a>
-<a href="#casos" data-v="casos"><span>🔬</span>Casos</a>
-<a href="#explica" data-v="explica"><span>🗣️</span>Explícalo</a>
-<a href="#glosario" data-v="glosario"><span>📚</span>Glosario</a>
+<a href="#inicio" data-v="inicio">Inicio</a>
+<a href="#laboratorio" data-v="laboratorio">Laboratorio</a>
+<a href="#historia" data-v="historia">Historia</a>
+<a href="#casos" data-v="casos">Casos</a>
+<a href="#explica" data-v="explica">Explícalo</a>
+<a href="#glosario" data-v="glosario">Glosario</a>
 </nav>
 <div class="toast" id="toast"></div>
 <template id="glos"><dl class="gl">
@@ -241,15 +242,15 @@ function proteina(m){var st=m.indexOf("AUG");if(st<0)return {aa:[],ok:false,stop
 
 /* ================= LABORATORIO ================= */
 var LAB=[
-{id:"nuc",e:"🧩",t:"Monta nucleótidos",d:"diap. 8–12",run:labNuc},
-{id:"comp",e:"🧬",t:"Hebra complementaria",d:"diap. 16–17, 24",run:labComp},
-{id:"emp",e:"🧶",t:"Empaqueta el ADN",d:"diap. 26–33",run:labEmp},
-{id:"rep",e:"🏗️",t:"Dirige la replicación",d:"diap. 59–74",run:labRep},
-{id:"act6",e:"📘",t:"Actividad 6 de la profe",d:"diap. 75",run:labAct6,act:true},
-{id:"trans",e:"📝",t:"Transcribe un gen",d:"diap. 78–83",run:labTrans},
-{id:"mad",e:"✂️",t:"Madura el ARN",d:"diap. 84–88",run:labMad},
-{id:"trad",e:"🏭",t:"Sé el ribosoma",d:"diap. 93–104",run:labTrad},
-{id:"mut",e:"⚠️",t:"Laboratorio de mutaciones",d:"diap. 106–110",run:labMut}
+{id:"nuc",t:"Monta nucleótidos",d:"diap. 8–12",run:labNuc},
+{id:"comp",t:"Hebra complementaria",d:"diap. 16–17, 24",run:labComp},
+{id:"emp",t:"Empaqueta el ADN",d:"diap. 26–33",run:labEmp},
+{id:"rep",t:"Dirige la replicación",d:"diap. 59–74",run:labRep},
+{id:"act6",t:"Actividad 6 de la profe",d:"diap. 75",run:labAct6,act:true},
+{id:"trans",t:"Transcribe un gen",d:"diap. 78–83",run:labTrans},
+{id:"mad",t:"Madura el ARN",d:"diap. 84–88",run:labMad},
+{id:"trad",t:"Sé el ribosoma",d:"diap. 93–104",run:labTrad},
+{id:"mut",t:"Laboratorio de mutaciones",d:"diap. 106–110",run:labMut}
 ];
 function done(area,id){S[area][id]=true;save()}
 
@@ -271,19 +272,19 @@ function labNuc(el){
    {q:"Monta un nucleótido de ADN <b>pirimidínico</b> que se una con 2 puentes de H.",ok:function(p,b){return p==="D"&&b==="T"},why:"Las pirimidínicas son C, T y U (las 'cortitas': CUT). La que se une con 2 puentes en el ADN es la T (con la A)."}
   ],i=0,p=null,b=null;
   function r(){
-    if(i>=T.length){done("lab","nuc");el.innerHTML='<div class="card"><h2>🧩 ¡Hecho!</h2><p>Ya sabes montar nucleótidos y, sobre todo, <b>por qué</b> cada pieza va donde va.</p><div class="fb lab"><b>🔬 En el laboratorio</b>Las bases absorben luz UV a 260 nm: así se mide la cantidad de ADN o ARN de una muestra con el espectrofotómetro.</div><button class="btn" id="re">Repetir</button></div>';$("#re").onclick=function(){i=0;r()};return}
+    if(i>=T.length){done("lab","nuc");el.innerHTML='<div class="card"><h2>¡Hecho!</h2><p>Ya sabes montar nucleótidos y, sobre todo, <b>por qué</b> cada pieza va donde va.</p><div class="fb lab"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-microscopio></use></svg>En el laboratorio</b>Las bases absorben luz UV a 260 nm: así se mide la cantidad de ADN o ARN de una muestra con el espectrofotómetro.</div><button class="btn" id="re">Repetir</button></div>';$("#re").onclick=function(){i=0;r()};return}
     var t=T[i];
-    el.innerHTML='<div class="card"><h2>🧩 Monta nucleótidos <span class="mu">('+(i+1)+'/'+T.length+')</span></h2><p>'+t.q+'</p>'+
-    '<div class="state">🟡 <b>Fosfato</b> (1 P + 4 O) — siempre igual · diap. 9</div>'+
+    el.innerHTML='<div class="card"><h2>Monta nucleótidos <span class="mu">('+(i+1)+'/'+T.length+')</span></h2><p>'+t.q+'</p>'+
+    '<div class="state"><i class=pt></i><b>Fosfato</b> (1 P + 4 O) — siempre igual · diap. 9</div>'+
     '<p><b>Elige la pentosa</b> <span class="dp">diap. 10</span></p><div class="row"><button class="opt'+(p==="R"?" ok":"")+'" data-p="R">Ribosa</button><button class="opt'+(p==="D"?" ok":"")+'" data-p="D">Desoxirribosa</button></div>'+
     '<p><b>Elige la base</b> <span class="dp">diap. 11</span></p><div class="keys">'+["A","G","C","T","U"].map(function(x){return '<button class="base b'+x+(b===x?" sel":"")+'" data-b="'+x+'">'+x+"</button>"}).join("")+'</div>'+
     '<button class="btn" id="ck"'+(p&&b?"":" disabled")+'>Comprobar</button><div id="f"></div></div>';
     $$("[data-p]",el).forEach(function(x){x.onclick=function(){p=x.dataset.p;r()}});
     $$("[data-b]",el).forEach(function(x){x.onclick=function(){b=x.dataset.b;r()}});
     $("#ck").onclick=function(){var f=$("#f");
-      if(t.ok(p,b)){f.innerHTML='<div class="fb ok"><b>✅ Correcto</b>'+t.why+'</div><button class="btn" id="nx">Siguiente</button>';$("#nx").onclick=function(){i++;p=b=null;r()}}
+      if(t.ok(p,b)){f.innerHTML='<div class="fb ok"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-check></use></svg>Correcto</b>'+t.why+'</div><button class="btn" id="nx">Siguiente</button>';$("#nx").onclick=function(){i++;p=b=null;r()}}
       else{var m=[];if(p==="R"&&b==="T")m.push("La ribosa con timina no existe: la T es solo del ADN.");if(p==="D"&&b==="U")m.push("La desoxirribosa con uracilo no existe: la U es solo del ARN.");
-        f.innerHTML='<div class="fb no"><b>❌ Todavía no</b>'+(m.join(" ")||"Revisa qué pide el enunciado: ¿es ADN o ARN? ¿púrica o pirimidínica?")+'</div>'}};
+        f.innerHTML='<div class="fb no"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-cerrar></use></svg>Todavía no</b>'+(m.join(" ")||"Revisa qué pide el enunciado: ¿es ADN o ARN? ¿púrica o pirimidínica?")+'</div>'}};
   }r();
 }
 
@@ -294,20 +295,20 @@ function labComp(el){
   function hb(s){return s.split("").reduce(function(a,b){return a+(b==="G"||b==="C"?3:2)},0)}
   function r(){
     var slots=seq.split("").map(function(_,i){return ans[i]?'<span class="base b'+ans[i]+'">'+ans[i]+"</span>":'<span class="base e">?</span>'}).join("");
-    el.innerHTML='<div class="card"><h2>🧬 Hebra complementaria</h2><p class="mu">Construye la hebra de abajo tocando las letras. Cuidado con los extremos: la de abajo va al revés (son <b>antiparalelas</b>). <span class="dp">diap. 17, 24</span></p>'+
+    el.innerHTML='<div class="card"><h2>Hebra complementaria</h2><p class="mu">Construye la hebra de abajo tocando las letras. Cuidado con los extremos: la de abajo va al revés (son <b>antiparalelas</b>). <span class="dp">diap. 17, 24</span></p>'+
     '<div class="strand"><span class="end">5\'</span>'+bases(seq)+'<span class="end">3\'</span></div><div class="strand"><span class="end">3\'</span>'+slots+'<span class="end">5\'</span></div>'+
     (ans.length<seq.length?'<div class="keys">'+["A","T","G","C","U"].map(function(x){return '<button class="base b'+x+'" data-k="'+x+'">'+x+"</button>"}).join("")+'</div><button class="btn ghost sm" id="del">⌫ Borrar</button>':"")+
     '<div id="f"></div></div>';
     $$("[data-k]",el).forEach(function(k){k.onclick=function(){var x=k.dataset.k,need=comp(seq[ans.length]);
-      if(x==="U"){$("#f").innerHTML='<div class="fb no"><b>❌ U no</b>Esto es ADN: en el ADN no hay uracilo, hay timina (T). La U solo está en el ARN.</div>';return}
-      if(x!==need){$("#f").innerHTML='<div class="fb no"><b>❌ '+seq[ans.length]+' no va con '+x+'</b>'+(/[AG]/.test(x)===/[AG]/.test(seq[ans.length])?"Has juntado dos bases del mismo tamaño: púrica con púrica o pirimidínica con pirimidínica. La hélice se deformaría. ":"")+'La pareja de '+seq[ans.length]+' es '+need+'.</div>';return}
+      if(x==="U"){$("#f").innerHTML='<div class="fb no"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-cerrar></use></svg>U no</b>Esto es ADN: en el ADN no hay uracilo, hay timina (T). La U solo está en el ARN.</div>';return}
+      if(x!==need){$("#f").innerHTML='<div class="fb no"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-cerrar></use></svg>'+seq[ans.length]+' no va con '+x+'</b>'+(/[AG]/.test(x)===/[AG]/.test(seq[ans.length])?"Has juntado dos bases del mismo tamaño: púrica con púrica o pirimidínica con pirimidínica. La hélice se deformaría. ":"")+'La pareja de '+seq[ans.length]+' es '+need+'.</div>';return}
       ans+=x;r()}});
     var d=$("#del");if(d)d.onclick=function(){ans=ans.slice(0,-1);r()};
     if(ans.length===seq.length){var h=hb(seq),o=shuffle([h,h+1,h-2,h+3]);
-      $("#f").innerHTML='<div class="fb ok"><b>✅ Hebra correcta</b>Fíjate en que la de abajo empieza por el 3\'. Si en el examen pones los extremos al revés, está mal.</div><p><b>Pregunta extra:</b> ¿cuántos puentes de H tiene este fragmento?</p><div class="opts">'+o.map(function(n){return '<button class="opt" data-n="'+n+'">'+n+"</button>"}).join("")+'</div><div id="f2"></div>';
+      $("#f").innerHTML='<div class="fb ok"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-check></use></svg>Hebra correcta</b>Fíjate en que la de abajo empieza por el 3\'. Si en el examen pones los extremos al revés, está mal.</div><p><b>Pregunta extra:</b> ¿cuántos puentes de H tiene este fragmento?</p><div class="opts">'+o.map(function(n){return '<button class="opt" data-n="'+n+'">'+n+"</button>"}).join("")+'</div><div id="f2"></div>';
       $$("[data-n]",el).forEach(function(b){b.onclick=function(){var ok=+b.dataset.n===h;b.classList.add(ok?"ok":"no");
-        if(ok){done("lab","comp");$("#f2").innerHTML='<div class="fb ok"><b>✅ '+h+' puentes</b>Cada A-T suma 2 y cada C-G suma 3. Por eso el ADN rico en C-G necesita más calor para separarse, por ejemplo en la PCR.</div><button class="btn" id="nv">Otra secuencia</button>';$("#nv").onclick=nuevo}
-        else $("#f2").innerHTML='<div class="fb no"><b>❌ Cuenta otra vez</b>A-T = 2 puentes, C-G = 3 puentes. Suma pareja por pareja.</div>'}})}
+        if(ok){done("lab","comp");$("#f2").innerHTML='<div class="fb ok"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-check></use></svg>'+h+' puentes</b>Cada A-T suma 2 y cada C-G suma 3. Por eso el ADN rico en C-G necesita más calor para separarse, por ejemplo en la PCR.</div><button class="btn" id="nv">Otra secuencia</button>';$("#nv").onclick=nuevo}
+        else $("#f2").innerHTML='<div class="fb no"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-cerrar></use></svg>Cuenta otra vez</b>A-T = 2 puentes, C-G = 3 puentes. Suma pareja por pareja.</div>'}})}
   }nuevo();
 }
 
@@ -315,12 +316,12 @@ function labComp(el){
 function labEmp(el){
   var L=[["Doble hélice","Dos hebras antiparalelas, 10 nucleótidos por vuelta."],["Nucleosoma","8 histonas (un octámero) con el ADN enrollado alrededor."],["Fibra de cromatina","El 'collar de perlas': ADN + histonas."],["Solenoide","6 nucleosomas y 6 histonas H1 por vuelta. Es el nivel de empaquetamiento más bajo de los cromosomas."],["Cromosoma metafásico","El máximo superenrollamiento. Solo existe durante la división (mitosis)."]],got=[],ord=shuffle(L.map(function(_,i){return i}));
   function r(){
-    el.innerHTML='<div class="card"><h2>🧶 Empaqueta el ADN</h2><p>Tienes 2 metros de ADN y un núcleo diminuto. Tócalos <b>de menos a más compactado</b>. <span class="dp">diap. 26–33</span></p>'+
+    el.innerHTML='<div class="card"><h2>Empaqueta el ADN</h2><p>Tienes 2 metros de ADN y un núcleo diminuto. Tócalos <b>de menos a más compactado</b>. <span class="dp">diap. 26–33</span></p>'+
     '<ol class="state">'+got.map(function(i){return "<li><b>"+L[i][0]+"</b> — "+L[i][1]+"</li>"}).join("")+(got.length<L.length?"<li class='mu'>…</li>":"")+'</ol>'+
     '<div class="opts">'+ord.filter(function(i){return got.indexOf(i)<0}).map(function(i){return '<button class="opt" data-i="'+i+'">'+L[i][0]+"</button>"}).join("")+'</div><div id="f"></div></div>';
     $$("[data-i]",el).forEach(function(b){b.onclick=function(){var i=+b.dataset.i;
-      if(i===got.length){got.push(i);r();if(got.length===L.length){done("lab","emp");$("#f").innerHTML='<div class="fb ok"><b>✅ Perfecto</b><b>¿Por qué se compacta al máximo justo al dividirse?</b> Para repartirlo sin que se enrede ni se rompa, como los cables metidos en cajas antes de una mudanza. Pero lo compactado <b>no se puede leer</b>: por eso, durante la mitosis, casi no hay transcripción.</div><div class="fb lab"><b>🔬 En el laboratorio</b>Los cariotipos (Tema 3) se hacen con cromosomas metafásicos, y para eso se usa colchicina, que para las células en metafase.</div><button class="btn" id="re">Repetir</button>';$("#re").onclick=function(){got=[];ord=shuffle(ord);r()}}}
-      else $("#f").innerHTML='<div class="fb no"><b>❌ Aún no toca "'+L[i][0]+'"</b>'+(i>got.length?"Hay un nivel menos compactado que todavía no has puesto. Piensa: primero el carrete (las histonas), después el collar, después el muelle.":"")+'</div>'}});
+      if(i===got.length){got.push(i);r();if(got.length===L.length){done("lab","emp");$("#f").innerHTML='<div class="fb ok"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-check></use></svg>Perfecto</b><b>¿Por qué se compacta al máximo justo al dividirse?</b> Para repartirlo sin que se enrede ni se rompa, como los cables metidos en cajas antes de una mudanza. Pero lo compactado <b>no se puede leer</b>: por eso, durante la mitosis, casi no hay transcripción.</div><div class="fb lab"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-microscopio></use></svg>En el laboratorio</b>Los cariotipos (Tema 3) se hacen con cromosomas metafásicos, y para eso se usa colchicina, que para las células en metafase.</div><button class="btn" id="re">Repetir</button>';$("#re").onclick=function(){got=[];ord=shuffle(ord);r()}}}
+      else $("#f").innerHTML='<div class="fb no"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-cerrar></use></svg>Aún no toca "'+L[i][0]+'"</b>'+(i>got.length?"Hay un nivel menos compactado que todavía no has puesto. Piensa: primero el carrete (las histonas), después el collar, después el muelle.":"")+'</div>'}});
   }r();
 }
 
@@ -334,15 +335,15 @@ function labRep(el){
   function cur(){return ORDER[step]||[]}
   function r(){
     var fin=step>=ORDER.length;
-    el.innerHTML='<div class="card"><h2>🏗️ Dirige la replicación</h2><p class="mu">Estamos en la fase S. Llama a cada operario en su momento. <span class="dp">diap. 60–74</span></p>'+
+    el.innerHTML='<div class="card"><h2>Dirige la replicación</h2><p class="mu">Estamos en la fase S. Llama a cada operario en su momento. <span class="dp">diap. 60–74</span></p>'+
     '<div class="prog"><i style="width:'+Math.round(used.length/8*100)+'%"></i></div>'+
-    '<ol class="state">'+(log.length?log.map(function(x){return "<li>"+x+"</li>"}).join(""):"<li>🧬 ADN cerrado, enrollado en sus histonas. Nada ha empezado.</li>")+'</ol>'+
+    '<ol class="state">'+(log.length?log.map(function(x){return "<li>"+x+"</li>"}).join(""):"<li>ADN cerrado, enrollado en sus histonas. Nada ha empezado.</li>")+'</ol>'+
     (fin?'':'<p><b>¿Quién actúa ahora?</b></p><div class="opts">'+shuffle(Object.keys(E)).filter(function(k){return used.indexOf(k)<0}).map(function(k){return '<button class="opt" data-k="'+k+'">'+E[k]+"</button>"}).join("")+'</div>')+'<div id="f"></div></div>';
     $$("[data-k]",el).forEach(function(b){b.onclick=function(){var k=b.dataset.k;
       if(cur().indexOf(k)>=0){used.push(k);log.push("<b>"+E[k]+"</b>: "+RES[k]);
         var g=cur();if(g.every(function(x){return used.indexOf(x)>=0}))step++;r();
-        if(step>=ORDER.length){done("lab","rep");$("#f").innerHTML='<div class="fb ok"><b>✅ ¡ADN replicado!</b>Truco del orden: "<b>H</b>oy <b>S</b>e <b>T</b>rabaja: <b>P</b>rimero <b>3</b>, luego <b>1</b> y <b>L</b>isto".</div><div class="fb lab"><b>🔬 En la clínica</b>Algunos fármacos de quimioterapia (el irinotecán, el etopósido) bloquean la topoisomerasa: el ADN de las células que se dividen mucho se rompe al intentar replicarse.</div><button class="btn" id="re">Repetir</button> <button class="btn ghost" id="a6">Ir a la Actividad 6 →</button>';$("#re").onclick=function(){step=0;used=[];log=[];r()};$("#a6").onclick=function(){openLab("act6")}}}
-      else $("#f").innerHTML='<div class="fb no"><b>❌ '+E[k]+' todavía no</b>'+(WHY[k]||"Primero hay que reconocer el origen.")+'</div>'}});
+        if(step>=ORDER.length){done("lab","rep");$("#f").innerHTML='<div class="fb ok"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-check></use></svg>¡ADN replicado!</b>Truco del orden: "<b>H</b>oy <b>S</b>e <b>T</b>rabaja: <b>P</b>rimero <b>3</b>, luego <b>1</b> y <b>L</b>isto".</div><div class="fb lab"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-microscopio></use></svg>En la clínica</b>Algunos fármacos de quimioterapia (el irinotecán, el etopósido) bloquean la topoisomerasa: el ADN de las células que se dividen mucho se rompe al intentar replicarse.</div><button class="btn" id="re">Repetir</button> <button class="btn ghost" id="a6">Ir a la Actividad 6 <svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-siguiente></use></svg></button>';$("#re").onclick=function(){step=0;used=[];log=[];r()};$("#a6").onclick=function(){openLab("act6")}}}
+      else $("#f").innerHTML='<div class="fb no"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-cerrar></use></svg>'+E[k]+' todavía no</b>'+(WHY[k]||"Primero hay que reconocer el origen.")+'</div>'}});
   }r();
 }
 
@@ -356,10 +357,10 @@ function labAct6(el){
   ],i=0;
   function r(){
     var top="5' AGTCGGTCAATGCATTGGCAGACGC|GAAATGCGCTGCAATGCTGATG 3'\n         ← HELICASA      |      HELICASA →\n3' TCAGCCAGTTACGTAACCGUCUGCG|CTTTACGCGACGTTACGACTAC 5'\n                     origen";
-    if(i>=Q.length){done("lab","act6");el.innerHTML='<div class="card" style="border-color:var(--act)"><span class="tag a">📘 Actividad de la profe</span><h2 style="margin-top:6px">✅ Actividad 6 resuelta</h2><p>En total hay <b>2 hebras continuas y 2 retardadas</b>: una de cada en cada horquilla.</p><div class="fb in"><b>🧠 La regla que lo resuelve todo (diap. 68)</b>La hebra nueva que crece <b>en el mismo sentido que su helicasa</b> es la continua.</div><p><b>¿Y por qué la hebra de abajo tiene U (…CCG<b>U</b>C<b>U</b>GC…)?</b> Porque ahí hay un <b>primer</b>: es ARN, y el ARN lleva U, no T (diap. 71). Está junto al origen, que es donde empieza la hebra continua del lado izquierdo.</p><button class="btn" id="re">Repetir</button></div>';$("#re").onclick=function(){i=0;r()};return}
+    if(i>=Q.length){done("lab","act6");el.innerHTML='<div class="card" style="border-color:var(--act)"><span class="tag a"><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-editar></use></svg>Actividad de la profe</span><h2 style="margin-top:6px"><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-check></use></svg>Actividad 6 resuelta</h2><p>En total hay <b>2 hebras continuas y 2 retardadas</b>: una de cada en cada horquilla.</p><div class="fb in"><b>La regla que lo resuelve todo (diap. 68)</b>La hebra nueva que crece <b>en el mismo sentido que su helicasa</b> es la continua.</div><p><b>¿Y por qué la hebra de abajo tiene U (…CCG<b>U</b>C<b>U</b>GC…)?</b> Porque ahí hay un <b>primer</b>: es ARN, y el ARN lleva U, no T (diap. 71). Está junto al origen, que es donde empieza la hebra continua del lado izquierdo.</p><button class="btn" id="re">Repetir</button></div>';$("#re").onclick=function(){i=0;r()};return}
     var x=Q[i];
-    el.innerHTML='<div class="card" style="border-color:var(--act)"><span class="tag a">📘 Actividad de la profe · diap. 75</span><h2 style="margin-top:6px">Actividad 6 <span class="mu">('+(i+1)+'/4)</span></h2><div class="seq">'+top+'</div><p>'+x.q+'</p><div class="opts"><button class="opt" data-a="c">Continua (conductora)</button><button class="opt" data-a="r">Retardada (fragmentos de Okazaki)</button></div><div id="f"></div></div>';
-    $$("[data-a]",el).forEach(function(b){b.onclick=function(){var ok=b.dataset.a===x.ok;b.classList.add(ok?"ok":"no");$("#f").innerHTML='<div class="fb '+(ok?"ok":"no")+'"><b>'+(ok?"✅ Bien":"❌ No")+'</b>'+x.fb+'</div>'+(ok?'<button class="btn" id="nx">Siguiente</button>':"");if(ok)$("#nx").onclick=function(){i++;r()}}});
+    el.innerHTML='<div class="card" style="border-color:var(--act)"><span class="tag a"><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-editar></use></svg>Actividad de la profe · diap. 75</span><h2 style="margin-top:6px">Actividad 6 <span class="mu">('+(i+1)+'/4)</span></h2><div class="seq">'+top+'</div><p>'+x.q+'</p><div class="opts"><button class="opt" data-a="c">Continua (conductora)</button><button class="opt" data-a="r">Retardada (fragmentos de Okazaki)</button></div><div id="f"></div></div>';
+    $$("[data-a]",el).forEach(function(b){b.onclick=function(){var ok=b.dataset.a===x.ok;b.classList.add(ok?"ok":"no");$("#f").innerHTML='<div class="fb '+(ok?"ok":"no")+'"><b>'+(ok?"<svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-check></use></svg>Bien":"<svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-cerrar></use></svg>No")+'</b>'+x.fb+'</div>'+(ok?'<button class="btn" id="nx">Siguiente</button>':"");if(ok)$("#nx").onclick=function(){i++;r()}}});
   }r();
 }
 
@@ -368,7 +369,7 @@ function labTrans(el){
   var cod="ATGTTTGGCAAATAA",mol=cod.split("").map(function(b){return comp(b)}).join(""),arn=cod.replace(/T/g,"U"),ans="",ph=0;
   function r(){
     var slots=arn.split("").map(function(_,i){return ans[i]?'<span class="base b'+ans[i]+'">'+ans[i]+"</span>":'<span class="base e">?</span>'}).join("");
-    el.innerHTML='<div class="card"><h2>📝 Transcribe un gen</h2>'+
+    el.innerHTML='<div class="card"><h2>Transcribe un gen</h2>'+
     (ph===0?'<p>La ARN polimerasa busca dónde empieza el gen. ¿Qué secuencia reconoce? <span class="dp">diap. 80</span></p><div class="opts"><button class="opt" data-p="no">El origen de replicación</button><button class="opt" data-p="si">El promotor</button><button class="opt" data-p="no2">El codón AUG</button></div><div id="f"></div>':
     '<p class="mu">Lee la <b>hebra molde</b> (3\'→5\') y escribe el ARNm (5\'→3\'). <span class="dp">diap. 81–82</span></p>'+
     '<div class="mu">Codificante</div><div class="strand"><span class="end">5\'</span>'+bases(cod)+'<span class="end">3\'</span></div>'+
@@ -376,14 +377,14 @@ function labTrans(el){
     '<div class="mu">ARNm que estás fabricando</div><div class="strand"><span class="end">5\'</span>'+slots+'<span class="end">3\'</span></div>'+
     (ans.length<arn.length?'<div class="keys">'+["A","U","G","C","T"].map(function(x){return '<button class="base b'+x+'" data-k="'+x+'">'+x+"</button>"}).join("")+'</div>':"")+'<div id="f"></div>')+'</div>';
     $$("[data-p]",el).forEach(function(b){b.onclick=function(){var ok=b.dataset.p==="si";b.classList.add(ok?"ok":"no");
-      $("#f").innerHTML=ok?'<div class="fb ok"><b>✅ El promotor</b>Cada gen tiene el suyo: es su interruptor. Por eso una neurona y una célula del hígado, con el mismo ADN, encienden genes distintos.</div><button class="btn" id="nx">Empezar a transcribir</button>':'<div class="fb no"><b>❌ No</b>'+(b.dataset.p==="no"?"El origen es donde empieza la <b>replicación</b>, no la transcripción.":"El AUG es el inicio de la <b>traducción</b> en el ribosoma, y está en el ARN, no en el ADN.")+'</div>';
+      $("#f").innerHTML=ok?'<div class="fb ok"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-check></use></svg>El promotor</b>Cada gen tiene el suyo: es su interruptor. Por eso una neurona y una célula del hígado, con el mismo ADN, encienden genes distintos.</div><button class="btn" id="nx">Empezar a transcribir</button>':'<div class="fb no"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-cerrar></use></svg>No</b>'+(b.dataset.p==="no"?"El origen es donde empieza la <b>replicación</b>, no la transcripción.":"El AUG es el inicio de la <b>traducción</b> en el ribosoma, y está en el ARN, no en el ADN.")+'</div>';
       if(ok)$("#nx").onclick=function(){ph=1;r()}}});
     $$("[data-k]",el).forEach(function(k){k.onclick=function(){var x=k.dataset.k,need=arn[ans.length];
-      if(x==="T"){$("#f").innerHTML='<div class="fb no"><b>❌ T no</b>Estás fabricando ARN: en lugar de timina lleva <b>uracilo (U)</b>.</div>';return}
-      if(x!==need){$("#f").innerHTML='<div class="fb no"><b>❌ No</b>En la molde hay una '+mol[ans.length]+'. Su pareja en el ARN es '+need+'.</div>';return}
+      if(x==="T"){$("#f").innerHTML='<div class="fb no"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-cerrar></use></svg>T no</b>Estás fabricando ARN: en lugar de timina lleva <b>uracilo (U)</b>.</div>';return}
+      if(x!==need){$("#f").innerHTML='<div class="fb no"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-cerrar></use></svg>No</b>En la molde hay una '+mol[ans.length]+'. Su pareja en el ARN es '+need+'.</div>';return}
       ans+=x;r();if(ans.length===arn.length){done("lab","trans");
-        $("#f").innerHTML='<div class="fb ok"><b>✅ ARNm listo</b>Compáralo con la <b>codificante</b>: es igual, cambiando T por U. Por eso se llama codificante: tiene el mismo "texto" que el ARN.</div><p><b>¿Qué ARN polimerasa ha hecho este ARNm (en eucariotas)?</b></p><div class="opts"><button class="opt" data-z="0">I</button><button class="opt" data-z="1">II</button><button class="opt" data-z="0b">III</button></div><div id="f2"></div>';
-        $$("[data-z]",el).forEach(function(b){b.onclick=function(){var ok=b.dataset.z==="1";b.classList.add(ok?"ok":"no");$("#f2").innerHTML='<div class="fb '+(ok?"ok":"no")+'"><b>'+(ok?"✅ La II":"❌ No")+'</b>"RoMa Tú": I → ARNr, II → ARNm, III → ARNt.'+(ok?' Y ahora llega el terminador: el ARN se suelta. En procariotas ya estaría listo; en eucariotas tiene que <b>madurar</b> → siguiente módulo.':'')+'</div>'+(ok?'<button class="btn" id="go">Madurar este ARN →</button>':"");if(ok)$("#go").onclick=function(){openLab("mad")}}})}}});
+        $("#f").innerHTML='<div class="fb ok"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-check></use></svg>ARNm listo</b>Compáralo con la <b>codificante</b>: es igual, cambiando T por U. Por eso se llama codificante: tiene el mismo "texto" que el ARN.</div><p><b>¿Qué ARN polimerasa ha hecho este ARNm (en eucariotas)?</b></p><div class="opts"><button class="opt" data-z="0">I</button><button class="opt" data-z="1">II</button><button class="opt" data-z="0b">III</button></div><div id="f2"></div>';
+        $$("[data-z]",el).forEach(function(b){b.onclick=function(){var ok=b.dataset.z==="1";b.classList.add(ok?"ok":"no");$("#f2").innerHTML='<div class="fb '+(ok?"ok":"no")+'"><b>'+(ok?"<svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-check></use></svg>La II":"<svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-cerrar></use></svg>No")+'</b>"RoMa Tú": I → ARNr, II → ARNm, III → ARNt.'+(ok?' Y ahora llega el terminador: el ARN se suelta. En procariotas ya estaría listo; en eucariotas tiene que <b>madurar</b>: lo ves en el siguiente módulo.':'')+'</div>'+(ok?'<button class="btn" id="go">Madurar este ARN <svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-siguiente></use></svg></button>':"");if(ok)$("#go").onclick=function(){openLab("mad")}}})}}});
   }r();
 }
 
@@ -392,19 +393,19 @@ function labMad(el){
   var segs=[["ex","Exón 1"],["in","Intrón 1"],["ex","Exón 2"],["in","Intrón 2"],["ex","Exón 3"]],cut={},p5=null,p3=null,ph=0;
   function chain(){return '<div class="row" style="gap:4px;margin:10px 0">'+(p5==="cap"?'<span class="seg cap">CAP</span>':'<span class="seg end">5\'</span>')+segs.map(function(s,i){return '<button class="seg '+s[0]+(cut[i]?" gone":"")+'" data-s="'+i+'"'+(ph===2?"":" disabled")+'>'+s[1]+"</button>"}).join("")+(p3==="pa"?'<span class="seg pa">AAAA…</span>':'<span class="seg end">3\'</span>')+'</div>'}
   function r(){
-    var h='<div class="card"><h2>✂️ Madura el ARN</h2><p class="mu">Acaba de salir de la ARN polimerasa II, en el núcleo. Así no sobrevive ni puede salir. <span class="dp">diap. 84–88</span></p>'+chain();
+    var h='<div class="card"><h2>Madura el ARN</h2><p class="mu">Acaba de salir de la ARN polimerasa II, en el núcleo. Así no sobrevive ni puede salir. <span class="dp">diap. 84–88</span></p>'+chain();
     if(ph===0)h+='<p><b>1 · ¿Qué le pones en el extremo 5\'?</b></p><div class="opts"><button class="opt" data-a="cap">Caperuza de metilguanosina (CAP)</button><button class="opt" data-a="pa">Cola de 100–200 adeninas</button><button class="opt" data-a="no">Nada, así está bien</button></div>';
     if(ph===1)h+='<p><b>2 · ¿Y en el extremo 3\'?</b></p><div class="opts"><button class="opt" data-a="cap">Caperuza de metilguanosina (CAP)</button><button class="opt" data-a="pa">Cola poliA (100–200 adeninas)</button><button class="opt" data-a="no">Nada</button></div>';
     if(ph===2)h+='<p><b>3 · Eres el spliceosoma: toca lo que hay que cortar.</b></p>';
     if(ph===3)h+='<p><b>4 · Pregunta:</b> si en otra célula el spliceosoma quitara también el Exón 2, ¿qué pasaría?</p><div class="opts"><button class="opt" data-a="mal">El ARNm se destruye: es un error</button><button class="opt" data-a="alt">Sale otro ARNm y otra proteína distinta, a partir del mismo gen</button></div>';
     el.innerHTML=h+'<div id="f"></div></div>';
     $$("[data-a]",el).forEach(function(b){b.onclick=function(){var a=b.dataset.a,f=$("#f");
-      if(ph===0){if(a==="cap"){p5="cap";ph=1;r();$("#f").innerHTML='<div class="fb ok"><b>✅ CAP en el 5\'</b>Hace dos cosas: <b>evita que el ARN se degrade</b> y <b>ayuda al ribosoma a unirse</b> para empezar a leer. Es un casco con un cartel de "empieza aquí".</div>'}else f.innerHTML='<div class="fb no"><b>❌ No</b>'+(a==="pa"?"La cola de adeninas va al <b>final</b>, en el 3'.":"Sin protección, el ARN (que es de una sola cadena) se degrada enseguida.")+'</div>'}
-      else if(ph===1){if(a==="pa"){p3="pa";ph=2;r();$("#f").innerHTML='<div class="fb ok"><b>✅ Cola poliA en el 3\'</b>Es el "pasaporte": <b>permite al ARN maduro salir al citoplasma</b>.</div><div class="fb lab"><b>🔬 En el laboratorio</b>Con cadenas de T (oligo-dT) se "pescan" solo los ARNm por su cola poliA, porque la A se pega a la T. Es el primer paso para fabricar ADNc en una RT-PCR.</div>'}else f.innerHTML='<div class="fb no"><b>❌ No</b>'+(a==="cap"?"El CAP ya está en el 5'. En el 3' va otra cosa.":"Sin esto no puede salir del núcleo.")+'</div>'}
-      else if(ph===3){var ok=a==="alt";b.classList.add(ok?"ok":"no");f.innerHTML='<div class="fb '+(ok?"ok":"no")+'"><b>'+(ok?"✅ Splicing alternativo":"❌ No")+'</b>Si también se quita algún exón, de la <b>misma secuencia de ADN</b> salen <b>distintos ARNm</b> y, por tanto, distintas proteínas. Así fabricamos más proteínas que genes tenemos (diap. 88).</div>';if(ok){done("lab","mad");f.innerHTML+='<button class="btn" id="go">Llevarlo al ribosoma →</button>';$("#go").onclick=function(){openLab("trad")}}}}});
+      if(ph===0){if(a==="cap"){p5="cap";ph=1;r();$("#f").innerHTML='<div class="fb ok"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-check></use></svg>CAP en el 5\'</b>Hace dos cosas: <b>evita que el ARN se degrade</b> y <b>ayuda al ribosoma a unirse</b> para empezar a leer. Es un casco con un cartel de "empieza aquí".</div>'}else f.innerHTML='<div class="fb no"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-cerrar></use></svg>No</b>'+(a==="pa"?"La cola de adeninas va al <b>final</b>, en el 3'.":"Sin protección, el ARN (que es de una sola cadena) se degrada enseguida.")+'</div>'}
+      else if(ph===1){if(a==="pa"){p3="pa";ph=2;r();$("#f").innerHTML='<div class="fb ok"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-check></use></svg>Cola poliA en el 3\'</b>Es el "pasaporte": <b>permite al ARN maduro salir al citoplasma</b>.</div><div class="fb lab"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-microscopio></use></svg>En el laboratorio</b>Con cadenas de T (oligo-dT) se "pescan" solo los ARNm por su cola poliA, porque la A se pega a la T. Es el primer paso para fabricar ADNc en una RT-PCR.</div>'}else f.innerHTML='<div class="fb no"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-cerrar></use></svg>No</b>'+(a==="cap"?"El CAP ya está en el 5'. En el 3' va otra cosa.":"Sin esto no puede salir del núcleo.")+'</div>'}
+      else if(ph===3){var ok=a==="alt";b.classList.add(ok?"ok":"no");f.innerHTML='<div class="fb '+(ok?"ok":"no")+'"><b>'+(ok?"<svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-check></use></svg>Splicing alternativo":"<svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-cerrar></use></svg>No")+'</b>Si también se quita algún exón, de la <b>misma secuencia de ADN</b> salen <b>distintos ARNm</b> y, por tanto, distintas proteínas. Así fabricamos más proteínas que genes tenemos (diap. 88).</div>';if(ok){done("lab","mad");f.innerHTML+='<button class="btn" id="go">Llevarlo al ribosoma <svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-siguiente></use></svg></button>';$("#go").onclick=function(){openLab("trad")}}}}});
     $$("[data-s]",el).forEach(function(b){b.onclick=function(){var i=+b.dataset.s,f=$("#f");
-      if(segs[i][0]==="ex"){f.innerHTML='<div class="fb no"><b>❌ ¡Eso es un exón!</b>Los <b>EX</b>ones se <b>EX</b>presan: llevan la información de la proteína. Se quedan.</div>';return}
-      cut[i]=true;if(cut[1]&&cut[3]){ph=3;r();$("#f").innerHTML='<div class="fb ok"><b>✅ Intrones fuera</b>El spliceosoma se une a los extremos del intrón, el intrón forma un <b>bucle</b>, y se corta en su base y se <b>empalman los exones</b>. Como editar un vídeo quitando los anuncios.</div>'}else{r();$("#f").innerHTML='<div class="fb ok"><b>✂️ Cortado</b>Queda otro intrón.</div>'}}});
+      if(segs[i][0]==="ex"){f.innerHTML='<div class="fb no"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-cerrar></use></svg>¡Eso es un exón!</b>Los <b>EX</b>ones se <b>EX</b>presan: llevan la información de la proteína. Se quedan.</div>';return}
+      cut[i]=true;if(cut[1]&&cut[3]){ph=3;r();$("#f").innerHTML='<div class="fb ok"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-check></use></svg>Intrones fuera</b>El spliceosoma se une a los extremos del intrón, el intrón forma un <b>bucle</b>, y se corta en su base y se <b>empalman los exones</b>. Como editar un vídeo quitando los anuncios.</div>'}else{r();$("#f").innerHTML='<div class="fb ok"><b>Cortado</b>Queda otro intrón.</div>'}}});
   }r();
 }
 
@@ -413,7 +414,7 @@ function labTrad(el){
   var m="CCAUGGCUUGGAAAUGAUC",ph=0,i=0,pep=[];
   function cods(st){var o=[];for(var k=st;k+3<=m.length;k+=3)o.push(m.substr(k,3));return o}
   function r(){
-    var h='<div class="card"><h2>🏭 Sé el ribosoma</h2>';
+    var h='<div class="card"><h2>Sé el ribosoma</h2>';
     if(ph===0){h+='<p>Te has unido al <b>CAP-5\'</b> del ARNm junto con el ARNt iniciador. Recorre el ARNm y <b>toca dónde empiezas a traducir</b>. <span class="dp">diap. 95, 100</span></p><div class="strand"><span class="end">5\'</span>'+m.split("").map(function(b,k){return '<button class="base b'+b+'" data-k="'+k+'">'+b+"</button>"}).join("")+'<span class="end">3\'</span></div><div id="f"></div>'}
     else{var cs=cods(2),done_=i>=cs.length||tr(cs[i])==="*";
       h+='<div class="strand">'+cs.map(function(c,k){return '<span class="seq" style="margin:2px;padding:6px 8px;'+(k===i?"outline:3px solid var(--ac)":"")+'">'+c+"</span>"}).join("")+'</div>';
@@ -424,13 +425,13 @@ function labTrad(el){
       h+='<div id="f"></div>'}
     el.innerHTML=h+'</div>';
     $$("[data-k]",el).forEach(function(b){b.onclick=function(){var k=+b.dataset.k;
-      if(k===2){ph=1;pep=["M"];i=1;r();$("#f").innerHTML='<div class="fb ok"><b>✅ AUG = Metionina</b>El ARNt iniciador se une al AUG, llega la subunidad mayor y se forma el <b>complejo de iniciación</b>, con la Met en el <b>sitio P</b>. Fíjate: más adelante hay otro AUG, pero el ribosoma empieza en el primero que encuentra desde el CAP.</div>'}
-      else $("#f").innerHTML='<div class="fb no"><b>❌ Aquí no</b>Busca el codón de inicio: <b>AUG</b>. Antes de él no se traduce nada.</div>'}});
+      if(k===2){ph=1;pep=["M"];i=1;r();$("#f").innerHTML='<div class="fb ok"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-check></use></svg>AUG = Metionina</b>El ARNt iniciador se une al AUG, llega la subunidad mayor y se forma el <b>complejo de iniciación</b>, con la Met en el <b>sitio P</b>. Fíjate: más adelante hay otro AUG, pero el ribosoma empieza en el primero que encuentra desde el CAP.</div>'}
+      else $("#f").innerHTML='<div class="fb no"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-cerrar></use></svg>Aquí no</b>Busca el codón de inicio: <b>AUG</b>. Antes de él no se traduce nada.</div>'}});
     $$("[data-a]",el).forEach(function(b){b.onclick=function(){var cs=cods(2),ok=b.dataset.a===tr(cs[i]);b.classList.add(ok?"ok":"no");
-      if(ok){pep.push(b.dataset.a);i++;r();$("#f").innerHTML='<div class="fb ok"><b>✅ '+AN[b.dataset.a]+'</b>La <b>peptidil transferasa</b> forma el enlace peptídico. La cadena pasa al ARNt del sitio A, el ribosoma avanza un codón (5\'→3\') y el ARNt vacío sale por el E.</div>'}
-      else $("#f").innerHTML='<div class="fb no"><b>❌ No</b>Búscalo en la tabla: primera letra (fila), segunda (columna), tercera (dentro de la casilla).</div>'}});
+      if(ok){pep.push(b.dataset.a);i++;r();$("#f").innerHTML='<div class="fb ok"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-check></use></svg>'+AN[b.dataset.a]+'</b>La <b>peptidil transferasa</b> forma el enlace peptídico. La cadena pasa al ARNt del sitio A, el ribosoma avanza un codón (5\'→3\') y el ARNt vacío sale por el E.</div>'}
+      else $("#f").innerHTML='<div class="fb no"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-cerrar></use></svg>No</b>Búscalo en la tabla: primera letra (fila), segunda (columna), tercera (dentro de la casilla).</div>'}});
     $$("[data-z]",el).forEach(function(b){b.onclick=function(){var ok=b.dataset.z==="s";b.classList.add(ok?"ok":"no");
-      $("#f").innerHTML='<div class="fb '+(ok?"ok":"no")+'"><b>'+(ok?"✅ Terminación":"❌ No")+'</b>UGA es un <b>codón STOP</b> (como UAA y UAG). <b>No existe ningún ARNt</b> para él: los <b>factores de liberación</b> se colocan en el sitio A y hacen que la peptidil transferasa corte la unión. Se libera la proteína: <b>'+pep.map(function(a){return AN[a]}).join("-")+'</b>.</div>';if(ok){done("lab","trad");$("#f").innerHTML+='<button class="btn" id="go">Ahora, a mutarla →</button>';$("#go").onclick=function(){openLab("mut")}}}});
+      $("#f").innerHTML='<div class="fb '+(ok?"ok":"no")+'"><b>'+(ok?"<svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-check></use></svg>Terminación":"<svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-cerrar></use></svg>No")+'</b>UGA es un <b>codón STOP</b> (como UAA y UAG). <b>No existe ningún ARNt</b> para él: los <b>factores de liberación</b> se colocan en el sitio A y hacen que la peptidil transferasa corte la unión. Se libera la proteína: <b>'+pep.map(function(a){return AN[a]}).join("-")+'</b>.</div>';if(ok){done("lab","trad");$("#f").innerHTML+='<button class="btn" id="go">Ahora, a mutarla <svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-siguiente></use></svg></button>';$("#go").onclick=function(){openLab("mut")}}}});
   }r();
 }
 function tabla(){var h='<div style="overflow-x:auto"><table><tr><th></th>'+BS.split("").map(function(b){return"<th>"+b+"</th>"}).join("")+"</tr>";BS.split("").forEach(function(a){h+="<tr><th>"+a+"</th>";BS.split("").forEach(function(b){h+="<td>"+BS.split("").map(function(c){return a+b+c+" "+AN[tr(a+b+c)]}).join("<br>")+"</td>"});h+="</tr>"});return h+"</table></div>"}
@@ -449,16 +450,16 @@ function labMut(el){
     if(!b.stop)return {k:"stopx",t:"Has roto el codón STOP: el ribosoma seguiría leyendo más allá y la proteína saldría más larga (esto no viene en las diapositivas)."};
     return {k:"err",t:"<b>Mutación errónea</b>: el codón nuevo codifica otro aminoácido. La proteína SÍ cambia."}}
   function r(){
-    var p=proteina(m),c=clas();if(c.k&&RETOS.some(function(x){return x[0]===c.k})&&!got[c.k]){got[c.k]=true;S.mutRetos=got;save();toast("🎯 Reto conseguido");if(RETOS.every(function(x){return got[x[0]]}))done("lab","mut")}
+    var p=proteina(m),c=clas();if(c.k&&RETOS.some(function(x){return x[0]===c.k})&&!got[c.k]){got[c.k]=true;S.mutRetos=got;save();toast("Reto conseguido");if(RETOS.every(function(x){return got[x[0]]}))done("lab","mut")}
     var cs=[];for(var k=0;k<m.length;k+=3)cs.push(m.substr(k,3));
-    el.innerHTML='<div class="card"><h2>⚠️ Laboratorio de mutaciones</h2><p class="mu">Es el ARNm del ejemplo de la profe. Toca una base y elige qué le haces. Verás al momento cómo cambia la proteína. <span class="dp">diap. 107–109</span></p>'+
+    el.innerHTML='<div class="card"><h2>Laboratorio de mutaciones</h2><p class="mu">Es el ARNm del ejemplo de la profe. Toca una base y elige qué le haces. Verás al momento cómo cambia la proteína. <span class="dp">diap. 107–109</span></p>'+
     '<div class="strand"><span class="end">5\'</span>'+m.split("").map(function(b,k){return '<button class="base b'+b+(sel===k?" sel":"")+'" data-k="'+k+'" style="'+(k%3===2?"margin-right:8px":"")+'">'+b+"</button>"}).join("")+'<span class="end">3\'</span></div>'+
     '<div class="seq">'+cs.join("  ")+"\n"+cs.map(function(x){return x.length===3?(AN[tr(x)]+"  ").slice(0,5):"   "}).join("")+'</div>'+
-    (sel!==null?'<div class="state"><b>Base '+(sel+1)+' ('+m[sel]+')</b><div class="row" style="margin-top:6px"><span>Cambiar por:</span>'+"AUGC".split("").filter(function(x){return x!==m[sel]}).map(function(x){return '<button class="base b'+x+'" data-s="'+x+'">'+x+"</button>"}).join("")+'</div><div class="row" style="margin-top:6px"><span>Insertar detrás:</span>'+"AUGC".split("").map(function(x){return '<button class="base b'+x+'" data-i="'+x+'">'+x+"</button>"}).join("")+'</div><div class="row" style="margin-top:6px"><button class="btn ghost sm" id="dl">🗑 Borrar esta base</button></div></div>':"")+
+    (sel!==null?'<div class="state"><b>Base '+(sel+1)+' ('+m[sel]+')</b><div class="row" style="margin-top:6px"><span>Cambiar por:</span>'+"AUGC".split("").filter(function(x){return x!==m[sel]}).map(function(x){return '<button class="base b'+x+'" data-s="'+x+'">'+x+"</button>"}).join("")+'</div><div class="row" style="margin-top:6px"><span>Insertar detrás:</span>'+"AUGC".split("").map(function(x){return '<button class="base b'+x+'" data-i="'+x+'">'+x+"</button>"}).join("")+'</div><div class="row" style="margin-top:6px"><button class="btn ghost sm" id="dl">Borrar esta base</button></div></div>':"")+
     '<div class="fb in"><b>Proteína: '+(p.aa.length?p.aa.map(function(a){return AN[a]}).join("-"):"—")+(p.stop?" · STOP":"")+'</b>'+c.t+'</div>'+
-    '<div class="row"><button class="btn ghost sm" id="rs">↺ Volver a la normal</button></div>'+
-    '<h3 style="margin-top:14px">🎯 Retos</h3><ul class="chk">'+RETOS.map(function(x){return '<li class="'+(got[x[0]]?"on":"")+'">'+(got[x[0]]?"✅":"⬜")+" "+x[1]+"</li>"}).join("")+'</ul><p class="mu">Pista: la tercera letra de cada codón es la que más "perdona" (codones sinónimos).</p>'+
-    '<div class="fb lab"><b>🔬 En la clínica</b>La anemia falciforme la causa una sola mutación errónea en el gen de la hemoglobina (un Glu cambiado por una Val). En anatomía patológica se buscan mutaciones como BRAF, EGFR o KRAS para elegir el tratamiento de un tumor.</div></div>';
+    '<div class="row"><button class="btn ghost sm" id="rs"><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-actualizar></use></svg>Volver a la normal</button></div>'+
+    '<h3 style="margin-top:14px">Retos</h3><ul class="chk">'+RETOS.map(function(x){return '<li class="'+(got[x[0]]?"on":"")+'">'+(got[x[0]]?"<svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-check></use></svg>":"<i class=vacio></i>")+" "+x[1]+"</li>"}).join("")+'</ul><p class="mu">Pista: la tercera letra de cada codón es la que más "perdona" (codones sinónimos).</p>'+
+    '<div class="fb lab"><b><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-microscopio></use></svg>En la clínica</b>La anemia falciforme la causa una sola mutación errónea en el gen de la hemoglobina (un Glu cambiado por una Val). En anatomía patológica se buscan mutaciones como BRAF, EGFR o KRAS para elegir el tratamiento de un tumor.</div></div>';
     $$("[data-k]",el).forEach(function(b){b.onclick=function(){sel=+b.dataset.k;r()}});
     $$("[data-s]",el).forEach(function(b){b.onclick=function(){m=m.slice(0,sel)+b.dataset.s+m.slice(sel+1);sel=null;r()}});
     $$("[data-i]",el).forEach(function(b){b.onclick=function(){m=m.slice(0,sel+1)+b.dataset.i+m.slice(sel+1);sel=null;r()}});
@@ -508,9 +509,9 @@ q:{q:"¿Qué me haría más daño, normalmente?",o:[["Cambiar la 3.ª letra de u
 function viewHist(sub){
   if(sub!=null&&HIST[sub]){var h=HIST[sub],n=+sub;
     app.innerHTML='<button class="mc-back" type="button" id="bk"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-volver"/></svg>Capítulos</button><div class="card story" style="margin-top:10px"><p class="mu">Capítulo '+(n+1)+' de '+HIST.length+' · <span class="dp">'+h.d+'</span></p><h2>'+h.t+'</h2><br>'+h.p.map(function(x){return "<p>"+x[0]+' <span class="ref">· diap. '+x[1]+"</span></p>"}).join("")+
-    '<div class="fb in"><b>🤔 Tú decides</b>'+h.q.q+'</div><div class="opts">'+h.q.o.map(function(o,k){return '<button class="opt" data-o="'+k+'">'+o[0]+"</button>"}).join("")+'</div><div id="f"></div></div>';
+    '<div class="fb in"><b>Tú decides</b>'+h.q.q+'</div><div class="opts">'+h.q.o.map(function(o,k){return '<button class="opt" data-o="'+k+'">'+o[0]+"</button>"}).join("")+'</div><div id="f"></div></div>';
     $("#bk").onclick=function(){histSub=null;viewHist()};scrollTo(0,0);
-    $$("[data-o]").forEach(function(b){b.onclick=function(){var o=h.q.o[+b.dataset.o];b.classList.add(o[1]?"ok":"no");$("#f").innerHTML='<div class="fb '+(o[1]?"ok":"no")+'"><b>'+(o[1]?"✅ ":"❌ ")+'</b>'+o[2]+'</div>'+(o[1]?(n+1<HIST.length?'<button class="btn" id="nx">Capítulo '+(n+2)+' →</button>':'<div class="fb ok"><b>🎉 Fin de la historia</b>Has seguido a un gen desde la biblioteca hasta la proteína. Ahora prueba a contarla tú en «Explícalo».</div>'):"");if(o[1]){S.hist[n]=true;save();var nx=$("#nx");if(nx)nx.onclick=function(){histSub=n+1;viewHist(n+1)}}}});
+    $$("[data-o]").forEach(function(b){b.onclick=function(){var o=h.q.o[+b.dataset.o];b.classList.add(o[1]?"ok":"no");$("#f").innerHTML='<div class="fb '+(o[1]?"ok":"no")+'"><b>'+(o[1]?"<svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-check></use></svg>":"<svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-cerrar></use></svg>")+'</b>'+o[2]+'</div>'+(o[1]?(n+1<HIST.length?'<button class="btn" id="nx">Capítulo '+(n+2)+'<svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-siguiente></use></svg></button>':'<div class="fb ok"><b>Fin de la historia</b>Has seguido a un gen desde la biblioteca hasta la proteína. Ahora prueba a contarla tú en «Explícalo».</div>'):"");if(o[1]){S.hist[n]=true;save();var nx=$("#nx");if(nx)nx.onclick=function(){histSub=n+1;viewHist(n+1)}}}});
     return}
   app.innerHTML=hero("El viaje de INS","La historia de un gen, el de la insulina, desde el núcleo hasta convertirse en proteína. Cada capítulo es una parte del tema, y al final tomas una decisión.")+
   HIST.map(function(h,k){return '<button class="tile'+(S.hist[k]?" done":"")+'" style="width:100%;min-height:0;margin-bottom:10px" data-h="'+k+'"><b>'+(k+1)+'. '+h.t+'</b><span class="dp">'+h.d+'</span></button>'}).join("");
@@ -541,11 +542,11 @@ function viewCasos(){
   var hechos=CASOS.filter(function(c){return S.casos[c.id]!=null}).length,ok=CASOS.filter(function(c){return S.casos[c.id]===true}).length;
   app.innerHTML=hero("Casos del laboratorio","Situaciones reales de un laboratorio de anatomía patológica que se resuelven con la teoría del tema.")+
   '<div class="card"><div class="row" style="justify-content:space-between"><b>'+hechos+'/'+CASOS.length+' resueltos · '+ok+' a la primera</b><button class="btn ghost sm" id="fl">Repetir los fallados</button></div><div class="prog" style="margin-top:8px"><i style="width:'+Math.round(hechos/CASOS.length*100)+'%"></i></div><p class="mu" style="margin:8px 0 0">Los casos son ampliación (no vienen en las diapositivas), pero cada uno indica en qué diapositiva está la teoría que lo resuelve.</p></div><div id="cl"></div>';
-  var lista=CASOS;function pinta(L){$("#cl").innerHTML=L.map(function(c){var st=S.casos[c.id];return '<div class="card" id="'+c.id+'"><div class="row"><span class="tag x">Caso '+c.id.slice(1)+'</span><span class="dp">'+c.d+'</span>'+(st===true?'<span class="tag" style="background:var(--oks);color:var(--ok)">✓ a la primera</span>':st===false?'<span class="tag" style="background:var(--nos);color:var(--no)">a repasar</span>':"")+'</div><h3 style="margin-top:8px">'+c.t+'</h3><p>'+c.q+'</p><div class="opts">'+c.o.map(function(o,k){return '<button class="opt" data-c="'+c.id+'" data-o="'+k+'">'+o[0]+"</button>"}).join("")+'</div><div class="f"></div></div>'}).join("");
+  var lista=CASOS;function pinta(L){$("#cl").innerHTML=L.map(function(c){var st=S.casos[c.id];return '<div class="card" id="'+c.id+'"><div class="row"><span class="tag x">Caso '+c.id.slice(1)+'</span><span class="dp">'+c.d+'</span>'+(st===true?'<span class="tag" style="background:var(--oks);color:var(--ok)"><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-check></use></svg>a la primera</span>':st===false?'<span class="tag" style="background:var(--nos);color:var(--no)">a repasar</span>':"")+'</div><h3 style="margin-top:8px">'+c.t+'</h3><p>'+c.q+'</p><div class="opts">'+c.o.map(function(o,k){return '<button class="opt" data-c="'+c.id+'" data-o="'+k+'">'+o[0]+"</button>"}).join("")+'</div><div class="f"></div></div>'}).join("");
     $$("[data-c]").forEach(function(b){b.onclick=function(){var c=CASOS.filter(function(x){return x.id===b.dataset.c})[0],o=c.o[+b.dataset.o],card=$("#"+c.id);
       if(card.dataset.ans)return;b.classList.add(o[1]?"ok":"no");if(!card.dataset.tried){S.casos[c.id]=!!o[1];save()}card.dataset.tried=1;
-      $(".f",card).innerHTML='<div class="fb '+(o[1]?"ok":"no")+'"><b>'+(o[1]?"✅ Bien resuelto":"❌ No es eso")+'</b>'+o[2]+'</div>';if(o[1])card.dataset.ans=1}})}
-  pinta(lista);$("#fl").onclick=function(){var L=CASOS.filter(function(c){return S.casos[c.id]===false});if(!L.length){toast("No tienes casos fallados 👌");return}L.forEach(function(c){delete S.casos[c.id]});save();pinta(L)};
+      $(".f",card).innerHTML='<div class="fb '+(o[1]?"ok":"no")+'"><b>'+(o[1]?"<svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-check></use></svg>Bien resuelto":"<svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-cerrar></use></svg>No es eso")+'</b>'+o[2]+'</div>';if(o[1])card.dataset.ans=1}})}
+  pinta(lista);$("#fl").onclick=function(){var L=CASOS.filter(function(c){return S.casos[c.id]===false});if(!L.length){toast("No tienes casos fallados");return}L.forEach(function(c){delete S.casos[c.id]});save();pinta(L)};
 }
 
 /* ================= EXPLÍCALO (Feynman) ================= */
@@ -568,7 +569,7 @@ function norm(s){return " "+s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,
 function viewExp(sub){
   if(sub){var e=EXP.filter(function(x){return x.id===sub})[0];if(e){
     var txt=S.notas[e.id]||"",man=(S.manual||{})[e.id]||{};
-    app.innerHTML='<button class="mc-back" type="button" id="bk"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-volver"/></svg>Temas</button><div class="card" style="margin-top:10px"><div class="row">'+(e.k?'<span class="tag k">🔑 Posible pregunta llave</span>':"")+'<span class="dp">'+e.d+'</span></div><h2 style="margin-top:8px">'+e.q+'</h2><p class="mu">Escríbelo (o díctalo con el micrófono del teclado) como si se lo contaras a un amigo que no sabe nada. Sin mirar los apuntes. Luego pulsa <b>Comprobar</b>.</p><textarea id="tx" placeholder="Empieza por: Imagina que…">'+esc(txt)+'</textarea><div class="row" style="margin-top:8px"><button class="btn" id="ck">Comprobar</button><button class="btn ghost" id="cp">📋 Copiar para Claude</button></div><div id="res"></div></div>';
+    app.innerHTML='<button class="mc-back" type="button" id="bk"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-volver"/></svg>Temas</button><div class="card" style="margin-top:10px"><div class="row">'+(e.k?'<span class="tag k"><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-llave></use></svg>Posible pregunta llave</span>':"")+'<span class="dp">'+e.d+'</span></div><h2 style="margin-top:8px">'+e.q+'</h2><p class="mu">Escríbelo (o díctalo con el micrófono del teclado) como si se lo contaras a un amigo que no sabe nada. Sin mirar los apuntes. Luego pulsa <b>Comprobar</b>.</p><textarea id="tx" placeholder="Empieza por: Imagina que…">'+esc(txt)+'</textarea><div class="row" style="margin-top:8px"><button class="btn" id="ck">Comprobar</button><button class="btn ghost" id="cp">Copiar para Claude</button></div><div id="res"></div></div>';
     $("#bk").onclick=function(){expSub=null;viewExp()};scrollTo(0,0);
     var tx=$("#tx");tx.oninput=function(){S.notas[e.id]=tx.value;save()};
     function check(){var n=norm(tx.value),c=0;
@@ -580,7 +581,7 @@ function viewExp(sub){
     $("#cp").onclick=function(){var t="Hazme de alumno que no sabe nada (método Feynman). Te explico: «"+e.q+"»\n\n"+tx.value+"\n\n¿Qué me falta, qué está mal y qué me preguntarías para pillarme?";try{navigator.clipboard.writeText(t).then(function(){toast("Copiado: pégalo en el chat con Claude")},function(){toast("No se pudo copiar")})}catch(er){toast("No se pudo copiar")}};
     if(txt)check();return}}
   app.innerHTML=hero("Explícalo tú","Método Feynman: si sabes explicarlo con tus palabras, lo has entendido. Escribes tu explicación y la página busca las ideas clave. Para que te corrija una persona de verdad, cópiala y pégala en el chat conmigo: haré de alumno preguntón.")+
-  EXP.map(function(e){return '<button class="tile'+(S.exp[e.id]?" done":"")+'" style="width:100%;min-height:0;margin-bottom:10px" data-e="'+e.id+'"><b>'+e.q+'</b><span class="row">'+(e.k?'<span class="tag k">🔑 pregunta llave</span>':"")+'<span class="dp">'+e.d+'</span></span></button>'}).join("");
+  EXP.map(function(e){return '<button class="tile'+(S.exp[e.id]?" done":"")+'" style="width:100%;min-height:0;margin-bottom:10px" data-e="'+e.id+'"><b>'+e.q+'</b><span class="row">'+(e.k?'<span class="tag k"><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-llave></use></svg>pregunta llave</span>':"")+'<span class="dp">'+e.d+'</span></span></button>'}).join("");
   $$("[data-e]").forEach(function(b){b.onclick=function(){expSub=b.dataset.e;viewExp(expSub)}});
 }
 var expSub=null;
@@ -606,18 +607,18 @@ function viewInicio(){
   '<a class="tile" href="#historia" style="text-decoration:none"><span class="e">'+stk("st-hoja")+'</span><b>Historia</b><span class="mu">El viaje de un gen hasta la proteína</span></a>'+
   '<a class="tile" href="#casos" style="text-decoration:none"><span class="e">'+stk("st-microscopio")+'</span><b>Casos</b><span class="mu">Problemas reales de laboratorio</span></a>'+
   '<a class="tile" href="#explica" style="text-decoration:none"><span class="e">'+stk("st-hello")+'</span><b>Explícalo</b><span class="mu">Si sabes contarlo, lo sabes</span></a></div>'+
-  '<div class="card" style="margin-top:14px"><h2>Mi plan de estudio</h2><p class="mu">Cada día sigue el mismo orden, el que mejor funciona para entender: <b>historia</b> (te sitúas) → <b>laboratorio</b> (lo haces) → <b>casos</b> (lo aplicas) → <b>explícalo</b> (lo cuentas tú).</p><div class="row"><label for="ds"><b>¿Cuántos días te quedan?</b></label><select id="ds">'+[1,2,3,4,5,6,7,8,9,10].map(function(n){return "<option"+(n==S.dias?" selected":"")+">"+n+"</option>"}).join("")+'</select></div><div id="pl"></div></div>'+
-  '<div class="card"><h2>¿Qué es cada cosa?</h2><p><span class="tag k">🔑</span> posible pregunta llave · <span class="tag a">📘</span> actividad de clase de la profe · <span class="tag x">Caso</span> ampliación de laboratorio (no viene en las diapositivas) · <span class="dp">diap.</span> dónde está la teoría en el PDF de la profe.</p><p class="mu">Si prefieres la explicación completa para leer, la tienes en la página «Entender el porqué».</p></div>';
+  '<div class="card" style="margin-top:14px"><h2>Mi plan de estudio</h2><p class="mu">Cada día sigue el mismo orden, el que mejor funciona para entender: <b>historia</b> (te sitúas) <svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-siguiente></use></svg><b>laboratorio</b> (lo haces) <svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-siguiente></use></svg><b>casos</b> (lo aplicas) <svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-siguiente></use></svg><b>explícalo</b> (lo cuentas tú).</p><div class="row"><label for="ds"><b>¿Cuántos días te quedan?</b></label><select id="ds">'+[1,2,3,4,5,6,7,8,9,10].map(function(n){return "<option"+(n==S.dias?" selected":"")+">"+n+"</option>"}).join("")+'</select></div><div id="pl"></div></div>'+
+  '<div class="card"><h2>¿Qué es cada cosa?</h2><p><span class="tag k"><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-llave></use></svg></span> posible pregunta llave · <span class="tag a"><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-editar></use></svg></span> actividad de clase de la profe · <span class="tag x">Caso</span> ampliación de laboratorio (no viene en las diapositivas) · <span class="dp">diap.</span> dónde está la teoría en el PDF de la profe.</p><p class="mu">Si prefieres la explicación completa para leer, la tienes en la página «Entender el porqué».</p></div>';
   $("#ds").onchange=function(){S.dias=+this.value;save();plan()};plan();showBack();
 }
 function plan(){
   var d=S.dias,n=Math.max(1,d-1),g=[];
   if(d===1)g=[TEMAS];else{var per=TEMAS.length/n,cur=[],cnt=0;TEMAS.forEach(function(t,i){cur.push(t);cnt++;var left=TEMAS.length-i-1,dl=n-g.length-1;if(dl>0&&(cnt>=per*(g.length+1)-0.01||left===dl)){g.push(cur);cur=[]}});if(cur.length)g.push(cur)}
   function item(t){var hi=HIST[t.n-1],cs=CASOS.filter(function(c){return c.th===t.n}),ex=EXP.filter(function(e){return e.th===t.n});
-    return "<li><b>"+t.t+"</b><br>📖 Cap. "+t.n+" · 🧪 "+t.lab.map(function(id){return LAB.filter(function(x){return x.id===id})[0].t}).join(", ")+(cs.length?" · 🔬 "+cs.length+(cs.length===1?" caso":" casos"):"")+(ex.length?" · 🗣️ "+ex.length+(ex.length===1?" explicación":" explicaciones"):"")+"</li>"}
+    return "<li><b>"+t.t+"</b><br><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-libro></use></svg>Cap. "+t.n+" · <svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-matraz></use></svg>"+t.lab.map(function(id){return LAB.filter(function(x){return x.id===id})[0].t}).join(", ")+(cs.length?" · <svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-microscopio></use></svg>"+cs.length+(cs.length===1?" caso":" casos"):"")+(ex.length?" · <svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-voz></use></svg>"+ex.length+(ex.length===1?" explicación":" explicaciones"):"")+"</li>"}
   var h=g.map(function(gr,i){return '<div class="day"><b>Día '+(i+1)+'</b><ul>'+gr.map(item).join("")+"</ul></div>"}).join("");
-  for(var x=g.length;x<n;x++)h+='<div class="day"><b>Día '+(x+1)+' · Afianzar</b><ul><li>🗣️ Explica de nuevo los temas en los que te falten ideas</li><li>🔬 Repite los casos fallados</li><li>🧪 Repite el módulo de laboratorio que más te haya costado</li></ul></div>';
-  h+='<div class="day rev"><b>'+(d===1?"Al final del día":"Día "+d+" · Repaso final")+'</b><ul><li>🗣️ Explica en voz alta todas las 🔑 preguntas llave</li><li>🔬 «Repetir los fallados» en Casos</li><li>⚠️ Laboratorio de mutaciones: completa los 5 retos</li><li>Haz el simulacro del tema</li></ul></div>';
+  for(var x=g.length;x<n;x++)h+='<div class="day"><b>Día '+(x+1)+' · Afianzar</b><ul><li><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-voz></use></svg>Explica de nuevo los temas en los que te falten ideas</li><li><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-microscopio></use></svg>Repite los casos fallados</li><li><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-matraz></use></svg>Repite el módulo de laboratorio que más te haya costado</li></ul></div>';
+  h+='<div class="day rev"><b>'+(d===1?"Al final del día":"Día "+d+" · Repaso final")+'</b><ul><li><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-voz></use></svg>Explica en voz alta todas las <svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-llave></use></svg>preguntas llave</li><li><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-microscopio></use></svg>«Repetir los fallados» en Casos</li><li><svg class=ico aria-hidden=true focusable=false><use href=../../assets/corte/iconos.svg#i-alerta></use></svg>Laboratorio de mutaciones: completa los 5 retos</li><li>Haz el simulacro del tema</li></ul></div>';
   $("#pl").innerHTML=h;
 }
 function viewGlos(){app.innerHTML=hero("Glosario","Todas las palabras importantes del tema, de la A a la Z.")+'<div class="card">'+$("#glos").innerHTML+'</div>';showBack()}

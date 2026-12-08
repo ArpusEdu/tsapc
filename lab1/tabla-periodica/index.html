@@ -2,7 +2,7 @@
 <html lang="es" data-unit="lab1" data-subject="lab">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-U5ev0rJeFBNP2ckHz92QZ5ygX5d/5Xt49zC0DM7jI3M='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-42C6MAHoP27fPeYTtk0UdDXnR53Hapz7lhUMJ7R18DM='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script src="../../assets/tema.js"></script>
@@ -195,7 +195,7 @@ function nueva(foco){
 }
 function corregir(ok,txt){
   if(respondida)return;respondida=true;total++;if(ok)bien++;
-  $("fb").className="fb "+(ok?"ok":"mal");$("fb").textContent=(ok?"✓ Bien. ":"✗ No. ")+txt;
+  $("fb").className="fb "+(ok?"ok":"mal");$("fb").innerHTML='<svg class="ico" width="18" height="18" style="vertical-align:-.25em" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-__"/></svg>'.replace("__",ok?"check":"cerrar");$("fb").append((ok?"Bien. ":"No. ")+txt);
   $("marcador").textContent=`${bien} de ${total} bien`;
 }
 $("form").addEventListener("submit",e=>{

@@ -2,7 +2,7 @@
 <html lang="es" data-unit="lab1" data-subject="lab">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-MGSB7AqbhpXRNN9odDsMmmQ1tjJl3MwPFBBBOcmDrqc='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8kdcJTcxu0SF/7JjrPEs//LEy1P8Zg3GE+/Qe29f+rE='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script src="../../assets/tema.js"></script>
@@ -30,7 +30,7 @@
 .bar{display:flex;flex-wrap:wrap;gap:var(--e-2) var(--e-4);align-items:center;justify-content:space-between;font:500 var(--t-xs)/1.3 var(--f-mono);font-variant-numeric:tabular-nums;color:var(--c-tinta-2)}
 .bar .score{flex-direction:row;gap:var(--e-3);padding:0;background:none;border:0;border-radius:0}
 .score span b{font-weight:700}
-.s-ok{color:var(--c-ok)} .s-bad{color:var(--c-error)} .s-left{color:var(--c-tinta-2)}
+.s-ok{color:var(--c-ok)} .s-bad{color:var(--c-error)} .s-ok .ico,.s-bad .ico{margin-right:.15em} .fb small .ico{width:1.1em;height:1.1em;margin-right:.3em;vertical-align:-.2em} .s-left{color:var(--c-tinta-2)}
 .progress{height:6px;border-radius:var(--r-pildora);background:var(--c-linea-suave);overflow:hidden}
 .progress i{display:block;height:100%;width:0;background:var(--c-ok);border-radius:inherit;transition:width var(--d-media) var(--ease-salida)}
 .filters{display:flex;flex-wrap:wrap;gap:var(--e-2)}
@@ -79,8 +79,8 @@ th{font:500 var(--t-min)/1.3 var(--f-mono);color:var(--c-tinta-2)}
 
   <div class="bar" aria-live="polite">
     <div class="score">
-      <span class="s-ok">✔ <b id="nOk">0</b></span>
-      <span class="s-bad">✘ <b id="nBad">0</b></span>
+      <span class="s-ok"><svg class="ico" role="img" aria-label="Aciertos" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg><b id="nOk">0</b></span>
+      <span class="s-bad"><svg class="ico" role="img" aria-label="Fallos" focusable="false"><use href="../../assets/corte/iconos.svg#i-cerrar"/></svg><b id="nBad">0</b></span>
       <span class="s-left">Sin responder: <b id="nLeft">153</b></span>
     </div>
     <span id="pos">Pregunta 1 de 153</span>
@@ -92,8 +92,8 @@ th{font:500 var(--t-min)/1.3 var(--f-mono);color:var(--c-tinta-2)}
   <section class="card" id="card" aria-live="polite"></section>
 
   <div class="nav">
-    <button class="btn" id="prev" type="button">← Anterior</button>
-    <button class="btn primary" id="next" type="button">Siguiente →</button>
+    <button class="btn" id="prev" type="button"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-volver"/></svg>Anterior</button>
+    <button class="btn primary" id="next" type="button">Siguiente<svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-siguiente"/></svg></button>
   </div>
 
   <p class="section-title">Ir a una pregunta</p>
@@ -173,11 +173,11 @@ function renderCard() {
     const fb = document.createElement("div"); fb.className = "fb" + (good ? "" : " no");
     const s = document.createElement("strong"); s.textContent = good ? "¡Correcto!" : "No es esa. La correcta es la " + "abcd"[q.a] + ")";
     const p = document.createElement("span"); p.textContent = q.e;
-    const sm = document.createElement("small"); sm.textContent = "📍 Diapositiva " + q.d + " del PDF de la profe";
+    const sm = document.createElement("small"); sm.innerHTML = '<svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-diapositiva"/></svg>'; sm.append("Diapositiva " + q.d + " del PDF de la profe");
     fb.append(s, p, sm); card.appendChild(fb);
   }
   $("prev").disabled = k <= 0;
-  $("next").textContent = k >= l.length - 1 ? "Ver resultado" : "Siguiente →";
+  $("next").innerHTML = k >= l.length - 1 ? "Ver resultado" : 'Siguiente<svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-siguiente"/></svg>';
 }
 function renderDots() {
   const l = list(); $("dots").innerHTML = "";

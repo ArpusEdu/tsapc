@@ -2,7 +2,7 @@
 <html lang="es" data-unit="ingles1" data-subject="ing">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-xn7zTFGbvnqQM6zp/T2zM8jIsnpKibOZSTnm+4zUIB0='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-qrGgB82vQWjLw0LbcX+WMEShefTQvgq4r1zHCpWBFRA='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script src="../../assets/tema.js"></script>
@@ -56,7 +56,7 @@ const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
 const checks=[]; // {secIndex, test():bool, show(ok), reset()}
 
 function textInput(k,cls,label){const i=document.createElement("input");i.type="text";i.className="g "+(cls||"");i.dataset.k=k;i.id=k;i.autocomplete="off";i.spellcheck=false;i.setAttribute("autocapitalize","off");if(label)i.setAttribute("aria-label",label);if(saved[k])i.value=saved[k];i.addEventListener("input",store);return i}
-function fixLine(host,ok,correct){let f=host.querySelector(".fix");if(!f){f=document.createElement("span");f.className="fix";host.appendChild(f)}f.innerHTML=ok?'<span class="ok-t">✓</span>':'✗ <b>'+esc(correct)+'</b>';}
+function fixLine(host,ok,correct){let f=host.querySelector(".fix");if(!f){f=document.createElement("span");f.className="fix";host.appendChild(f)}f.innerHTML=ok?'<span class="ok-t"><svg class="ico" role="img" aria-label="bien" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg></span>':'<svg class="ico" role="img" aria-label="mal" focusable="false"><use href="../../assets/corte/iconos.svg#i-cerrar"/></svg> <b>'+esc(correct)+'</b>';}
 function addTextCheck(si,input,accept,host){
   checks.push({si,test:()=>accept.map(norm).includes(norm(input.value)),show(ok){host.classList.toggle("right",ok);host.classList.toggle("wrong",!ok);fixLine(host,ok,accept[0])},clear(){host.classList.remove("right","wrong");const f=host.querySelector(".fix");if(f)f.remove()},keep(){return this.test()},wipe(){input.value=""}});
 }

@@ -2,7 +2,7 @@
 <html lang="es" data-unit="fisio2" data-subject="fisio">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Zvohh3vVIuDI3a4dfxF2mpP0OnkXA8U8Znmk1epgxcs='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-JseUs1xGbqgZ2xT4Zn1r5W5AnGRXtph6NnDVsVS8+YE='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script src="../../assets/tema.js"></script>
@@ -27,7 +27,7 @@
   <header>
     <span class="eyebrow">Fisiopatología · 2º examen · 28 de octubre</span>
     <h1>Simulacro: tejidos y anatomía</h1>
-    <p class="meta">Haz las partes en el orden que quieras y corrige cada una con su botón. Las de test, verdadero/falso, relacionar y esquemas se corrigen solas; en las de escribir te sale la respuesta modelo y te marcas tú ✓ o ✗. Todo se guarda en este navegador.</p>
+    <p class="meta">Haz las partes en el orden que quieras y corrige cada una con su botón. Las de test, verdadero/falso, relacionar y esquemas se corrigen solas; en las de escribir te sale la respuesta modelo y te marcas tú <svg class="ico" role="img" aria-label="bien" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg> o <svg class="ico" role="img" aria-label="mal" focusable="false"><use href="../../assets/corte/iconos.svg#i-cerrar"/></svg>. Todo se guarda en este navegador.</p>
   </header>
   <a class="replink" href="../../fisio2/repaso/"><span><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-asignaturas"/></svg>¿Fallaste algo? Búscalo en el <b>Repaso</b></span><span aria-hidden="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-siguiente"/></svg></span></a>
   <div class="score" aria-live="polite">
@@ -61,14 +61,14 @@ function vfItem(pid,i,q){const id=pid+i;return{id,auto:true,render(h){h.appendCh
   check(){return st.a[id]!==undefined&&+st.a[id]===q[1]},sol(){return (q[1]?"<b>Verdadero</b>":"<b>Falso</b>")+(q[2]?": "+md(q[2]):".")}}}
 function matchItem(pid,i,m){const id=pid+i;return{id,auto:true,max:m.items.length,render(h){h.appendChild(el("div","q",md(m.t)));m.items.forEach((it,k)=>{const r=el("div","mrow");const lb=el("label","",md(it[0]));lb.htmlFor=id+"_"+k;const s=document.createElement("select");s.id=id+"_"+k;s.innerHTML='<option value="">— elige —</option>'+m.opts.map((o,j)=>'<option value="'+j+'">'+o.replace(/</g,"&lt;")+'</option>').join("");bindSel(s,id+"_"+k);r.append(lb,s);h.appendChild(r)})},
   score(){return m.items.filter((it,k)=>st.a[id+"_"+k]!==undefined&&st.a[id+"_"+k]!==""&&it[1].includes(+st.a[id+"_"+k])).length},
-  sol(){return m.items.map((it,k)=>{const ok=st.a[id+"_"+k]!==undefined&&it[1].includes(+st.a[id+"_"+k]);return (ok?"✓ ":"✗ ")+md(it[0])+" → <b>"+m.opts[it[1][0]]+"</b>"}).join("<br>")}}}
+  sol(){return m.items.map((it,k)=>{const ok=st.a[id+"_"+k]!==undefined&&it[1].includes(+st.a[id+"_"+k]);return (ok?'<svg class="ico" role="img" aria-label="bien" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg> ':'<svg class="ico" role="img" aria-label="mal" focusable="false"><use href="../../assets/corte/iconos.svg#i-cerrar"/></svg> ')+md(it[0])+" → <b>"+m.opts[it[1][0]]+"</b>"}).join("<br>")}}}
 function bindSel(s,id){if(st.a[id]!==undefined)s.value=st.a[id];s.onchange=()=>{st.a[id]=s.value;save()}}
 function selfItem(pid,i,q,label,rows){const id=pid+i;return{id,auto:false,render(h){h.appendChild(el("div","q",'<span class="n">'+label+(i+1)+'.</span>'+md(q[0])));const t=document.createElement("textarea");t.rows=rows||3;t.setAttribute("aria-label","Tu respuesta");t.placeholder="Escribe aquí tu respuesta (o contéstala en voz alta)";bindInput(t,id);h.appendChild(t)},
   sol(){return '<b class="lbl">Respuesta modelo:</b> '+md(q[1])}}}
 function labelItem(pid,i,f){const id=pid+i;return{id,auto:true,max:f.answers.length,render(h){h.appendChild(el("div","q",md(f.title)+' <span class="n">(diap. '+f.slide+')</span>'));const fg=el("div","fig");const im=document.createElement("img");im.src=f.img;im.alt="Esquema para rellenar: "+f.title;im.loading="lazy";fg.appendChild(im);h.appendChild(fg);
   const g=el("div","labels");f.answers.forEach((a,k)=>{const l=el("label","lab");const sp=el("span","",String(k+1));const inp=document.createElement("input");inp.className="tx";inp.type="text";inp.autocomplete="off";inp.setAttribute("autocapitalize","off");inp.setAttribute("aria-label","Número "+(k+1));bindInput(inp,id+"_"+k);l.append(sp,inp);g.appendChild(l)});h.appendChild(g)},
   score(){return f.answers.filter((a,k)=>okLabel(st.a[id+"_"+k],a)||st.self[id+"_"+k]===1).length},
-  sol(){return f.answers.map((a,k)=>{const ok=okLabel(st.a[id+"_"+k],a)||st.self[id+"_"+k]===1;return (ok?"✓ ":"✗ ")+"<b>"+(k+1)+".</b> "+md(a)+(!ok&&st.a[id+"_"+k]?' <button type="button" class="btn ovr" data-k="'+id+"_"+k+'" style="padding:2px 8px;font-size:12px">La tenía bien</button>':"")}).join("<br>")}}}
+  sol(){return f.answers.map((a,k)=>{const ok=okLabel(st.a[id+"_"+k],a)||st.self[id+"_"+k]===1;return (ok?'<svg class="ico" role="img" aria-label="bien" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg> ':'<svg class="ico" role="img" aria-label="mal" focusable="false"><use href="../../assets/corte/iconos.svg#i-cerrar"/></svg> ')+"<b>"+(k+1)+".</b> "+md(a)+(!ok&&st.a[id+"_"+k]?' <button type="button" class="btn ovr" data-k="'+id+"_"+k+'" style="padding:2px 8px;font-size:12px">La tenía bien</button>':"")}).join("<br>")}}}
 function okLabel(v,a){const x=norm(v);if(x.length<3)return false;const base=norm(a.replace(/\(.*?\)/g,""));const alts=[base,...(a.match(/\((.*?)\)/g)||[]).flatMap(p=>p.slice(1,-1).split(/[,/]| o /)).map(norm)].filter(Boolean);
   return alts.some(c=>c===x||(c.startsWith(x)&&x.length>=Math.min(c.length,Math.max(5,c.length*0.6)))||(x.includes(c)&&c.length>=4))}
 
@@ -90,12 +90,12 @@ function renderScore(){let g=0,m=0,pend=0,anyDone=false;const ch=document.getEle
   PARTS.forEach(p=>{const s=partScore(p);const b=el("button","pchip");b.type="button";b.innerHTML="<span>"+p.k.replace("PARTE ","")+" · "+p.t+"</span><b>"+(st.done[p.id]?s.got+"/"+s.max:"–")+"</b>";b.onclick=()=>{openSec(p.id,true)};ch.appendChild(b);
     if(st.done[p.id]){anyDone=true;g+=s.got;m+=s.max;pend+=s.pend}});
   document.getElementById("nota").textContent=anyDone?(Math.round(g/m*100)/10).toFixed(1).replace(".",","):"–";
-  document.getElementById("pts").textContent=anyDone?g+" de "+m+" puntos en las partes corregidas"+(pend?" · "+pend+" respuestas por marcar ✓/✗":""):"Aún no has corregido ninguna parte"}
+  document.getElementById("pts").textContent=anyDone?g+" de "+m+" puntos en las partes corregidas"+(pend?" · "+pend+" respuestas por marcar":""):"Aún no has corregido ninguna parte"}
 function openSec(id,scroll){const s=document.getElementById("sec-"+id);s.classList.add("open");s.querySelector(".sec-h").setAttribute("aria-expanded","true");st.open[id]=1;save();if(scroll)s.scrollIntoView({behavior:"smooth",block:"start"})}
 function build(){const ex=document.getElementById("exam");ex.innerHTML="";
   PARTS.forEach(p=>{const sec=el("section","sec");sec.id="sec-"+p.id;if(st.open[p.id])sec.classList.add("open");
     const h=el("button","sec-h");h.type="button";h.setAttribute("aria-expanded",String(!!st.open[p.id]));const tot=p.items.reduce((a,it)=>a+maxOf(it),0);
-    h.innerHTML='<span class="k">'+p.k+'</span><span class="t">'+p.t+'</span><span class="c">'+p.items.length+' ejercicios · '+tot+' puntos</span><span class="chev" aria-hidden="true">▾</span>';
+    h.innerHTML='<span class="k">'+p.k+'</span><span class="t">'+p.t+'</span><span class="c">'+p.items.length+' ejercicios · '+tot+' puntos</span><span class="chev" aria-hidden="true"></span>';
     h.onclick=()=>{sec.classList.toggle("open");h.setAttribute("aria-expanded",String(sec.classList.contains("open")));if(sec.classList.contains("open"))st.open[p.id]=1;else delete st.open[p.id];save()};
     const b=el("div","sec-b");b.appendChild(el("p","how",p.how));
     p.items.forEach(it=>{const box=el("div","it"+(p.llave?" llave":""));box.id="it-"+it.id;it.render(box);const fb=el("div","fb");box.appendChild(fb);it.box=box;it.fb=fb;b.appendChild(box)});
@@ -103,9 +103,9 @@ function build(){const ex=document.getElementById("exam");ex.innerHTML="";
     const r=el("button","btn","Repetir esta parte");r.type="button";r.onclick=()=>{p.items.forEach(it=>{Object.keys(st.a).forEach(k=>{if(k===it.id||k.startsWith(it.id+"_"))delete st.a[k]});Object.keys(st.self).forEach(k=>{if(k===it.id||k.startsWith(it.id+"_"))delete st.self[k]})});delete st.done[p.id];save();build();renderScore();openSec(p.id,true)};
     const ss=el("span","secscore");ss.id="ss-"+p.id;row.append(c,r,ss);b.appendChild(row);sec.append(h,b);ex.appendChild(sec);if(st.done[p.id])showPart(p)})}
 function showPart(p){p.items.forEach(it=>{const fb=it.fb;fb.innerHTML="";it.box.classList.remove("right","wrong");
-    if(it.auto){const sc=it.score?it.score():(it.check()?1:0);const full=sc===maxOf(it);it.box.classList.add(full?"right":"wrong");fb.appendChild(el("div",full?"ok-box":"bad-box",(it.score?"<b>"+sc+"/"+maxOf(it)+"</b><br>":(full?"✓ ¡Bien! ":"✗ "))+it.sol()));
+    if(it.auto){const sc=it.score?it.score():(it.check()?1:0);const full=sc===maxOf(it);it.box.classList.add(full?"right":"wrong");fb.appendChild(el("div",full?"ok-box":"bad-box",(it.score?"<b>"+sc+"/"+maxOf(it)+"</b><br>":(full?'<svg class="ico" role="img" aria-label="bien" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg> ¡Bien! ':'<svg class="ico" role="img" aria-label="mal" focusable="false"><use href="../../assets/corte/iconos.svg#i-cerrar"/></svg> '))+it.sol()));
       fb.querySelectorAll(".ovr").forEach(o=>o.onclick=()=>{st.self[o.dataset.k]=1;save();showPart(p);renderScore()})}
-    else{fb.appendChild(el("div","model",it.sol()));const sm=el("div","selfmark");const y=el("button","y","✓ La tenía bien"),n=el("button","n","✗ La tenía mal");[y,n].forEach(x=>x.type="button");
+    else{fb.appendChild(el("div","model",it.sol()));const sm=el("div","selfmark");const y=el("button","y",'<svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>La tenía bien'),n=el("button","n",'<svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-cerrar"/></svg>La tenía mal');[y,n].forEach(x=>x.type="button");
       y.setAttribute("aria-pressed",String(st.self[it.id]===1));n.setAttribute("aria-pressed",String(st.self[it.id]===0));
       y.onclick=()=>{st.self[it.id]=1;save();showPart(p);renderScore()};n.onclick=()=>{st.self[it.id]=0;save();showPart(p);renderScore()};sm.append(y,n);fb.appendChild(sm);
       if(st.self[it.id]!==undefined)it.box.classList.add(st.self[it.id]?"right":"wrong")}});

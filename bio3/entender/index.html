@@ -2,7 +2,7 @@
 <html lang="es" data-unit="bio3" data-subject="bio">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-nleJEOv3BpghjqNbfA1UY3AejsoKQyr3yKmNjLeXV2A='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-zryuB3v5F/Y8V9X1OnabMljjT843Krl1sxoDjgWvJww='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Bio 3 · Entender los ácidos nucleicos</title>
@@ -72,7 +72,7 @@ select{font:inherit;font-size:16px;min-height:var(--toque);padding:0 12px;border
 .toc a span{flex:0 1 auto;max-width:50%;text-wrap:balance;text-align:right;font:500 var(--t-xs)/1.3 var(--f-mono);color:var(--c-tinta-2)}
 @media (hover:hover){.toc a:hover{background:var(--c-hoja-2);box-shadow:inset 0 0 0 1px var(--c-linea-suave)}}
 .toc a.done{color:var(--c-tinta-2)}
-.toc a.done::after{content:"✓";color:var(--c-ok);font-weight:700}
+.toc a.done::after{content:"";flex:none;width:1em;height:1em;background:var(--c-ok);-webkit-mask:var(--ico-check) center/contain no-repeat;mask:var(--ico-check) center/contain no-repeat}
 
 /* bloques: filete de cuaderno, número en mono y título en Fraunces */
 .blk{display:flex;flex-direction:column;gap:var(--e-4);margin:var(--e-4) 0 0;scroll-margin-top:var(--e-5)}
@@ -138,7 +138,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 </head>
 <body>
 <main>
-<a class="back noprint" id="back" href="../../app/#/unidad/bio3" hidden>← Volver a la unidad</a>
+<a class="back noprint" id="back" href="../../app/#/unidad/bio3" hidden><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-volver"/></svg>Volver a la unidad</a>
 
 <header class="top"><div class="top-barra"><a class="mc-back" href="../../app/#/unidad/bio3"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-volver"/></svg>Volver a la unidad</a><a class="top-marca" href="../../app/#/hoy" aria-label="Enfoque: ir a Hoy"><img class="logo-papel" src="../../assets/enfoque/logo.svg" width="120" height="32" alt=""><img class="logo-noche" src="../../assets/enfoque/logo-noche.svg" width="120" height="32" alt=""></a></div>
 <div class="porta"><div class="porta-etq" aria-hidden="true"><span class="porta-cod">BIO 3</span><span class="porta-diap">Tema 4 · 3er examen</span></div><div class="porta-muestra">
@@ -241,7 +241,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 14)</b>Enlace fosfodiéster: une los nucleótidos de la cadena en sentido <b>5' → 3'</b>.</div>
 <div class="p tip"><b><i hidden>🧠 </i>Truco</b>Fosfo-<b>DI</b>-éster: el fosfato hace <b>dos</b> uniones, una con cada azúcar que tiene al lado.</div>
 </article>
-<button class="donebtn" type="button" data-b="b1" aria-pressed="false">✓ Bloque 1 entendido</button>
+<button class="donebtn" type="button" data-b="b1" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>Bloque 1 entendido</button>
 </section>
 
 <!-- ============ BLOQUE 2 ============ -->
@@ -274,7 +274,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 <div class="p lab"><b><i hidden>🔬 </i>En el laboratorio: así funciona la PCR</b><ol><li><b>94–95 °C</b>: se separan las hebras (desnaturalización).</li><li><b>~50–65 °C</b>: los primers se pegan a su secuencia (hibridación).</li><li><b>72 °C</b>: la Taq polimerasa copia la cadena. Es una ADN polimerasa de una bacteria de aguas termales, por eso aguanta el calor.</li></ol><p>Se repite unas 30 veces, y cada ciclo duplica la cantidad: al final hay millones de copias del trozo que te interesa.</p></div>
 <details class="chk"><summary>¿Por qué un ADN rico en C-G necesita más temperatura para separarse que uno rico en A-T?</summary><div>Porque <b>C-G se une con 3 puentes de H y A-T solo con 2</b>. Más puentes significa una unión más fuerte, así que hace falta más energía (más calor) para romperla.</div></details>
 </article>
-<button class="donebtn" type="button" data-b="b2" aria-pressed="false">✓ Bloque 2 entendido</button>
+<button class="donebtn" type="button" data-b="b2" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>Bloque 2 entendido</button>
 </section>
 
 <!-- ============ BLOQUE 3 ============ -->
@@ -317,7 +317,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 <div class="p lab"><b><i hidden>🔬 </i>En el laboratorio</b>Cuando se diseña una PCR se necesitan dos primers: uno se pega a una hebra y el otro a la otra, y los dos se escriben en sentido 5'→3'. Si no tienes clara la idea de "antiparalelas", no entiendes por qué hacen falta dos.</div>
 <details class="chk"><summary>Si una vuelta tiene 10 nucleótidos, ¿cuántas vueltas da un trozo de 100 pares de bases?</summary><div>10 vueltas (100 ÷ 10). Es una cuenta sencilla que puede caer en un ejercicio.</div></details>
 </article>
-<button class="donebtn" type="button" data-b="b3" aria-pressed="false">✓ Bloque 3 entendido</button>
+<button class="donebtn" type="button" data-b="b3" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>Bloque 3 entendido</button>
 </section>
 
 <!-- ============ BLOQUE 4 ============ -->
@@ -358,7 +358,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 <div class="p why"><b><i hidden>❓ </i>¿Por qué la eucromatina se replica primero?</b>Porque está <b>abierta</b> y la maquinaria llega a ella fácilmente. La heterocromatina primero hay que desempaquetarla, y eso tarda más.</div>
 <div class="p lab"><b><i hidden>🔬 </i>En el laboratorio</b>En el núcleo se ven zonas claras (eucromatina) y zonas oscuras (heterocromatina). Una célula muy activa tiene el núcleo más claro. Algunos tumores tienen un patrón típico: en los tumores neuroendocrinos se describe la cromatina "en sal y pimienta".</div>
 </article>
-<button class="donebtn" type="button" data-b="b4" aria-pressed="false">✓ Bloque 4 entendido</button>
+<button class="donebtn" type="button" data-b="b4" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>Bloque 4 entendido</button>
 </section>
 
 <!-- ============ BLOQUE 5 ============ -->
@@ -393,7 +393,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 <div class="p why"><b><i hidden>❓ </i>¿Por qué una bacteria no tiene cromatina?</b>Porque la cromatina es el ADN unido a histonas, y las bacterias no tienen histonas. Su ADN es pequeño y no necesita tanto empaquetamiento. Y no tiene núcleo, así que su ADN flota en el citoplasma.</div>
 <div class="p lab"><b><i hidden>🔬 </i>En el laboratorio</b><ul><li>Los plásmidos suelen llevar <b>genes de resistencia a antibióticos</b>, y las bacterias se los pasan entre ellas. Así aparecen las bacterias multirresistentes en los hospitales.</li><li>En biotecnología se meten genes humanos en plásmidos para que las bacterias fabriquen proteínas. Así se produce, por ejemplo, la insulina.</li></ul></div>
 </article>
-<button class="donebtn" type="button" data-b="b5" aria-pressed="false">✓ Bloque 5 entendido</button>
+<button class="donebtn" type="button" data-b="b5" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>Bloque 5 entendido</button>
 </section>
 
 <!-- ============ BLOQUE 6 ============ -->
@@ -415,7 +415,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 <div class="p why"><b><i hidden>❓ </i>¿Por qué en el ARN vale la pareja G-U, que en el ADN no existe?</b>En el ADN, dos hebras enteras tienen que encajar a la perfección a lo largo de toda la molécula. En el ARN, una sola cadena se dobla sobre sí misma, y un pliegue <b>admite parejas imperfectas</b>. Y en el ARN eso importa poco, porque lo que cuenta es la <b>forma</b>: la forma es lo que le permite hacer su trabajo, igual que la forma de una llave es lo que le permite abrir una cerradura.</div>
 <details class="chk"><summary>En una pregunta tipo test, ¿es verdad que "en el ARN las bases siempre se emparejan A-U y C-G"?</summary><div><b>Falso.</b> La profe marca en rojo que también se forma <b>G-U</b>. Las bases del ARN "no siempre serán complementarias".</div></details>
 </article>
-<button class="donebtn" type="button" data-b="b6" aria-pressed="false">✓ Bloque 6 entendido</button>
+<button class="donebtn" type="button" data-b="b6" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>Bloque 6 entendido</button>
 </section>
 
 <!-- ============ BLOQUE 7 ============ -->
@@ -446,7 +446,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 <div class="p lab"><b><i hidden>🔬 </i>En el laboratorio y en la clínica</b>Los números 60 y 40 se miden en unidades "S" (Svedberg), que indican lo rápido que cae la pieza al centrifugarla. Por eso no se suman: el ribosoma humano completo es 80S, no 100S. Los ribosomas de las bacterias son distintos (70S). Muchos antibióticos (tetraciclinas, aminoglucósidos, macrólidos) <b>bloquean el ribosoma bacteriano sin tocar el humano</b>: por eso matan a la bacteria y no a ti.</div>
 <details class="chk"><summary>¿Qué subunidad tiene más ARNr y cuánto exactamente?</summary><div>La <b>60</b>: 3 ARNr y 49 proteínas. La 40 tiene 1 ARNr y 33 proteínas.</div></details>
 </article>
-<button class="donebtn" type="button" data-b="b7" aria-pressed="false">✓ Bloque 7 entendido</button>
+<button class="donebtn" type="button" data-b="b7" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>Bloque 7 entendido</button>
 </section>
 
 <!-- ============ BLOQUE 8 ============ -->
@@ -488,7 +488,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 <div class="p tip"><b><i hidden>🧠 </i>Pista de examen (diap. 68)</b><b>La hebra nueva que va en el mismo sentido que la helicasa es la continua. La que va en sentido contrario es la retardada.</b></div>
 <details class="chk"><summary>¿Por qué la hebra retardada necesita muchos primers y la conductora solo uno?</summary><div>Porque la conductora se fabrica de corrido desde el origen: basta con un punto de arranque. La retardada se fabrica a trozos, y <b>cada fragmento de Okazaki necesita su propio punto de arranque</b>, es decir, su propio primer.</div></details>
 </article>
-<button class="donebtn" type="button" data-b="b8" aria-pressed="false">✓ Bloque 8 entendido</button>
+<button class="donebtn" type="button" data-b="b8" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>Bloque 8 entendido</button>
 </section>
 
 <!-- ============ BLOQUE 9 ============ -->
@@ -541,7 +541,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 <div class="p tip"><b><i hidden>🧠 </i>Truco: el orden de aparición</b>"<b>H</b>oy <b>S</b>e <b>T</b>rabaja: <b>P</b>rimero <b>3</b>, luego <b>1</b> y <b>L</b>isto". Es decir: Helicasa, SSB, Topoisomerasa, Primasa, pol III, pol I, Ligasa.</div>
 <details class="chk"><summary>Pregunta trampa: ¿qué ADN polimerasa quita los primers, la I o la III?</summary><div>La <b>I</b>. La III es la que construye las hebras. Para no liarte: la III llega antes porque es "la grande", la que hace casi todo el trabajo, y la I es la que "corrige" al final.</div></details>
 </article>
-<button class="donebtn" type="button" data-b="b9" aria-pressed="false">✓ Bloque 9 entendido</button>
+<button class="donebtn" type="button" data-b="b9" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>Bloque 9 entendido</button>
 </section>
 
 <!-- ============ BLOQUE 10 ============ -->
@@ -564,7 +564,7 @@ th{background:var(--c-hoja-2);font-weight:700}
 <div class="p lab"><b><i hidden>🔬 </i>En la clínica</b>Cuando los telómeros se acortan demasiado, la célula deja de dividirse: es parte del envejecimiento celular. Muchas células tumorales activan una enzima, la <b>telomerasa</b>, que vuelve a alargar los telómeros, y así se pueden dividir sin límite. Esto enlaza con el Tema 2 (cultivos): las líneas celulares continuas como las HeLa se dividen indefinidamente por esto mismo.</div>
 <details class="chk"><summary>¿Por qué el ADN de una bacteria no pierde telómeros?</summary><div>Porque es <b>circular</b>: no tiene extremos, y por tanto no le queda ningún "último primer" sin rellenar.</div></details>
 </article>
-<button class="donebtn" type="button" data-b="b10" aria-pressed="false">✓ Bloque 10 entendido</button>
+<button class="donebtn" type="button" data-b="b10" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>Bloque 10 entendido</button>
 </section>
 
 <!-- ============ BLOQUE 11 ============ -->
@@ -613,7 +613,7 @@ ARNm        5' AUG AAA UUU 3'</div>El ARNm es igual que la codificante, cambiand
 <div class="p why"><b><i hidden>❓ </i>¿Por qué en las bacterias la traducción empieza enseguida?</b>Porque <b>no hay una membrana nuclear</b> que separe el ADN de los ribosomas: todo está en el mismo citoplasma. Los ribosomas se enganchan al ARNm incluso antes de que termine de fabricarse. En nuestras células, el ARN primero tiene que madurar y salir del núcleo.</div>
 <div class="p tip"><b><i hidden>🧠 </i>Truco</b><b>P</b>romotor = <b>P</b>rincipio. <b>T</b>erminador = <b>T</b>érmino.</div>
 </article>
-<button class="donebtn" type="button" data-b="b11" aria-pressed="false">✓ Bloque 11 entendido</button>
+<button class="donebtn" type="button" data-b="b11" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>Bloque 11 entendido</button>
 </section>
 
 <!-- ============ BLOQUE 12 ============ -->
@@ -653,7 +653,7 @@ ARNm        5' AUG AAA UUU 3'</div>El ARNm es igual que la codificante, cambiand
 <div class="p und"><b><i hidden>💡 </i>Para entenderlo</b>Con las mismas fotos de un viaje puedes montar dos álbumes distintos, eligiendo unas u otras. El gen son las fotos; cada ARNm es un álbum.</div>
 <div class="p why"><b><i hidden>❓ </i>¿Por qué esto es tan útil?</b>Porque con unos 20.000–25.000 genes fabricamos muchísimas más proteínas distintas. Es una forma de <b>ahorrar ADN</b>.</div>
 </article>
-<button class="donebtn" type="button" data-b="b12" aria-pressed="false">✓ Bloque 12 entendido</button>
+<button class="donebtn" type="button" data-b="b12" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>Bloque 12 entendido</button>
 </section>
 
 <!-- ============ BLOQUE 13 ============ -->
@@ -695,7 +695,7 @@ ARNm        5' AUG AAA UUU 3'</div>El ARNm es igual que la codificante, cambiand
 <div class="p why"><b><i hidden>❓ </i>¿Por qué los STOP no dan ningún aminoácido?</b>Porque son <b>señales</b>, no palabras: equivalen al punto final de la frase. No existe ningún ARNt que los reconozca, y por eso el ribosoma se detiene ahí (lo verás en la terminación).</div>
 <div class="p tip"><b><i hidden>🧠 </i>Truco para los STOP</b>"<b>U</b> <b>A</b>re <b>A</b>way, <b>U</b> <b>A</b>re <b>G</b>one, <b>U</b> <b>G</b>o <b>A</b>way" → UAA, UAG, UGA. Los tres empiezan por U.</div>
 </article>
-<button class="donebtn" type="button" data-b="b13" aria-pressed="false">✓ Bloque 13 entendido</button>
+<button class="donebtn" type="button" data-b="b13" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>Bloque 13 entendido</button>
 </section>
 
 <!-- ============ BLOQUE 14 ============ -->
@@ -740,7 +740,7 @@ ARNm        5' AUG AAA UUU 3'</div>El ARNm es igual que la codificante, cambiand
 <details class="chk"><summary>Traduce: 5' AUG AAG UUU GGC UAA 3'</summary><div><div class="seq">AUG  AAG  UUU  GGC  UAA
 Met  Lys  Phe  Gly  STOP</div>Es la proteína "normal" (wild type) del ejemplo de la profe en las mutaciones (diap. 108–109). Te servirá en el Bloque 15.</div></details>
 </article>
-<button class="donebtn" type="button" data-b="b14" aria-pressed="false">✓ Bloque 14 entendido</button>
+<button class="donebtn" type="button" data-b="b14" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>Bloque 14 entendido</button>
 </section>
 
 <!-- ============ BLOQUE 15 ============ -->
@@ -787,7 +787,7 @@ Inserción XXX: SOL XXX MAR SAL PAN ← una palabra de más, el resto bien</div>
 <div class="p def"><b><i hidden>📌 </i>Definición formal (diap. 110)</b>Estas mutaciones afectarán más o menos a la proteína que se forma a partir del ARNm según <b>qué aminoácido afecten</b>, es decir, según el <b>papel que tenga ese aminoácido en la estructura y la función</b> de la proteína.</div>
 <div class="p und"><b><i hidden>💡 </i>Para entenderlo</b>En una llave, si rayas el mango no pasa nada, pero si cambias un diente, ya no abre. En una proteína pasa igual: hay aminoácidos que son "dientes" (los de la zona activa) y otros que son "mango".</div>
 </article>
-<button class="donebtn" type="button" data-b="b15" aria-pressed="false">✓ Bloque 15 entendido</button>
+<button class="donebtn" type="button" data-b="b15" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>Bloque 15 entendido</button>
 </section>
 
 <!-- ============ BLOQUE 16 · ACTIVIDADES ============ -->
@@ -836,7 +836,7 @@ Inserción XXX: SOL XXX MAR SAL PAN ← una palabra de más, el resto bien</div>
 <div class="p tip"><b><i hidden>🧠 </i>La regla que lo resuelve todo (diap. 68)</b><b>La hebra nueva que crece en el mismo sentido que su helicasa es la continua.</b> Por eso cada hebra molde da una hebra continua en un lado del origen y una retardada en el otro.</div>
 <details class="chk"><summary>¿Cuántas hebras conductoras y cuántas retardadas hay en total en una burbuja de replicación?</summary><div><b>2 conductoras y 2 retardadas</b>: una de cada en cada horquilla.</div></details>
 </article>
-<button class="donebtn" type="button" data-b="b16" aria-pressed="false">✓ Actividades repasadas</button>
+<button class="donebtn" type="button" data-b="b16" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>Actividades repasadas</button>
 </section>
 
 <!-- ============ BLOQUE 17 · PREGUNTAS LLAVE ============ -->
@@ -873,7 +873,7 @@ Inserción XXX: SOL XXX MAR SAL PAN ← una palabra de más, el resto bien</div>
 <h3><i hidden>🔑 </i>6 · Tipos de mutaciones génicas</h3>
 <div class="p def"><b>Respuesta modelo</b>Hay inserciones, deleciones y sustituciones. Las inserciones y las deleciones cambian el marco de lectura, salvo que sean de 3 nucleótidos o un múltiplo de 3; en ese caso solo se ganan o se pierden aminoácidos. Las sustituciones en un exón pueden ser: <b>silenciosas</b> (el mismo aminoácido, la proteína no cambia), <b>erróneas</b> (otro aminoácido, la proteína cambia) o <b>sin sentido</b> (aparece un STOP y la proteína se acorta).</div>
 </article>
-<button class="donebtn" type="button" data-b="b17" aria-pressed="false">✓ Preguntas llave dominadas</button>
+<button class="donebtn" type="button" data-b="b17" aria-pressed="false"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>Preguntas llave dominadas</button>
 </section>
 
 <!-- ============ TRAMPAS ============ -->
@@ -998,8 +998,8 @@ Inserción XXX: SOL XXX MAR SAL PAN ← una palabra de más, el resto bien</div>
   var toc=document.getElementById("toc");
   function renderToc(){toc.innerHTML=blks.map(function(s){var n=s.querySelector(".n");var dp=n?n.textContent.replace(/^[^·]*·\s*/,"").replace(/diap\. /g,"diap.\u00a0").replace(/[–-]/g,"\u2011"):"";return '<li><a href="#'+s.id+'" class="'+(st[s.id]?"done":"")+'">'+s.dataset.t+' <span>'+dp+'</span></a></li>'}).join("")}
   document.querySelectorAll(".donebtn").forEach(function(btn){
-    var id=btn.dataset.b;function ui(){btn.setAttribute("aria-pressed",st[id]?"true":"false");btn.textContent=(st[id]?"✓ Entendido · pulsa para desmarcar":btn.dataset.l)}
-    btn.dataset.l=btn.textContent;ui();
+    var id=btn.dataset.b;function ui(){btn.setAttribute("aria-pressed",st[id]?"true":"false");btn.innerHTML=(st[id]?'<svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>Entendido · pulsa para desmarcar':btn.dataset.l)}
+    btn.dataset.l=btn.innerHTML;ui();
     btn.addEventListener("click",function(){st[id]=!st[id];save();ui();renderToc();renderPlan()});
   });
   var sel=document.getElementById("dias"),out=document.getElementById("planOut");
@@ -1011,7 +1011,7 @@ Inserción XXX: SOL XXX MAR SAL PAN ← una palabra de más, el resto bien</div>
     if(d===1){days=[{t:"Día 1 (único)",items:study.map(function(s){return s.dataset.t}).concat(["Preguntas llave","Trampas"]),rev:true}]}
     else{
       var n=d-1,total=study.reduce(function(a,s){return a+(+s.dataset.w)},0),per=total/n,acc=0,cur=[],groups=[];
-      var lab=function(x){return (st[x.id]?"✓ ":"")+x.dataset.t+" ("+x.querySelector(".n").textContent.replace(/^[^·]*·\s*/,"")+")"};
+      var lab=function(x){return (st[x.id]?'<svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-check"/></svg>':"")+x.dataset.t+" ("+x.querySelector(".n").textContent.replace(/^[^·]*·\s*/,"")+")"};
       study.forEach(function(s,i){
         cur.push(s);acc+=+s.dataset.w;
         var left=study.length-i-1,daysLeft=n-groups.length-1;
