@@ -46,15 +46,8 @@
   };
 })();
 </script>
+<link rel="stylesheet" href="../assets/corte/tokens.css">
 <style>
-/* fuentes autoalojadas (las de assets/fuentes.css, en línea para no bloquear la primera pintura) */
-@font-face{font-family:"Fraunces";src:url("../assets/corte/fuentes/fraunces-var.woff2") format("woff2");font-weight:300 800;font-style:normal;font-display:swap}
-@font-face{font-family:"Fraunces";src:url("../assets/corte/fuentes/fraunces-italic-500.woff2") format("woff2");font-weight:300 800;font-style:italic;font-display:swap}
-@font-face{font-family:"Atkinson Hyperlegible";src:url("../assets/corte/fuentes/atkinson-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Atkinson Hyperlegible";src:url("../assets/corte/fuentes/atkinson-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
-@font-face{font-family:"Atkinson Hyperlegible";src:url("../assets/corte/fuentes/atkinson-400-italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
-@font-face{font-family:"Atkinson Hyperlegible Mono";src:url("../assets/corte/fuentes/atkinson-mono-var.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
-@font-face{font-family:"Caveat";src:url("../assets/corte/fuentes/caveat-600.woff2") format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
 /* =========================================================
    Mi carrera · v4 · el centro en 3D + el cuaderno vivo
    ========================================================= */
@@ -110,7 +103,7 @@ html.ready #boot{display:none}
 .hs .no{font-family:var(--f-head);font-style:italic;font-weight:400;font-size:30px;line-height:1;color:var(--c);letter-spacing:-.02em;text-shadow:0 1px 2px rgba(0,0,0,.9),0 0 16px rgba(0,0,0,.75);font-variant-numeric:lining-nums;transition:transform .3s cubic-bezier(.3,1.5,.5,1)}
 .hs .nm{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;line-height:1.2;padding:6px 10px 6px 9px;background:rgba(11,13,18,.9);border-left:3px solid var(--c);border-radius:0 3px 3px 0;color:#f6f1e7}
 .hs::before{content:"";position:absolute;left:var(--lx,50%);top:100%;width:1px;height:var(--L,38px);background:linear-gradient(var(--c),color-mix(in srgb,var(--c) 40%,#fff));transform-origin:50% 0;transform:translateX(-.5px) scaleY(1);transition:transform .35s cubic-bezier(.6,0,.2,1);box-shadow:0 0 0 .5px rgba(0,0,0,.5)}
-.hs::after{content:"";position:absolute;left:var(--lx,50%);top:calc(100% + var(--L,38px));width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:var(--c);box-shadow:0 0 0 2px rgba(11,13,18,.85),0 0 12px 2px color-mix(in srgb,var(--c) 70%,transparent)}
+.hs::after{content:"";position:absolute;left:var(--lx,50%);top:calc(100% + var(--L,38px));width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:var(--c);box-shadow:0 0 0 2px rgba(11,13,18,.85),var(--sombra-flota)}
 .hs.flip::before{top:auto;bottom:100%;transform-origin:50% 100%}
 .hs.flip::after{top:auto;bottom:calc(100% + var(--L,38px));margin:0 0 -4.5px -4.5px}
 .hs:hover .nm,.hs:focus-visible .nm{background:#0b0d12;color:#fff}
@@ -448,7 +441,7 @@ html.flat #flat{display:block}
 .fwall::after{content:"";position:absolute;left:0;right:0;top:58%;height:8px;background:#7a5a3a}
 .fdoor,.fboard{position:relative;z-index:1;display:block;text-align:left;border:0;padding:0;background:none;color:inherit;min-height:44px}
 .fdoor .leaf{position:relative;display:block;aspect-ratio:1/1.9;border-radius:4px 4px 0 0;background:linear-gradient(90deg,color-mix(in srgb,var(--c) 70%,#000) 0,color-mix(in srgb,var(--c) 55%,#000) 100%);border:6px solid #b9b3a7;border-bottom:0;box-shadow:0 10px 24px -10px rgba(0,0,0,.6);transition:transform .3s}
-.fdoor .win{position:absolute;left:58%;top:12%;width:18%;height:30%;border-radius:2px;background:linear-gradient(180deg,color-mix(in srgb,var(--c) 40%,#fff),var(--c));box-shadow:0 0 18px color-mix(in srgb,var(--c) 70%,transparent);border:2px solid #d8d2c4}
+.fdoor .win{position:absolute;left:58%;top:12%;width:18%;height:30%;border-radius:2px;background:linear-gradient(180deg,color-mix(in srgb,var(--c) 40%,#fff),var(--c));box-shadow:var(--sombra-flota);border:2px solid #d8d2c4}
 .fdoor .plate{position:absolute;left:8%;right:8%;top:50%;padding:6px 6px;background:#fbf7ee;border-radius:4px;border-top:6px solid var(--c);color:var(--ink);font-weight:700;font-size:13px;line-height:1.15;box-shadow:0 2px 4px rgba(0,0,0,.3)}
 .fdoor .knob{position:absolute;right:10%;top:62%;width:10px;height:10px;border-radius:50%;background:#e6dfd1}
 .fdoor:hover .leaf{transform:translateY(-3px)}
@@ -550,8 +543,7 @@ html.flat.in-room .fhall{display:none}
   .card::after{font-size:80px}
 }
 /* pasillo ilustrado (2D): luz de la sala bajo cada puerta y nombre grande */
-.fdoor .leaf::after{content:"";position:absolute;left:-10%;right:-10%;bottom:-16px;height:22px;background:radial-gradient(closest-side,color-mix(in srgb,var(--c) 80%,transparent),transparent);opacity:.75;pointer-events:none;animation:doorglow 3.4s ease-in-out infinite}
-@keyframes doorglow{50%{opacity:.45}}
+.fdoor .leaf::after{content:"";position:absolute;left:-10%;right:-10%;bottom:-16px;height:22px;background:radial-gradient(closest-side,rgba(0,0,0,.35),transparent);pointer-events:none}
 .fdoor .plate{font-size:14px;font-family:var(--f-head);font-weight:600;letter-spacing:-.01em}
 .fdoor .leaf::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(255,255,255,.08),transparent 40%,rgba(0,0,0,.18));pointer-events:none}
 .fwall{background:linear-gradient(180deg,#e3d8c2 0,#d2c3a8 40%,#c4b393 58%,#2f6559 58% 100%);box-shadow:inset 0 -6px 0 #1e2828,inset 0 40px 60px -30px rgba(255,236,200,.6)}
