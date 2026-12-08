@@ -10,7 +10,7 @@ const ICO=n=>'<svg class="ico" aria-hidden="true" focusable="false"><use href=".
   document.documentElement.style.setProperty("--spec",tsapcSpecUrl(folder));
 
   const top=document.querySelector(".top");
-  if(top&&!top.querySelector(".spec")){const parts=(top.querySelector(".eyebrow")?.textContent||"").split("·").map(x=>x.trim()),m=(parts.find(x=>/examen|tema|unidad/i.test(x))||parts[parts.length-1]||"").replace(/ examen$/i,"");
+  if(top&&!top.querySelector(".spec,.portaobjetos")){const parts=(top.querySelector(".eyebrow")?.textContent||"").split("·").map(x=>x.trim()),m=(parts.find(x=>/examen|tema|unidad/i.test(x))||parts[parts.length-1]||"").replace(/ examen$/i,"");
     const d=document.createElement("div");d.className="spec";d.setAttribute("aria-hidden","true");
     const l=document.createElement("div");l.className="spec-l";l.textContent=SHORT[col];const b=document.createElement("b");b.textContent=m;l.appendChild(b);d.appendChild(l);top.prepend(d)}
 

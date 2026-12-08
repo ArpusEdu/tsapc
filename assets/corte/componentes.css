@@ -117,20 +117,42 @@
   .hoja{padding:40px 44px 50px calc(var(--margen-hoja) + 17px)}
 }
 
-/* ---------- etiqueta de portaobjetos (Enfoque): cada unidad y asignatura abre con la suya ----------
-   A la izquierda, la zona esmerilada teñida del color de la asignatura, con el código y el tema en mono,
-   como los portaobjetos de colores con que se clasifican las muestras. Es un objeto: igual de día y de noche. */
-.porta{display:grid;grid-template-columns:minmax(92px,28%) minmax(0,1fr);min-width:0;border-radius:6px;overflow:hidden;background:var(--c-hoja-2);
-  box-shadow:inset 0 0 0 1px color-mix(in oklab,var(--e-vidrio-canto) 70%,transparent),0 14px 26px -18px rgba(0,0,0,.45)}
-.porta-etq{position:relative;display:grid;align-content:space-between;gap:var(--e-2);min-width:0;padding:var(--e-3) var(--e-3) var(--e-3) 14px;color:var(--e-hema-900);background-color:var(--s-tinte);
+/* ---------- portaobjetos (Enfoque): la única cabecera de unidad, en la app, los repasos, los simulacros, los tests y los exámenes ----------
+   A la izquierda, la zona esmerilada teñida de la asignatura (--asig-suave, así sigue al tema) con el código y el tema en mono,
+   como los portaobjetos de colores con que se clasifican las muestras; a la derecha, el título en Fraunces.
+   Por debajo de 421 px la etiqueta pasa a ser la banda de arriba, salvo .lateral (las tarjetas de asignatura). */
+.portaobjetos{display:grid;grid-template-columns:minmax(92px,28%) minmax(0,1fr);width:100%;min-width:0;border-radius:6px;overflow:hidden;background:var(--c-hoja-2);color:var(--c-tinta);
+  box-shadow:inset 0 0 0 1px var(--c-linea-suave),0 14px 26px -18px rgba(0,0,0,.45)}
+.porta-etq{position:relative;display:grid;align-content:space-between;gap:var(--e-2);min-width:0;min-height:116px;padding:var(--e-3) var(--e-3) var(--e-3) 14px;color:var(--c-tinta);background-color:var(--asig-suave);
   background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2790%27 height=%2790%27%3E%3Cfilter id=%27g%27%3E%3CfeTurbulence type=%27fractalNoise%27 baseFrequency=%271.1%27 numOctaves=%272%27 stitchTiles=%27stitch%27/%3E%3CfeColorMatrix values=%270 0 0 0 0.1 0 0 0 0 0.1 0 0 0 0 0.2 0 0 0 .09 0%27/%3E%3C/filter%3E%3Crect width=%2790%27 height=%2790%27 filter=%27url(%23g)%27/%3E%3C/svg%3E")}
-.porta-etq::after{content:"";position:absolute;top:0;bottom:0;right:0;width:1px;background:color-mix(in srgb,var(--e-hema-900) 22%,transparent)}
-.porta-cod{font:700 var(--t-base)/1.1 var(--f-mono);letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.porta-etq::after{content:"";position:absolute;top:0;bottom:0;right:0;width:1px;background:var(--c-linea-suave)}
+.porta-cod{font:700 var(--t-base)/1.1 var(--f-mono);letter-spacing:.02em;overflow-wrap:anywhere}
 .porta-diap{font:500 var(--t-min)/1.25 var(--f-mono);letter-spacing:.02em;overflow-wrap:anywhere}
-.porta-muestra{display:grid;align-content:center;gap:var(--e-1);min-width:0;padding:var(--e-4) var(--e-4) var(--e-4) var(--e-5)}
-.porta-muestra h1,.porta-muestra h2,.porta-muestra h3{margin:0}
+.porta-muestra{display:grid;align-content:center;gap:var(--e-2);min-width:0;padding:var(--e-4) var(--e-4) var(--e-4) var(--e-5)}
+.porta-muestra h1,.porta-muestra h2,.porta-muestra h3{margin:0;color:var(--c-tinta);overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
+.porta-muestra h1{font-size:clamp(1.65rem,1.1rem + 2.6vw,2.6rem);line-height:1.06;letter-spacing:var(--tr-display)}
 .porta-muestra p{margin:0;color:var(--c-tinta-2);font-size:var(--t-sm)}
-@supports not (color:color-mix(in srgb,red 50%,transparent)){ .porta{box-shadow:inset 0 0 0 1px var(--e-vidrio-canto)} .porta-etq::after{background:rgba(27,24,64,.22)} }
+.porta-muestra p b,.porta-muestra p strong{color:var(--c-tinta)}
+@media (max-width:420px){
+  .portaobjetos:not(.lateral){grid-template-columns:minmax(0,1fr)}
+  .portaobjetos:not(.lateral) .porta-etq{min-height:0;grid-auto-flow:column;justify-content:space-between;align-items:baseline;padding:var(--e-2) var(--e-3)}
+  .portaobjetos:not(.lateral) .porta-etq::after{top:auto;left:0;width:auto;height:1px}
+  .portaobjetos:not(.lateral) .porta-diap{text-align:right}
+  .portaobjetos:not(.lateral) .porta-muestra{padding:var(--e-3) var(--e-4) var(--e-4)}
+}
+
+/* ---------- cabecera de una página suelta (repasos, simulacros, tests, exámenes): volver a la app y el logo ---------- */
+.top-barra{display:flex;align-items:center;justify-content:space-between;gap:var(--e-3);min-width:0}
+.mc-back{display:inline-flex;align-items:center;gap:6px;min-height:var(--toque);padding:0 var(--e-3) 0 var(--e-1);margin-left:calc(-1 * var(--e-1));border-radius:var(--r-2);
+  color:var(--c-tinta);font:700 var(--t-sm)/1.3 var(--f-texto);text-decoration:none}
+.mc-back .ico{width:1.2em;height:1.2em}
+@media (hover:hover){ .mc-back:hover{text-decoration:underline;text-underline-offset:.22em} }
+.top-marca{display:inline-flex;align-items:center;min-height:var(--toque);padding:4px 0 4px 6px;border-radius:var(--r-2)}
+.top-marca img{width:104px;height:auto;display:block}
+.logo-noche{display:none}
+:root[data-theme="noche"] .logo-papel{display:none}
+:root[data-theme="noche"] .logo-noche{display:block}
+@media (prefers-color-scheme:dark){ :root:not([data-theme="papel"]) .logo-papel{display:none} :root:not([data-theme="papel"]) .logo-noche{display:block} }
 
 /* ---------- tarjeta y lista de bloques ---------- */
 .tarjeta{position:relative;min-width:0;padding:var(--e-4) var(--e-4) 18px;background:var(--c-tarjeta);border:1.5px solid var(--c-linea);border-radius:var(--r-mano);color:var(--c-tinta)}

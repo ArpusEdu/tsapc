@@ -692,24 +692,17 @@ html.ss-foco .marca-cab{display:none}
 
 /* cabecera de unidad y de asignatura: su etiqueta de portaobjetos */
 .cab-porta{display:grid;gap:var(--e-3);justify-items:start}
-.cab-porta .porta{width:100%;max-width:720px}
-.cab-porta h1{font-size:clamp(28px,6.4vw,52px);line-height:1.05;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
-.cab-porta .porta-muestra{padding-block:var(--e-4)}
-.cab-porta .porta-etq{min-height:116px}
+.cab-porta .portaobjetos{max-width:720px}
+.cab-porta h1{font-size:clamp(28px,6.4vw,52px);line-height:1.05}
 .cab-porta .insignia{margin-top:var(--e-1)}
-@media (max-width:420px){
-  .cab-porta .porta{grid-template-columns:minmax(0,1fr)}
-  .cab-porta .porta-etq{min-height:0;grid-auto-flow:column;justify-content:space-between;align-items:baseline;padding:var(--e-2) var(--e-3)}
-  .cab-porta .porta-etq::after{top:auto;left:0;width:auto;height:1px}
-  .cab-porta .porta-muestra{padding:var(--e-3) var(--e-4) var(--e-4)}
-}
 
 /* asignaturas: cada una, su portaobjetos */
 .asignaturas{grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:var(--e-4)}
-.asig-tarjeta.porta{display:grid;grid-template-columns:88px minmax(0,1fr);align-items:stretch;min-height:104px;color:var(--c-tinta);text-decoration:none;transform:none;transition:transform var(--d-rapida) var(--ease-salida),box-shadow var(--d-rapida) ease}
+.asig-tarjeta.portaobjetos{display:grid;grid-template-columns:88px minmax(0,1fr);align-items:stretch;min-height:104px;color:var(--c-tinta);text-decoration:none;transform:none;transition:transform var(--d-rapida) var(--ease-salida),box-shadow var(--d-rapida) ease}
+.asig-tarjeta .porta-etq{min-height:0}
 .asig-tarjeta .porta-muestra{padding:var(--e-3) var(--e-4);justify-items:start}
-@media (hover:hover){ .asig-tarjeta.porta:hover{transform:translateY(-2px)} .asig-tarjeta.porta:hover .asig-nombre-g{text-decoration:underline;text-decoration-color:var(--asig);text-underline-offset:.18em} }
-.asig-tarjeta.porta:active{transform:scale(.985)}
+@media (hover:hover){ .asig-tarjeta.portaobjetos:hover{transform:translateY(-2px)} .asig-tarjeta.portaobjetos:hover .asig-nombre-g{text-decoration:underline;text-decoration-color:var(--asig);text-underline-offset:.18em} }
+.asig-tarjeta.portaobjetos:active{transform:scale(.985)}
 .asig-tarjeta .pronto-txt{color:var(--c-tinta-2);font-weight:400;font-style:italic}
 
 /* estados vacíos en una línea */

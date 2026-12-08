@@ -1,13 +1,19 @@
-/* Cabecera con el dibujo de la unidad y progreso de lectura en simulacros, exámenes y tests. No toca preguntas, respuestas ni resultados guardados. */
+/* Cabecera con el portaobjetos de la unidad y progreso de lectura en simulacros, exámenes y tests. No toca preguntas, respuestas ni resultados guardados. */
 (function(){
   const path=location.pathname.split("/").filter(Boolean),unit=document.documentElement.dataset.unit||path[path.length-2]||"";
-  const SHORT={fisio1:"Fisio",fisio2:"Fisio",fisio3:"Fisio",bio1:"Bio",bio2:"Bio",bio3:"Bio",gest1:"Gestión",gest2:"Gestión",ingles1:"Inglés",ipe2:"IPE","ipe-tema5":"IPE",lab1:"Lab",lab2:"Lab"};
-  document.documentElement.style.setProperty("--spec",tsapcSpecUrl(unit));
+  /* el código de la unidad, como en app/datos.js (el portaobjetos dice lo mismo en la app, el repaso y aquí) */
+  const COD={fisio1:"Fisio 1",fisio2:"Fisio 2",fisio3:"Fisio 3",bio1:"Bio 1",bio2:"Bio 2",bio3:"Bio 3",gest1:"Gest 1",gest2:"Gest 2",ingles1:"Inglés 1",ipe2:"IPE · Tema 3","ipe-tema5":"IPE · Tema 5",lab1:"Lab 1",lab2:"Lab 2"};
+  const ordinal=t=>t.replace(/(\d)er\b/g,"$1.er").replace(/(\d)º/g,"$1.º");
   const h1=document.querySelector(".wrap h1,h1"),top=h1&&h1.parentElement;
   if(top&&top!==document.body&&!top.classList.contains("wrap")){top.classList.add("top");
-    const eb=top.querySelector(".eyebrow,.school"),hit=(eb?.textContent||"").match(/\d+\S*\s+examen|tema\s+\d+|unidad\s+\d+|units?\s+[\d–-]+/i),m=hit?hit[0]:"";
-    const d=document.createElement("div");d.className="spec";d.setAttribute("aria-hidden","true");
-    const l=document.createElement("div");l.className="spec-l";l.textContent=SHORT[unit]||"";if(m){const b=document.createElement("b");b.textContent=m;l.appendChild(b)}d.appendChild(l);top.prepend(d)}
+    const eb=top.querySelector(".eyebrow,.school"),hit=(eb?.textContent||"").match(/\d+\S*\s+examen|tema\s+\d+|unidad\s+\d+|units?\s+[\d–-]+/i),m=hit?ordinal(hit[0]):"";
+    /* el portaobjetos (assets/corte/componentes.css): etiqueta con código y tema, y el título a la derecha */
+    const po=document.createElement("div");po.className="portaobjetos";
+    const etq=document.createElement("div");etq.className="porta-etq";etq.setAttribute("aria-hidden","true");
+    const cod=document.createElement("span");cod.className="porta-cod";cod.textContent=(COD[unit]||"").toUpperCase();etq.appendChild(cod);
+    if(m){const d=document.createElement("span");d.className="porta-diap";d.textContent=m;etq.appendChild(d)}
+    const mu=document.createElement("div");mu.className="porta-muestra";
+    h1.before(po);po.append(etq,mu);mu.appendChild(h1)}
   const bar=document.createElement("div");bar.id="readbar";bar.setAttribute("aria-hidden","true");document.body.appendChild(bar);
   let tick=false;const upd=()=>{tick=false;const h=document.documentElement.scrollHeight-innerHeight;bar.style.setProperty("--p",h>0?Math.min(1,scrollY/h):0)};
   addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});addEventListener("resize",upd);upd();

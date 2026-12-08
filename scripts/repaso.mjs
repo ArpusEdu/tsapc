@@ -90,11 +90,11 @@ cambia(/<a class="dt big" href="[^"]*">/, '<a class="dt big" href="' + VOLVER + 
 cambia(/<title>[^<]*<\/title>/, "<title>" + esc(D.titulo) + "</title>", "title");
 const leyenda = D.leyenda != null ? D.leyenda : [1, 2, 3].filter((lv) => cuenta(lv)).map((lv) => '<span class="tag lv' + lv + '">' + TAG[lv] + " · " + cuenta(lv) + "</span>").join("");
 /* cabecera como la de la unidad en la app: volver y logo arriba (en el HTML, para que nada salte al cargar);
-   el portaobjetos con el código y el tema en el color de la asignatura (.spec: repaso.js ya no lo inserta) */
-const diap = (() => { const t = String(APP.tema || "").split(" · ")[0]; return t && t !== APP.examen && t.length <= 14 ? t + " · " + APP.examen : APP.examen; })();
+   el portaobjetos (assets/corte/componentes.css) con el código y el tema en el color de la asignatura */
+const diap = (() => { const t = String(APP.tema || "").split(" · ")[0]; return t && t !== APP.examen && t.length <= 14 ? t + " · " + APP.examen : APP.examen; })().replace(/(\d)er\b/g, "$1.er").replace(/(\d)º/g, "$1.º");
 cambia(/<header class="top">[\s\S]*?<\/header><details class="how">/, () => '<header class="top"><div class="top-barra"><a class="mc-back" href="' + VOLVER + '">' + ICO("volver") + "Volver a la unidad</a>" +
   '<a class="top-marca" href="../../app/#/hoy" aria-label="Enfoque: ir a Hoy"><img class="logo-papel" src="../../assets/enfoque/logo.svg" width="120" height="32" alt=""><img class="logo-noche" src="../../assets/enfoque/logo-noche.svg" width="120" height="32" alt=""></a></div>\n' +
-  '<div class="spec porta"><div class="porta-etq" aria-hidden="true"><span class="porta-cod">' + esc(APP.codigo.toUpperCase()) + '</span><span class="porta-diap">' + esc(diap) + '</span></div><div class="porta-muestra">' +
+  '<div class="portaobjetos"><div class="porta-etq" aria-hidden="true"><span class="porta-cod">' + esc(APP.codigo.toUpperCase()) + '</span><span class="porta-diap">' + esc(diap) + '</span></div><div class="porta-muestra">' +
   '<p class="eyebrow">' + H(D, "eyebrow") + "</p>\n<h1>" + H(D, "h1") + '</h1>\n<p class="sub">' + H(D, "sub") + '</p></div></div>\n<div class="legend">' + leyenda + '</div></header><details class="how">', "cabecera");
 if (D.como != null) cambia(/<details class="how">[\s\S]*?<\/details>/, () => '<details class="how">' + D.como + "</details>", "cómo usar");
 cambia(/(<select id="toc"[^>]*><option value="">Ir a…<\/option>)[\s\S]*?(<\/select>)/, (m, a, b) => a + pintaToc(D, bloques) + b, "índice desplegable");

@@ -80,7 +80,7 @@
   /* fuera de la colección no hay pegatinas: el canal de la asignatura (el símbolo de Enfoque dentro de un anillo de su color, como el anillo de un objetivo) */
   function canal(nombre, s, cls) { return '<span class="canal' + (cls ? " " + cls : "") + '" data-subject="' + esc(s) + '" aria-hidden="true"><i></i></span>'; }
   /* la etiqueta de portaobjetos: zona esmerilada con código y tema; a la derecha, la muestra */
-  function porta(s, cod, diap, muestra, etq) { return '<div class="porta" data-subject="' + esc(s) + '"><div class="porta-etq"' + (etq ? ' aria-label="' + esc(etq) + '"' : ' aria-hidden="true"') + '><span class="porta-cod">' + esc(cod) + '</span><span class="porta-diap">' + esc(diap) + '</span></div><div class="porta-muestra">' + muestra + "</div></div>"; }
+  function porta(s, cod, diap, muestra, etq) { return '<div class="portaobjetos" data-subject="' + esc(s) + '"><div class="porta-etq"' + (etq ? ' aria-label="' + esc(etq) + '"' : ' aria-hidden="true"') + '><span class="porta-cod">' + esc(cod) + '</span><span class="porta-diap">' + esc(diap) + '</span></div><div class="porta-muestra">' + muestra + "</div></div>"; }
   function titulo(html) { return '<h1 id="titulo" tabindex="-1">' + html + "</h1>"; }
   function ruta(items) {
     return '<nav aria-label="Estás en"><ol class="ruta">' + items.map(function (it, i) {
@@ -774,8 +774,8 @@
   function pAsignaturas() {
     var li = D.ORDEN_ASIG.map(function (s, i) {
       var S1 = A[s], u = unidadesDe(s), pf = prof(s);
-      return '<li><a class="porta asig-tarjeta" data-subject="' + s + '" href="#/asignatura/' + s + '">' +
-        '<span class="porta-etq" aria-hidden="true"><span class="porta-cod">' + esc(S1.ab.toUpperCase()) + '</span><span class="porta-diap">1.º curso</span></span>' +
+      return '<li><a class="portaobjetos lateral asig-tarjeta" data-subject="' + s + '" href="#/asignatura/' + s + '">' +
+        '<span class="porta-etq" aria-hidden="true"><span class="porta-cod">' + esc(S1.ab.toUpperCase()) + "</span></span>" +
         '<span class="porta-muestra asig-txt"><span class="asig-nombre-g">' + S1.nombre + "</span>" + (pf ? '<span class="asig-prof">' + esc(pf) + "</span>" : "") +
         (u.length ? '<span class="asig-cuenta"><b class="num">' + u.length + "</b> " + (u.length === 1 ? "unidad" : "unidades") + "</span>" : '<span class="asig-cuenta pronto-txt">Pronto: aún sin unidades</span>') + "</span></a></li>";
     }).join("");
@@ -807,10 +807,12 @@
 
   /* ================= UNIDAD ================= */
   /* lo que se escribe en la zona esmerilada: «Tema 3 · 2º examen» */
+  /* «1er examen» y «2º examen» de los datos, escritos como se abrevian: «1.er», «2.º» */
+  function ordinal(t) { return String(t || "").replace(/(\d)er\b/g, "$1.er").replace(/(\d)º/g, "$1.º"); }
   function diapDe(u) {
     var t = String(u.tema || "").split(" · ")[0], cod = String(u.codigo || "");
-    if (t && cod.indexOf(t) >= 0) return u.examen && cod.indexOf(u.examen) < 0 ? u.examen : "1.º curso";
-    return t && t !== u.examen && t.length <= 14 ? t + " · " + u.examen : u.examen;
+    if (t && cod.indexOf(t) >= 0) return u.examen && cod.indexOf(u.examen) < 0 ? ordinal(u.examen) : "1.º curso";
+    return ordinal(t && t !== u.examen && t.length <= 14 ? t + " · " + u.examen : u.examen);
   }
   /* ---------- preguntas para hacer en clase (app/profe/<u>.json): se marcan como hechas y se apunta la respuesta ---------- */
   var PROFE = {}, PROFE_IDX = null, PROFE_CARGA = {};
