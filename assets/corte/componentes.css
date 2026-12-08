@@ -148,7 +148,7 @@
 .mc-back .ico{width:1.2em;height:1.2em}
 @media (hover:hover){ .mc-back:hover{text-decoration:underline;text-underline-offset:.22em} }
 .top-marca{display:inline-flex;align-items:center;min-height:var(--toque);padding:4px 0 4px 6px;border-radius:var(--r-2)}
-.top-marca img{width:104px;height:auto;display:block}
+.top-marca img{width:104px;height:auto}   /* sin display: lo decide el tema (abajo) */
 .logo-noche{display:none}
 :root[data-theme="noche"] .logo-papel{display:none}
 :root[data-theme="noche"] .logo-noche{display:block}
