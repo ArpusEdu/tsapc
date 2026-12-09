@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-j1es4e8R9HiCYnLJg+jDWQQ5JtvcLiMeq66Cnfz5HWM=' 'sha256-a03GKOOq7HYNwlQfj3cCUvA78wn7cYH3/rCwFYqhtVI=' 'sha256-/D+dryqvKPwn5GHD4s+V0vrWO6m/98qOi6nuXboNYkI=' 'sha256-4zDSC4MPB4zCOVQUBnmyDJaaU38Ved1nHSitEbpmZfA=' 'sha256-zZSW0n73LJURrpdp+FOQRojM69Oc8jnUmr1MgwWJE7w='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://api.open-meteo.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-j1es4e8R9HiCYnLJg+jDWQQ5JtvcLiMeq66Cnfz5HWM=' 'sha256-xAWpSPaPvHnIwuf51xRkqzBAlUpN4JcX+Qvzg5Mbp3M=' 'sha256-/D+dryqvKPwn5GHD4s+V0vrWO6m/98qOi6nuXboNYkI=' 'sha256-4zDSC4MPB4zCOVQUBnmyDJaaU38Ved1nHSitEbpmZfA=' 'sha256-zZSW0n73LJURrpdp+FOQRojM69Oc8jnUmr1MgwWJE7w='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://api.open-meteo.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Centro · Enfoque</title>
@@ -766,6 +766,9 @@ var AG = agendaReal(AGJ) || {
     {id:'ingles-project-1',tipo:'entrega',asig:'ingles',titulo:'Project 1',fecha:'2026-11-05',hora:'23:59',cierre:'2026-11-06T00:00'},
     {id:'ipe-entrega-trabajo',tipo:'entrega',asig:'ipe',titulo:'Entrega del trabajo',fecha:'2026-11-16',hora:null,nota:'Hora por confirmar'},
     {id:'ipe-examen-u1',tipo:'examen',asig:'ipe',titulo:'Examen · Unidad 1',corto:'Examen de Unidad 1',fecha:'2026-11-17',hora:null,provisional:true,nota:'Fecha provisional, puede cambiar. Si da tiempo, entran también los puntos 2 y 3'},
+    {id:'fisio-examen-diciembre',tipo:'examen',asig:'fisio',unidad:'fisio4',titulo:'Examen · Unidad 4 de Fisiopatología',corto:'Examen de Unidad 4 de Fisiopatología',fecha:'2026-12-01',hora:null,nota:'En horario de clase (martes, 16:35). Entra solo la unidad 4.'},
+    {id:'gest-examen-tema3',tipo:'examen',asig:'gest',unidad:'gest3',titulo:'Examen · Tema 3 de Gestión de muestras: la documentación en el laboratorio',corto:'Examen de Tema 3 de Gestión de muestras: la documentación en el laboratorio',fecha:'2026-12-10',hora:null,nota:'En horario de clase. Entra el tema 3.'},
+    {id:'bio-examen-diciembre',tipo:'examen',asig:'bio',unidad:'bio3',unidades:['bio3','bio4'],titulo:'Examen · Temas 4 y 5 de Biología molecular: ácidos nucleicos y su extracción y purificación',corto:'Examen de Temas 4 y 5 de Biología molecular: ácidos nucleicos y su extracción y purificación',fecha:'2026-12-14',hora:null,nota:'En horario de clase (lunes, 18:00). Entran los temas 4 y 5: ácidos nucleicos (Bio 3) y extracción y purificación de ácidos nucleicos (Bio 4).'},
     {id:'ipe-examen-nomina',tipo:'examen',asig:'ipe',unidad:'ipe-tema10',titulo:'Examen · Temas 10 y 11: la relación laboral y el contrato de trabajo',corto:'Examen de Temas 10 y 11: la relación laboral y el contrato de trabajo',fecha:'2026-12-15',hora:null,nota:'En horario de clase. Entran los temas 10 (la relación laboral) y 11 (el contrato de trabajo).'},
     {id:'ipe-examen-seguridad-social',tipo:'examen',asig:'ipe',titulo:'Examen · Seguridad Social',corto:'Examen de Seguridad Social',fecha:'2027-02-02',hora:null,provisional:true,nota:'Fecha provisional, puede cambiar. Si tampoco entraron el 15 de diciembre, los puntos pendientes van aquí'},
     {id:'ingles-speaking',tipo:'oral',asig:'ingles',titulo:'Speaking',fecha:'2026-11-06',hora:null,nota:'En horario de clase'}
