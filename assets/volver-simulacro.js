@@ -1,8 +1,9 @@
 /* Simulacros: «Volver a la unidad» y el logo arriba, el volver flotante, y volver a donde se dejó. */
 document.addEventListener("DOMContentLoaded",function(){var MCU=(location.pathname.replace(/index\.html$/,"").split("/").filter(Boolean).slice(-2)[0]||"");function mk(c){var a=document.createElement("a");a.className=c;a.href="../../app/#/unidad/"+encodeURIComponent(MCU);a.innerHTML='<svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-volver"/></svg>Volver a la unidad';return a}
-var M=document.querySelector("main")||document.body,top=mk("mc-back"),barra=document.createElement("div");barra.className="top-barra";
+/* la barra viene pintada en el HTML (sin saltos al cargar); si una página no la trae, se monta aquí */
+var M=document.querySelector("main")||document.body,top=M.querySelector(".top-barra .mc-back"),barra=null;if(!top){top=mk("mc-back");barra=document.createElement("div");barra.className="top-barra";
 var logo=document.createElement("a");logo.className="top-marca";logo.href="../../app/#/hoy";logo.setAttribute("aria-label","Enfoque: ir a Hoy");logo.innerHTML='<img class="logo-papel" src="../../assets/enfoque/logo.svg" width="120" height="32" alt=""><img class="logo-noche" src="../../assets/enfoque/logo-noche.svg" width="120" height="32" alt="">';
-barra.append(top,logo);M.insertBefore(barra,M.firstChild);
+barra.append(top,logo);M.insertBefore(barra,M.firstChild)}
 var f=mk("mc-back mc-float");f.setAttribute("aria-label","Volver a la unidad en la app");M.appendChild(f);
 /* el flotante se esconde al bajar (no tapa la primera línea) y vuelve al subir; con el foco dentro no se va */
 var ly=scrollY;function u(){var y=scrollY,d=y-ly;if(top.getBoundingClientRect().bottom>=0)f.classList.remove("on");else if(d<-6)f.classList.add("on");else if(d>6&&document.activeElement!==f)f.classList.remove("on");if(Math.abs(d)>6)ly=y}addEventListener("scroll",u,{passive:true});u();});
