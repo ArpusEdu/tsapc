@@ -16,16 +16,16 @@
       "n": 2,
       "diap": "3",
       "tipo": "examen",
-      "pregunta": "¿Qué diferencia hay entre interoceptores y exteroceptores?",
-      "porque": "Receptores internos y externos."
+      "pregunta": "¿Qué diferencia hay entre interoceptores y propioceptores?",
+      "porque": "Vísceras frente a aparato locomotor."
     },
     {
       "id": "p03",
       "n": 3,
       "diap": "4",
       "tipo": "entender",
-      "pregunta": "¿Por qué los receptores del tacto no están en un órgano?",
-      "porque": "Los demás van en órganos de los sentidos."
+      "pregunta": "¿Qué receptores externos no van en un órgano propio?",
+      "porque": "Los del tacto; el resto, en los sentidos."
     },
     {
       "id": "p04",
@@ -89,7 +89,7 @@
       "diap": "12",
       "tipo": "entender",
       "pregunta": "¿Qué pasa con el equilibrio si falla el cerebelo?",
-      "porque": "Integra movimientos y tono muscular."
+      "porque": "Mantiene el tono muscular y el equilibrio."
     },
     {
       "id": "p12",
@@ -120,7 +120,7 @@
       "n": 15,
       "diap": "16",
       "tipo": "examen",
-      "pregunta": "¿Qué es un nervio mixto?",
+      "pregunta": "¿Qué tipos de nervios hay según su dirección?",
       "porque": "Aferentes, eferentes o mixtos."
     },
     {
@@ -185,7 +185,7 @@
       "diap": "25",
       "tipo": "entender",
       "pregunta": "¿Para qué sirven el humor vítreo y el acuoso?",
-      "porque": "Mantienen la forma del ojo."
+      "porque": "Vítreo: forma del ojo; acuoso: nutre y oxigena."
     },
     {
       "id": "p24",
@@ -224,8 +224,8 @@
       "n": 29,
       "diap": "30",
       "tipo": "entender",
-      "pregunta": "¿Por qué un olor tiene que ser volátil para notarlo?",
-      "porque": "Volátil y soluble, según la diapositiva."
+      "pregunta": "¿Qué dos condiciones debe cumplir una sustancia olorosa?",
+      "porque": "Ser volátil y soluble."
     },
     {
       "id": "p29",
@@ -376,8 +376,8 @@
       "n": 49,
       "diap": "50",
       "tipo": "entender",
-      "pregunta": "¿Cómo sabe una hormona a qué órgano ir?",
-      "porque": "Viaja por la sangre hasta su diana."
+      "pregunta": "¿Cómo llega una hormona a su órgano diana?",
+      "porque": "Por la sangre; actúa donde tiene receptor."
     },
     {
       "id": "p48",
@@ -385,7 +385,7 @@
       "diap": "51",
       "tipo": "entender",
       "pregunta": "¿Qué estímulos provocan la secreción de una hormona?",
-      "porque": "Otras hormonas o sustancias."
+      "porque": "Hormonas, sustancias y estímulos externos o internos."
     },
     {
       "id": "p49",
@@ -400,8 +400,8 @@
       "n": 52,
       "diap": "53",
       "tipo": "caso",
-      "pregunta": "¿Qué ejemplo hay de feedback positivo en el cuerpo?",
-      "porque": "El mecanismo que amplifica."
+      "pregunta": "¿Qué hace un feedback positivo con la respuesta?",
+      "porque": "La amplifica; el negativo la limita."
     },
     {
       "id": "p51",

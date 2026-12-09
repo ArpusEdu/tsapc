@@ -56,8 +56,8 @@
       "n": 7,
       "diap": "8",
       "tipo": "laboratorio",
-      "pregunta": "¿Por qué EDTA y no heparina para extraer ADN?",
-      "porque": "El anticoagulante de elección."
+      "pregunta": "¿Qué anticoagulante es el ideal para extraer ADN?",
+      "porque": "EDTA; heparina y citrato también valen."
     },
     {
       "id": "p08",
@@ -169,7 +169,7 @@
       "diap": "22",
       "tipo": "caso",
       "pregunta": "¿Cómo se recogen células de la mucosa oral?",
-      "porque": "Raspado o kits comerciales."
+      "porque": "Raspado con cepillo, enjuague o saliva."
     },
     {
       "id": "p22",
@@ -296,15 +296,15 @@
       "n": 39,
       "diap": "41",
       "tipo": "laboratorio",
-      "pregunta": "¿Por qué se añade sal además del alcohol?",
-      "porque": "Ayuda a que el ADN sedimente."
+      "pregunta": "¿Qué se añade a la fase acuosa para precipitar el ADN?",
+      "porque": "Alcohol y sal: isopropanol o etanol en frío."
     },
     {
       "id": "p38",
       "n": 40,
       "diap": "42",
       "tipo": "laboratorio",
-      "pregunta": "¿Por qué se lava el pellet de ADN con etanol al 70 %?",
+      "pregunta": "¿Por qué se lava el pellet de ADN con etanol al 70-95 %?",
       "porque": "Quita sales y el ADN se queda."
     },
     {
@@ -369,7 +369,7 @@
       "diap": "52",
       "tipo": "entender",
       "pregunta": "¿Por qué la unión al intercambiador es reversible?",
-      "porque": "Depende de la sal del tampón."
+      "porque": "Depende de la molécula, la sal y el pH."
     },
     {
       "id": "p47",
@@ -481,7 +481,7 @@
       "diap": "76",
       "tipo": "laboratorio",
       "pregunta": "¿Qué bandas se ven en un ARN íntegro?",
-      "porque": "ARNr 28S, 18S y 5S."
+      "porque": "ARNr 28S y 18S, y ARNt con ARNr 5S."
     },
     {
       "id": "p61",

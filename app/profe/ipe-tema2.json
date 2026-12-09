@@ -97,7 +97,7 @@
       "diap": "13",
       "tipo": "examen",
       "pregunta": "¿Quién elige a los delegados de prevención?",
-      "porque": "Representan a las personas trabajadoras."
+      "porque": "Los representantes del personal, entre ellos."
     },
     {
       "id": "p13",
@@ -152,8 +152,8 @@
       "n": 19,
       "diap": "20",
       "tipo": "laboratorio",
-      "pregunta": "¿Qué hago con mis cosas si dan la orden de evacuar?",
-      "porque": "Normas de evacuación del plan."
+      "pregunta": "¿Qué define el plan de evacuación?",
+      "porque": "Impedidos, atrapados, heridos y personas ajenas."
     },
     {
       "id": "p20",

@@ -9,7 +9,7 @@
       "diap": "3",
       "tipo": "entender",
       "pregunta": "¿Qué retribuye exactamente el salario?",
-      "porque": "En dinero o en especie, sin discriminación."
+      "porque": "Trabajo efectivo y descansos computables."
     },
     {
       "id": "p02",
@@ -41,7 +41,7 @@
       "diap": "7",
       "tipo": "examen",
       "pregunta": "¿Qué separa las percepciones salariales de las no salariales?",
-      "porque": "Unas cotizan y otras no."
+      "porque": "Unas retribuyen el trabajo y otras no."
     },
     {
       "id": "p06",
@@ -96,8 +96,8 @@
       "n": 12,
       "diap": "14",
       "tipo": "entender",
-      "pregunta": "¿Por qué hay bases mínimas y máximas de cotización?",
-      "porque": "Dependen del grupo profesional."
+      "pregunta": "¿De qué dependen las bases mínima y máxima de cotización?",
+      "porque": "Del grupo profesional del trabajador."
     },
     {
       "id": "p13",
@@ -113,7 +113,7 @@
       "diap": "16",
       "tipo": "examen",
       "pregunta": "¿Qué se suma para la base de contingencias profesionales?",
-      "porque": "La segunda base que hay que calcular."
+      "porque": "Base de comunes más horas extra del mes."
     },
     {
       "id": "p15",

@@ -17,7 +17,7 @@
       "diap": "3",
       "tipo": "entender",
       "pregunta": "¿Por qué la muestra sigue un proceso tan concreto?",
-      "porque": "Evitar pérdidas y errores al paciente."
+      "porque": "Evitar pérdidas y que la información llegue bien."
     },
     {
       "id": "p03",
@@ -89,7 +89,7 @@
       "diap": "12",
       "tipo": "examen",
       "pregunta": "¿Qué apartados tiene un PNT?",
-      "porque": "Título, descripción, fundamento y normas."
+      "porque": "Seis: título, descripción, fundamento, normas y más."
     },
     {
       "id": "p12",
@@ -224,7 +224,7 @@
       "n": 30,
       "diap": "31",
       "tipo": "caso",
-      "pregunta": "¿Puede una empresa pedirme una prueba genética para contratarme?",
+      "pregunta": "¿Puede una empresa negarme trabajo por mis genes?",
       "porque": "Nadie puede discriminarte por tus genes."
     },
     {
@@ -264,8 +264,8 @@
       "n": 35,
       "diap": "36",
       "tipo": "examen",
-      "pregunta": "¿Por qué se redactó el Código de Núremberg?",
-      "porque": "Tras la Segunda Guerra Mundial."
+      "pregunta": "¿Cuándo se redactó el Código de Núremberg y qué recoge?",
+      "porque": "Tras la 2.ª Guerra Mundial; exige consentimiento."
     },
     {
       "id": "p34",
@@ -456,7 +456,7 @@
       "n": 59,
       "diap": "60",
       "tipo": "laboratorio",
-      "pregunta": "¿Qué condiciones de almacenaje debe indicar la etiqueta?",
+      "pregunta": "¿Qué condiciones de almacenaje recoge el registro?",
       "porque": "Frigorífico, congelador o nitrógeno."
     },
     {

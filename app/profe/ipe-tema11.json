@@ -16,8 +16,8 @@
       "n": 3,
       "diap": "3",
       "tipo": "examen",
-      "pregunta": "¿Qué contratos tienen que ir siempre por escrito?",
-      "porque": "Parcial, fijo-discontinuo y formativos."
+      "pregunta": "¿Qué contratos deben ir por escrito, entre otros?",
+      "porque": "Parcial, fijo-discontinuo y formativos, entre otros."
     },
     {
       "id": "p03",
@@ -64,8 +64,8 @@
       "n": 9,
       "diap": "9",
       "tipo": "examen",
-      "pregunta": "¿Cuánto puede durar un contrato por producción ocasional?",
-      "porque": "6 meses, hasta 1 año por convenio."
+      "pregunta": "¿Cuánto dura un contrato por producción ocasional e imprevisible?",
+      "porque": "6 meses, hasta 1 año por convenio sectorial."
     },
     {
       "id": "p09",
@@ -73,7 +73,7 @@
       "diap": "10",
       "tipo": "examen",
       "pregunta": "¿Cuánto trabajo y cuánta formación tiene la alternancia?",
-      "porque": "Máximo 65 % de trabajo el primer año."
+      "porque": "Trabajo: máx. 65 % el 1.er año y 85 % el 2.º."
     },
     {
       "id": "p10",
@@ -81,7 +81,7 @@
       "diap": "11",
       "tipo": "entender",
       "pregunta": "¿Se puede combinar tiempo parcial con un contrato indefinido?",
-      "porque": "Menos horas que a tiempo completo."
+      "porque": "Sí, p. ej. con un indefinido ordinario."
     },
     {
       "id": "p11",
