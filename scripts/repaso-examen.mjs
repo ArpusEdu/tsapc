@@ -48,6 +48,9 @@ const html = `<!doctype html>
 <meta name="description" content="Repaso para el examen de ${esc(D.asignatura)}: diapositivas ${esc(D.diapositivas)}.">
 <link rel="icon" href="../../assets/enfoque/favicon.svg" type="image/svg+xml">
 <script src="../../assets/tema.js"></script>
+<link rel="preload" href="../../assets/corte/fuentes/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/corte/fuentes/atkinson-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/corte/fuentes/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/corte/tokens.css">
 <link rel="stylesheet" href="../../assets/corte/base.css">
 <link rel="stylesheet" href="../../assets/corte/componentes.css">
