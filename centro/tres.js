@@ -2897,6 +2897,34 @@ async function buildSostRoom() {
     }
   };
 }
+/* red de seguridad: una unidad de ROOMS[id].units sin objeto propio sale en una estantería, con un archivador
+   del color de la asignatura y su etiqueta, para que una unidad nueva nunca se quede fuera del 3D */
+function coverUnits(id, room) {
+  const R = ROOMS[id], have = new Set((room.spots || []).map(s => s.id));
+  const miss = ((R && R.units) || []).filter(u => !have.has(u) && UNITS[u]);
+  if (!miss.length) return room;
+  const x1 = room.shell ? room.shell.x1 : Infinity, x = Math.min((room.range ? room.range[1] : 0) + 1.0, x1 - 0.55), z = 1.25, y0 = 0.62;
+  const shelf = new THREE.Group(); shelf.position.set(x, 0, z); room.scene.add(shelf);
+  const wood = std(0x8a6a4a, { roughness: 0.6 }), rows = Math.ceil(miss.length / 3), H = y0 + 0.06 + rows * 0.42;
+  [-0.43, 0.43].forEach(sx => box(0.03, H, 0.34, wood, sx, H / 2, 0, shelf));
+  box(0.89, H, 0.02, wood, 0, H / 2, -0.16, shelf);
+  box(0.89, y0, 0.34, wood, 0, y0 / 2, 0, shelf);
+  for (let r = 0; r <= rows; r++) box(0.89, 0.03, 0.34, wood, 0, y0 + r * 0.42, 0, shelf);
+  blob(1.2, 0.7, 0.4, 0, 0.003, 0, shelf);
+  room.spots = room.spots || []; room.pick = room.pick || [];
+  miss.forEach((uid, k) => {
+    const U = UNITS[uid], S = SUBJ[U.s], cx = -0.26 + (k % 3) * 0.26, y = y0 + 0.015 + Math.floor(k / 3) * 0.42;
+    const g = new THREE.Group(); g.position.set(cx, y, 0.02); shelf.add(g);
+    rbox(0.08, 0.32, 0.26, 0.012, std(S.c, { roughness: 0.55 }), 0, 0.16, 0, g);
+    poster(g, 0, 0.19, 0.056, 0.2, (c, w, h) => { c.fillStyle = '#fbf7ee'; c.fillRect(0, 0, w, h); c.save(); c.translate(w / 2, h / 2); c.rotate(-Math.PI / 2); c.fillStyle = '#221d2e'; c.textAlign = 'center'; fitFont(c, U.code, '700', '"Atkinson Hyperlegible"', 300, h - 80); c.fillText(U.code, 0, w * 0.22); c.restore(); }, 0.131);
+    const ring = mesh(new THREE.TorusGeometry(0.018, 0.005, 6, 16), darkM(), 0, 0.06, 0.132, g);
+    tagSpot(g, uid); room.pick.push(g);
+    const react = () => { const tl = gsap.timeline(); tl.to(g.rotation, { x: -0.3, duration: 0.25, ease: 'power2.out', yoyo: true, repeat: 1 }); animTL(tl); };
+    room.spots.push(unitSpot(uid, x, react, { anchor: V(x + cx, y + 0.38 + (k % 3) * 0.13, z), label: U.t }));
+  });
+  room.range = [room.range ? room.range[0] : x, Math.max(room.range ? room.range[1] : x, x)];
+  return room;
+}
 const ROOM_BUILD = { bio: buildBioRoom, lab: buildLabRoom, fisio: buildFisioRoom, gest: buildGestRoom, ipe: buildIpeRoom, ing: buildIngRoom, digi: buildDigiRoom, sost: buildSostRoom };
 const DOW_ES = ['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'], MON_ES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
 
@@ -3024,7 +3052,7 @@ function enterRoom(id) {
       .to(rig, { fov: 80, duration: 0.3, ease: 'power3.in' }, 1.25)
       .to(veil, { opacity: 1, duration: 0.3, ease: 'power1.in' }, 1.25);
     animTL(tl);
-    const built = ROOM_BUILD[id]();          // se construye mientras se abre la puerta
+    const built = ROOM_BUILD[id]().then(r => coverUnits(id, r));          // se construye mientras se abre la puerta
     await tl; const room = await built;
     space = room; applyCfg(room.cfg); buildHotspots(); applyView();
     const c = cfgFor(room.cfg), s0 = room.spots[0];
