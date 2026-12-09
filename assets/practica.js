@@ -2,7 +2,7 @@
 (function(){
   const path=location.pathname.split("/").filter(Boolean),unit=document.documentElement.dataset.unit||path[path.length-2]||"";
   /* el código de la unidad, como en app/datos.js (el portaobjetos dice lo mismo en la app, el repaso y aquí) */
-  const COD={fisio1:"Fisio 1",fisio2:"Fisio 2",fisio3:"Fisio 3",bio1:"Bio 1",bio2:"Bio 2",bio3:"Bio 3",gest1:"Gest 1",gest2:"Gest 2",ingles1:"Inglés 1",ipe2:"IPE · Tema 3","ipe-tema5":"IPE · Tema 5",lab1:"Lab 1",lab2:"Lab 2"};
+  const COD={fisio1:"Fisio 1",fisio2:"Fisio 2",fisio3:"Fisio 3",bio1:"Bio 1",bio2:"Bio 2",bio3:"Bio 3",gest1:"Gest 1",gest2:"Gest 2",gest3:"Gest 3",ingles1:"Inglés 1",ipe2:"IPE · Tema 3","ipe-tema5":"IPE · Tema 5",lab1:"Lab 1",lab2:"Lab 2"};
   const ordinal=t=>t.replace(/(\d)er\b/g,"$1.er").replace(/(\d)º/g,"$1.º");
   const h1=document.querySelector(".wrap h1,h1"),top=h1&&h1.parentElement;
   if(top&&top!==document.body&&!top.classList.contains("wrap")){top.classList.add("top");

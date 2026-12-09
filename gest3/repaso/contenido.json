@@ -12,7 +12,7 @@
   "id": "gest3",
   "fecha": null
  },
- "simulacro": null,
+ "simulacro": "gest3/simulacro/",
  "bloques": [
   {
    "titulo": "Recepción, registro y clasificación: la fase preanalítica",

@@ -1,7 +1,7 @@
 /* Corte · Fase 4 · extrae los bancos de preguntas y las tarjetas tal cual, sin cambiar ni una letra.
    Uso: node scripts/extraer-preguntas.mjs            → escribe app/preguntas/<unidad>.json
         node scripts/extraer-preguntas.mjs --comprobar → solo comprueba que los JSON están al día
-   Fuentes (solo se leen): <u>/simulacro/index.html, lab1/{banco,test-50,test-50-b}, ingles1/{simulacro,examen,
+   Fuentes (solo se leen): <u>/simulacro/index.html (gest3: banco tipo test D.B), lab1/{banco,test-50,test-50-b}, ingles1/{simulacro,examen,
    simulacro-vocabulario,examen-vocabulario,vocabulario} y <u>/repaso/index.html (las tarjetas del modo «Tarjetas»).
    Ids estables: <u>.q.017 (banco principal), <u>.<banco>.q.017 (otros bancos), <u>.t.q12 / <u>.t.d12_0 / ingles1.t.v7 (tarjetas).
    Nada de dependencias: los datos se leen con un analizador de literales y vm, y el HTML de los repasos con un lector mínimo. */
@@ -136,6 +136,14 @@ function bancoArrays(u, html, D, idBase) {
   return { partes, preguntas };
 }
 
+/* ---------- familia E: tipo test por apartados, const D = {TOP, QUOTA, B:[[apartado, pregunta, opciones, correcta, explicación, diapositiva]]} (gest3) ---------- */
+function bancoTest(D, idBase) {
+  const claves = Object.keys(D.TOP);
+  const partes = claves.map((k) => ({ id: k, k: "", t: D.TOP[k], how: "" }));
+  const preguntas = D.B.map((q, i) => ({ id: idBase + num(i + 1), parte: q[0], n: String(i + 1), tipo: "test", texto: q[1], opciones: q[2], correcta: q[3], explicacion: q[4], diapositiva: q[5] }));
+  return { partes, preguntas };
+}
+
 /* ---------- familia C: lab1 const Q = [...] ---------- */
 function bancoLab1(Q, idBase) {
   const bloques = [...new Set(Q.map((q) => q.s))];
@@ -183,7 +191,7 @@ export function extraerUnidad(u) {
     });
   } else if (fs.existsSync(path.join(RAIZ, u, "simulacro", "index.html"))) {
     const dir = u + "/simulacro/", html = leer(dir + "index.html"), D = literal(html, "D");
-    const r = D.PARTS ? bancoPartes(u, D, u + ".q.") : bancoArrays(u, html, D, u + ".q.");
+    const r = D.PARTS ? bancoPartes(u, D, u + ".q.") : D.B ? bancoTest(D, u + ".q.") : bancoArrays(u, html, D, u + ".q.");
     bancos.push(Object.assign({ id: "sim", titulo: "Simulacro", fuente: dir, formato: formatoDe(html) }, r));
   }
   const enfoque = bancoEnfoque(u);   /* huecos, relacionar y V/F con las frases de la profe (scripts/practica-enfoque.mjs) */
@@ -199,6 +207,7 @@ export function recuentoOriginal(u) {
   if (u === "ingles1") return ["simulacro", "examen", "simulacro-vocabulario", "examen-vocabulario"].map((d) => literal(leer("ingles1/" + d + "/index.html"), "EX").reduce((s, e) => s + e.items.length, 0));
   const html = leer(u + "/simulacro/index.html"), D = literal(html, "D");
   if (D.PARTS) return [D.PARTS.reduce((s, p) => s + p.items.length, 0)];
+  if (D.B) return [D.B.length];
   const usados = [...html.matchAll(/items:D\.([A-Z]+)\.map/g)].map((x) => x[1]);
   return [usados.reduce((s, k) => s + D[k].length, 0)];
 }

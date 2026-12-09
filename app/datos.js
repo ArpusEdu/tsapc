@@ -593,6 +593,9 @@ var UNIDADES = [
   "repaso": {
    "web": "gest3/repaso/"
   },
+  "simulacro": {
+   "web": "gest3/simulacro/"
+  },
   "extra": [],
   "progreso": {
    "clave": "gest3-repaso-v1",
