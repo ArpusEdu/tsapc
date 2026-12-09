@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-j1es4e8R9HiCYnLJg+jDWQQ5JtvcLiMeq66Cnfz5HWM=' 'sha256-eb0ugpQA8ufBEX99fq3sUWGUl0haRkrCyakku86Mio0=' 'sha256-/D+dryqvKPwn5GHD4s+V0vrWO6m/98qOi6nuXboNYkI=' 'sha256-4zDSC4MPB4zCOVQUBnmyDJaaU38Ved1nHSitEbpmZfA=' 'sha256-zZSW0n73LJURrpdp+FOQRojM69Oc8jnUmr1MgwWJE7w='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://api.open-meteo.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-j1es4e8R9HiCYnLJg+jDWQQ5JtvcLiMeq66Cnfz5HWM=' 'sha256-btFL0sGyMkU3mXByoCUO6YGBBBcyfpscsgsfLQ/LCn8=' 'sha256-/D+dryqvKPwn5GHD4s+V0vrWO6m/98qOi6nuXboNYkI=' 'sha256-4zDSC4MPB4zCOVQUBnmyDJaaU38Ved1nHSitEbpmZfA=' 'sha256-zZSW0n73LJURrpdp+FOQRojM69Oc8jnUmr1MgwWJE7w='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://api.open-meteo.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Centro · Enfoque</title>
@@ -653,6 +653,7 @@ html.flat.in-room .fhall{display:none}
 <div id="wipe" aria-hidden="true"></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="../app/logica.js" defer></script>
+<script src="../app/datos.js" defer></script>
 <script src="../assets/store.js" defer></script>
 <script>
 /* =========================================================
@@ -704,7 +705,7 @@ var UNITS = {
   bio2:{s:'bio',code:'Bio 2',t:'Citogenética',st:'dna',path:'bio2/',blocks:['El cromosoma','Estructura del cromosoma','Clasificación según el centrómero','Número de cromosomas: diploide y haploide','Obtención de extensiones cromosómicas (los 7 pasos)','Casos prácticos de la profe','Tinción y bandeo cromosómico','Nomenclatura y locus','Cómo resolver un cariotipo (ejercicio de la profe)']},
   bio3:{s:'bio',code:'Bio 3',t:'Ácidos nucleicos',st:'gel',path:'bio3/',blocks:['Los ácidos nucleicos y sus piezas','Propiedades y estructura primaria del ADN','La doble hélice y el empaquetamiento','Tipos de ADN','El ARN y sus tipos','El flujo de la información y la replicación','Las fases de la replicación y sus enzimas','La transcripción','La maduración del ARN','La traducción y el código genético','Las fases de la traducción','Las mutaciones génicas']},
   bio4:{s:'bio',code:'Bio 4',t:'Extracción de ácidos nucleicos',st:'dna',path:'bio4/',blocks:['Dónde están los ácidos nucleicos y para qué extraerlos','Pretratamiento: sangre y cultivos celulares','Pretratamiento: tejidos y otras muestras','Extracción: la lisis celular','Purificación con solventes orgánicos y con sales','Purificación por cromatografía','Esferas magnéticas y automatización','Calidad: integridad, pureza y concentración','Almacenamiento y trazabilidad']},
-  lab1:{s:'lab',code:'Lab 1',t:'Unidad 1',st:'scope',path:'lab1/',sim:'lab1/banco/',blocks:['Tipos de materiales y utilización','Limpieza, desinfección y esterilización','El agua del laboratorio','Reactivos químicos','Equipos básicos del laboratorio','Uso eficiente de los recursos','Procedimientos normalizados de trabajo (PNT)']},
+  lab1:{s:'lab',code:'Lab 1',t:'Unidad 1',st:'scope',path:'lab1/',blocks:['Tipos de materiales y utilización','Limpieza, desinfección y esterilización','El agua del laboratorio','Reactivos químicos','Equipos básicos del laboratorio','Uso eficiente de los recursos','Procedimientos normalizados de trabajo (PNT)']},
   lab2:{s:'lab',code:'Lab 2',t:'Seguridad',st:'goggles',path:'lab2/',blocks:['2.1 Medidas de prevención y protección personal','2.2 Reactivos químicos, radiactivos y biológicos','2.3 Prevención del riesgo con productos químicos, radiactivos y biológicos','2.4 Prevención de riesgos de los equipos de laboratorio','2.5 Gestión de residuos. Normativa vigente','2.6 Protocolos ante emergencias, accidentes e incidentes']},
   fisio1:{s:'fisio',code:'Fisio 1',t:'Organización del cuerpo',st:'torso',path:'fisio1/',bl:'Entrega',blocks:['Niveles de organización y tipos de célula','Matriz extracelular y membrana plasmática','Citoplasma y orgánulos','El núcleo','Fisiología celular','Reproducción celular']},
   fisio2:{s:'fisio',code:'Fisio 2',t:'Tejidos',st:'scope',path:'fisio2/',blocks:['Histología: conceptos base','Tejido epitelial','Epitelio glandular','Tejido muscular','Tejido nervioso','Tejido conectivo: general y conjuntivo','Tejido adiposo','Tejido cartilaginoso','Tejido óseo y el hueso','Tejido sanguíneo','Tejido hematopoyético','Tejido linfático','Anatomía']},
@@ -766,6 +767,9 @@ var AG = agendaReal(AGJ) || {
     {id:'ingles-project-1',tipo:'entrega',asig:'ingles',titulo:'Project 1',fecha:'2026-11-05',hora:'23:59',cierre:'2026-11-06T00:00'},
     {id:'ipe-entrega-trabajo',tipo:'entrega',asig:'ipe',titulo:'Entrega del trabajo',fecha:'2026-11-16',hora:null,nota:'Hora por confirmar'},
     {id:'ipe-examen-u1',tipo:'examen',asig:'ipe',titulo:'Examen · Unidad 1',corto:'Examen de Unidad 1',fecha:'2026-11-17',hora:null,provisional:true,nota:'Fecha provisional, puede cambiar. Si da tiempo, entran también los puntos 2 y 3'},
+    {id:'fisio-examen-diciembre',tipo:'examen',asig:'fisio',unidad:'fisio4',titulo:'Examen · Unidad 4 de Fisiopatología',corto:'Examen de Unidad 4 de Fisiopatología',fecha:'2026-12-01',hora:null,nota:'En horario de clase (martes, 16:35). Entra solo la unidad 4.'},
+    {id:'gest-examen-tema3',tipo:'examen',asig:'gest',unidad:'gest3',titulo:'Examen · Tema 3 de Gestión de muestras: la documentación en el laboratorio',corto:'Examen de Tema 3 de Gestión de muestras: la documentación en el laboratorio',fecha:'2026-12-10',hora:null,nota:'En horario de clase. Entra el tema 3.'},
+    {id:'bio-examen-diciembre',tipo:'examen',asig:'bio',unidad:'bio3',unidades:['bio3','bio4'],titulo:'Examen · Temas 4 y 5 de Biología molecular: ácidos nucleicos y su extracción y purificación',corto:'Examen de Temas 4 y 5 de Biología molecular: ácidos nucleicos y su extracción y purificación',fecha:'2026-12-14',hora:null,nota:'En horario de clase (lunes, 18:00). Entran los temas 4 y 5: ácidos nucleicos (Bio 3) y extracción y purificación de ácidos nucleicos (Bio 4).'},
     {id:'ipe-examen-nomina',tipo:'examen',asig:'ipe',unidad:'ipe-tema10',titulo:'Examen · Temas 10 y 11: la relación laboral y el contrato de trabajo',corto:'Examen de Temas 10 y 11: la relación laboral y el contrato de trabajo',fecha:'2026-12-15',hora:null,nota:'En horario de clase. Entran los temas 10 (la relación laboral) y 11 (el contrato de trabajo).'},
     {id:'ipe-examen-seguridad-social',tipo:'examen',asig:'ipe',titulo:'Examen · Seguridad Social',corto:'Examen de Seguridad Social',fecha:'2027-02-02',hora:null,provisional:true,nota:'Fecha provisional, puede cambiar. Si tampoco entraron el 15 de diciembre, los puntos pendientes van aquí'},
     {id:'ingles-speaking',tipo:'oral',asig:'ingles',titulo:'Speaking',fecha:'2026-11-06',hora:null,nota:'En horario de clase'}
@@ -971,7 +975,7 @@ function pageHoy(){
       '<div class="timer"><div class="timer-dev" role="timer" aria-label="Cuenta atrás hasta el examen"><span class="knob" aria-hidden="true"></span>'+
       '<div class="lcd"><span id="tH">--</span><span class="u">h</span><span id="tM">--</span><span class="u">m</span><span id="tS">--</span><span class="u">s</span></div>'+
       '<div class="caption"><span>LAB TIMER</span><span>'+DOW[ex.date.getDay()].slice(0,3).toUpperCase()+' <svg class="ico" width="14" height="14" style="vertical-align:-.15em" aria-hidden="true" focusable="false"><use href="../assets/corte/iconos.svg#i-siguiente"/></svg> '+ex.claseHora+'</span></div></div><span class="hand" style="font-size:21px">hasta el examen</span></div>'+
-      (ex.unidad?'<button class="cta" type="button" data-unit="'+ex.unidad+'">Preparar '+esc((ex.corto||'').replace(/^Examen de /,''))+'</button>':'')+'</div></section>':'')+
+      (ex.unidad?'<button class="cta" type="button" data-unit="'+(U_APP[ex.unidad]||ex.unidad)+'">Preparar '+esc((ex.corto||'').replace(/^Examen de /,''))+'</button>':'')+'</div></section>':'')+
     '<section class="block span-2" aria-labelledby="hSem"><div class="block-title"><h2 id="hSem">Esta semana</h2><span class="hand">de lunes a viernes</span></div><div class="week">'+week+'</div></section>'+
     '<section class="block" aria-labelledby="hPl"><div class="block-title"><h2 id="hPl">Tu planta</h2><span class="hand">crece contigo</span></div>'+
       '<div class="plant-wrap"><svg class="plant js-draw" id="plant" viewBox="0 0 118 150" role="img" aria-labelledby="plT"><title id="plT">Planta dibujada: una hoja por cada día con algo tachado</title>'+
@@ -1160,21 +1164,24 @@ function pageCal(){
 
 /* --- UNIDAD --- */
 function pageUnit(id){
+  id=U_APP[id]||id;
   var u=UNITS[id], S=SUBJ[u.s];
-  var ev=AG.ev.filter(function(e){return e.unidad===id})[0];
+  var ev=evOf(id);
   var badge=ev?'<span class="badge" style="'+subjStyle(u.s)+'">'+(ev.tipo==='examen'?'Examen':'Entrega')+' · '+whenTxt(ev).replace('en clase','en tu hora de clase')+'</span>':'';
-  var rep=BASE+u.path+'repaso/', sim=BASE+(u.sim||u.path+'simulacro/');
+  /* el simulacro sale de los datos de la app (app/datos.js › simulacro.web): sin él, no hay botón ni 404 */
+  var D=window.CorteDatos, au=D&&D.unidad?D.unidad(A_APP[id]||id):null, simWeb=au&&au.simulacro&&au.simulacro.web;
+  var rep=BASE+u.path+'repaso/', sim=simWeb?BASE+simWeb:'';
   var karyo=id==='bio2'?'<div class="karyo-card"><span class="tape" aria-hidden="true"></span><div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;padding:0 6px 4px"><span class="hand" id="kHand">46,XX</span><small style="font-size:13px;color:var(--ink-soft)">Cariotipo de muestra · por tamaño y centrómero</small></div>'+karyoSvg()+'</div>':'';
   return bar()+
   '<div class="u-head"><div><p class="kicker" style="color:'+S.d+'">'+S.name+' · '+u.code+' · '+S.prof+'</p>'+
   '<h1 class="u-title" id="nbTitle" tabindex="-1"><span class="hl" style="--hlc:'+S.t+'">'+esc(u.t)+'</span></h1>'+
-  '<p class="u-sub">'+u.blocks.length+' '+(u.bl==='Entrega'?'entregas':'bloques')+' en el repaso. Empieza por el repaso y, cuando lo tengas, haz el simulacro.</p>'+badge+'</div>'+
+  '<p class="u-sub">'+u.blocks.length+' '+(u.bl==='Entrega'?'entregas':'bloques')+' en el repaso. Empieza por el repaso'+(!sim?'.':' y, cuando lo tengas, haz el simulacro.')+'</p>'+badge+'</div>'+
   sticker(u.st,u.s,'js-draw')+'</div>'+
   '<div class="g2"><section class="block" aria-labelledby="hBl">'+karyo+'<div class="block-title"><h2 id="hBl">Lo que entra</h2><span class="hand">'+(u.bl==='Entrega'?'por entregas':'bloque a bloque')+'</span></div>'+
   '<ol class="blocks'+(/^\d+\.\d/.test(u.blocks[0])?' own':'')+'" style="'+subjStyle(u.s)+'">'+u.blocks.map(function(b){return '<li>'+esc(b)+'</li>'}).join('')+'</ol></section>'+
   '<section class="block" aria-labelledby="hEst"><div class="block-title"><h2 id="hEst">Para estudiar</h2><span class="hand">se abre en otra pestaña</span></div>'+
   '<div class="notes-row" id="notes"><a class="note-btn note-a" href="'+rep+'" target="_blank" rel="noopener" style="background:'+S.t+'"><b>Repaso</b><span class="hand">'+(u.bl==='Entrega'?'entrega a entrega':'bloque a bloque')+'</span><span class="ext">Abrir en otra pestaña '+EXT_ICO+'</span></a>'+
-  '<a class="note-btn note-b" href="'+sim+'" target="_blank" rel="noopener"><b>Simulacro</b><span class="hand">'+(id==='lab1'?'banco de preguntas':'como el examen')+'</span><span class="ext">Abrir en otra pestaña '+EXT_ICO+'</span></a>'+
+  (!sim?'':'<a class="note-btn note-b" href="'+sim+'" target="_blank" rel="noopener"><b>Simulacro</b><span class="hand">'+(id==='lab1'?'banco de preguntas':'como el examen')+'</span><span class="ext">Abrir en otra pestaña '+EXT_ICO+'</span></a>')+
   (id==='bio3'?'<button class="note-btn note-c" type="button" data-lectura="franklin"><b>Lectura</b><span class="hand">La historia de Rosalind Franklin</span></button>':'')+'</div>'+
   (ev?'<div class="sticky" style="margin-top:26px"><span class="hand">'+esc(ev.titulo)+'. '+esc(ev.nota||'')+'.</span></div>':'')+
   '</section></div>';
@@ -1400,7 +1407,11 @@ function placeFocus(){
 function fromCtx(){ for(var i=stack.length-1;i>=0;i--){ if(stack[i]==='cyto') return 'cyto'; if(stack[i]==='room') return 'sala'; } return 'pasillo'; }
 
 /* ---------- el cuaderno es la app (../app/): cada página de la maqueta va a su pantalla ---------- */
-var A_APP = { ipe5: 'ipe-tema5', ipe10: 'ipe-tema10', ipe11: 'ipe-tema11', ipe1: 'ipe-tema1', ipe02: 'ipe-tema2', ipe13: 'ipe-tema13', ing1: 'ingles1' };
+var A_APP = { ipe4: 'ipe-tema4', ipe5: 'ipe-tema5', ipe10: 'ipe-tema10', ipe11: 'ipe-tema11', ipe1: 'ipe-tema1', ipe02: 'ipe-tema2', ipe13: 'ipe-tema13', ing1: 'ingles1' };
+/* la agenda usa los ids de la app (ipe-tema10); el centro, los suyos (ipe10). Un examen puede abarcar varias unidades (unidades:[...]) */
+var U_APP = {}; Object.keys(A_APP).forEach(function (k) { U_APP[A_APP[k]] = k; });
+function evUnits(e){ return (e.unidades || (e.unidad ? [e.unidad] : [])).map(function (u) { return U_APP[u] || u; }); }
+function evOf(id){ id = U_APP[id] || id; return AG.ev.filter(function (e) { return evUnits(e).indexOf(id) >= 0; })[0]; }
 function rutaApp(kind, arg) {
   if (kind === 'hoy') return '#/hoy';
   if (kind === 'horario') return '#/agenda';
@@ -1593,7 +1604,7 @@ addEventListener('pageshow', function (e) { if (e.persisted && stack[stack.lengt
 })();
 window.MC = {
   SUBJ:SUBJ, UNITS:UNITS, ROOMS:ROOMS, AG:AG, now:now, pending:pending, whenTxt:whenTxt, countdown:countdown, relDay:relDay, nextExam:nextExam, DOW:DOW, MON:MON,
-  stickerSVG:stickerSVG, photo51SVG:photo51SVG, franklinSVG:franklinSVG, vinylSVG:vinylSVG, roomHead:roomHead, profsOf:profsOf, sticker:sticker, openNb:openNb, showNb:showNb, push:push, back:back, goHome:goHome, toast:toast, goFlat:goFlat, stGet:stGet, stSet:stSet,
+  evOf:evOf, stickerSVG:stickerSVG, photo51SVG:photo51SVG, franklinSVG:franklinSVG, vinylSVG:vinylSVG, roomHead:roomHead, profsOf:profsOf, sticker:sticker, openNb:openNb, showNb:showNb, push:push, back:back, goHome:goHome, toast:toast, goFlat:goFlat, stGet:stGet, stSet:stSet,
   nav:{ forward:forward, push:push, cancelled:cancelled, refresh:refresh, settle:settle, placeFocus:placeFocus,
     get trans(){ return trans; }, get state(){ return navState(); }, get want(){ return want; }, get hdepth(){ return hdepth; },
     set room(v){ curRoom=v; }, get room(){ return curRoom; },

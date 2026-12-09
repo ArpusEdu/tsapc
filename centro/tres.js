@@ -1639,7 +1639,7 @@ function wallClock(parent, x, y, z, r, label, offH = 0) {
 /* unidad → punto de interés */
 function unitSpot(uid, x, react, o = {}) {
   const U = UNITS[uid], S = SUBJ[U.s];
-  const ev = MC.AG.ev.find(e => e.unidad === uid);
+  const ev = MC.evOf(uid);
   return {
     id: uid, x, anchor: o.anchor || V(x, 1.9, 0.5), color: S.c, btn: S.c, label: o.label || U.t,
     kicker: U.code + ' · ' + S.name, title: U.t, go: o.go || 'Abrir la unidad',
@@ -1759,7 +1759,7 @@ async function buildBioRoom() {
   panels.wrapS = THREE.RepeatWrapping; panels.repeat.set(6, 1);
   const sh = roomShell({ x0: -3.8, x1: 7.6, wallTex: panels, floor: '#4f5462', bg: 0x05060c, sky: 0xd6dcff, key: 0xeef2ff, fillC: 0xa6b0ff, fillX: 2.2, poolX: 2.2, pool: 'rgba(190,198,255,.8)', amb: 'rgb(34,36,52)',
     spots2: [[-2.6, 1.5, 1.5, 'rgba(160,205,255,.75)'], [0, 2.2, 0.9, 'rgba(120,140,255,.5)'], [4.4, 2.2, 1.0, 'rgba(180,130,255,.55)'], [6.4, 1.2, 1.0, 'rgba(120,170,255,.35)']], exposure: 0.95, on: { hemi: 0.3, key: 0.8, fill: 2.2 } });
-  const S = sh.scene, top = bench(S, -1.0, 5.4, { cabC: '#d7dbe2', topC: 0x2a2e38, rough: 0.3 });
+  const S = sh.scene, top = bench(S, -1.0, 5.95, { cabC: '#d7dbe2', topC: 0x2a2e38, rough: 0.3 });
   const state = { spin: 0.4 };
   const mm = new THREE.Matrix4();
   examBoard(S, 2.2, 2.3, 1.7, 0.72, 'bio-examen-citogenetica', 'examen de Citogenética', '#5a2ec0', (g, w, h) => {
@@ -1896,6 +1896,42 @@ async function buildBioRoom() {
   }
 
 
+  /* --- Bio 4 · microcentrífuga con tapa transparente y tubos con las dos fases de la extracción --- */
+  const cen = new THREE.Group(); cen.position.set(5.42, top, 0.45); S.add(cen);
+  const cenW = std(0xe9ecf1, { roughness: 0.35 }), violet = std(0x8b5cf6, { roughness: 0.4 });
+  cyl(0.2, 0.22, 0.16, cenW, 0, 0.08, 0, cen, 40);
+  const panel = rbox(0.26, 0.09, 0.1, 0.02, cenW, 0, 0.05, 0.19, cen); panel.rotation.x = -0.35;
+  const rpmT = canvasTex(256, 96, () => {});
+  const drawRpm = v => rpmT.userData.redraw((g, w, h) => { g.fillStyle = '#0b0820'; g.fillRect(0, 0, w, h); g.fillStyle = '#c3adff'; g.font = '700 46px "Atkinson Hyperlegible Mono", monospace'; g.fillText(String(Math.round(v)).replace(/B(?=(d{3})+$)/g, '.'), 14, 60); g.font = '700 22px "Atkinson Hyperlegible"'; g.fillText('rpm', 196, 60); });
+  drawRpm(0); const rpmP = plane(0.13, 0.05, basic(0xffffff, { map: rpmT }), -0.03, 0.055, 0.245, cen); rpmP.rotation.x = -0.35;
+  const cenLed = sph(0.009, basic(0x4dff9a), 0.08, 0.06, 0.243, cen);
+  const rotor = new THREE.Group(); rotor.position.y = 0.17; cen.add(rotor);
+  cyl(0.15, 0.16, 0.03, metalM(), 0, 0, 0, rotor, 32); cyl(0.025, 0.025, 0.04, darkM(), 0, 0.02, 0, rotor);
+  for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2, t = cyl(0.014, 0.006, 0.06, std(i % 2 ? 0xf4f4f4 : 0xc3adff, { roughness: 0.3 }), Math.cos(a) * 0.11, 0.025, Math.sin(a) * 0.11, rotor, 10); t.rotation.set(Math.sin(a) * 0.6, 0, -Math.cos(a) * 0.6); }
+  const cenLid = new THREE.Group(); cenLid.position.set(0, 0.16, -0.2); cen.add(cenLid);
+  const dome = mesh(new THREE.SphereGeometry(0.2, 32, 10, 0, Math.PI * 2, 0, Math.PI / 2), glassMat(0xd9ccff, 0.3), 0, 0, 0.2, cenLid); dome.scale.y = 0.35;
+  cyl(0.205, 0.205, 0.02, violet, 0, 0.005, 0.2, cenLid, 40);
+  const tubesB = new THREE.Group(); tubesB.position.set(0.33, 0, 0.02); cen.add(tubesB);
+  rbox(0.12, 0.05, 0.26, 0.01, violet, 0, 0.025, 0, tubesB);
+  [-0.09, -0.03, 0.03, 0.09].forEach(z => {
+    const t = new THREE.Group(); t.position.set(0, 0.05, z); tubesB.add(t);
+    cyl(0.017, 0.007, 0.09, glassMat(0xffffff, 0.35), 0, 0.045, 0, t, 12);
+    cyl(0.013, 0.008, 0.035, std(0xff9ec7, { roughness: 0.2, transparent: true, opacity: 0.9 }), 0, 0.025, 0, t, 12);
+    cyl(0.0145, 0.0145, 0.004, white(), 0, 0.045, 0, t, 12);
+    cyl(0.016, 0.0145, 0.03, std(0x9fe8ff, { roughness: 0.1, transparent: true, opacity: 0.6 }), 0, 0.063, 0, t, 12);
+    cyl(0.02, 0.02, 0.012, std(0xc3adff, { roughness: 0.4 }), 0, 0.096, 0, t, 12);
+  });
+  blob(0.9, 0.7, 0.45, 0.1, 0.003, 0, cen);
+  tagSpot(cen, 'bio4');
+  function reactBio4() {
+    const tl = gsap.timeline(), o = { v: 0 };
+    tl.to(cenLid.rotation, { x: -0.5, duration: 0.3, ease: 'power2.out' }, 0).to(cenLid.rotation, { x: 0, duration: 0.3, ease: 'power2.in' }, 0.35)
+      .to(rotor.rotation, { y: '+=' + Math.PI * 24, duration: 2.6, ease: 'power2.inOut' }, 0.6)
+      .to(o, { v: 13000, duration: 1.3, ease: 'power2.out', onUpdate: () => drawRpm(o.v) }, 0.6).to(o, { v: 0, duration: 1.3, ease: 'power2.in', onUpdate: () => drawRpm(o.v) }, 1.9)
+      .fromTo(cenLed.scale, { x: 2, y: 2, z: 2 }, { x: 1, y: 1, z: 1, duration: 2.6 }, 0.6);
+    animTL(tl);
+  }
+
   /* --- Bio 3 · lectura: libro abierto con la historia de Rosalind Franklin y su retrato en la pared --- */
   const p51 = await svgImage(MC.photo51SVG()), rfImg = await svgImage(MC.franklinSVG());
   const lect = new THREE.Group(); lect.position.set(3.3, top, 0.62); lect.rotation.y = -0.18; S.add(lect);
@@ -1936,11 +1972,12 @@ async function buildBioRoom() {
     { id: 'franklin', x: 3.3, anchor: V(3.3, top + 0.42, 0.6), color: SUBJ.bio.c, btn: SUBJ.bio.c, label: 'Lectura: Rosalind Franklin', aria: 'Leer la historia de Rosalind Franklin',
       kicker: 'Bio 3 · Lectura', title: 'La historia de Rosalind Franklin', go: 'Leer la historia', sub: 'Ácidos nucleicos: la Fotografía 51 y la doble hélice.',
       act: () => reactAndOpen(3.3, reactBook, () => MC.showNb('lectura', 'franklin', 'sala')) },
-    unitSpot('bio3', 4.4, reactBio3, { anchor: V(4.3, top + 0.5, 0.5), label: 'Ácidos nucleicos' })
+    unitSpot('bio3', 4.4, reactBio3, { anchor: V(4.3, top + 0.5, 0.5), label: 'Ácidos nucleicos' }),
+    unitSpot('bio4', 5.42, reactBio4, { anchor: V(5.42, top + 0.42, 0.45), label: 'Extracción' })
   ];
   const v0 = grille.position.y;
   return {
-    name: 'bio', shell: sh, exposure: sh.exposure, scene: S, spots, pick: [inc, dnaG, ele, lect, portrait], range: [-0.6, 5.0], state, helix,
+    name: 'bio', shell: sh, exposure: sh.exposure, scene: S, spots, pick: [inc, dnaG, ele, lect, portrait, cen], range: [-0.6, 5.42], state, helix,
     cfg: { y: 1.78, z: 4.6, ly: 1.25, fov: 44, m: { y: 1.72, z: 4.25, ly: 1.3, fov: 50 } },
     idle(t, dt, vr) {
       const busy = state.spin > 0.5;
@@ -1952,7 +1989,7 @@ async function buildBioRoom() {
       if (vr[1] > 5.6) { const k = 0.55 + 0.45 * Math.sin(t * 1.1); frzLed.material.color.setRGB(0.5 * k, 0.6 * k, 1 * k); frzGlow.material.opacity = 0.15 + 0.3 * k; }
       return busy ? true : 'amb';
     },
-    hover(id, on) { const o = { bio1: inc, bio2: dnaG, bio3: ele }[id]; if (o) anim(o.position, { y: top + (on ? 0.03 : 0), duration: 0.3 }); }
+    hover(id, on) { const o = { bio1: inc, bio2: dnaG, bio3: ele, bio4: cen }[id]; if (o) anim(o.position, { y: top + (on ? 0.03 : 0), duration: 0.3 }); }
   };
 }
 
@@ -2158,7 +2195,7 @@ async function buildLabRoom() {
    ========================================================= */
 async function buildFisioRoom() {
   const sh = roomShell({ x0: -3.2, x1: 8.6, wall: 0xf3e6d2, band: 0x6e2a26, bandH: 0.95, floor: '#5a4436', bg: 0x0f0908, fillC: 0xff9a7a, fillX: 2.2, poolX: 2.2, pool: 'rgba(255,222,180,.95)', amb: 'rgb(58,42,38)', spots2: [[6.6, 2.0, 1.2, 'rgba(160,200,255,.45)']], exposure: 1.0, on: { hemi: 0.35, key: 0.9, fill: 1.4 } });
-  const S = sh.scene; const top = bench(S, -1.0, 5.4, { legs: true, topC: 0xc79a62, rough: 0.5, top: 0.8, d: 0.9, z: 0.55 });
+  const S = sh.scene; const top = bench(S, -1.0, 6.25, { legs: true, topC: 0xc79a62, rough: 0.5, top: 0.8, d: 0.9, z: 0.55 });
   const head = (g, w, title, c) => { g.fillStyle = '#fbf7ee'; g.fillRect(0, 0, w, 2000); g.fillStyle = c; g.fillRect(0, 0, w, 70); g.fillStyle = '#fff'; g.font = '600 38px Fraunces'; g.fillText(title, 24, 50); };
   // póster 1: niveles de organización
   poster(S, 0, 2.1, 0.95, 1.25, (g, w, h) => {
@@ -2278,7 +2315,7 @@ async function buildFisioRoom() {
   });
   const negM = basic(0xffffff, { map: xray }); plane(0.66, 0.5, negM, 0, 0, 0.032, neg);
   const negGlow = glowSprite(0xcfe4ff, 1.2, 0, 0, 0.12, neg, 0.16);
-  const bed = new THREE.Group(); bed.position.set(6.7, 0, 1.0); S.add(bed);
+  const bed = new THREE.Group(); bed.position.set(7.55, 0, 1.0); S.add(bed);
   const vinyl = std(0x6e2a26, { roughness: 0.45 });
   rbox(1.7, 0.1, 0.62, 0.04, vinyl, 0.1, 0.68, 0, bed); const rest = rbox(0.62, 0.1, 0.62, 0.04, vinyl, -0.95, 0.82, 0, bed); rest.rotation.z = -0.45;
   box(1.6, 0.012, 0.42, std(0xf6f3ec, { roughness: 0.8 }), 0.15, 0.736, 0, bed);
@@ -2303,14 +2340,40 @@ async function buildFisioRoom() {
   tagSpot(mon, 'fisio4');
   function reactFisio4() { beatBoost = 1; const tl = gsap.timeline(); tl.fromTo(hrLed.scale, { x: 2.4, y: 2.4, z: 2.4 }, { x: 1, y: 1, z: 1, duration: 1.6 }); animTL(tl); kick(2.0); }
 
+  /* --- Fisio 5 · encéfalo de maqueta con la hipófisis: el impulso baja por el tronco y la glándula se enciende --- */
+  const f5 = stand(S, 5.85, top, 0.55, 0.2);
+  const brain = new THREE.Group(); brain.position.y = 0.5; brain.scale.setScalar(1.3); f5.add(brain);
+  const brainM = std(0xf0a8a0, { roughness: 0.55, emissive: 0xff6b5b, emissiveIntensity: 0 });
+  const gyri = (r, k) => { const geo = new THREE.SphereGeometry(r, MOBILE ? 32 : 48, MOBILE ? 24 : 32), p = geo.attributes.position, v = new THREE.Vector3();
+    for (let i = 0; i < p.count; i++) { v.fromBufferAttribute(p, i); const n = Math.sin(v.x * k * 1.3 + Math.sin(v.y * k)) * Math.sin(v.y * k * 1.1 + v.z * k * 0.7) * Math.cos(v.z * k * 0.9 - v.x * k * 0.5); v.multiplyScalar(1 + n * 0.045); p.setXYZ(i, v.x, v.y, v.z); }
+    geo.computeVertexNormals(); return geo; };
+  const hemis = [-1, 1].map(sg => { const h = mesh(gyri(0.15, 55), brainM, 0, 0, sg * 0.072, brain); h.scale.set(1.25, 0.85, 0.5); return h; });
+  const cbl = mesh(gyri(0.07, 90), std(0xd98c86, { roughness: 0.6 }), -0.13, -0.09, 0, brain); cbl.scale.set(1, 0.7, 1.6);
+  const stem = cyl(0.03, 0.022, 0.18, std(0xe9b0a4, { roughness: 0.55 }), -0.05, -0.17, 0, brain); stem.rotation.z = -0.25;
+  const hypM = std(0xffd166, { roughness: 0.4, emissive: 0xffb000, emissiveIntensity: 0.1 });
+  const hyp = sph(0.022, hypM, 0.05, -0.11, 0, brain); cyl(0.005, 0.005, 0.04, hypM, 0.045, -0.085, 0, brain);
+  const hypGlow = glowSprite(0xffd166, 0.25, 0.05, -0.11, 0.02, brain, 0);
+  const spark = glowSprite(0xfff1c2, 0.12, -0.02, 0.0, 0.0, brain, 0);
+  tagSpot(f5, 'fisio5');
+  function reactFisio5() {
+    const tl = gsap.timeline();
+    hemis.forEach((h, i) => tl.to(h.position, { z: (i ? 1 : -1) * 0.11, duration: 0.45, yoyo: true, repeat: 1, repeatDelay: 0.9, ease: 'power2.inOut' }, 0));
+    tl.fromTo(brainM, { emissiveIntensity: 0.45 }, { emissiveIntensity: 0, duration: 1.2 }, 0.1)
+      .fromTo(spark.position, { x: -0.02, y: 0.02 }, { x: -0.09, y: -0.26, duration: 0.7, ease: 'power1.in' }, 0.3).fromTo(spark.material, { opacity: 0.9 }, { opacity: 0, duration: 0.3 }, 0.9)
+      .fromTo(hypM, { emissiveIntensity: 1.2 }, { emissiveIntensity: 0.1, duration: 1.4 }, 0.8).fromTo(hypGlow.material, { opacity: 0.8 }, { opacity: 0, duration: 1.4 }, 0.8)
+      .fromTo(hyp.scale, { x: 1.4, y: 1.4, z: 1.4 }, { x: 1, y: 1, z: 1, duration: 0.8 }, 0.8);
+    animTL(tl);
+  }
+
   const spots = [
     unitSpot('fisio1', 0, reactFisio1, { anchor: V(0, top + 1.0, 0.55), label: 'Organización del cuerpo' }),
     unitSpot('fisio2', 2.2, reactFisio2, { anchor: V(2.2, top + 0.75, 0.55), label: 'Tejidos' }),
     unitSpot('fisio3', 4.4, reactFisio3, { anchor: V(4.4, top + 1.1, 0.55), label: 'La patología' }),
-    unitSpot('fisio4', 5.12, reactFisio4, { anchor: V(5.3, top + 0.4, 0.32), label: 'Vascular y hemodinámica' })
+    unitSpot('fisio4', 5.12, reactFisio4, { anchor: V(5.3, top + 0.4, 0.32), label: 'Vascular y hemodinámica' }),
+    unitSpot('fisio5', 5.85, reactFisio5, { anchor: V(5.85, top + 0.74, 0.55), label: 'Neurológica y endocrina' })
   ];
   return {
-    name: 'fisio', shell: sh, exposure: sh.exposure, scene: S, spots, pick: [tor, f2, f3, mon], range: [-0.6, 5.5],
+    name: 'fisio', shell: sh, exposure: sh.exposure, scene: S, spots, pick: [tor, f2, f3, mon, f5], range: [-0.6, 5.85],
     cfg: { y: 1.62, z: 4.4, ly: 1.15, fov: 44, m: { y: 1.58, z: 4.0, ly: 1.2, fov: 50 } },
     idle(t, dt, vr) {
       const busy = beatBoost > 0;
@@ -2333,7 +2396,7 @@ async function buildFisioRoom() {
    Salas sencillas, con identidad
    ========================================================= */
 async function buildGestRoom() {
-  const sh = roomShell({ x0: -3, x1: 5.4, wall: 0xe9eef2, band: 0xf5ad1b, bandH: 0.12, floor: '#5d6874', bg: 0x0b0d11, key: 0xf2f7ff, fillC: 0xffe6a8, poolX: 1.1, pool: 'rgba(240,248,255,.95)', amb: 'rgb(56,60,66)', spots2: [[2.9, 1.0, 0.8, 'rgba(255,60,60,.35)']], exposure: 1.0, on: { hemi: 0.4, key: 0.95, fill: 1.8 } });
+  const sh = roomShell({ x0: -3, x1: 5.4, wall: 0xe9eef2, band: 0xf5ad1b, bandH: 0.12, floor: '#5d6874', bg: 0x0b0d11, key: 0xf2f7ff, fillC: 0xffe6a8, poolX: 1.1, pool: 'rgba(240,248,255,.95)', amb: 'rgb(56,60,66)', spots2: [[2.9, 1.0, 0.8, 'rgba(255,60,60,.35)'], [4.6, 1.5, 1.3, 'rgba(240,248,255,.7)']], exposure: 1.0, on: { hemi: 0.4, key: 0.95, fill: 1.8 } });
   const S = sh.scene, top = bench(S, -1.2, 3.4, { topC: 0xe6e8ea, cabC: '#a9b2bb', rough: 0.4 });
   poster(S, 1.1, 2.4, 2.4, 0.42, (g, w, h) => { g.fillStyle = '#f5ad1b'; g.fillRect(0, 0, w, h); g.fillStyle = '#221d2e'; g.font = '700 54px "Atkinson Hyperlegible"'; g.fillText('Recepción de muestras', 26, 62); });
   // estante con cajas de muestras
@@ -2416,10 +2479,38 @@ async function buildGestRoom() {
   drawTurn(); const turnM = basic(0xffffff, { map: turnT }); plane(0.52, 0.19, turnM, 0, 0, 0.031, turn);
   const disp = new THREE.Group(); disp.position.set(3.95, 1.25, 0.08); S.add(disp);
   rbox(0.2, 0.26, 0.14, 0.03, std(0xd8231f, { roughness: 0.4 }), 0, 0, 0, disp); box(0.08, 0.05, 0.004, std(0xfbf7ee), 0, -0.08, 0.072, disp);
+  /* Gest 3 · archivador de la documentación: el cajón de arriba se abre y asoman las carpetas */
+  const arc = new THREE.Group(); arc.position.set(4.6, 0, 0.36); S.add(arc);
+  const arcM = std(0x9aa4ae, { roughness: 0.45, metalness: 0.3 }), drwM = std(0xb7c0c9, { roughness: 0.4, metalness: 0.3 });
+  rbox(0.54, 1.2, 0.6, 0.02, arcM, 0, 0.6, 0, arc);
+  const drawers = [['Protección de datos', 0.24], ['Historia clínica', 0.62], ['Registro', 1.0]].map(([txt, y]) => {
+    const d = new THREE.Group(); d.position.set(0, y, 0.3); arc.add(d);
+    rbox(0.48, 0.34, 0.03, 0.01, drwM, 0, 0, 0.012, d);
+    box(0.18, 0.025, 0.03, metalM(), 0, 0.07, 0.04, d);
+    poster(d, 0, -0.06, 0.2, 0.06, (g, w, h) => { g.fillStyle = '#fbf7ee'; g.fillRect(0, 0, w, h); g.strokeStyle = '#7a4f00'; g.lineWidth = 8; g.strokeRect(0, 0, w, h); g.fillStyle = '#221d2e'; g.textAlign = 'center'; fitFont(g, txt, '700', '"Atkinson Hyperlegible"', 70, w - 40); g.fillText(txt, w / 2, h * 0.68); }, 0.03);
+    return d;
+  });
+  const topD = drawers[2], tray = new THREE.Group(); tray.position.z = -0.26; topD.add(tray);
+  box(0.44, 0.02, 0.48, drwM, 0, -0.14, 0, tray); [-0.215, 0.215].forEach(x => box(0.01, 0.2, 0.48, drwM, x, -0.05, 0, tray));
+  const folders = [0xe9c98a, 0xf5ad1b, 0xe9c98a, 0x3b82f6, 0xe9c98a, 0xff6b5b].map((c, i) => {
+    const f = new THREE.Group(); f.position.set(0, -0.06, -0.18 + i * 0.07); tray.add(f);
+    box(0.4, 0.2, 0.012, std(c, { roughness: 0.8 }), 0, 0, 0, f); box(0.1, 0.035, 0.012, std(c, { roughness: 0.8 }), -0.12 + (i % 3) * 0.12, 0.115, 0, f);
+    return f;
+  });
+  [[0xf5ad1b, 0], [0xe9c98a, 0.25]].forEach(([c, r], k) => { const b = rbox(0.34, 0.04, 0.26, 0.01, std(c, { roughness: 0.7 }), 0.02, 1.22 + k * 0.042, 0.02, arc); b.rotation.y = r; });
+  blob(0.9, 0.9, 0.45, 0, 0.003, 0.05, arc);
+  tagSpot(arc, 'gest3');
+  let arcOpen = false;
+  function reactGest3() {
+    const tl = gsap.timeline();
+    if (!arcOpen) { tl.to(topD.position, { z: 0.62, duration: 0.6, ease: 'power3.out' }, 0); arcOpen = true; }
+    folders.forEach((f, i) => tl.fromTo(f.position, { y: -0.06 }, { y: 0.04, duration: 0.22, yoyo: true, repeat: 1, ease: 'power2.out' }, 0.45 + i * 0.07));
+    animTL(tl);
+  }
   let turnT0 = 0, lblT0 = 0, frT0 = 0;
 
   return {
-    name: 'gest', shell: sh, exposure: sh.exposure, scene: S, pick: [hosp, rack], range: [-0.6, 2.8],
+    name: 'gest', shell: sh, exposure: sh.exposure, scene: S, pick: [hosp, rack, arc], range: [-0.6, 4.6],
     idle(t, dt) {
       if (!ambientOn()) return false;
       blades.rotation.y += dt * 1.6; led.material.color.setRGB(0.55 + Math.sin(t * 2.4) * 0.45, 0.1, 0.1);
@@ -2429,7 +2520,7 @@ async function buildGestRoom() {
       if (t - frT0 > 3) { frT0 = t; frV = 3.9 + Math.round(Math.sin(t * 0.37) * 2 + 2) / 20; drawFr(); }
       return 'amb';
     },
-    spots: [unitSpot('gest1', 0, reactGest1, { anchor: V(-0.08, top + 0.42, 0.45), label: 'Sector sanitario' }), unitSpot('gest2', 2.2, reactGest2, { anchor: V(2.2, top + 0.7, 0.45), label: 'El laboratorio' })],
+    spots: [unitSpot('gest1', 0, reactGest1, { anchor: V(-0.08, top + 0.42, 0.45), label: 'Sector sanitario' }), unitSpot('gest2', 2.2, reactGest2, { anchor: V(2.2, top + 0.7, 0.45), label: 'El laboratorio' }), unitSpot('gest3', 4.6, reactGest3, { anchor: V(4.6, 1.42, 0.4), label: 'La documentación' })],
     cfg: { y: 1.62, z: 4.0, ly: 1.15, fov: 44, m: { y: 1.58, z: 3.8, ly: 1.2, fov: 50 } }
   };
 }
@@ -2437,8 +2528,8 @@ async function buildGestRoom() {
 async function buildIpeRoom() {
   const stripe = canvasTex(256, 64, (g, w, h) => { g.fillStyle = '#f5c518'; g.fillRect(0, 0, w, h); g.fillStyle = '#18191c'; for (let x = -64; x < w; x += 48) { g.beginPath(); g.moveTo(x, h); g.lineTo(x + 24, h); g.lineTo(x + 24 + h, 0); g.lineTo(x + h, 0); g.fill(); } });
   stripe.wrapS = THREE.RepeatWrapping; stripe.repeat.set(10, 1);
-  const sh = roomShell({ x0: -3, x1: 5.4, wall: 0xb9bcbe, floor: '#4c4f52', bg: 0x0a0b0d, sky: 0xe6efff, fillC: 0xffd27a, poolX: 1.1, pool: 'rgba(255,236,190,.95)', amb: 'rgb(46,48,52)', spots2: [[4.1, 2.5, 1.2, 'rgba(255,170,40,.5)'], [-2.2, 1.0, 1.0, 'rgba(60,255,140,.3)']], exposure: 1.0, on: { hemi: 0.55, key: 1.6, fill: 2.6 } });
-  const S = sh.scene; plane(8.4, 0.18, std(0xffffff, { map: stripe, roughness: 0.6 }), 1.2, 1.05, 0.004, S);
+  const sh = roomShell({ x0: -3, x1: 8.4, wall: 0xb9bcbe, floor: '#4c4f52', bg: 0x0a0b0d, sky: 0xe6efff, fillC: 0xffd27a, poolX: 1.1, pool: 'rgba(255,236,190,.95)', amb: 'rgb(46,48,52)', spots2: [[4.1, 2.5, 1.2, 'rgba(255,170,40,.5)'], [-2.2, 1.0, 1.0, 'rgba(60,255,140,.3)'], [6.05, 1.6, 2.2, 'rgba(255,236,190,.9)']], exposure: 1.0, on: { hemi: 0.55, key: 1.6, fill: 2.6 } });
+  const S = sh.scene; stripe.repeat.set(14, 1); plane(11.4, 0.18, std(0xffffff, { map: stripe, roughness: 0.6 }), 2.7, 1.05, 0.004, S);
   const top = bench(S, -1.0, 3.4, { legs: true, topC: 0xdfe3e8, rough: 0.5, top: 0.8, z: 0.55 });
   const sign = (x, y, kind, size = 0.42) => poster(S, x, y, size, size * 0.9, (g, w, h) => { g.clearRect(0, 0, w, h); g.fillStyle = '#f5c518'; g.strokeStyle = '#18191c'; g.lineWidth = 22; g.lineJoin = 'round'; g.beginPath(); g.moveTo(w / 2, 30); g.lineTo(w - 30, h - 30); g.lineTo(30, h - 30); g.closePath(); g.fill(); g.stroke(); g.fillStyle = '#18191c';
     if (kind === 'ruido') { g.beginPath(); g.ellipse(w / 2 - 10, h * 0.62, 34, 50, 0, 0, 7); g.fill(); g.strokeStyle = '#18191c'; g.lineWidth = 9; [70, 100].forEach(r => { g.beginPath(); g.arc(w / 2 - 10, h * 0.62, r, -0.6, 0.6); g.stroke(); }); }
@@ -2509,13 +2600,104 @@ async function buildIpeRoom() {
   const tapeT = canvasTex(256, 32, (g, w, h) => { g.fillStyle = '#f5c518'; g.fillRect(0, 0, w, h); g.fillStyle = '#18191c'; for (let x = -32; x < w; x += 40) { g.beginPath(); g.moveTo(x, h); g.lineTo(x + 20, h); g.lineTo(x + 20 + h, 0); g.lineTo(x + h, 0); g.fill(); } });
   tapeT.wrapS = THREE.RepeatWrapping; tapeT.repeat.set(4, 1);
   const postM = std(0xf5c518, { roughness: 0.5 });
-  [3.85, 5.05].forEach(x => { cyl(0.13, 0.15, 0.04, darkM(), x, 0.02, 1.35, S); cyl(0.025, 0.025, 0.9, postM, x, 0.47, 1.35, S); box(0.054, 0.12, 0.054, std(0x18191c), x, 0.6, 1.35, S); });
-  const tape = new THREE.Group(); tape.position.set(4.45, 0.86, 1.35); S.add(tape);
-  const tapeM = plane(1.2, 0.07, std(0xffffff, { map: tapeT, roughness: 0.6, side: THREE.DoubleSide }), 0, 0, 0, tape);
-  blob(1.6, 0.5, 0.3, 4.45, 0.003, 1.35, S);
+  [3.62, 4.28].forEach(x => { cyl(0.13, 0.15, 0.04, darkM(), x, 0.02, 1.35, S); cyl(0.025, 0.025, 0.9, postM, x, 0.47, 1.35, S); box(0.054, 0.12, 0.054, std(0x18191c), x, 0.6, 1.35, S); });
+  const tape = new THREE.Group(); tape.position.set(3.95, 0.86, 1.35); S.add(tape);
+  const tapeM = plane(0.66, 0.07, std(0xffffff, { map: tapeT, roughness: 0.6, side: THREE.DoubleSide }), 0, 0, 0, tape);
+  blob(1.0, 0.5, 0.3, 3.95, 0.003, 1.35, S);
+
+  /* IPE 1 · casco de seguridad y señal de obligación */
+  const cas = new THREE.Group(); cas.position.set(1.1, top, 0.55); S.add(cas);
+  const yel = std(0xf5c518, { roughness: 0.35 });
+  const helm = new THREE.Group(); helm.position.set(-0.08, 0, 0.04); cas.add(helm);
+  mesh(new THREE.SphereGeometry(0.13, 28, 12, 0, Math.PI * 2, 0, Math.PI / 2), yel, 0, 0.012, 0, helm).scale.set(1, 0.9, 1.15);
+  const brim = cyl(0.15, 0.16, 0.012, yel, 0.0, 0.012, 0.03, helm, 28); brim.scale.z = 1.2;
+  box(0.03, 0.012, 0.26, yel, 0, 0.125, 0, helm);
+  const obl = new THREE.Group(); obl.position.set(0.17, 0, -0.04); cas.add(obl);
+  cyl(0.06, 0.07, 0.02, darkM(), 0, 0.01, 0, obl); cyl(0.008, 0.008, 0.2, metalM(), 0, 0.11, 0, obl);
+  const oblT = canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#1a53b3'; g.beginPath(); g.arc(128, 128, 122, 0, 7); g.fill(); g.strokeStyle = '#fff'; g.lineWidth = 8; g.beginPath(); g.arc(128, 128, 110, 0, 7); g.stroke(); g.fillStyle = '#fff'; g.beginPath(); g.arc(128, 150, 62, Math.PI, 0); g.fill(); g.fillRect(52, 146, 152, 16); g.fillRect(122, 80, 12, 30); });
+  const oblF = new THREE.Group(); oblF.position.y = 0.3; obl.add(oblF);
+  plane(0.18, 0.18, basic(0xffffff, { map: oblT, transparent: true, alphaTest: 0.1, side: THREE.DoubleSide }), 0, 0, 0, oblF);
+  blob(0.6, 0.45, 0.4, 0, 0.003, 0, cas);
+  tagSpot(cas, 'ipe1');
+  function reactIpe1() { const tl = gsap.timeline(); tl.to(helm.position, { y: 0.12, duration: 0.25, ease: 'power2.out' }, 0).to(helm.rotation, { y: '+=' + Math.PI * 2, duration: 0.6, ease: 'power2.inOut' }, 0).to(helm.position, { y: 0, duration: 0.45, ease: 'bounce.out' }, 0.3).fromTo(oblF.rotation, { y: 0 }, { y: Math.PI * 2, duration: 0.9, ease: 'power3.out' }, 0.15); animTL(tl); }
+  /* IPE 2 (tema 2) · carpeta con pinza: la evaluación de riesgos */
+  const clip = new THREE.Group(); clip.position.set(3.12, top, 0.5); clip.rotation.y = -0.2; S.add(clip);
+  const board = new THREE.Group(); board.position.set(0, 0.17, 0); board.rotation.x = -0.32; clip.add(board);
+  rbox(0.26, 0.34, 0.012, 0.008, std(0x6b4a2e, { roughness: 0.6 }), 0, 0, 0, board);
+  const evalT = canvasTex(512, 640, (g, w, h) => {
+    g.fillStyle = '#fbf7ee'; g.fillRect(0, 0, w, h); g.fillStyle = '#1a53b3'; g.fillRect(0, 0, w, 86); g.fillStyle = '#fff'; fitFont(g, 'Evaluación de riesgos', '700', '"Atkinson Hyperlegible"', 46, w - 40); g.fillText('Evaluación de riesgos', 20, 58);
+    const C = [['#2fa04a', '#f5c518', '#f08a24'], ['#f5c518', '#f08a24', '#d8231f'], ['#f08a24', '#d8231f', '#a3150f']];
+    for (let r = 0; r < 3; r++) for (let c = 0; c < 3; c++) { g.fillStyle = C[2 - r][c]; g.fillRect(150 + c * 110, 120 + r * 90, 104, 84); }
+    g.fillStyle = '#221d2e'; g.font = '700 26px "Atkinson Hyperlegible"'; g.fillText('probabilidad', 190, 412); g.save(); g.translate(120, 300); g.rotate(-Math.PI / 2); g.fillText('consecuencias', 0, 0); g.restore();
+    g.strokeStyle = '#221d2e'; g.lineWidth = 6; for (let i = 0; i < 4; i++) { const y = 460 + i * 44; g.strokeRect(30, y - 26, 28, 28); g.fillStyle = 'rgba(34,29,46,.45)'; g.fillRect(76, y - 16, 300 - i * 40, 10); }
+  });
+  const sheet = plane(0.23, 0.29, std(0xffffff, { map: evalT, roughness: 0.8 }), 0, -0.015, 0.007, board);
+  box(0.1, 0.03, 0.02, metalM(), 0, 0.16, 0.012, board);
+  const ticks = [0, 1, 2, 3].map(i => { const t = box(0.016, 0.004, 0.002, basic(0x2fa04a), -0.095, -0.015 + (0.5 - (460 + i * 44 - 12) / 640) * 0.29, 0.009, board); t.rotation.z = 0.7; t.visible = i < 2; return t; });
+  box(0.04, 0.13, 0.1, std(0x6b4a2e, { roughness: 0.6 }), 0, 0.065, -0.07, clip);
+  const pen = cyl(0.006, 0.006, 0.15, std(0x1a53b3, { roughness: 0.3 }), 0.17, 0.008, 0.06, clip, 10); pen.rotation.set(Math.PI / 2, 0, 0.5);
+  blob(0.5, 0.45, 0.4, 0, 0.003, 0, clip);
+  tagSpot(clip, 'ipe02');
+  function reactIpe02() { const tl = gsap.timeline(); ticks.forEach(t => { t.visible = false; }); tl.to(board.rotation, { x: -0.12, duration: 0.3, ease: 'power2.out' }, 0); ticks.forEach((t, i) => tl.add(() => { t.visible = true; }, 0.35 + i * 0.22).fromTo(t.scale, { x: 2.5, y: 2.5 }, { x: 1, y: 1, duration: 0.3 }, 0.35 + i * 0.22)); tl.to(board.rotation, { x: -0.32, duration: 0.5, ease: 'power2.inOut' }, 1.4); animTL(tl); }
+
+  /* --- la oficina: escritorio de madera para lo laboral --- */
+  const deskTop = bench(S, 4.45, 7.65, { legs: true, topC: 0x9b7653, rough: 0.55, top: 0.8, z: 0.55 });
+  poster(S, 6.05, 2.3, 2.6, 0.36, (g, w, h) => { g.fillStyle = '#1a53b3'; g.fillRect(0, 0, w, h); g.fillStyle = '#fff'; g.textAlign = 'center'; fitFont(g, 'Relaciones laborales', '700', '"Atkinson Hyperlegible"', 46, w - 40); g.fillText('Relaciones laborales', w / 2, h * 0.7); });
+  /* IPE 10 · el Estatuto de los Trabajadores y la balanza */
+  const est = new THREE.Group(); est.position.set(4.95, deskTop, 0.5); S.add(est);
+  const bookT = canvasTex(256, 384, (g, w, h) => { g.fillStyle = '#1a53b3'; g.fillRect(0, 0, w, h); g.strokeStyle = '#f5c518'; g.lineWidth = 6; g.strokeRect(16, 16, w - 32, h - 32); g.fillStyle = '#fff'; g.textAlign = 'center'; g.font = '700 30px Fraunces'; ['Estatuto', 'de los', 'Trabajadores'].forEach((t, i) => g.fillText(t, w / 2, 120 + i * 44)); g.fillStyle = '#f5c518'; g.fillRect(w / 2 - 40, 260, 80, 5); });
+  const book = new THREE.Group(); book.position.set(-0.16, 0, 0); book.rotation.y = 0.25; est.add(book);
+  box(0.17, 0.25, 0.04, std(0x1a53b3, { roughness: 0.55 }), 0, 0.125, 0, book); box(0.16, 0.24, 0.03, std(0xefe6d2, { roughness: 0.9 }), 0.008, 0.125, 0, book);
+  plane(0.165, 0.245, std(0xffffff, { map: bookT, roughness: 0.55 }), 0, 0.125, 0.0205, book);
+  const brass = std(0xc8a46a, { roughness: 0.3, metalness: 0.8 });
+  const bal = new THREE.Group(); bal.position.set(0.12, 0, 0); est.add(bal);
+  cyl(0.07, 0.08, 0.02, brass, 0, 0.01, 0, bal); cyl(0.008, 0.008, 0.3, brass, 0, 0.16, 0, bal); sph(0.016, brass, 0, 0.31, 0, bal);
+  const beam = new THREE.Group(); beam.position.y = 0.3; bal.add(beam); box(0.26, 0.008, 0.01, brass, 0, 0, 0, beam);
+  const pans = [-1, 1].map(sg => { const p = new THREE.Group(); p.position.x = sg * 0.12; beam.add(p); cyl(0.002, 0.002, 0.12, brass, 0, -0.06, 0, p, 6); cyl(0.05, 0.035, 0.012, brass, 0, -0.12, 0, p, 20); return p; });
+  beam.rotation.z = 0.12; pans.forEach(p => { p.rotation.z = -0.12; });
+  blob(0.6, 0.45, 0.4, 0, 0.003, 0, est);
+  tagSpot(est, 'ipe10');
+  function reactIpe10() { const tl = gsap.timeline(), o = { a: -0.18 }; tl.to(o, { a: 0, duration: 1.6, ease: 'elastic.out(1,0.35)', onUpdate: () => { beam.rotation.z = o.a; pans.forEach(p => { p.rotation.z = -o.a; }); } }, 0).fromTo(book.rotation, { x: 0 }, { x: -0.12, duration: 0.2, yoyo: true, repeat: 1 }, 0); animTL(tl); }
+  /* IPE 11 · el contrato de trabajo: se firma y se sella */
+  const con = new THREE.Group(); con.position.set(6.05, deskTop, 0.55); S.add(con);
+  const conT = canvasTex(512, 680, (g, w, h) => { g.fillStyle = '#fbf7ee'; g.fillRect(0, 0, w, h); g.fillStyle = '#1a53b3'; g.textAlign = 'center'; g.font = '700 44px Fraunces'; g.fillText('Contrato de trabajo', w / 2, 80); g.textAlign = 'left'; g.fillStyle = 'rgba(34,29,46,.45)'; for (let l = 0; l < 12; l++) g.fillRect(40, 130 + l * 32, l % 4 === 3 ? 260 : 430, 9); g.strokeStyle = '#221d2e'; g.lineWidth = 3; [60, 290].forEach(x => { g.beginPath(); g.moveTo(x, 600); g.lineTo(x + 170, 600); g.stroke(); }); g.fillStyle = '#4f485c'; g.font = '600 22px "Atkinson Hyperlegible"'; g.fillText('la empresa', 80, 630); g.fillText('la persona trabajadora', 278, 630); });
+  const doc = plane(0.3, 0.4, std(0xffffff, { map: conT, roughness: 0.85 }), -0.06, 0.004, 0.02, con); doc.rotation.set(-Math.PI / 2, 0, 0.12);
+  const sigT = canvasTex(256, 96, (g, w, h) => { g.strokeStyle = '#1a2a6b'; g.lineWidth = 5; g.lineCap = 'round'; g.beginPath(); g.moveTo(14, 64); g.bezierCurveTo(40, 10, 60, 90, 90, 40); g.bezierCurveTo(110, 10, 120, 80, 150, 50); g.bezierCurveTo(170, 30, 200, 70, 240, 44); g.stroke(); });
+  const sig = plane(0.09, 0.034, basic(0xffffff, { map: sigT, transparent: true }), 0.0, 0.006, 0.16, con); sig.rotation.set(-Math.PI / 2, 0, 0.12); sig.scale.x = 0.001;
+  const stampMk = plane(0.07, 0.07, basic(0xffffff, { map: canvasTex(128, 128, (g) => { g.strokeStyle = 'rgba(200,30,30,.85)'; g.lineWidth = 8; g.beginPath(); g.arc(64, 64, 54, 0, 7); g.stroke(); g.beginPath(); g.arc(64, 64, 38, 0, 7); g.stroke(); g.fillStyle = 'rgba(200,30,30,.85)'; g.fillRect(34, 58, 60, 12); }), transparent: true, opacity: 0, depthWrite: false }), -0.15, 0.006, 0.12, con); stampMk.rotation.x = -Math.PI / 2;
+  const stamp = new THREE.Group(); stamp.position.set(0.17, 0, -0.05); con.add(stamp);
+  box(0.07, 0.025, 0.05, std(0x2a2d33, { roughness: 0.5 }), 0, 0.0125, 0, stamp); cyl(0.012, 0.016, 0.06, std(0x6b4a2e, { roughness: 0.5 }), 0, 0.055, 0, stamp); sph(0.024, std(0x6b4a2e, { roughness: 0.5 }), 0, 0.095, 0, stamp);
+  const pen2 = new THREE.Group(); pen2.position.set(0.05, 0.01, 0.18); pen2.rotation.y = 0.5; con.add(pen2);
+  const penB = cyl(0.007, 0.007, 0.16, std(0x18191c, { roughness: 0.3 }), 0, 0, 0, pen2, 10); penB.rotation.z = Math.PI / 2; cyl(0.0075, 0.0075, 0.03, brass, 0.07, 0, 0, pen2, 10).rotation.z = Math.PI / 2;
+  blob(0.7, 0.6, 0.4, 0, 0.003, 0, con);
+  tagSpot(con, 'ipe11');
+  function reactIpe11() { const tl = gsap.timeline(), home = stamp.position.clone(); sig.scale.x = 0.001; stampMk.material.opacity = 0;
+    tl.to(sig.scale, { x: 1, duration: 0.8, ease: 'power1.inOut' }, 0).to(pen2.position, { x: 0.1, duration: 0.2, yoyo: true, repeat: 3 }, 0)
+      .to(stamp.position, { x: -0.15, z: 0.12, y: 0.1, duration: 0.4, ease: 'power2.inOut' }, 0.8).to(stamp.position, { y: 0.006, duration: 0.12, ease: 'power3.in' }, 1.2)
+      .to(stampMk.material, { opacity: 1, duration: 0.05 }, 1.32).to(stamp.position, { x: home.x, y: home.y, z: home.z, duration: 0.5, ease: 'power2.inOut' }, 1.45);
+    animTL(tl); }
+  /* IPE 13 · la nómina y la calculadora */
+  const nom = new THREE.Group(); nom.position.set(7.1, deskTop, 0.55); S.add(nom);
+  const nomT = canvasTex(512, 680, (g, w, h) => { g.fillStyle = '#fbf7ee'; g.fillRect(0, 0, w, h); g.fillStyle = '#1a53b3'; g.fillRect(0, 0, w, 90); g.fillStyle = '#fff'; g.font = '700 54px "Atkinson Hyperlegible"'; g.fillText('Nómina', 24, 64);
+    g.fillStyle = '#221d2e'; g.font = '700 28px "Atkinson Hyperlegible"'; g.fillText('Devengos', 24, 150); g.fillText('Deducciones', 24, 380);
+    g.fillStyle = 'rgba(34,29,46,.45)'; for (let l = 0; l < 4; l++) { g.fillRect(24, 180 + l * 36, 240, 9); g.fillRect(380, 180 + l * 36, 100, 9); } for (let l = 0; l < 4; l++) { g.fillRect(24, 410 + l * 36, 220, 9); g.fillRect(380, 410 + l * 36, 100, 9); }
+    g.fillStyle = '#1a53b3'; g.fillRect(24, 590, w - 48, 4); g.font = '700 30px "Atkinson Hyperlegible"'; g.fillText('Líquido a percibir', 24, 640); });
+  const slip = new THREE.Group(); slip.position.set(-0.1, 0.0, -0.04); slip.rotation.x = -0.3; nom.add(slip);
+  box(0.03, 0.12, 0.08, std(0x6b4a2e, { roughness: 0.6 }), 0, 0.06, -0.06, nom).position.x = -0.1;
+  plane(0.24, 0.32, std(0xffffff, { map: nomT, roughness: 0.85, side: THREE.DoubleSide }), 0, 0.16, 0, slip);
+  const calc = new THREE.Group(); calc.position.set(0.14, 0, 0.08); calc.rotation.set(0, -0.3, 0); nom.add(calc);
+  rbox(0.14, 0.022, 0.2, 0.01, std(0x2a2d33, { roughness: 0.4 }), 0, 0.011, 0, calc);
+  const keys = new THREE.InstancedMesh(new THREE.BoxGeometry(0.022, 0.008, 0.018), std(0xdfe3e8, { roughness: 0.4 }), 16);
+  const km = new THREE.Matrix4(); for (let i = 0; i < 16; i++) { km.makeTranslation(-0.042 + (i % 4) * 0.028, 0.025, -0.02 + Math.floor(i / 4) * 0.026); keys.setMatrixAt(i, km); keys.setColorAt(i, col(i % 4 === 3 ? 0xf5c518 : 0xdfe3e8)); } calc.add(keys);
+  const lcdT = canvasTex(256, 64, () => {});
+  const drawLcd = v => lcdT.userData.redraw((g, w, h) => { g.fillStyle = '#c9d7b8'; g.fillRect(0, 0, w, h); g.fillStyle = '#1d2a14'; g.font = '700 42px "Atkinson Hyperlegible Mono", monospace'; g.textAlign = 'right'; g.fillText(v.toFixed(2).replace('.', ','), w - 12, 48); });
+  drawLcd(0); const lcd = plane(0.11, 0.03, basic(0xffffff, { map: lcdT }), 0, 0.023, -0.07, calc); lcd.rotation.x = -Math.PI / 2;
+  blob(0.6, 0.5, 0.4, 0, 0.003, 0, nom);
+  tagSpot(nom, 'ipe13');
+  function reactIpe13() { const tl = gsap.timeline(), o = { v: 0 }; tl.to(o, { v: 1234.56, duration: 1.4, ease: 'power2.out', onUpdate: () => drawLcd(o.v) }, 0).fromTo(slip.rotation, { x: -0.3 }, { x: -0.05, duration: 0.25, yoyo: true, repeat: 1, ease: 'power2.out' }, 0); animTL(tl); }
 
   return {
-    name: 'ipe', shell: sh, exposure: sh.exposure, scene: S, pick: [ext, son, aid], range: [-1.9, 2.8],
+    name: 'ipe', shell: sh, exposure: sh.exposure, scene: S, pick: [ext, son, cas, aid, clip, est, con, nom], range: [-1.9, 7.1],
     idle(t) {
       if (!ambientOn()) return false;
       sweep.rotation.y = t * 1.6; beaGlow.material.opacity = 0.45 + Math.abs(Math.sin(t * 1.6)) * 0.3;
@@ -2524,7 +2706,10 @@ async function buildIpeRoom() {
       tape.rotation.x = Math.sin(t * 1.3) * 0.18; tape.position.y = 0.86 + Math.sin(t * 0.9) * 0.008;
       return 'amb';
     },
-    spots: [unitSpot('ipe4', -1.55, reactIpe4, { anchor: V(-1.55, 1.3, 0.2), label: 'Seguridad y ergonomía' }), unitSpot('ipe2', 0, reactIpe2, { anchor: V(-0.08, top + 0.52, 0.55), label: 'Riesgos ambientales' }), unitSpot('ipe5', 2.2, reactIpe5, { anchor: V(2.0, top + 0.38, 0.55), label: 'Primeros auxilios' })],
+    spots: [unitSpot('ipe4', -1.55, reactIpe4, { anchor: V(-1.55, 1.3, 0.2), label: 'Seguridad y ergonomía' }), unitSpot('ipe2', 0, reactIpe2, { anchor: V(-0.08, top + 0.52, 0.55), label: 'Riesgos ambientales' }),
+      unitSpot('ipe1', 1.1, reactIpe1, { anchor: V(1.05, top + 0.42, 0.55), label: 'Prevención y salud laboral' }), unitSpot('ipe5', 2.2, reactIpe5, { anchor: V(2.0, top + 0.38, 0.55), label: 'Primeros auxilios' }),
+      unitSpot('ipe02', 3.12, reactIpe02, { anchor: V(3.12, top + 0.66, 0.5), label: 'Gestión de la prevención' }), unitSpot('ipe10', 4.95, reactIpe10, { anchor: V(4.95, deskTop + 0.36, 0.5), label: 'La relación laboral' }),
+      unitSpot('ipe11', 6.05, reactIpe11, { anchor: V(6.0, deskTop + 0.12, 0.55), label: 'El contrato de trabajo' }), unitSpot('ipe13', 7.1, reactIpe13, { anchor: V(7.0, deskTop + 0.36, 0.5), label: 'El salario y la nómina' })],
     cfg: { y: 1.55, z: 3.9, ly: 1.05, fov: 44, m: { y: 1.5, z: 3.7, ly: 1.1, fov: 50 } }
   };
 }
@@ -2712,6 +2897,34 @@ async function buildSostRoom() {
     }
   };
 }
+/* red de seguridad: una unidad de ROOMS[id].units sin objeto propio sale en una estantería, con un archivador
+   del color de la asignatura y su etiqueta, para que una unidad nueva nunca se quede fuera del 3D */
+function coverUnits(id, room) {
+  const R = ROOMS[id], have = new Set((room.spots || []).map(s => s.id));
+  const miss = ((R && R.units) || []).filter(u => !have.has(u) && UNITS[u]);
+  if (!miss.length) return room;
+  const x1 = room.shell ? room.shell.x1 : Infinity, x = Math.min((room.range ? room.range[1] : 0) + 1.0, x1 - 0.55), z = 1.25, y0 = 0.62;
+  const shelf = new THREE.Group(); shelf.position.set(x, 0, z); room.scene.add(shelf);
+  const wood = std(0x8a6a4a, { roughness: 0.6 }), rows = Math.ceil(miss.length / 3), H = y0 + 0.06 + rows * 0.42;
+  [-0.43, 0.43].forEach(sx => box(0.03, H, 0.34, wood, sx, H / 2, 0, shelf));
+  box(0.89, H, 0.02, wood, 0, H / 2, -0.16, shelf);
+  box(0.89, y0, 0.34, wood, 0, y0 / 2, 0, shelf);
+  for (let r = 0; r <= rows; r++) box(0.89, 0.03, 0.34, wood, 0, y0 + r * 0.42, 0, shelf);
+  blob(1.2, 0.7, 0.4, 0, 0.003, 0, shelf);
+  room.spots = room.spots || []; room.pick = room.pick || [];
+  miss.forEach((uid, k) => {
+    const U = UNITS[uid], S = SUBJ[U.s], cx = -0.26 + (k % 3) * 0.26, y = y0 + 0.015 + Math.floor(k / 3) * 0.42;
+    const g = new THREE.Group(); g.position.set(cx, y, 0.02); shelf.add(g);
+    rbox(0.08, 0.32, 0.26, 0.012, std(S.c, { roughness: 0.55 }), 0, 0.16, 0, g);
+    poster(g, 0, 0.19, 0.056, 0.2, (c, w, h) => { c.fillStyle = '#fbf7ee'; c.fillRect(0, 0, w, h); c.save(); c.translate(w / 2, h / 2); c.rotate(-Math.PI / 2); c.fillStyle = '#221d2e'; c.textAlign = 'center'; fitFont(c, U.code, '700', '"Atkinson Hyperlegible"', 300, h - 80); c.fillText(U.code, 0, w * 0.22); c.restore(); }, 0.131);
+    const ring = mesh(new THREE.TorusGeometry(0.018, 0.005, 6, 16), darkM(), 0, 0.06, 0.132, g);
+    tagSpot(g, uid); room.pick.push(g);
+    const react = () => { const tl = gsap.timeline(); tl.to(g.rotation, { x: -0.3, duration: 0.25, ease: 'power2.out', yoyo: true, repeat: 1 }); animTL(tl); };
+    room.spots.push(unitSpot(uid, x, react, { anchor: V(x + cx, y + 0.38 + (k % 3) * 0.13, z), label: U.t }));
+  });
+  room.range = [room.range ? room.range[0] : x, Math.max(room.range ? room.range[1] : x, x)];
+  return room;
+}
 const ROOM_BUILD = { bio: buildBioRoom, lab: buildLabRoom, fisio: buildFisioRoom, gest: buildGestRoom, ipe: buildIpeRoom, ing: buildIngRoom, digi: buildDigiRoom, sost: buildSostRoom };
 const DOW_ES = ['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'], MON_ES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
 
@@ -2839,7 +3052,7 @@ function enterRoom(id) {
       .to(rig, { fov: 80, duration: 0.3, ease: 'power3.in' }, 1.25)
       .to(veil, { opacity: 1, duration: 0.3, ease: 'power1.in' }, 1.25);
     animTL(tl);
-    const built = ROOM_BUILD[id]();          // se construye mientras se abre la puerta
+    const built = ROOM_BUILD[id]().then(r => coverUnits(id, r));          // se construye mientras se abre la puerta
     await tl; const room = await built;
     space = room; applyCfg(room.cfg); buildHotspots(); applyView();
     const c = cfgFor(room.cfg), s0 = room.spots[0];

@@ -5,7 +5,8 @@
   const COD={fisio1:"Fisio 1",fisio2:"Fisio 2",fisio3:"Fisio 3",bio1:"Bio 1",bio2:"Bio 2",bio3:"Bio 3",gest1:"Gest 1",gest2:"Gest 2",gest3:"Gest 3",ingles1:"Inglés 1",ipe2:"IPE · Tema 3","ipe-tema5":"IPE · Tema 5",lab1:"Lab 1",lab2:"Lab 2"};
   const ordinal=t=>t.replace(/(\d)er\b/g,"$1.er").replace(/(\d)º/g,"$1.º");
   const h1=document.querySelector(".wrap h1,h1"),top=h1&&h1.parentElement;
-  if(top&&top!==document.body&&!top.classList.contains("wrap")){top.classList.add("top");
+  /* las páginas ya traen la cabecera pintada en el HTML (sin saltos al cargar); esto queda para una página nueva que no la lleve */
+  if(top&&top!==document.body&&!top.classList.contains("wrap")&&!document.querySelector(".portaobjetos")){top.classList.add("top");
     const eb=top.querySelector(".eyebrow,.school"),hit=(eb?.textContent||"").match(/\d+\S*\s+examen|tema\s+\d+|unidad\s+\d+|units?\s+[\d–-]+/i),m=hit?ordinal(hit[0]):"";
     /* el portaobjetos (assets/corte/componentes.css): etiqueta con código y tema, y el título a la derecha */
     const po=document.createElement("div");po.className="portaobjetos";
@@ -22,6 +23,18 @@
       [[ASIG[s],"../../app/#/asignatura/"+s],[COD[unit],"../../app/#/unidad/"+encodeURIComponent(unit)],[PAG[path.filter(x=>!x.endsWith(".html")).pop()]||h1.textContent.trim()]].forEach(([t,href])=>{
         const li=document.createElement("li"),x=document.createElement(href?"a":"span");x.textContent=t;if(href)x.href=href;else x.setAttribute("aria-current","page");li.appendChild(x);ol.appendChild(li)});
       nav.appendChild(ol);po.before(nav);eb.remove()}}
+  /* fecha del examen de la unidad, discreta en el portaobjetos: de la agenda (la copia que guarda la app o docs/corte/agenda-2026-27.json)
+     con tus fechas corregidas (tsapc:v2 › personal.fechas). Si ya pasó o no hay, nada. Con la copia de la app se pinta sin esperar. */
+  const fechaExamen=(u,pon)=>{const h=new Date(),hoy=h.getFullYear()+"-"+String(h.getMonth()+1).padStart(2,"0")+"-"+String(h.getDate()).padStart(2,"0"),DIA=/^\d{4}-\d\d-\d\d$/;
+    let mias={};try{mias=JSON.parse(localStorage.getItem("tsapc:v2")).personal.fechas||{}}catch(e){}
+    const elige=ag=>{const ev=(ag&&Array.isArray(ag.eventos)?ag.eventos:[]).filter(e=>e&&e.tipo==="examen"&&e.unidad===u).map(e=>({f:DIA.test(mias[e.id])?mias[e.id]:e.fecha,p:e.provisional})).filter(e=>DIA.test(e.f)&&e.f>=hoy).sort((a,b)=>a.f<b.f?-1:1)[0];
+      if(!ev)return;const [y,m,d]=ev.f.split("-").map(Number);pon("Examen: "+new Date(y,m-1,d).toLocaleDateString("es-ES",{weekday:"long",day:"numeric",month:"long"}).replace(",","")+(ev.p?" (provisional)":""))};
+    let g=null;try{g=JSON.parse(localStorage.getItem("tsapc:agenda-valida"))}catch(e){}
+    if(g&&Array.isArray(g.eventos))return elige(g);
+    fetch("../../docs/corte/agenda-2026-27.json",{credentials:"same-origin"}).then(r=>r.ok?r.json():null).then(elige).catch(()=>{})};
+  const ponFecha=(mu,t)=>{if(!mu||mu.querySelector(".porta-fecha"))return;const p=document.createElement("p");p.className="porta-fecha";
+    p.innerHTML='<svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-calendario"/></svg>';p.append(t);mu.appendChild(p)};
+  fechaExamen(unit,t=>ponFecha(document.querySelector(".top .porta-muestra"),t));
   const bar=document.createElement("div");bar.id="readbar";bar.setAttribute("aria-hidden","true");document.body.appendChild(bar);
   let tick=false;const upd=()=>{tick=false;const h=document.documentElement.scrollHeight-innerHeight;bar.style.setProperty("--p",h>0?Math.min(1,scrollY/h):0)};
   addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});addEventListener("resize",upd);upd();

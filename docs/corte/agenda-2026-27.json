@@ -462,6 +462,7 @@
       "asig": "bio",
       "titulo": "Examen · Temas 4 y 5 de Biología molecular: ácidos nucleicos y su extracción y purificación",
       "unidad": "bio3",
+      "unidades": ["bio3", "bio4"],
       "diapositivas": "6-110",
       "fecha": "2026-12-14",
       "hora": null,

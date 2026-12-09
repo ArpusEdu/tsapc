@@ -8,6 +8,7 @@
 <script src="../../assets/tema.js"></script>
 <link rel="preload" href="../../assets/corte/fuentes/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/corte/fuentes/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/corte/fuentes/atkinson-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/corte/tokens.css">
 <link rel="stylesheet" href="../../assets/corte/base.css">
 <link rel="stylesheet" href="../../assets/corte/componentes.css">
@@ -27,9 +28,9 @@
 /* Test de una pregunta por pantalla (Enfoque): lo común lo pone assets/simulacro-enfoque.css; aquí solo lo propio de esta hoja. */
 .wrap>header{display:grid;gap:var(--e-2);padding:0 0 var(--e-4);border-bottom:1px solid var(--c-linea-suave)}
 .sub{color:var(--c-tinta-2);font-size:var(--t-sm);margin:0;max-width:62ch}
-.bar{display:flex;flex-wrap:wrap;gap:var(--e-2) var(--e-4);align-items:center;justify-content:space-between;font:500 var(--t-xs)/1.3 var(--f-mono);font-variant-numeric:tabular-nums;color:var(--c-tinta-2)}
+.bar{display:flex;flex-wrap:wrap;gap:var(--e-2) var(--e-4);align-items:center;justify-content:space-between;font:500 var(--t-sm)/1.3 var(--f-texto);font-variant-numeric:tabular-nums;color:var(--c-tinta-2)}
 .bar .score{flex-direction:row;gap:var(--e-3);padding:0;background:none;border:0;border-radius:0}
-.score span b{font-weight:700}
+.score span b{font-weight:700;font-family:var(--f-mono)}
 .s-ok{color:var(--c-ok)} .s-bad{color:var(--c-error)} .s-ok .ico,.s-bad .ico{margin-right:.15em} .fb small .ico{width:1.1em;height:1.1em;margin-right:.3em;vertical-align:-.2em} .s-left{color:var(--c-tinta-2)}
 .progress{height:6px;border-radius:var(--r-pildora);background:var(--c-linea-suave);overflow:hidden}
 .progress i{display:block;height:100%;width:0;background:var(--c-ok);border-radius:inherit;transition:width var(--d-media) var(--ease-salida)}
@@ -38,12 +39,12 @@
 .chip[aria-pressed="true"]{background:var(--c-relleno);border-color:var(--c-relleno);color:var(--c-sobre-tinta)}
 .card{display:flex;flex-direction:column;gap:var(--e-4);padding:var(--e-5) var(--e-4);background:var(--c-tarjeta);border:1px solid var(--c-linea-suave);border-radius:var(--r-3)}
 @media (min-width:560px){.card{padding:var(--e-5) var(--e-6)}}
-.meta{display:flex;justify-content:space-between;gap:var(--e-2);flex-wrap:wrap;font:500 var(--t-xs)/1.3 var(--f-mono);color:var(--c-tinta-2);max-width:none}
+.meta{display:flex;justify-content:space-between;gap:var(--e-2);flex-wrap:wrap;font:500 var(--t-sm)/1.3 var(--f-texto);font-variant-numeric:tabular-nums;color:var(--c-tinta-2);max-width:none}
 .q{font:700 var(--t-lg)/1.35 var(--f-texto);margin:0;text-wrap:pretty;color:var(--c-tinta)}
 .opts{list-style:none;margin:0;padding:0}
 .opt{width:100%;text-align:left;font:inherit;color:var(--c-tinta);grid-template-columns:28px 1fr;align-items:start;padding:var(--e-3)}
 .opt:disabled{cursor:default}
-.opt .l{font:700 var(--t-sm)/1.5 var(--f-mono);color:var(--c-tinta-2)}
+.opt .l{font:700 var(--t-sm)/1.5 var(--f-texto);color:var(--c-tinta-2)}
 .opt.right{background:var(--c-ok-suave);border-color:var(--c-ok);box-shadow:inset 0 0 0 1px var(--c-ok)}
 .opt.right .l{color:var(--c-ok)}
 .opt.wrong{background:var(--c-error-suave);border-color:var(--c-error);box-shadow:inset 0 0 0 1px var(--c-error)}
@@ -52,7 +53,7 @@
 .fb{display:flex;flex-direction:column;gap:var(--e-1);padding:var(--e-3) var(--e-4);border-radius:var(--r-2);background:var(--c-ok-suave);border:1px solid color-mix(in srgb,var(--c-ok) 40%,transparent);font-size:var(--t-base)}
 .fb.no{background:var(--c-error-suave);border-color:color-mix(in srgb,var(--c-error) 40%,transparent)}
 .fb strong{font-weight:700}
-.fb small{font:500 var(--t-xs)/1.3 var(--f-mono);color:var(--c-tinta-2)}
+.fb small{font:500 var(--t-sm)/1.3 var(--f-texto);color:var(--c-tinta-2)}
 .nav{display:flex;gap:var(--e-2);justify-content:space-between;flex-wrap:wrap}
 .btn:disabled{opacity:.45;cursor:default}
 .dots{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:6px}
@@ -60,20 +61,20 @@
 .dot.ok{background:var(--c-ok-suave);border-color:var(--c-ok);color:var(--c-ok)}
 .dot.no{background:var(--c-error-suave);border-color:var(--c-error);color:var(--c-error)}
 .dot.cur{outline:2px solid var(--c-tinta);outline-offset:1px;color:var(--c-tinta);font-weight:700}
-.section-title{font:500 var(--t-min)/1.3 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--c-tinta-2);margin:var(--e-1) 0 0}
+.section-title{font:700 var(--t-sm)/1.3 var(--f-texto);color:var(--c-tinta-2);margin:var(--e-1) 0 0}
 .result{display:flex;flex-direction:column;gap:var(--e-3)}
 .verdict{font-weight:700;margin:0}
 table{width:100%;border-collapse:collapse;font-size:var(--t-sm);font-variant-numeric:tabular-nums}
 td,th{text-align:left;padding:var(--e-2) var(--e-1);border-bottom:1px solid var(--c-linea-suave)}
-th{font:500 var(--t-min)/1.3 var(--f-mono);color:var(--c-tinta-2)}
+th{font:700 var(--t-xs)/1.3 var(--f-texto);color:var(--c-tinta-2)}
 .tip{font-size:var(--t-sm);color:var(--c-tinta-2)}
 .opt:focus-visible,.chip:focus-visible,.dot:focus-visible{outline:3px solid var(--c-foco);outline-offset:2px}
 </style>
 
 <main class="wrap" id="principal">
-  <header>
-    <span class="eyebrow">Técnicas Generales de Laboratorio · Unidad 1</span>
-    <h1>Segundo test: 50 preguntas nuevas</h1>
+<div class="top-barra"><a class="mc-back" href="../../app/#/unidad/lab1"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-volver"></use></svg>Volver a la unidad</a><a class="top-marca" href="../../app/#/hoy" aria-label="Enfoque: ir a Hoy"><img class="logo-papel" src="../../assets/enfoque/logo.svg" width="120" height="32" alt=""><img class="logo-noche" src="../../assets/enfoque/logo-noche.svg" width="120" height="32" alt=""></a></div>
+  <header class="top">
+    <nav aria-label="Estás en"><ol class="ruta"><li><a href="../../app/#/asignatura/lab">Laboratorio</a></li><li><a href="../../app/#/unidad/lab1">Lab 1</a></li><li><span aria-current="page">Test de 50 (B)</span></li></ol></nav><div class="portaobjetos"><div class="porta-etq" aria-hidden="true"><span class="porta-cod">LAB 1</span><span class="porta-diap">Unidad 1</span></div><div class="porta-muestra"><h1>Segundo test: 50 preguntas nuevas</h1></div></div>
     <p class="sub">Preguntas distintas a las del primer test. Elige una opción y verás al momento si es correcta, por qué y de qué diapositiva sale. Tu progreso se guarda en este navegador.</p>
   </header>
 

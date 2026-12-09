@@ -14,10 +14,30 @@ const ICO=n=>'<svg class="ico" aria-hidden="true" focusable="false"><use href=".
     const d=document.createElement("div");d.className="spec";d.setAttribute("aria-hidden","true");
     const l=document.createElement("div");l.className="spec-l";l.textContent=SHORT[col];const b=document.createElement("b");b.textContent=m;l.appendChild(b);d.appendChild(l);top.prepend(d)}
 
+  /* fecha del examen de la unidad, discreta en el portaobjetos: de la agenda (la copia que guarda la app o docs/corte/agenda-2026-27.json)
+     con tus fechas corregidas (tsapc:v2 › personal.fechas). Si ya pasó o no hay, nada. Con la copia de la app se pinta sin esperar. */
+  const fechaExamen=(u,pon)=>{const h=new Date(),hoy=h.getFullYear()+"-"+String(h.getMonth()+1).padStart(2,"0")+"-"+String(h.getDate()).padStart(2,"0"),DIA=/^\d{4}-\d\d-\d\d$/;
+    let mias={};try{mias=JSON.parse(localStorage.getItem("tsapc:v2")).personal.fechas||{}}catch(e){}
+    const elige=ag=>{const ev=(ag&&Array.isArray(ag.eventos)?ag.eventos:[]).filter(e=>e&&e.tipo==="examen"&&e.unidad===u).map(e=>({f:DIA.test(mias[e.id])?mias[e.id]:e.fecha,p:e.provisional})).filter(e=>DIA.test(e.f)&&e.f>=hoy).sort((a,b)=>a.f<b.f?-1:1)[0];
+      if(!ev)return;const [y,m,d]=ev.f.split("-").map(Number);pon("Examen: "+new Date(y,m-1,d).toLocaleDateString("es-ES",{weekday:"long",day:"numeric",month:"long"}).replace(",","")+(ev.p?" (provisional)":""))};
+    let g=null;try{g=JSON.parse(localStorage.getItem("tsapc:agenda-valida"))}catch(e){}
+    if(g&&Array.isArray(g.eventos))return elige(g);
+    fetch("../../docs/corte/agenda-2026-27.json",{credentials:"same-origin"}).then(r=>r.ok?r.json():null).then(elige).catch(()=>{})};
+  const ponFecha=(mu,t)=>{if(!mu||mu.querySelector(".porta-fecha"))return;const p=document.createElement("p");p.className="porta-fecha";
+    p.innerHTML='<svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-calendario"/></svg>';p.append(t);mu.appendChild(p)};
+  fechaExamen(document.documentElement.dataset.unit||folder,t=>ponFecha(document.querySelector(".top .porta-muestra"),t));
+
   // Los botones se mueven a una barra; conservan sus funciones porque son los mismos elementos
   const dock=document.createElement("nav");dock.className="dock";dock.setAttribute("aria-label","Herramientas del repaso");
   ["drwOpen","hideFab","fcOpen","upBtn"].forEach(id=>{const e=document.getElementById(id);if(e)dock.appendChild(e)});
   document.body.appendChild(dock);
+
+  // Buscador: botón propio para borrar (el nativo va oculto); solo se ve con texto. Borra y avisa al buscador con «input».
+  const qi=document.getElementById("q");
+  if(qi){const x=document.createElement("button");x.type="button";x.className="q-x";x.setAttribute("aria-label","Borrar búsqueda");x.innerHTML=ICO("cerrar");qi.after(x);
+    const sync=()=>{x.hidden=!qi.value};sync();qi.addEventListener("input",sync);
+    document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("#resX"))sync()});
+    x.addEventListener("click",()=>{qi.value="";qi.dispatchEvent(new Event("input",{bubbles:true}));qi.focus()})}
 
   const bar=document.createElement("div");bar.id="readbar";bar.setAttribute("aria-hidden","true");document.body.appendChild(bar);
   let tick=false;const upd=()=>{tick=false;const h=document.documentElement.scrollHeight-innerHeight;bar.style.setProperty("--p",h>0?Math.min(1,scrollY/h):0)};

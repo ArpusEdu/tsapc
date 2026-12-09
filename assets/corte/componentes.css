@@ -431,3 +431,7 @@ input[type="number"]::-webkit-inner-spin-button,input[type="number"]::-webkit-ou
 :is(select,input[type="date"],input[type="time"],input[type="number"]):disabled{opacity:.5;cursor:not-allowed}
 @media (hover:hover){ :is(select,input[type="date"],input[type="time"],input[type="number"]):not(:disabled):hover{border-color:var(--c-tinta-2)} }
 }
+
+/* fecha del examen en el portaobjetos (assets/repaso.js y assets/practica.js): discreta, en letra normal; solo si aún no ha pasado */
+.porta-muestra .porta-fecha{display:flex;align-items:center;gap:6px}
+.porta-fecha .ico{flex:none;width:1.1em;height:1.1em}

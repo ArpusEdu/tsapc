@@ -25,7 +25,7 @@
 .mc-back.mc-float{position:fixed;z-index:30;top:calc(8px + env(safe-area-inset-top,0px));left:max(10px,env(safe-area-inset-left,0px));margin:0;padding:0 14px 0 10px;
   background:var(--c-hoja);border:1px solid var(--c-linea-suave);border-radius:var(--r-pildora);box-shadow:var(--sombra-flota);
   opacity:0;transform:translateY(-8px);pointer-events:none;transition:opacity var(--d-media) var(--ease-salida),transform var(--d-media) var(--ease-salida)}
-.mc-float.on{opacity:1;transform:none;pointer-events:auto}
+.mc-float.on,.mc-float:focus-visible{opacity:1;transform:none;pointer-events:auto}
 
 /* el portaobjetos de la unidad: assets/corte/componentes.css › .portaobjetos */
 

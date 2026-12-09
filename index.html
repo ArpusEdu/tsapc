@@ -16,21 +16,16 @@ if(!/[?&]portada\b/.test(location.search)){var h=location.hash.slice(1);location
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="assets/enfoque/apple-touch-icon-180.png">
 <link rel="stylesheet" href="assets/fuentes.css">
+<link rel="stylesheet" href="assets/corte/tokens.css">
+<link rel="stylesheet" href="assets/corte/componentes.css">
 <style>
-/* Capítulos de color de la tinción: hematoxilina (portada), eosina (por preparar) y papel (pasados) */
+/* Portada antigua: lo mínimo para que no desentone. Colores y tema (papel/noche) de assets/corte/tokens.css; la franja de arriba sigue en hematoxilina */
 :root{
-  --hema:#21124f; --hema-2:#35207a; --on-hema:#ffffff; --eosin:#ee4d84; --on-eosin:#1c0a1a;
-  --paper:#f8f2e8; --ink:#1c1626; --muted:#5f5868; --line:#ddd3c3; --card:#fffdf9; --edge:#8c8476;
-  --glass:#f1ebf5; --focus:#a91f55; --accent:#a91f55; --hema-b:#21124f; --hema-bi:#fff; --hema-bh:#35207a;
-  --f-display:"Fraunces",Georgia,"Times New Roman",serif; --f-body:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif; --f-hand:"Caveat","Segoe Script",cursive;
-  --ease-out:cubic-bezier(.23,1,.32,1);
+  --hema:#21124f; --hema-2:#35207a; --on-hema:#ffffff;
+  --paper:var(--c-fondo); --ink:var(--c-tinta); --muted:var(--c-tinta-2); --line:var(--c-linea-suave); --card:var(--c-hoja); --edge:var(--c-linea);
+  --glass:var(--c-hoja-2); --focus:var(--c-foco); --accent:var(--c-eosina); --hema-b:var(--c-relleno); --hema-bi:var(--c-sobre-tinta); --hema-bh:var(--c-relleno-pulsado);
+  --f-display:"Fraunces",Georgia,"Times New Roman",serif; --f-body:var(--f-texto); --ease-out:var(--ease-salida);
 }
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --hema:#170c3a; --hema-2:#2a1a63; --eosin:#a92b5d; --on-eosin:#ffffff;
-  --paper:#15121c; --ink:#f1ecf5; --muted:#ada5b6; --line:#312c3b; --card:#1f1a29; --edge:#756d80; --glass:#2a2336; --focus:#ff8fb3; --accent:#ff8fb3; --hema-b:#d9d2ff; --hema-bi:#17102f; --hema-bh:#fff; color-scheme:dark}}
-:root[data-theme="dark"]{
-  --hema:#170c3a; --hema-2:#2a1a63; --eosin:#a92b5d; --on-eosin:#ffffff;
-  --paper:#15121c; --ink:#f1ecf5; --muted:#ada5b6; --line:#312c3b; --card:#1f1a29; --edge:#756d80; --glass:#2a2336; --focus:#ff8fb3; --accent:#ff8fb3; --hema-b:#d9d2ff; --hema-bi:#17102f; --hema-bh:#fff; color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -108,8 +103,6 @@ h1{font-family:var(--f-display);font-weight:400;font-size:clamp(2.7rem,7vw,5rem)
 .unit details{grid-column:2/-1}
 summary{display:inline-flex;align-items:center;gap:6px;min-height:40px;color:var(--muted);font-size:.9rem;cursor:pointer;list-style:none}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-size:1.25em;line-height:1;color:var(--accent)}
-details[open] summary::after{content:"−"}
 summary:hover{color:var(--ink)}
 .more{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));column-gap:24px}
 .more a{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:44px;font-size:.94em;text-decoration:none;border-top:1px solid var(--line)}
