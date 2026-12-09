@@ -112,7 +112,7 @@ body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
 .lista-dia .t small{display:block;font-family:var(--f-texto);font-size:var(--t-min);font-weight:400;color:inherit}
 .lista-dia{display:grid;gap:var(--e-2);margin:0;padding:0;list-style:none}
 .lista-dia li{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:4px var(--e-3);padding:8px 12px;background:var(--asig-suave);color:var(--c-tinta);border-radius:var(--r-2);font-size:var(--t-sm)}
-.lista-dia .t{font-family:var(--f-mono);font-weight:700}
+.lista-dia .t{font-weight:700}
 .lista-dia .ev-nota{display:block;margin-top:4px;color:var(--c-tinta)}
 .lista-dia li.pasada{background:var(--c-tarjeta);border:1.5px dashed var(--c-linea-suave);color:var(--c-tinta-2)}
 .lista-dia li.pasada .ev-nota{color:var(--c-tinta-2)}
@@ -193,7 +193,7 @@ body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
 .mat-tit{margin-top:var(--e-6);margin-bottom:var(--e-2);font-size:var(--t-lg)}
 .material{display:grid;margin:0;padding:0;list-style:none}
 .material a{display:flex;align-items:center;gap:var(--e-2);min-height:var(--toque);padding:4px 0;border-bottom:1.5px dashed var(--c-cuadricula-2)}
-.material .tipo{margin-left:auto;padding:0 6px;border:1.5px solid currentColor;border-radius:var(--r-1);font-family:var(--f-mono);font-size:var(--t-min);font-weight:700}
+.material .tipo{margin-left:auto;padding:0 6px;border:1.5px solid currentColor;border-radius:var(--r-1);font-size:var(--t-min);font-weight:700}
 
 /* ---------- Lectura ---------- */
 .lectura-rejilla{display:grid;gap:var(--e-6)}

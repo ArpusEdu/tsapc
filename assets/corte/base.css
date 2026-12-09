@@ -20,7 +20,8 @@
   button{cursor:pointer;background:none;border:0;padding:0;touch-action:manipulation;-webkit-user-select:none;user-select:none}
   button:disabled,[aria-disabled="true"]{cursor:not-allowed}
   table{border-collapse:collapse}
-  code,kbd,samp,.num{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+  code,samp,.num{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+  kbd{font-family:var(--f-texto)}
   [hidden]{display:none !important}
 
   /* enlaces: subrayado de bolígrafo, separado de la letra */

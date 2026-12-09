@@ -50,7 +50,7 @@ section{display:grid;gap:14px}
 .cab .a{color:var(--nob)} .cab .b{color:var(--alc)}
 .el{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;min-width:0}
 .el.n{background:var(--nob-soft)} .el.a{background:var(--alc-soft)}
-.sim{font:600 1.5rem/1 var(--mono);width:2.4ch}
+.sim{font:600 1.5rem/1 var(--body);width:2.4ch}
 .el.n .sim{color:var(--nob)} .el.a .sim{color:var(--alc)}
 .nom{font-weight:500;overflow-wrap:anywhere}
 .z{margin-left:auto;font:500 .9rem var(--mono);color:var(--muted);font-variant-numeric:tabular-nums}
@@ -63,7 +63,7 @@ section{display:grid;gap:14px}
 .truco{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:6px;min-width:0}
 .truco .t{font:700 var(--t-sm) var(--f-texto,inherit);color:var(--muted)}
 .frase{font-size:1.05rem}
-.frase b{font-family:var(--mono)}
+.frase b{font-family:var(--body)}
 .alcf b{color:var(--alc)} .nobf b{color:var(--nob)}
 
 /* comparación */
@@ -71,7 +71,7 @@ section{display:grid;gap:14px}
 table{border-collapse:collapse;width:100%;min-width:520px;font-size:.95rem}
 th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
 tr:last-child td{border-bottom:0}
-thead th{font:600 .75rem var(--mono);letter-spacing:.06em;text-transform:uppercase}
+thead th{font:600 .75rem var(--body);letter-spacing:.06em;text-transform:uppercase}
 thead th:nth-child(2){color:var(--alc)} thead th:nth-child(3){color:var(--nob)}
 td:first-child{color:var(--muted)}
 
@@ -85,13 +85,13 @@ ul.lab{margin:0;padding-left:1.2em;display:grid;gap:8px;list-style:disc}
 button{font:inherit;cursor:pointer;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--fg);padding:8px 14px;min-height:var(--toque)}
 .modos button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
 .preg{font-size:1.15rem;min-height:1.6em}
-.preg .grande{font:600 2rem var(--mono)}
+.preg .grande{font:600 2rem var(--body)}
 .fila{display:flex;flex-wrap:wrap;gap:8px}
 input{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--fg);flex:1 1 200px;min-width:0}
 .prim{background:var(--fg);color:var(--bg);border-color:var(--fg);font-weight:600}
 .fb{min-height:1.5em;font-weight:500}
 .fb.ok{color:var(--ok)} .fb.mal{color:var(--mal)}
-.marcador{font:500 .9rem var(--mono);color:var(--muted);font-variant-numeric:tabular-nums}
+.marcador{font:500 .9rem var(--body);color:var(--muted);font-variant-numeric:tabular-nums}
 .aviso{font-size:.88rem;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
 @media (max-width:440px){.sim{font-size:1.25rem}.el{padding:9px 10px;gap:8px}.cab,.par{grid-template-columns:1fr 18px 1fr;gap:5px}}
 @media (prefers-reduced-motion:no-preference){.fb{transition:opacity .2s}}
@@ -119,7 +119,7 @@ input{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--l
     <div class="trucos">
       <div class="truco"><span class="t">Alcalinos, de arriba abajo</span><p class="frase alcf">«<b>Li</b>sa <b>Na</b>da <b>K</b>on <b>R</b>u<b>b</b>én <b>C</b>a<b>s</b>i <b>Fr</b>ancés»</p></div>
       <div class="truco"><span class="t">Gases nobles, de arriba abajo</span><p class="frase nobf">«<b>He</b>len <b>Ne</b>cesita <b>Ar</b>roz, <b>Kr</b>ema, <b>Xe</b>rez y <b>R</b>amó<b>n</b>»</p></div>
-      <div class="truco"><span class="t">Los dos símbolos que engañan</span><p><b style="font-family:var(--mono);color:var(--alc)">Na</b> = sodio (latín <i>natrium</i>)<br><b style="font-family:var(--mono);color:var(--alc)">K</b> = potasio (latín <i>kalium</i>)</p></div>
+      <div class="truco"><span class="t">Los dos símbolos que engañan</span><p><b style="color:var(--alc)">Na</b> = sodio (latín <i>natrium</i>)<br><b style="color:var(--alc)">K</b> = potasio (latín <i>kalium</i>)</p></div>
     </div>
   </section>
 
