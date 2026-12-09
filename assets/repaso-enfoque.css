@@ -108,7 +108,13 @@ a{color:var(--c-boli)}
 .row select{padding-right:40px}
 .srow{position:relative}
 .srow>.ico{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--c-tinta-2);pointer-events:none}
-.srow input[type=search]{padding-left:40px}
+.srow input[type=search]{padding-left:40px;padding-right:48px}
+/* borrar la búsqueda (assets/repaso.js): 44 px de toque dentro del campo, i-cerrar del sprite */
+.q-x{position:absolute;right:0;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:var(--toque);height:var(--toque);padding:0;border:0;border-radius:var(--r-2);background:transparent;color:var(--c-tinta-2);cursor:pointer}
+.q-x[hidden]{display:none}
+.q-x .ico{width:20px;height:20px}
+.q-x:focus-visible{outline:3px solid var(--c-foco);outline-offset:-3px}
+@media (hover:hover){.q-x:hover{color:var(--c-tinta)}}
 .mode{display:flex;flex:none;padding:3px;gap:2px;background:var(--c-hoja);border:1px solid var(--c-linea-suave);border-radius:var(--r-pildora)}
 .mode button{min-height:38px;padding:0 12px;border-radius:var(--r-pildora);font:600 var(--t-xs)/1 var(--f-texto);color:var(--c-tinta);background:transparent;white-space:nowrap}
 .mode button[aria-pressed="true"]{background:var(--c-relleno);color:var(--c-sobre-tinta)}
@@ -123,7 +129,7 @@ a{color:var(--c-boli)}
 .pbar{height:6px;background:var(--c-linea-suave);border-radius:var(--r-pildora);overflow:hidden}
 .pbar i{display:block;height:100%;width:0;background:var(--c-ok);border-radius:inherit}
 .res{border:1px solid var(--c-linea-suave);border-radius:var(--r-2);background:var(--c-hoja);max-height:60vh;overflow:auto}
-.res .rh{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:var(--e-2);padding:0 4px 0 12px;background:var(--c-hoja-2);border-bottom:1px solid var(--c-linea-suave);font:500 var(--t-xs)/1.3 var(--f-mono);color:var(--c-tinta-2)}
+.res .rh{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:var(--e-2);padding:0 4px 0 12px;background:var(--c-hoja-2);border-bottom:1px solid var(--c-linea-suave);font:500 var(--t-sm)/1.3 var(--f-texto);font-variant-numeric:tabular-nums;color:var(--c-tinta-2)}
 .res .rh button{min-height:var(--toque);padding:0 12px;color:var(--c-boli);font-weight:700}
 .ri{display:block;width:100%;min-height:var(--toque);text-align:left;font:inherit;background:none;border:0;border-bottom:1px solid var(--c-linea-suave);padding:10px 12px;color:var(--c-tinta);cursor:pointer}
 .ri:last-child{border-bottom:0}

@@ -19,6 +19,13 @@ const ICO=n=>'<svg class="ico" aria-hidden="true" focusable="false"><use href=".
   ["drwOpen","hideFab","fcOpen","upBtn"].forEach(id=>{const e=document.getElementById(id);if(e)dock.appendChild(e)});
   document.body.appendChild(dock);
 
+  // Buscador: botón propio para borrar (el nativo va oculto); solo se ve con texto. Borra y avisa al buscador con «input».
+  const qi=document.getElementById("q");
+  if(qi){const x=document.createElement("button");x.type="button";x.className="q-x";x.setAttribute("aria-label","Borrar búsqueda");x.innerHTML=ICO("cerrar");qi.after(x);
+    const sync=()=>{x.hidden=!qi.value};sync();qi.addEventListener("input",sync);
+    document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("#resX"))sync()});
+    x.addEventListener("click",()=>{qi.value="";qi.dispatchEvent(new Event("input",{bubbles:true}));qi.focus()})}
+
   const bar=document.createElement("div");bar.id="readbar";bar.setAttribute("aria-hidden","true");document.body.appendChild(bar);
   let tick=false;const upd=()=>{tick=false;const h=document.documentElement.scrollHeight-innerHeight;bar.style.setProperty("--p",h>0?Math.min(1,scrollY/h):0)};
   addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});addEventListener("resize",upd);upd();
