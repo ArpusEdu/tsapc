@@ -2,10 +2,13 @@
 <html lang="es" data-unit="gest3" data-subject="gest">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NJyHV+WAQPNQRgfjlJ4ZxqqvmdVK7tnFPWnDPdA9fIk='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-c7AkxHenOpTWvWGVy8EnkwTzYyD+hM0WLLgI0LNa0Iw='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script src="../../assets/tema.js"></script>
+<link rel="preload" href="../../assets/corte/fuentes/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/corte/fuentes/atkinson-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/corte/fuentes/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/corte/tokens.css">
 <link rel="stylesheet" href="../../assets/corte/base.css">
 <link rel="stylesheet" href="../../assets/corte/componentes.css">
@@ -26,7 +29,8 @@
 <nav aria-label="Estás en"><ol class="ruta"><li><a href="../../app/#/asignatura/gest">Gestión de Muestras</a></li><li><a href="../../app/#/unidad/gest3">Gest 3</a></li><li><span aria-current="page">Repaso</span></li></ol></nav>
 <div class="portaobjetos"><div class="porta-etq" aria-hidden="true"><span class="porta-cod">GEST 3</span><span class="porta-diap">Tema 3 · 3.er examen</span></div><div class="porta-muestra"><h1>Repaso: identificación de la documentación en el laboratorio</h1>
 <p class="sub">Las diapositivas de la profe, tal cual y en orden · 8 bloques · 66 conceptos</p><p class="porta-fecha-hueco" aria-hidden="true"></p></div></div>
-<div class="legend"><span class="tag lv1">Imprescindible · 48</span><span class="tag lv2">Importante · 15</span><span class="tag lv3">Leer una vez · 3</span></div></header><details class="how"><summary><i hidden>🧭 </i>Cómo usar este repaso</summary><div class="how-b"><p><b>Cada concepto tiene las mismas partes:</b> <i hidden>📍 </i>de dónde sale · <i hidden>📘 </i>qué significa cada palabra · <i hidden>📋 </i>lo que dice la profe · <i hidden>💡 </i>entiéndelo · <i hidden>🧠 </i>truco · <i hidden>❓ </i>ponte a prueba (si te sale, marca <b>Lo domino</b>).</p>
+<script src="../../assets/porta-fecha.js"></script>
+<div class="legend"><button type="button" class="tag lv1" aria-expanded="false" aria-controls="lvpanel">Imprescindible · 48</button><button type="button" class="tag lv2" aria-expanded="false" aria-controls="lvpanel">Importante · 15</button><button type="button" class="tag lv3" aria-expanded="false" aria-controls="lvpanel">Leer una vez · 3</button></div></header><details class="how"><summary><i hidden>🧭 </i>Cómo usar este repaso</summary><div class="how-b"><p><b>Cada concepto tiene las mismas partes:</b> <i hidden>📍 </i>de dónde sale · <i hidden>📘 </i>qué significa cada palabra · <i hidden>📋 </i>lo que dice la profe · <i hidden>💡 </i>entiéndelo · <i hidden>🧠 </i>truco · <i hidden>❓ </i>ponte a prueba (si te sale, marca <b>Lo domino</b>).</p>
 <p><b>Colores:</b> los he puesto según lo que resaltan las diapositivas: <i class="nv nv1" role="img" aria-label="imprescindible"><i hidden>🔴</i></i> lo más destacado · <i class="nv nv2" role="img" aria-label="importante"><i hidden>🟠</i></i> el resto.</p><p><b>Botones:</b> <i hidden>☰</i><svg class="ico" role="img" aria-label="menú" focusable="false"><use href="../../assets/corte/iconos.svg#i-menu"/></svg> <b>Índice</b> (abajo a la izquierda) · <i hidden>💡 </i><b>Tapar</b> (tapa las respuestas) · <i hidden>🃏 </i><b>Tarjetas</b> · <i hidden>🔎 </i><b>Buscar</b> · <b>Ponte a prueba</b> · <i hidden>📅 </i><b>Mi plan</b>.</p></div></details>
 <div class="bar">
   <div class="row">
@@ -981,7 +985,7 @@ const panel=document.createElement("div");panel.className="lvpanel";panel.id="lv
 let cur=null;
 const tags=[...lg.querySelectorAll(".tag")];
 tags.forEach(t=>{const lv=t.classList.contains("lv1")?1:t.classList.contains("lv2")?2:3;
-  const b=document.createElement("button");b.type="button";b.className=t.className;b.innerHTML=t.innerHTML;b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls","lvpanel");t.replaceWith(b);
+  let b=t;if(t.tagName!=="BUTTON"){b=document.createElement("button");b.type="button";b.className=t.className;b.innerHTML=t.innerHTML;b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls","lvpanel");t.replaceWith(b)}
   b.onclick=()=>{if(cur===lv){cur=null;panel.hidden=true;b.setAttribute("aria-expanded","false");return}
     cur=lv;lg.querySelectorAll(".tag").forEach(x=>x.setAttribute("aria-expanded",String(x===b)));show(lv)}});
 function show(lv){panel.style.setProperty("--lc",COL[lv]);

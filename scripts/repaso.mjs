@@ -104,6 +104,8 @@ const VOLVER = "../../app/#/unidad/" + encodeURIComponent(u);
 cambia(/<a class="dt big" href="[^"]*">/, '<a class="dt big" href="' + VOLVER + '">', "volver del índice");
 cambia(/<title>[^<]*<\/title>/, "<title>" + esc(D.titulo) + "</title>", "title");
 const leyenda = D.leyenda != null ? D.leyenda : [1, 2, 3].filter((lv) => cuenta(lv)).map((lv) => '<span class="tag lv' + lv + '">' + TAG[lv] + " · " + cuenta(lv) + "</span>").join("");
+/* las etiquetas de nivel van ya como los botones de la «Leyenda desplegable» de la plantilla: si las cambiara el script, la cabecera saltaría al cargar */
+const leyendaBotones = leyenda.replace(/<span class="(tag lv\d)">([\s\S]*?)<\/span>/g, '<button type="button" class="$1" aria-expanded="false" aria-controls="lvpanel">$2</button>');
 /* cabecera como la de la unidad en la app: volver y logo arriba (en el HTML, para que nada salte al cargar), la ruta
    (asignatura / unidad / Repaso) en lugar del antetítulo, que DESIGN.md no quiere;
    el portaobjetos (assets/corte/componentes.css) con el código y el tema en el color de la asignatura */
@@ -112,7 +114,7 @@ cambia(/<header class="top">[\s\S]*?<\/header><details class="how">/, () => '<he
   '<a class="top-marca" href="../../app/#/hoy" aria-label="Enfoque: ir a Hoy"><img class="logo-papel" src="../../assets/enfoque/logo.svg" width="120" height="32" alt=""><img class="logo-noche" src="../../assets/enfoque/logo-noche.svg" width="120" height="32" alt=""></a></div>\n' +
   '<nav aria-label="Estás en"><ol class="ruta"><li><a href="../../app/#/asignatura/' + APP.s + '">' + esc(DATOS.ASIGNATURAS[APP.s].nombre) + '</a></li><li><a href="' + VOLVER + '">' + esc(APP.codigo) + '</a></li><li><span aria-current="page">Repaso</span></li></ol></nav>\n' +
   '<div class="portaobjetos"><div class="porta-etq" aria-hidden="true"><span class="porta-cod">' + esc(APP.codigo.toUpperCase()) + '</span><span class="porta-diap">' + esc(diap) + '</span></div><div class="porta-muestra">' +
-  "<h1>" + H(D, "h1") + '</h1>\n<p class="sub">' + H(D, "sub") + '</p><p class="porta-fecha-hueco" aria-hidden="true"></p></div></div>\n<div class="legend">' + leyenda + '</div></header><details class="how">', "cabecera");
+  "<h1>" + H(D, "h1") + '</h1>\n<p class="sub">' + H(D, "sub") + '</p><p class="porta-fecha-hueco" aria-hidden="true"></p></div></div>\n<script src="../../assets/porta-fecha.js"></script>\n<div class="legend">' + leyendaBotones + '</div></header><details class="how">', "cabecera");
 if (D.como != null) cambia(/<details class="how">[\s\S]*?<\/details>/, () => '<details class="how">' + D.como + "</details>", "cómo usar");
 cambia(/(<select id="toc"[^>]*><option value="">Ir a…<\/option>)[\s\S]*?(<\/select>)/, (m, a, b) => a + pintaToc(D, bloques) + b, "índice desplegable");
 const sim = D.simulacro ? "../../" + D.simulacro : null;

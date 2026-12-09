@@ -75,7 +75,7 @@ test("centro: las unidades de las salas (2D y 3D) dicen qué entra", () => {
   assert.match(tres, /MC\.alcU\(ev, uid\) \? ' · ' \+ MC\.alcU\(ev, uid\)/, "sala 3D");
 });
 
-/* la línea «Examen: …» de la cabecera de repasos (assets/repaso.js) y simulacros (assets/practica.js), con el día simulado */
+/* la línea «Examen: …» de la cabecera de repasos (assets/porta-fecha.js) y simulacros (assets/practica.js), con el día simulado */
 function cabecera(archivo, unidad, hoy, agenda = AG) {
   const js = readFileSync(new URL("assets/" + archivo, ROOT), "utf8");
   const m = js.match(/const fechaExamen=[\s\S]*?\n\s*const ponFecha/); assert.ok(m, archivo);
@@ -89,7 +89,7 @@ function cabecera(archivo, unidad, hoy, agenda = AG) {
 }
 
 test("cabecera de repasos y simulacros: fecha y lo que entra de esa unidad", () => {
-  for (const f of ["repaso.js", "practica.js"]) {
+  for (const f of ["porta-fecha.js", "practica.js"]) {
     assert.equal(cabecera(f, "bio3", "2026-12-09"), "Examen: lunes 14 de diciembre · entra completo", f);
     assert.equal(cabecera(f, "bio4", "2026-12-09"), "Examen: lunes 14 de diciembre · entra solo una parte de este tema (por confirmar)", f);
     assert.equal(cabecera(f, "ipe-tema10", "2026-12-09"), "Examen: martes 15 de diciembre · entra completo", f);

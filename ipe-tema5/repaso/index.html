@@ -2,10 +2,13 @@
 <html lang="es" data-unit="ipe-tema5" data-subject="ipe">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Xu/s+yxv7N3iQrmUIH7Y6QiyHpm0+FAsh4bLfMZ38n4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-RXdfvK+i7QQUWWIdDOOJp50vHRM5b3JaqyocnjZWMss='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script src="../../assets/tema.js"></script>
+<link rel="preload" href="../../assets/corte/fuentes/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/corte/fuentes/atkinson-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/corte/fuentes/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/corte/tokens.css">
 <link rel="stylesheet" href="../../assets/corte/base.css">
 <link rel="stylesheet" href="../../assets/corte/componentes.css">
@@ -35,7 +38,8 @@
 <nav aria-label="Estás en"><ol class="ruta"><li><a href="../../app/#/asignatura/ipe">IPE</a></li><li><a href="../../app/#/unidad/ipe-tema5">IPE · Tema 5</a></li><li><span aria-current="page">Repaso</span></li></ol></nav>
 <div class="portaobjetos"><div class="porta-etq" aria-hidden="true"><span class="porta-cod">IPE · TEMA 5</span><span class="porta-diap">Tema 5</span></div><div class="porta-muestra"><h1>Repaso completo: los primeros auxilios en la empresa</h1>
 <p class="sub">Las <b>13 diapositivas</b> en el mismo orden que el PowerPoint + vocabulario + test y actividades de la profe resueltos · 11 bloques · 35 conceptos + <i hidden>🏭 </i>Bloque 12: actividad «Accidente en la nave»</p><p class="porta-fecha-hueco" aria-hidden="true"></p></div></div>
-<div class="legend"><span class="tag lv1">Imprescindible · 24</span><span class="tag lv2">Importante · 9</span><span class="tag lv3">Leer una vez · 2</span></div></header><details class="how"><summary><i hidden>🧭 </i>Cómo usar este repaso</summary><div class="how-b"><p><b>Cada concepto tiene siempre las mismas partes, en este orden:</b></p>
+<script src="../../assets/porta-fecha.js"></script>
+<div class="legend"><button type="button" class="tag lv1" aria-expanded="false" aria-controls="lvpanel">Imprescindible · 24</button><button type="button" class="tag lv2" aria-expanded="false" aria-controls="lvpanel">Importante · 9</button><button type="button" class="tag lv3" aria-expanded="false" aria-controls="lvpanel">Leer una vez · 2</button></div></header><details class="how"><summary><i hidden>🧭 </i>Cómo usar este repaso</summary><div class="how-b"><p><b>Cada concepto tiene siempre las mismas partes, en este orden:</b></p>
 <ul><li><b><i hidden>📍 </i>Diapositiva</b>: de dónde sale.</li>
 <li><b><i hidden>📘 </i>Qué significa cada palabra</b>: primero <b><i hidden>💡 </i>Para entenderlo</b> (fácil) y después <b><i hidden>📌 </i>Definición de la diapositiva</b>, que es <b>la que tienes que dar en el examen</b>. Si pone <b><i hidden>⚠️ </i>La diapositiva no la define</b>, vale la definición general.</li>
 <li><b><i hidden>📋 </i>Lo que dice la profe</b>: el contenido del PowerPoint, completo.</li>
@@ -1273,7 +1277,7 @@ const panel=document.createElement("div");panel.className="lvpanel";panel.id="lv
 let cur=null;
 const tags=[...lg.querySelectorAll(".tag")];
 tags.forEach(t=>{const lv=t.classList.contains("lv1")?1:t.classList.contains("lv2")?2:3;
-  const b=document.createElement("button");b.type="button";b.className=t.className;b.innerHTML=t.innerHTML;b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls","lvpanel");t.replaceWith(b);
+  let b=t;if(t.tagName!=="BUTTON"){b=document.createElement("button");b.type="button";b.className=t.className;b.innerHTML=t.innerHTML;b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls","lvpanel");t.replaceWith(b)}
   b.onclick=()=>{if(cur===lv){cur=null;panel.hidden=true;b.setAttribute("aria-expanded","false");return}
     cur=lv;lg.querySelectorAll(".tag").forEach(x=>x.setAttribute("aria-expanded",String(x===b)));show(lv)}});
 function show(lv){panel.style.setProperty("--lc",COL[lv]);
