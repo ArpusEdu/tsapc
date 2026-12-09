@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "unidad": "ipe-tema2",
+  "nota": "Preguntas para hacer en clase (de Enfoque, no de la profe). Cortas y normales. Cada una sale de una diapositiva concreta.",
+  "preguntas": [
+    {
+      "id": "p01",
+      "n": 1,
+      "diap": "2",
+      "tipo": "entender",
+      "pregunta": "¿Cuál es la primera medida ante un riesgo laboral?",
+      "porque": "La pregunta con la que abre el tema."
+    },
+    {
+      "id": "p02",
+      "n": 2,
+      "diap": "3",
+      "tipo": "examen",
+      "pregunta": "¿Qué ley marca cómo se gestiona la prevención en la empresa?",
+      "porque": "La LPRL es la base de todo."
+    },
+    {
+      "id": "p03",
+      "n": 3,
+      "diap": "4",
+      "tipo": "examen",
+      "pregunta": "¿Cuáles son los principios de la acción preventiva?",
+      "porque": "Guían todas las medidas de la empresa."
+    },
+    {
+      "id": "p04",
+      "n": 4,
+      "diap": "5",
+      "tipo": "examen",
+      "pregunta": "¿Qué modalidades hay para organizar la prevención?",
+      "porque": "La organización de la prevención."
+    },
+    {
+      "id": "p05",
+      "n": 5,
+      "diap": "6",
+      "tipo": "entender",
+      "pregunta": "¿Para qué sirve el plan de prevención de una empresa?",
+      "porque": "Integra la prevención en la gestión."
+    },
+    {
+      "id": "p06",
+      "n": 6,
+      "diap": "7",
+      "tipo": "entender",
+      "pregunta": "¿Qué riesgos se evalúan, si algunos se pueden evitar?",
+      "porque": "Solo se evalúan los que no se evitan."
+    },
+    {
+      "id": "p07",
+      "n": 7,
+      "diap": "8",
+      "tipo": "examen",
+      "pregunta": "¿Qué método se usa si un riesgo no tiene uno propio?",
+      "porque": "El método general de evaluación."
+    },
+    {
+      "id": "p08",
+      "n": 8,
+      "diap": "9",
+      "tipo": "examen",
+      "pregunta": "¿Qué dos cosas se combinan para estimar un riesgo?",
+      "porque": "Probabilidad y gravedad del daño."
+    },
+    {
+      "id": "p09",
+      "n": 9,
+      "diap": "10",
+      "tipo": "caso",
+      "pregunta": "¿Cómo se lee la matriz 3 x 3 de valoración del riesgo?",
+      "porque": "Practícala con un riesgo del aula."
+    },
+    {
+      "id": "p10",
+      "n": 10,
+      "diap": "11",
+      "tipo": "entender",
+      "pregunta": "¿Qué se planifica después de evaluar los riesgos?",
+      "porque": "La evaluación es la base del plan."
+    },
+    {
+      "id": "p11",
+      "n": 11,
+      "diap": "12",
+      "tipo": "entender",
+      "pregunta": "¿Qué herramientas tienen las pymes para la prevención?",
+      "porque": "Apoyos de las Administraciones."
+    },
+    {
+      "id": "p12",
+      "n": 12,
+      "diap": "13",
+      "tipo": "examen",
+      "pregunta": "¿Quién elige a los delegados de prevención?",
+      "porque": "Representan a las personas trabajadoras."
+    },
+    {
+      "id": "p13",
+      "n": 13,
+      "diap": "14",
+      "tipo": "examen",
+      "pregunta": "¿Qué organismos públicos vigilan la prevención?",
+      "porque": "Promoción, asesoramiento y control."
+    },
+    {
+      "id": "p14",
+      "n": 14,
+      "diap": "15",
+      "tipo": "entender",
+      "pregunta": "¿Qué emergencias debe analizar la empresa por ley?",
+      "porque": "Primeros auxilios, incendios y evacuación."
+    },
+    {
+      "id": "p15",
+      "n": 15,
+      "diap": "16",
+      "tipo": "examen",
+      "pregunta": "¿Qué empresas necesitan un plan de autoprotección?",
+      "porque": "Lo regula el Real Decreto 393/2007."
+    },
+    {
+      "id": "p16",
+      "n": 16,
+      "diap": "17",
+      "tipo": "entender",
+      "pregunta": "¿Qué recoge el plan de actuación ante emergencias?",
+      "porque": "Medios, personas y medidas de protección."
+    },
+    {
+      "id": "p17",
+      "n": 17,
+      "diap": "18",
+      "tipo": "examen",
+      "pregunta": "¿Qué diferencia hay entre alerta y alarma?",
+      "porque": "Vocabulario de la diapositiva."
+    },
+    {
+      "id": "p18",
+      "n": 18,
+      "diap": "19",
+      "tipo": "caso",
+      "pregunta": "¿Quién forma parte del equipo de emergencia del centro?",
+      "porque": "Personas formadas para actuar."
+    },
+    {
+      "id": "p19",
+      "n": 19,
+      "diap": "20",
+      "tipo": "laboratorio",
+      "pregunta": "¿Qué hago con mis cosas si dan la orden de evacuar?",
+      "porque": "Normas de evacuación del plan."
+    },
+    {
+      "id": "p20",
+      "n": 20,
+      "diap": "21",
+      "tipo": "entender",
+      "pregunta": "¿Podré ser trabajador designado al acabar el ciclo?",
+      "porque": "Con el nivel básico de prevención."
+    },
+    {
+      "id": "p21",
+      "n": 21,
+      "diap": "22",
+      "tipo": "entender",
+      "pregunta": "¿Cuáles son las fases de la evaluación de riesgos?",
+      "porque": "Lo que pide el esquema del reto."
+    },
+    {
+      "id": "p22",
+      "n": 22,
+      "diap": "23",
+      "tipo": "caso",
+      "pregunta": "¿Qué riesgos tendría mi puesto si estuviera en el aula-taller?",
+      "porque": "El reto con el método del INSST."
+    }
+  ]
+}

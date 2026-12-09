@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "unidad": "ipe-tema11",
+  "nota": "Preguntas para hacer en clase (de Enfoque, no de la profe). Cortas y normales. Cada una sale de una diapositiva concreta.",
+  "preguntas": [
+    {
+      "id": "p01",
+      "n": 2,
+      "diap": "2",
+      "tipo": "examen",
+      "pregunta": "¿Qué se compromete a dar cada parte en un contrato de trabajo?",
+      "porque": "Servicios a cambio de una retribución."
+    },
+    {
+      "id": "p02",
+      "n": 3,
+      "diap": "3",
+      "tipo": "examen",
+      "pregunta": "¿Qué contratos tienen que ir siempre por escrito?",
+      "porque": "Parcial, fijo-discontinuo y formativos."
+    },
+    {
+      "id": "p03",
+      "n": 4,
+      "diap": "4",
+      "tipo": "caso",
+      "pregunta": "¿Qué tengo que revisar antes de firmar un contrato?",
+      "porque": "Puesto, duración y condiciones."
+    },
+    {
+      "id": "p04",
+      "n": 5,
+      "diap": "5",
+      "tipo": "examen",
+      "pregunta": "¿Cuándo es nulo un periodo de prueba?",
+      "porque": "Si ya hiciste esas funciones allí."
+    },
+    {
+      "id": "p05",
+      "n": 6,
+      "diap": "6",
+      "tipo": "caso",
+      "pregunta": "¿Qué datos del contrato de Clínica Arga mirarías primero?",
+      "porque": "El extracto de ejemplo de la clase."
+    },
+    {
+      "id": "p06",
+      "n": 7,
+      "diap": "7",
+      "tipo": "examen",
+      "pregunta": "¿En qué se parecen el indefinido y el fijo-discontinuo?",
+      "porque": "Los dos son indefinidos."
+    },
+    {
+      "id": "p07",
+      "n": 8,
+      "diap": "8",
+      "tipo": "examen",
+      "pregunta": "¿Cuándo encaja un contrato fijo-discontinuo?",
+      "porque": "Actividad estacional o intermitente."
+    },
+    {
+      "id": "p08",
+      "n": 9,
+      "diap": "9",
+      "tipo": "examen",
+      "pregunta": "¿Cuánto puede durar un contrato por producción ocasional?",
+      "porque": "6 meses, hasta 1 año por convenio."
+    },
+    {
+      "id": "p09",
+      "n": 10,
+      "diap": "10",
+      "tipo": "examen",
+      "pregunta": "¿Cuánto trabajo y cuánta formación tiene la alternancia?",
+      "porque": "Máximo 65 % de trabajo el primer año."
+    },
+    {
+      "id": "p10",
+      "n": 11,
+      "diap": "11",
+      "tipo": "entender",
+      "pregunta": "¿Se puede combinar tiempo parcial con un contrato indefinido?",
+      "porque": "Menos horas que a tiempo completo."
+    },
+    {
+      "id": "p11",
+      "n": 12,
+      "diap": "12",
+      "tipo": "caso",
+      "pregunta": "¿Qué contrato encaja para la higienista de 20 h semanales?",
+      "porque": "Caso A de la clínica dental."
+    },
+    {
+      "id": "p12",
+      "n": 13,
+      "diap": "13",
+      "tipo": "caso",
+      "pregunta": "¿Qué contrato encaja para una feria de tres días?",
+      "porque": "La pregunta del cierre de la hora."
+    }
+  ]
+}

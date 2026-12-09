@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "unidad": "ipe-tema1",
+  "nota": "Preguntas para hacer en clase (de Enfoque, no de la profe). Cortas y normales. Cada una sale de una diapositiva concreta.",
+  "preguntas": [
+    {
+      "id": "p01",
+      "n": 1,
+      "diap": "2",
+      "tipo": "entender",
+      "pregunta": "¿Un accidente in itinere cuenta como accidente de trabajo?",
+      "porque": "Una de las preguntas con que abre el tema."
+    },
+    {
+      "id": "p02",
+      "n": 2,
+      "diap": "3",
+      "tipo": "entender",
+      "pregunta": "¿Cómo puede el trabajo mejorar la salud, y no solo dañarla?",
+      "porque": "El trabajo y la salud van ligados."
+    },
+    {
+      "id": "p03",
+      "n": 3,
+      "diap": "4",
+      "tipo": "examen",
+      "pregunta": "¿Qué entra exactamente en la prevención de riesgos laborales?",
+      "porque": "La definición base del tema."
+    },
+    {
+      "id": "p04",
+      "n": 4,
+      "diap": "5",
+      "tipo": "examen",
+      "pregunta": "¿Qué diferencia hay entre factor de riesgo y riesgo laboral?",
+      "porque": "Dos términos que se confunden."
+    },
+    {
+      "id": "p05",
+      "n": 5,
+      "diap": "6",
+      "tipo": "examen",
+      "pregunta": "¿Qué artículo de la Constitución habla de seguridad e higiene?",
+      "porque": "El primer pilar de la normativa."
+    },
+    {
+      "id": "p06",
+      "n": 6,
+      "diap": "7",
+      "tipo": "caso",
+      "pregunta": "¿Qué obligaciones de prevención tiene siempre la empresa?",
+      "porque": "Lo que te deben garantizar al trabajar."
+    },
+    {
+      "id": "p07",
+      "n": 7,
+      "diap": "8",
+      "tipo": "caso",
+      "pregunta": "¿Quién responde si no se cumple la normativa de prevención?",
+      "porque": "Las responsabilidades del caso práctico."
+    },
+    {
+      "id": "p08",
+      "n": 8,
+      "diap": "9",
+      "tipo": "examen",
+      "pregunta": "¿En qué se diferencia un accidente de una enfermedad profesional?",
+      "porque": "Lesión frente a alteración de la salud."
+    },
+    {
+      "id": "p09",
+      "n": 9,
+      "diap": "10",
+      "tipo": "examen",
+      "pregunta": "¿Qué dos requisitos hacen falta para una enfermedad profesional?",
+      "porque": "La definición de la Seguridad Social."
+    },
+    {
+      "id": "p10",
+      "n": 10,
+      "diap": "11",
+      "tipo": "entender",
+      "pregunta": "¿Prevención y protección son lo mismo?",
+      "porque": "Una elimina el riesgo, la otra protege."
+    },
+    {
+      "id": "p11",
+      "n": 11,
+      "diap": "12",
+      "tipo": "laboratorio",
+      "pregunta": "¿Qué señales de seguridad hay en el laboratorio del centro?",
+      "porque": "Paneles y colores que ves cada día."
+    }
+  ]
+}

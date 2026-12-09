@@ -1,0 +1,511 @@
+{
+  "schema": 1,
+  "unidad": "gest3",
+  "nota": "Preguntas para hacer en clase (de Enfoque, no de la profe). Cortas y normales. Cada una sale de una diapositiva concreta.",
+  "preguntas": [
+    {
+      "id": "p01",
+      "n": 1,
+      "diap": "2",
+      "tipo": "entender",
+      "pregunta": "¿Para qué sirven los estudios bioéticos en el laboratorio?",
+      "porque": "Uno de los objetivos del tema."
+    },
+    {
+      "id": "p02",
+      "n": 2,
+      "diap": "3",
+      "tipo": "entender",
+      "pregunta": "¿Por qué la muestra sigue un proceso tan concreto?",
+      "porque": "Evitar pérdidas y errores al paciente."
+    },
+    {
+      "id": "p03",
+      "n": 3,
+      "diap": "4",
+      "tipo": "examen",
+      "pregunta": "¿Qué fase del análisis tiene más errores?",
+      "porque": "La preanalítica, aunque se automatice."
+    },
+    {
+      "id": "p04",
+      "n": 4,
+      "diap": "5",
+      "tipo": "entender",
+      "pregunta": "¿Quién decide qué análisis se le hace al paciente?",
+      "porque": "El personal médico lo solicita."
+    },
+    {
+      "id": "p05",
+      "n": 5,
+      "diap": "6",
+      "tipo": "entender",
+      "pregunta": "¿Quién toma la muestra una vez pedida la prueba?",
+      "porque": "Enfermería, según el tipo de muestra."
+    },
+    {
+      "id": "p06",
+      "n": 6,
+      "diap": "7",
+      "tipo": "laboratorio",
+      "pregunta": "¿Cómo se liga el código de barras a la historia clínica?",
+      "porque": "Código de solicitud ligado al NHC."
+    },
+    {
+      "id": "p07",
+      "n": 7,
+      "diap": "8",
+      "tipo": "laboratorio",
+      "pregunta": "¿Qué pasa si una muestra tarda en llegar al laboratorio?",
+      "porque": "Transporte y conservación son críticos."
+    },
+    {
+      "id": "p08",
+      "n": 8,
+      "diap": "9",
+      "tipo": "laboratorio",
+      "pregunta": "¿Qué se hace con una muestra al llegar a recepción?",
+      "porque": "Se recibe, se ordena y se envía."
+    },
+    {
+      "id": "p09",
+      "n": 9,
+      "diap": "10",
+      "tipo": "entender",
+      "pregunta": "¿Por qué se intenta tratar la muestra lo mínimo posible?",
+      "porque": "Lo ideal es el análisis directo."
+    },
+    {
+      "id": "p10",
+      "n": 10,
+      "diap": "11",
+      "tipo": "laboratorio",
+      "pregunta": "¿Cómo llegan los datos del robot al sistema informático?",
+      "porque": "Mediante el código de la muestra."
+    },
+    {
+      "id": "p11",
+      "n": 11,
+      "diap": "12",
+      "tipo": "examen",
+      "pregunta": "¿Qué apartados tiene un PNT?",
+      "porque": "Título, descripción, fundamento y normas."
+    },
+    {
+      "id": "p12",
+      "n": 12,
+      "diap": "13",
+      "tipo": "laboratorio",
+      "pregunta": "¿Qué incluiría el PNT del microscopio que usamos?",
+      "porque": "El ejemplo de Anatomía Patológica."
+    },
+    {
+      "id": "p13",
+      "n": 14,
+      "diap": "15",
+      "tipo": "examen",
+      "pregunta": "¿Qué diferencia hay entre exactitud y precisión?",
+      "porque": "El ejemplo de la glucosa a 100 mg/dL."
+    },
+    {
+      "id": "p14",
+      "n": 15,
+      "diap": "16",
+      "tipo": "entender",
+      "pregunta": "¿Quién valida un resultado antes de darlo por bueno?",
+      "porque": "Sin validación no tiene validez."
+    },
+    {
+      "id": "p15",
+      "n": 16,
+      "diap": "17",
+      "tipo": "examen",
+      "pregunta": "¿Qué valida el analista y qué el equipo médico?",
+      "porque": "Validación técnica y clínica."
+    },
+    {
+      "id": "p16",
+      "n": 17,
+      "diap": "18",
+      "tipo": "entender",
+      "pregunta": "¿Qué ventajas tiene gestionar las muestras con informática?",
+      "porque": "Las nuevas tecnologías en la clínica."
+    },
+    {
+      "id": "p17",
+      "n": 19,
+      "diap": "20",
+      "tipo": "entender",
+      "pregunta": "¿Por qué el marco ético importa tanto como la técnica?",
+      "porque": "Obtención, uso y guardado de muestras."
+    },
+    {
+      "id": "p18",
+      "n": 20,
+      "diap": "21",
+      "tipo": "examen",
+      "pregunta": "¿Cuáles son los principios de la bioética en investigación?",
+      "porque": "Diez principios, de la a a la j."
+    },
+    {
+      "id": "p19",
+      "n": 21,
+      "diap": "22",
+      "tipo": "caso",
+      "pregunta": "¿Puede un estudio importar más que la salud del paciente?",
+      "porque": "La persona va antes que la ciencia."
+    },
+    {
+      "id": "p20",
+      "n": 22,
+      "diap": "23",
+      "tipo": "entender",
+      "pregunta": "¿Por qué se dice que investigar es un derecho?",
+      "porque": "Ayuda a curar y a mejorar la vida."
+    },
+    {
+      "id": "p21",
+      "n": 23,
+      "diap": "24",
+      "tipo": "examen",
+      "pregunta": "¿Cuándo se acepta un experimento con riesgo?",
+      "porque": "Si el beneficio supera al riesgo."
+    },
+    {
+      "id": "p22",
+      "n": 24,
+      "diap": "25",
+      "tipo": "caso",
+      "pregunta": "¿Qué hay que contar al paciente antes de entrar en un estudio?",
+      "porque": "Participación libre e informada."
+    },
+    {
+      "id": "p23",
+      "n": 25,
+      "diap": "26",
+      "tipo": "laboratorio",
+      "pregunta": "¿Cómo protejo la intimidad de los datos de una muestra?",
+      "porque": "Confidencialidad en todo el estudio."
+    },
+    {
+      "id": "p24",
+      "n": 26,
+      "diap": "27",
+      "tipo": "caso",
+      "pregunta": "¿Cómo se respeta la dignidad en una autopsia?",
+      "porque": "El ejemplo de la diapositiva."
+    },
+    {
+      "id": "p25",
+      "n": 27,
+      "diap": "28",
+      "tipo": "examen",
+      "pregunta": "¿Quiénes son personas vulnerables en un ensayo?",
+      "porque": "No pueden consentir libremente."
+    },
+    {
+      "id": "p26",
+      "n": 28,
+      "diap": "29",
+      "tipo": "entender",
+      "pregunta": "¿Qué responsabilidad tiene el técnico en un ensayo?",
+      "porque": "Todo el equipo debe estar cualificado."
+    },
+    {
+      "id": "p27",
+      "n": 29,
+      "diap": "30",
+      "tipo": "examen",
+      "pregunta": "¿Se pueden usar muestras humanas para ganar dinero?",
+      "porque": "Prohibido el fin lucrativo."
+    },
+    {
+      "id": "p28",
+      "n": 30,
+      "diap": "31",
+      "tipo": "caso",
+      "pregunta": "¿Puede una empresa pedirme una prueba genética para contratarme?",
+      "porque": "Nadie puede discriminarte por tus genes."
+    },
+    {
+      "id": "p29",
+      "n": 31,
+      "diap": "32",
+      "tipo": "examen",
+      "pregunta": "¿Qué prohíbe la Declaración sobre el Genoma Humano de 1997?",
+      "porque": "Discriminar por el material genético."
+    },
+    {
+      "id": "p30",
+      "n": 32,
+      "diap": "33",
+      "tipo": "examen",
+      "pregunta": "¿Quién elaboró la declaración sobre datos genéticos de 2003?",
+      "porque": "La elaboró la UNESCO."
+    },
+    {
+      "id": "p31",
+      "n": 33,
+      "diap": "34",
+      "tipo": "examen",
+      "pregunta": "¿Qué estableció la Declaración de Helsinki?",
+      "porque": "Comités de bioética para investigar."
+    },
+    {
+      "id": "p32",
+      "n": 34,
+      "diap": "35",
+      "tipo": "entender",
+      "pregunta": "¿Qué recogen las guías éticas CIOMS de 2016?",
+      "porque": "La justificación ética de investigar."
+    },
+    {
+      "id": "p33",
+      "n": 35,
+      "diap": "36",
+      "tipo": "examen",
+      "pregunta": "¿Por qué se redactó el Código de Núremberg?",
+      "porque": "Tras la Segunda Guerra Mundial."
+    },
+    {
+      "id": "p34",
+      "n": 36,
+      "diap": "37",
+      "tipo": "examen",
+      "pregunta": "¿Cómo ordeno las declaraciones por año sin liarme?",
+      "porque": "La tabla resumen de la diapositiva."
+    },
+    {
+      "id": "p35",
+      "n": 37,
+      "diap": "38",
+      "tipo": "examen",
+      "pregunta": "¿Qué convenio europeo es vinculante en biomedicina?",
+      "porque": "Derechos Humanos y Biomedicina."
+    },
+    {
+      "id": "p36",
+      "n": 38,
+      "diap": "39",
+      "tipo": "examen",
+      "pregunta": "¿Qué regula la Ley 14/2007 de Investigación Biomédica?",
+      "porque": "Investigación invasiva y donación de gametos."
+    },
+    {
+      "id": "p37",
+      "n": 39,
+      "diap": "40",
+      "tipo": "examen",
+      "pregunta": "¿Qué son los comités éticos de investigación clínica?",
+      "porque": "Los regula el RDL 1/2015."
+    },
+    {
+      "id": "p38",
+      "n": 40,
+      "diap": "41",
+      "tipo": "examen",
+      "pregunta": "¿Qué leyes protegen los datos de un paciente?",
+      "porque": "LOPD, Ley General de Sanidad y 41/2002."
+    },
+    {
+      "id": "p39",
+      "n": 41,
+      "diap": "42",
+      "tipo": "entender",
+      "pregunta": "¿De quién son los datos de un paciente?",
+      "porque": "Pertenecen a su titular."
+    },
+    {
+      "id": "p40",
+      "n": 42,
+      "diap": "43",
+      "tipo": "examen",
+      "pregunta": "¿Qué regula la Ley 41/2002 de autonomía del paciente?",
+      "porque": "Derechos y deberes de pacientes y centros."
+    },
+    {
+      "id": "p41",
+      "n": 43,
+      "diap": "44",
+      "tipo": "entender",
+      "pregunta": "¿Qué información de su salud puede conocer un paciente?",
+      "porque": "Derecho a la información asistencial."
+    },
+    {
+      "id": "p42",
+      "n": 44,
+      "diap": "45",
+      "tipo": "caso",
+      "pregunta": "¿Cuándo puede el médico actuar sin informar antes?",
+      "porque": "Estado de necesidad terapéutica."
+    },
+    {
+      "id": "p43",
+      "n": 45,
+      "diap": "46",
+      "tipo": "entender",
+      "pregunta": "¿Qué es el derecho a la información epidemiológica?",
+      "porque": "Riesgos para la salud colectiva."
+    },
+    {
+      "id": "p44",
+      "n": 46,
+      "diap": "47",
+      "tipo": "caso",
+      "pregunta": "¿Puede un paciente renunciar a que le informen?",
+      "porque": "Debe constar por escrito."
+    },
+    {
+      "id": "p45",
+      "n": 47,
+      "diap": "48",
+      "tipo": "examen",
+      "pregunta": "¿Qué hace válido un consentimiento informado?",
+      "porque": "Libre, voluntario y consciente."
+    },
+    {
+      "id": "p46",
+      "n": 48,
+      "diap": "49",
+      "tipo": "examen",
+      "pregunta": "¿Cuándo no hace falta el consentimiento del paciente?",
+      "porque": "Riesgo para la salud pública, por ejemplo."
+    },
+    {
+      "id": "p47",
+      "n": 49,
+      "diap": "50",
+      "tipo": "entender",
+      "pregunta": "¿Qué es el testamento vital?",
+      "porque": "Instrucciones previas, siempre por escrito."
+    },
+    {
+      "id": "p48",
+      "n": 50,
+      "diap": "51",
+      "tipo": "entender",
+      "pregunta": "¿Qué documentos forman la historia clínica?",
+      "porque": "Los de cada proceso asistencial."
+    },
+    {
+      "id": "p49",
+      "n": 51,
+      "diap": "52",
+      "tipo": "examen",
+      "pregunta": "¿Cómo se forma el número de historia en primaria?",
+      "porque": "Letras de los apellidos y números."
+    },
+    {
+      "id": "p50",
+      "n": 52,
+      "diap": "53",
+      "tipo": "laboratorio",
+      "pregunta": "¿Para qué se archivan las imágenes en Anatomía Patológica?",
+      "porque": "Diagnóstico y seguimiento."
+    },
+    {
+      "id": "p51",
+      "n": 53,
+      "diap": "54",
+      "tipo": "laboratorio",
+      "pregunta": "¿Qué se revisa en el control de calidad de una preparación?",
+      "porque": "Portaobjetos, tinciones y exploración."
+    },
+    {
+      "id": "p52",
+      "n": 54,
+      "diap": "55",
+      "tipo": "laboratorio",
+      "pregunta": "¿En qué orden van inclusión, corte y tinción?",
+      "porque": "Los pasos de una microscopia."
+    },
+    {
+      "id": "p53",
+      "n": 55,
+      "diap": "56",
+      "tipo": "entender",
+      "pregunta": "¿Por qué el técnico se ocupa también del almacén?",
+      "porque": "Velar por el lugar de trabajo."
+    },
+    {
+      "id": "p54",
+      "n": 56,
+      "diap": "57",
+      "tipo": "entender",
+      "pregunta": "¿Qué hace el servicio de compras del hospital?",
+      "porque": "Presupuestos, pedidos y contratos."
+    },
+    {
+      "id": "p55",
+      "n": 57,
+      "diap": "58",
+      "tipo": "examen",
+      "pregunta": "¿Qué diferencia hay entre material fungible e inventariable?",
+      "porque": "De un uso o de larga duración."
+    },
+    {
+      "id": "p56",
+      "n": 58,
+      "diap": "59",
+      "tipo": "laboratorio",
+      "pregunta": "¿Qué registros se llevan del material de almacén?",
+      "porque": "Listado de fungible e inventariable."
+    },
+    {
+      "id": "p57",
+      "n": 59,
+      "diap": "60",
+      "tipo": "laboratorio",
+      "pregunta": "¿Qué condiciones de almacenaje debe indicar la etiqueta?",
+      "porque": "Frigorífico, congelador o nitrógeno."
+    },
+    {
+      "id": "p58",
+      "n": 60,
+      "diap": "61",
+      "tipo": "laboratorio",
+      "pregunta": "¿Qué compruebo antes de hacer un pedido de almacén?",
+      "porque": "Revisar existencias y su estado."
+    },
+    {
+      "id": "p59",
+      "n": 61,
+      "diap": "62",
+      "tipo": "caso",
+      "pregunta": "¿Cómo calculo cuánto material pedir?",
+      "porque": "Según el consumo habitual."
+    },
+    {
+      "id": "p60",
+      "n": 62,
+      "diap": "63",
+      "tipo": "laboratorio",
+      "pregunta": "¿Qué datos lleva la solicitud de un pedido?",
+      "porque": "Producto, referencia, cantidad y fecha."
+    },
+    {
+      "id": "p61",
+      "n": 63,
+      "diap": "64",
+      "tipo": "laboratorio",
+      "pregunta": "¿Qué reviso cuando llega el material pedido?",
+      "porque": "Cantidad, referencia y caducidad."
+    },
+    {
+      "id": "p62",
+      "n": 64,
+      "diap": "65",
+      "tipo": "caso",
+      "pregunta": "¿Qué errores puede causar un almacén mal gestionado?",
+      "porque": "Por ejemplo, muestras deterioradas."
+    },
+    {
+      "id": "p63",
+      "n": 65,
+      "diap": "66",
+      "tipo": "examen",
+      "pregunta": "¿Por qué se usa FIFO con las muestras?",
+      "porque": "Primero en entrar, primero en salir."
+    }
+  ]
+}

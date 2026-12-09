@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "unidad": "ipe-tema13",
+  "nota": "Preguntas para hacer en clase (de Enfoque, no de la profe). Cortas y normales. Cada una sale de una diapositiva concreta.",
+  "preguntas": [
+    {
+      "id": "p01",
+      "n": 1,
+      "diap": "3",
+      "tipo": "entender",
+      "pregunta": "¿Qué retribuye exactamente el salario?",
+      "porque": "En dinero o en especie, sin discriminación."
+    },
+    {
+      "id": "p02",
+      "n": 2,
+      "diap": "4",
+      "tipo": "examen",
+      "pregunta": "¿Cuántas pagas extra hay por ley y se pueden prorratear?",
+      "porque": "Dos al año, una en Navidad."
+    },
+    {
+      "id": "p03",
+      "n": 3,
+      "diap": "5",
+      "tipo": "examen",
+      "pregunta": "¿Quién fija el salario mínimo interprofesional?",
+      "porque": "El Gobierno, cada año."
+    },
+    {
+      "id": "p04",
+      "n": 4,
+      "diap": "6",
+      "tipo": "entender",
+      "pregunta": "¿Puede la empresa usar su propio modelo de nómina?",
+      "porque": "Si respeta el modelo oficial."
+    },
+    {
+      "id": "p05",
+      "n": 5,
+      "diap": "7",
+      "tipo": "examen",
+      "pregunta": "¿Qué separa las percepciones salariales de las no salariales?",
+      "porque": "Unas cotizan y otras no."
+    },
+    {
+      "id": "p06",
+      "n": 6,
+      "diap": "8",
+      "tipo": "caso",
+      "pregunta": "¿Un coche de empresa cuenta como salario en especie?",
+      "porque": "Bienes para fines particulares."
+    },
+    {
+      "id": "p07",
+      "n": 7,
+      "diap": "9",
+      "tipo": "examen",
+      "pregunta": "¿Las dietas de viaje son salario?",
+      "porque": "Son percepciones no salariales."
+    },
+    {
+      "id": "p08",
+      "n": 8,
+      "diap": "10",
+      "tipo": "entender",
+      "pregunta": "¿Cómo se pasa del total devengado al líquido a percibir?",
+      "porque": "Restando las deducciones."
+    },
+    {
+      "id": "p09",
+      "n": 9,
+      "diap": "11",
+      "tipo": "examen",
+      "pregunta": "¿Qué contingencias cubren mis cotizaciones?",
+      "porque": "Para qué sirve lo que te descuentan."
+    },
+    {
+      "id": "p10",
+      "n": 10,
+      "diap": "12",
+      "tipo": "examen",
+      "pregunta": "¿Qué conceptos se descuentan al trabajador en cotización?",
+      "porque": "Lo que aparece en tus deducciones."
+    },
+    {
+      "id": "p11",
+      "n": 11,
+      "diap": "13",
+      "tipo": "examen",
+      "pregunta": "¿Qué tipo de cotización paga la empresa y cuál pago yo?",
+      "porque": "La tabla de tipos de 2025."
+    },
+    {
+      "id": "p12",
+      "n": 12,
+      "diap": "14",
+      "tipo": "entender",
+      "pregunta": "¿Por qué hay bases mínimas y máximas de cotización?",
+      "porque": "Dependen del grupo profesional."
+    },
+    {
+      "id": "p13",
+      "n": 13,
+      "diap": "15",
+      "tipo": "caso",
+      "pregunta": "¿Cómo se calcula la base por contingencias comunes?",
+      "porque": "Mensual, grupos de cotización 1 a 7."
+    },
+    {
+      "id": "p14",
+      "n": 14,
+      "diap": "16",
+      "tipo": "examen",
+      "pregunta": "¿Qué se suma para la base de contingencias profesionales?",
+      "porque": "La segunda base que hay que calcular."
+    },
+    {
+      "id": "p15",
+      "n": 15,
+      "diap": "17",
+      "tipo": "examen",
+      "pregunta": "¿Qué percepciones no entran en la base de cotización?",
+      "porque": "Conceptos excluidos y límites exentos."
+    },
+    {
+      "id": "p16",
+      "n": 16,
+      "diap": "18",
+      "tipo": "entender",
+      "pregunta": "¿Por qué la empresa me retiene IRPF en la nómina?",
+      "porque": "Es un pago a cuenta del impuesto."
+    }
+  ]
+}
