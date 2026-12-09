@@ -57,6 +57,7 @@ body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
 .ex-nombre{font-size:var(--t-2xl);margin:6px 0 8px}
 .ex-det{color:var(--c-tinta-2);font-size:var(--t-sm)}
 .ex-prov{margin:0 0 var(--e-2)}
+.ex-alcance{margin:0 0 var(--e-2);font-weight:600;color:var(--c-tinta);overflow-wrap:anywhere}
 .ex-nota{display:flex;gap:var(--e-2);align-items:flex-start;margin-top:var(--e-3);font-size:var(--t-sm)}
 .ex-nota .ico{margin-top:2px;color:var(--asig-texto)}
 .ex-fila{display:flex;flex-wrap:wrap;align-items:center;gap:var(--e-3);margin:var(--e-5) 0 var(--e-4)}

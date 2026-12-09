@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-j1es4e8R9HiCYnLJg+jDWQQ5JtvcLiMeq66Cnfz5HWM=' 'sha256-btFL0sGyMkU3mXByoCUO6YGBBBcyfpscsgsfLQ/LCn8=' 'sha256-/D+dryqvKPwn5GHD4s+V0vrWO6m/98qOi6nuXboNYkI=' 'sha256-4zDSC4MPB4zCOVQUBnmyDJaaU38Ved1nHSitEbpmZfA=' 'sha256-zZSW0n73LJURrpdp+FOQRojM69Oc8jnUmr1MgwWJE7w='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://api.open-meteo.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-j1es4e8R9HiCYnLJg+jDWQQ5JtvcLiMeq66Cnfz5HWM=' 'sha256-zU6eNseGjBuB2MLOj6Z4Xl2KYD+VSa2vPkXnWB8IlHY=' 'sha256-/D+dryqvKPwn5GHD4s+V0vrWO6m/98qOi6nuXboNYkI=' 'sha256-4zDSC4MPB4zCOVQUBnmyDJaaU38Ved1nHSitEbpmZfA=' 'sha256-zZSW0n73LJURrpdp+FOQRojM69Oc8jnUmr1MgwWJE7w='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://api.open-meteo.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Centro · Enfoque</title>
@@ -469,6 +469,7 @@ html.flat.in-room .fhall{display:none}
 .funit .st{width:84px;height:84px}
 .funit b{font-family:var(--f-head);font-weight:500;font-size:19px;line-height:1.1}
 .funit small{color:var(--ink-n3);font-size:13px}
+.funit .funit-ex{color:var(--ink-n);font-weight:600;overflow-wrap:anywhere}
 
 /* ---------- escritorio ---------- */
 @media (min-width:760px){
@@ -769,8 +770,8 @@ var AG = agendaReal(AGJ) || {
     {id:'ipe-examen-u1',tipo:'examen',asig:'ipe',titulo:'Examen · Unidad 1',corto:'Examen de Unidad 1',fecha:'2026-11-17',hora:null,provisional:true,nota:'Fecha provisional, puede cambiar. Si da tiempo, entran también los puntos 2 y 3'},
     {id:'fisio-examen-diciembre',tipo:'examen',asig:'fisio',unidad:'fisio4',titulo:'Examen · Unidad 4 de Fisiopatología',corto:'Examen de Unidad 4 de Fisiopatología',fecha:'2026-12-01',hora:null,nota:'En horario de clase (martes, 16:35). Entra solo la unidad 4.'},
     {id:'gest-examen-tema3',tipo:'examen',asig:'gest',unidad:'gest3',titulo:'Examen · Tema 3 de Gestión de muestras: la documentación en el laboratorio',corto:'Examen de Tema 3 de Gestión de muestras: la documentación en el laboratorio',fecha:'2026-12-10',hora:null,nota:'En horario de clase. Entra el tema 3.'},
-    {id:'bio-examen-diciembre',tipo:'examen',asig:'bio',unidad:'bio3',unidades:['bio3','bio4'],titulo:'Examen · Temas 4 y 5 de Biología molecular: ácidos nucleicos y su extracción y purificación',corto:'Examen de Temas 4 y 5 de Biología molecular: ácidos nucleicos y su extracción y purificación',fecha:'2026-12-14',hora:null,nota:'En horario de clase (lunes, 18:00). Entran los temas 4 y 5: ácidos nucleicos (Bio 3) y extracción y purificación de ácidos nucleicos (Bio 4).'},
-    {id:'ipe-examen-nomina',tipo:'examen',asig:'ipe',unidad:'ipe-tema10',titulo:'Examen · Temas 10 y 11: la relación laboral y el contrato de trabajo',corto:'Examen de Temas 10 y 11: la relación laboral y el contrato de trabajo',fecha:'2026-12-15',hora:null,nota:'En horario de clase. Entran los temas 10 (la relación laboral) y 11 (el contrato de trabajo).'},
+    {id:'bio-examen-diciembre',tipo:'examen',asig:'bio',unidad:'bio3',unidades:['bio3','bio4'],alcance:{bio3:{tema:4,entra:'completo'},bio4:{tema:5,entra:'parte',hasta:null}},titulo:'Examen · Temas 4 y 5 de Biología molecular: ácidos nucleicos y su extracción y purificación',corto:'Examen de Temas 4 y 5 de Biología molecular: ácidos nucleicos y su extracción y purificación',fecha:'2026-12-14',hora:null,nota:'En horario de clase (lunes, 18:00).'},
+    {id:'ipe-examen-nomina',tipo:'examen',asig:'ipe',unidad:'ipe-tema10',unidades:['ipe-tema10','ipe-tema11'],alcance:{'ipe-tema10':{tema:10,entra:'completo'},'ipe-tema11':{tema:11,entra:'completo'}},titulo:'Examen · Temas 10 y 11: la relación laboral y el contrato de trabajo',corto:'Examen de Temas 10 y 11: la relación laboral y el contrato de trabajo',fecha:'2026-12-15',hora:null,nota:'En horario de clase.'},
     {id:'ipe-examen-seguridad-social',tipo:'examen',asig:'ipe',titulo:'Examen · Seguridad Social',corto:'Examen de Seguridad Social',fecha:'2027-02-02',hora:null,provisional:true,nota:'Fecha provisional, puede cambiar. Si tampoco entraron el 15 de diciembre, los puntos pendientes van aquí'},
     {id:'ingles-speaking',tipo:'oral',asig:'ingles',titulo:'Speaking',fecha:'2026-11-06',hora:null,nota:'En horario de clase'}
   ]
@@ -971,7 +972,7 @@ function pageHoy(){
     (ex?'<section class="block" aria-labelledby="hMan"><div class="block-title"><h2 id="hMan">Próximo examen</h2><span class="hand">'+relDay(ex.date).toLowerCase()+'</span></div>'+
       '<div class="tomorrow" style="'+subjStyle(ex.s)+'"><span class="tape" aria-hidden="true"></span><div class="when">'+SUBJ[ex.s].name+' · '+(ex.tipo==='oral'?'oral':'examen')+'</div>'+
       '<h2 style="font-size:clamp(28px,7vw,40px);margin:6px 0 4px"><span class="hl" style="--hlc:color-mix(in srgb,var(--c) 45%,transparent)">'+esc((ex.corto||ex.titulo).replace(/^Examen (de |· )?/,''))+'</span></h2>'+
-      '<p style="margin:0;color:var(--ink-soft)">'+esc(ex.titulo.replace(/^Examen · /,''))+'. En tu hora de clase, a las '+ex.claseHora+'.</p>'+(ex.provisional?'<p class="hand" style="margin:6px 0 0;color:var(--d)">Fecha provisional: puede cambiar.</p>':'')+
+      '<p style="margin:0;color:var(--ink-soft)">'+esc(ex.titulo.replace(/^Examen · /,''))+'. En tu hora de clase, a las '+ex.claseHora+'.</p>'+(alcR(ex)?'<p class="ex-alcance" style="margin:6px 0 0;font-weight:600">'+esc(SUBJ[ex.s].name+' · '+alcR(ex))+'</p>':'')+(ex.provisional?'<p class="hand" style="margin:6px 0 0;color:var(--d)">Fecha provisional: puede cambiar.</p>':'')+
       '<div class="timer"><div class="timer-dev" role="timer" aria-label="Cuenta atrás hasta el examen"><span class="knob" aria-hidden="true"></span>'+
       '<div class="lcd"><span id="tH">--</span><span class="u">h</span><span id="tM">--</span><span class="u">m</span><span id="tS">--</span><span class="u">s</span></div>'+
       '<div class="caption"><span>LAB TIMER</span><span>'+DOW[ex.date.getDay()].slice(0,3).toUpperCase()+' <svg class="ico" width="14" height="14" style="vertical-align:-.15em" aria-hidden="true" focusable="false"><use href="../assets/corte/iconos.svg#i-siguiente"/></svg> '+ex.claseHora+'</span></div></div><span class="hand" style="font-size:21px">hasta el examen</span></div>'+
@@ -1183,7 +1184,7 @@ function pageUnit(id){
   '<div class="notes-row" id="notes"><a class="note-btn note-a" href="'+rep+'" target="_blank" rel="noopener" style="background:'+S.t+'"><b>Repaso</b><span class="hand">'+(u.bl==='Entrega'?'entrega a entrega':'bloque a bloque')+'</span><span class="ext">Abrir en otra pestaña '+EXT_ICO+'</span></a>'+
   (!sim?'':'<a class="note-btn note-b" href="'+sim+'" target="_blank" rel="noopener"><b>Simulacro</b><span class="hand">'+(id==='lab1'?'banco de preguntas':'como el examen')+'</span><span class="ext">Abrir en otra pestaña '+EXT_ICO+'</span></a>')+
   (id==='bio3'?'<button class="note-btn note-c" type="button" data-lectura="franklin"><b>Lectura</b><span class="hand">La historia de Rosalind Franklin</span></button>':'')+'</div>'+
-  (ev?'<div class="sticky" style="margin-top:26px"><span class="hand">'+esc(ev.titulo)+'. '+esc(ev.nota||'')+'.</span></div>':'')+
+  (ev?'<div class="sticky" style="margin-top:26px"><span class="hand">'+esc(ev.titulo)+'. '+(alcU(ev,id)?esc(alcU(ev,id).replace(/^./,function(c){return c.toUpperCase()}))+'. ':'')+(ev.nota?esc(ev.nota.replace(/\.?$/,'.')):'')+'</span></div>':'')+
   '</section></div>';
 }
 function pagePronto(s){
@@ -1412,6 +1413,9 @@ var A_APP = { ipe4: 'ipe-tema4', ipe5: 'ipe-tema5', ipe10: 'ipe-tema10', ipe11: 
 var U_APP = {}; Object.keys(A_APP).forEach(function (k) { U_APP[A_APP[k]] = k; });
 function evUnits(e){ return (e.unidades || (e.unidad ? [e.unidad] : [])).map(function (u) { return U_APP[u] || u; }); }
 function evOf(id){ id = U_APP[id] || id; return AG.ev.filter(function (e) { return evUnits(e).indexOf(id) >= 0; })[0]; }
+/* lo que entra (alcance en la agenda, textos de app/logica.js): de una unidad («entra completo») o de todo el examen («Tema 4 completo y parte del tema 5…») */
+function alcU(e, id){ var L = window.CorteLogica; return L && e ? L.alcanceUnidad(e, A_APP[id] || id) : ''; }
+function alcR(e){ var L = window.CorteLogica; return L && e ? L.alcanceResumen(e) : ''; }
 function rutaApp(kind, arg) {
   if (kind === 'hoy') return '#/hoy';
   if (kind === 'horario') return '#/agenda';
@@ -1545,7 +1549,7 @@ function flatEnter(id){
   $('#froomK').textContent=R.subs.map(function(s){return SUBJ[s].name+' · '+SUBJ[s].prof}).join('  ·  ');
   $('#froomT').textContent=R.place;
   $('#froomS').textContent=R.units.length?'Toca una unidad para abrir su página del cuaderno.':'Esta sala todavía está vacía: las unidades llegarán pronto.';
-  $('#froomUnits').innerHTML=R.units.length?R.units.map(function(u){var U=UNITS[u]; return '<button class="funit" type="button" data-u="'+u+'">'+sticker(U.st,U.s,'')+'<b>'+esc(U.t)+'</b><small>'+U.code+' · '+U.blocks.length+' '+(U.bl==='Entrega'?'entregas':'bloques')+'</small></button>'}).join('')
+  $('#froomUnits').innerHTML=R.units.length?R.units.map(function(u){var U=UNITS[u], ev=evOf(u), ex=ev&&ev.tipo==='examen'&&sigue(ev,now())?'Examen '+whenTxt(ev).replace(/ · en clase$/,'').toLowerCase()+(alcU(ev,u)?' · '+alcU(ev,u):''):''; return '<button class="funit" type="button" data-u="'+u+'">'+sticker(U.st,U.s,'')+'<b>'+esc(U.t)+'</b><small>'+U.code+' · '+U.blocks.length+' '+(U.bl==='Entrega'?'entregas':'bloques')+'</small>'+(ex?'<small class="funit-ex">'+esc(ex)+'</small>':'')+'</button>'}).join('')
     +(id==='bio'?'<button class="funit" type="button" data-lectura="franklin">'+sticker('dna','bio','')+'<b>La historia de Rosalind Franklin</b><small>Bio 3 · lectura</small></button>':'')
     :'<button class="funit" type="button" data-pronto="'+id+'">'+sticker(S.st,id,'')+'<b>Pronto</b><small>'+S.name+'</small></button>';
   $('#flat').scrollTop=0; curRoom=id; push('room');
@@ -1604,7 +1608,7 @@ addEventListener('pageshow', function (e) { if (e.persisted && stack[stack.lengt
 })();
 window.MC = {
   SUBJ:SUBJ, UNITS:UNITS, ROOMS:ROOMS, AG:AG, now:now, pending:pending, whenTxt:whenTxt, countdown:countdown, relDay:relDay, nextExam:nextExam, DOW:DOW, MON:MON,
-  evOf:evOf, stickerSVG:stickerSVG, photo51SVG:photo51SVG, franklinSVG:franklinSVG, vinylSVG:vinylSVG, roomHead:roomHead, profsOf:profsOf, sticker:sticker, openNb:openNb, showNb:showNb, push:push, back:back, goHome:goHome, toast:toast, goFlat:goFlat, stGet:stGet, stSet:stSet,
+  evOf:evOf, alcU:alcU, stickerSVG:stickerSVG, photo51SVG:photo51SVG, franklinSVG:franklinSVG, vinylSVG:vinylSVG, roomHead:roomHead, profsOf:profsOf, sticker:sticker, openNb:openNb, showNb:showNb, push:push, back:back, goHome:goHome, toast:toast, goFlat:goFlat, stGet:stGet, stSet:stSet,
   nav:{ forward:forward, push:push, cancelled:cancelled, refresh:refresh, settle:settle, placeFocus:placeFocus,
     get trans(){ return trans; }, get state(){ return navState(); }, get want(){ return want; }, get hdepth(){ return hdepth; },
     set room(v){ curRoom=v; }, get room(){ return curRoom; },

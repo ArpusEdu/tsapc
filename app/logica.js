@@ -86,7 +86,7 @@
   function proximoExamen(evs, unidades, horario, n) {
     var lista = evs.filter(function (e) { return e.tipo === "examen" || e.tipo === "oral"; });
     (unidades || []).forEach(function (u) {
-      if (!u.fecha || lista.some(function (e) { return e.unidad === u.id; })) return;
+      if (!u.fecha || lista.some(function (e) { return enUnidad(e, u.id); })) return;
       var d = parseDia(u.fecha); if (!d) return;
       var cs = inicioClase(horario, u.s, d) || "14:45", t = hm(cs);
       lista.push({ id: "unidad-" + u.id, tipo: "examen", s: u.s, unidad: u.id, titulo: "Examen · " + u.tema, fecha: u.fecha, date: d,
@@ -233,6 +233,42 @@
   /* «2026-02-30» no es una fecha: se comprueba que el día existe */
   function diaValido(s) { var d = parseDia(s); return !!d && clave(d) === s; }
   function horaValida(s) { var m = /^(\d\d):(\d\d)$/.exec(String(s)); return !!m && +m[1] < 24 && +m[2] < 60; }
+  /* qué entra de cada unidad en un examen. unidades:[...] y alcance:{<unidad>: {tema: n, entra: "completo" | "parte", hasta?: texto}}.
+     Una parte sin «hasta» sale «por confirmar»; para fijar el límite basta con escribir «hasta» (p. ej. "la diapositiva 45"). */
+  function enUnidad(e, u) { return !!e && (e.unidad === u || (Array.isArray(e.unidades) && e.unidades.indexOf(u) >= 0)); }
+  function alcanceOk(e) {
+    if (e.unidades != null && !(Array.isArray(e.unidades) && e.unidades.length && e.unidades.every(function (u) { return typeof u === "string" && u; }))) return false;
+    if (e.alcance == null) return true;
+    var a = e.alcance; if (typeof a !== "object" || Array.isArray(a)) return false;
+    var ks = Object.keys(a); if (!ks.length) return false;
+    return ks.every(function (u) {
+      var x = a[u];
+      return enUnidad(e, u) && x && typeof x === "object" && typeof x.tema === "number" && x.tema > 0 && x.tema % 1 === 0 &&
+        (x.entra === "completo" ? x.hasta == null : x.entra === "parte" && (x.hasta == null || (typeof x.hasta === "string" && x.hasta.trim() !== "")));
+    });
+  }
+  function alcanceDe(e) {
+    var a = e && e.alcance; if (!a || typeof a !== "object") return [];
+    var orden = Array.isArray(e.unidades) ? e.unidades : Object.keys(a);
+    return orden.filter(function (u) { return a[u] && typeof a[u] === "object"; }).map(function (u) { return { unidad: u, tema: a[u].tema, entra: a[u].entra, hasta: a[u].hasta || null }; });
+  }
+  /* en la cabecera de un repaso o simulacro: «entra completo» / «entra solo una parte de este tema (por confirmar)» */
+  function alcanceUnidad(e, u) {
+    var x = alcanceDe(e).filter(function (y) { return y.unidad === u; })[0];
+    if (!x) return "";
+    return x.entra === "completo" ? "entra completo" : "entra solo una parte de este tema" + (x.hasta ? ": hasta " + x.hasta : " (por confirmar)");
+  }
+  /* en Hoy y en la agenda: «Tema 4 completo y parte del tema 5 (hasta dónde, por confirmar)» · «Temas 10 y 11 completos» */
+  function alcanceResumen(e) {
+    var xs = alcanceDe(e), out = [];
+    var y = function (l) { return l.length > 1 ? l.slice(0, -1).join(", ") + " y " + l[l.length - 1] : l[0]; };
+    var com = xs.filter(function (x) { return x.entra === "completo"; }).map(function (x) { return x.tema; });
+    if (com.length) out.push((com.length === 1 ? "tema " : "temas ") + y(com) + (com.length === 1 ? " completo" : " completos"));
+    xs.filter(function (x) { return x.entra === "parte"; }).forEach(function (x) {
+      out.push(x.hasta ? "el tema " + x.tema + " hasta " + x.hasta : "parte del tema " + x.tema + " (hasta dónde, por confirmar)");
+    });
+    return out.length ? may(y(out)) : "";
+  }
   function agendaValida(j) {
     if (!j || typeof j !== "object" || Array.isArray(j)) return false;
     if (!j.curso || typeof j.curso !== "object" || !diaValido(j.curso.inicio) || !diaValido(j.curso.fin)) return false;
@@ -242,7 +278,7 @@
     return j.eventos.every(function (e) {
       var ok = e && typeof e === "object" && typeof e.id === "string" && e.id && !ids[e.id] && typeof e.tipo === "string" && e.tipo &&
         typeof e.asig === "string" && e.asig && typeof e.titulo === "string" && e.titulo && diaValido(e.fecha) &&
-        (e.hora == null || horaValida(e.hora)) &&
+        (e.hora == null || horaValida(e.hora)) && alcanceOk(e) &&
         (e.cierre == null || (typeof e.cierre === "string" && diaValido(e.cierre.split("T")[0]) && horaValida(e.cierre.split("T")[1])));
       if (ok) ids[e.id] = 1;
       return ok;
@@ -352,6 +388,7 @@
     semana: semana, infoDia: infoDia, progreso: progreso, planta: planta, formaPlanta: formaPlanta, resumenHoy: resumenHoy, examenDeHoy: examenDeHoy, notaVisible: notaVisible,
     coleccionLimpia: coleccionLimpia, estampar: estampar, refrescar: refrescar, marcarVistas: marcarVistas, palidez: palidez, diapositiva: diapositiva,
     AGENDA_KEY: AGENDA_KEY, diaValido: diaValido, agendaValida: agendaValida, elegirAgenda: elegirAgenda,
+    enUnidad: enUnidad, alcanceUnidad: alcanceUnidad, alcanceResumen: alcanceResumen,
     fechasLimpias: fechasLimpias, conFechas: conFechas, recordatoriosLimpios: recordatoriosLimpios, nuevoRecordatorio: nuevoRecordatorio, prepararRecordatorios: prepararRecordatorios, proximas: proximas,
     icsTexto: icsTexto, calendarioIcs: calendarioIcs };
 });

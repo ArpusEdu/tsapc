@@ -463,10 +463,14 @@
       "titulo": "Examen · Temas 4 y 5 de Biología molecular: ácidos nucleicos y su extracción y purificación",
       "unidad": "bio3",
       "unidades": ["bio3", "bio4"],
+      "alcance": {
+        "bio3": { "tema": 4, "entra": "completo" },
+        "bio4": { "tema": 5, "entra": "parte", "hasta": null }
+      },
       "diapositivas": "6-110",
       "fecha": "2026-12-14",
       "hora": null,
-      "nota": "En horario de clase (lunes, 18:00). Entran los temas 4 y 5: ácidos nucleicos (Bio 3) y extracción y purificación de ácidos nucleicos (Bio 4)."
+      "nota": "En horario de clase (lunes, 18:00)."
     },
     {
       "id": "ipe-examen-nomina",
@@ -474,9 +478,14 @@
       "asig": "ipe",
       "titulo": "Examen · Temas 10 y 11: la relación laboral y el contrato de trabajo",
       "unidad": "ipe-tema10",
+      "unidades": ["ipe-tema10", "ipe-tema11"],
+      "alcance": {
+        "ipe-tema10": { "tema": 10, "entra": "completo" },
+        "ipe-tema11": { "tema": 11, "entra": "completo" }
+      },
       "fecha": "2026-12-15",
       "hora": null,
-      "nota": "En horario de clase. Entran los temas 10 (la relación laboral) y 11 (el contrato de trabajo)."
+      "nota": "En horario de clase."
     },
     {
       "id": "ipe-examen-seguridad-social",

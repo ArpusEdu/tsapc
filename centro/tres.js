@@ -1643,7 +1643,7 @@ function unitSpot(uid, x, react, o = {}) {
   return {
     id: uid, x, anchor: o.anchor || V(x, 1.9, 0.5), color: S.c, btn: S.c, label: o.label || U.t,
     kicker: U.code + ' · ' + S.name, title: U.t, go: o.go || 'Abrir la unidad',
-    sub: () => U.blocks.length + (U.bl === 'Entrega' ? ' entregas' : ' bloques') + (ev ? ' · ' + (ev.tipo === 'examen' ? 'examen ' : '') + MC.whenTxt(ev).toLowerCase() : ' en el repaso'),
+    sub: () => U.blocks.length + (U.bl === 'Entrega' ? ' entregas' : ' bloques') + (ev ? ' · ' + (ev.tipo === 'examen' ? 'examen ' : '') + MC.whenTxt(ev).toLowerCase() + (MC.alcU(ev, uid) ? ' · ' + MC.alcU(ev, uid) : '') : ' en el repaso'),
     act: o.act || (() => reactAndOpen(x, react, () => MC.showNb('unit', uid, 'sala'))), alt: o.alt
   };
 }

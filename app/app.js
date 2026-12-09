@@ -99,7 +99,7 @@
   function provisional(e, corta) { return e && e.provisional ? '<span class="insignia por-confirmar provisional">' + ico("alerta") + (corta ? "Provisional" : PROV_TXT) + (corta ? '<span class="sr">: la fecha puede cambiar</span>' : "") + "</span>" : ""; }
   function unidadesDe(s) { return D.UNIDADES.filter(function (u) { return u.s === s; }); }
   function examenDe(u) {
-    var ev = EVS.filter(function (e) { return e.unidad === u.id; })[0];
+    var ev = EVS.filter(function (e) { return L.enUnidad(e, u.id); })[0];
     if (ev) return ev;
     if (!u.fecha) return null;
     var d = L.parseDia(u.fecha); return d ? { date: d, fecha: u.fecha, due: new Date(d.getFullYear(), d.getMonth(), d.getDate(), 23, 59), tipo: "examen" } : null;
@@ -226,7 +226,7 @@
       var SE = A[ex.s], nom = ex.titulo.replace(/^Examen · /, ""), cual = ex.tipo === "oral" ? "oral" : "examen";
       bloqueEx = '<div class="recuadro ex-tarjeta" data-subject="' + esc(ex.s) + '">' +
         '<div class="cuando">' + SE.nombre + " · " + cual + " · " + L.diaRelativo(ex.date, n).toLowerCase() + "</div>" +
-        '<h3 class="ex-nombre">' + esc(nom) + "</h3>" + (ex.provisional ? '<p class="ex-prov">' + provisional(ex) + "</p>" : "") +
+        '<h3 class="ex-nombre">' + esc(nom) + "</h3>" + (L.alcanceResumen(ex) ? '<p class="ex-alcance">' + esc(SE.nombre + " · " + L.alcanceResumen(ex)) + "</p>" : "") + (ex.provisional ? '<p class="ex-prov">' + provisional(ex) + "</p>" : "") +
         '<p class="ex-det">' + L.may(L.fechaLarga(ex.date)) + (ex.claseHora ? ", en tu hora de clase: " + L.hora(ex.claseHora, fmtHora()) : "") + "." + (prof(ex.s) ? " Con " + esc(prof(ex.s)) + "." : "") + "</p>" + (ex.nota && ex.provisional ? '<p class="ex-nota">' + ico("info") + "<span>" + esc(ex.nota) + "</span>" + "</p>" : "") +
         '<div class="ex-fila"><div class="lcd" role="timer" aria-label="Cuenta atrás hasta el ' + cual + '" data-lcd-cual="' + cual + '"><div class="lcd-pantalla"><span data-lcd="0">--</span><span class="u" data-lcdu="0"></span><span data-lcd="1"></span><span class="u" data-lcdu="1"></span></div><div class="lcd-pie"><span>LAB TIMER</span><span>' + L.DIAS[ex.date.getDay()].slice(0, 3).toUpperCase() + ' <svg class="ico" aria-hidden="true" focusable="false"><use href="' + SPR + 'i-siguiente"/></svg> ' + (ex.claseHora || "") + (ex.provisional ? " · PROV." : "") + '</span></div></div><span class="lapiz">hasta el ' + cual + "</span></div>" +
         planHTML(ex, n) +
@@ -293,7 +293,7 @@
     if (!U) return null;
     EVS.forEach(function (e) {
       if ((e.tipo !== "examen" && e.tipo !== "oral") || L.difDias(e.date, n) < 1) return;
-      if (e.unidad ? e.unidad !== u : e.s !== U.s) return;
+      if (e.unidad ? !L.enUnidad(e, u) : e.s !== U.s) return;
       if (!mejor || e.date < mejor.date) mejor = e;
     });
     return mejor ? L.clave(new Date(mejor.date.getFullYear(), mejor.date.getMonth(), mejor.date.getDate() - 1)) : null;
@@ -307,7 +307,7 @@
     if (!lista.length) return "";
     return '<div class="avisos-hoy" role="group" aria-label="Avisos que insisten hasta que lo hagas"><ul>' + lista.map(function (a) {
       var S1 = A[a.evento.s] || {}, ir = a.tipo === "estudio" ? "#/examen/" + encodeURIComponent(a.evento.id) : null;
-      return '<li class="aviso-hoy nivel-' + a.nivel + '" data-subject="' + esc(a.evento.s) + '"><div><p class="av-k"><span class="insignia av-cod">' + esc((a.tipo === "entrega" ? "Entrega" : "Examen") + (S1.nombre ? " · " + S1.nombre : "")) + '</span><span class="av-nivel">' + (a.nivel === "hoy" ? ico("alerta") : ico("reloj")) + (a.dias <= 0 ? "Hoy" : a.dias === 1 ? "Mañana" : "En " + a.dias + " días") + '</span></p><p class="av-t"><b>' + esc(a.titulo) + "</b></p><p>" + esc(a.texto) + "</p></div>" +
+      return '<li class="aviso-hoy nivel-' + a.nivel + '" data-subject="' + esc(a.evento.s) + '"><div><p class="av-k"><span class="insignia av-cod">' + esc((a.tipo === "entrega" ? "Entrega" : "Examen") + (S1.nombre ? " · " + S1.nombre : "")) + '</span><span class="av-nivel">' + (a.nivel === "hoy" ? ico("alerta") : ico("reloj")) + (a.dias <= 0 ? "Hoy" : a.dias === 1 ? "Mañana" : "En " + a.dias + " días") + '</span></p><p class="av-t"><b>' + esc(a.titulo) + "</b></p>" + (a.tipo !== "entrega" && L.alcanceResumen(a.evento) ? '<p class="ex-alcance">' + esc((S1.nombre ? S1.nombre + " · " : "") + L.alcanceResumen(a.evento)) + "</p>" : "") + "<p>" + esc(a.texto) + "</p></div>" +
         /* una acción principal; «Ya lo hice» y «Hoy no puedo», discretas en una línea (misma lógica: data-aviso y data-aviso-no) */
         '<div class="av-acc">' + (ir ? '<a class="boton" href="' + esc(ir) + '">Estudiar ahora</a>' : "") + '<div class="av-sec"><button type="button" class="boton ' + (ir ? "fantasma" : "secundario") + '" data-aviso="' + esc(a.id) + '">' + esc(a.accion) + "</button>" + (a.otra ? '<button type="button" class="boton fantasma" data-aviso-no="' + esc(a.id) + '">' + esc(a.otra) + "</button>" : "") + "</div></div></li>";
     }).join("") + "</ul></div>";
@@ -464,8 +464,8 @@
     var d = SS && SS.examenDatos ? SS.examenDatos(ex) : null;
     var cuando = dias < 0 ? "ya pasó" : L.diaRelativo(ex.date, n).toLowerCase();
     var cab = '<header class="cab"><p class="sub">' + esc((S1.nombre || "") + " · examen " + cuando) + (ex.provisional ? " · fecha provisional" : "") + "</p>" +
-      titulo(esc(ex.titulo.replace(/^Examen · /, ""))) +
-      (ex.diapositivas ? '<p class="sub">Entra: diapositivas ' + esc(ex.diapositivas.replace("-", " a ")) + (ex.unidad && D.unidad(ex.unidad) ? " de " + esc(D.unidad(ex.unidad).codigo + " · " + D.unidad(ex.unidad).titulo) : "") + ".</p>" : "") + "</header>";
+      titulo(esc(ex.titulo.replace(/^Examen · /, ""))) + (L.alcanceResumen(ex) ? '<p class="sub">Entra: ' + esc(L.alcanceResumen(ex)) + ".</p>" : "") +
+      (!L.alcanceResumen(ex) && ex.diapositivas ? '<p class="sub">Entra: diapositivas ' + esc(ex.diapositivas.replace("-", " a ")) + (ex.unidad && D.unidad(ex.unidad) ? " de " + esc(D.unidad(ex.unidad).codigo + " · " + D.unidad(ex.unidad).titulo) : "") + ".</p>" : "") + "</header>";
     var rutaEx = ruta([["Asignaturas", "#/asignaturas"], [S1.nombre || "Asignatura", "#/asignatura/" + ex.s]].concat(ex.unidad && D.unidad(ex.unidad) ? [[D.unidad(ex.unidad).codigo, "#/unidad/" + ex.unidad]] : []).concat([["Examen"]]));
     cab = rutaEx + cab;
     if (!d) return { sec: "asignaturas", titulo: "Examen", subject: ex.s, html: cab + (SS && SS.hayFallo && SS.hayFallo() ? SS.errorHTML("No se pudo reunir lo que entra") : cargando("Reuniendo lo que entra")) };
@@ -661,7 +661,7 @@
     return '<ul class="claves">' + it.map(function (x) {
       var a = L.parseDia(x.k), l = a.getDate() + " " + L.MESES[a.getMonth()].slice(0, 3) + (x.fin ? " – " + L.parseDia(x.fin).getDate() + " " + L.MESES[L.parseDia(x.fin).getMonth()].slice(0, 3) : "");
       var pas = (x.fin || x.k) < nk;
-      return '<li class="' + (pas ? "pasada" : "") + '"' + (x.s ? ' data-subject="' + x.s + '"' : "") + '><span class="d num">' + l + "</span><span>" + esc(x.txt) + (pas ? '<span class="sr"> (pasada)</span>' : "") + (x.ev && x.ev.provisional ? " " + provisional(x.ev, true) + (x.ev.nota && !pas ? '<small class="clave-nota">' + esc(x.ev.nota) + "</small>" : "") : "") + "</span></li>";
+      return '<li class="' + (pas ? "pasada" : "") + '"' + (x.s ? ' data-subject="' + x.s + '"' : "") + '><span class="d num">' + l + "</span><span>" + esc(x.txt) + (pas ? '<span class="sr"> (pasada)</span>' : "") + (x.ev && L.alcanceResumen(x.ev) ? '<small class="clave-nota">' + esc(L.alcanceResumen(x.ev)) + "</small>" : "") + (x.ev && x.ev.provisional ? " " + provisional(x.ev, true) + (x.ev.nota && !pas ? '<small class="clave-nota">' + esc(x.ev.nota) + "</small>" : "") : "") + "</span></li>";
     }).join("") + "</ul>";
   }
   /* pasar de mes deslizando el calendario con el dedo; los botones ‹ › siguen siendo la vía principal */
@@ -791,7 +791,7 @@
     var evs = EVS.filter(function (e) { return e.s === s; });
     var fechas = '<section aria-labelledby="hLt"><div class="sec-cab"><h2 id="hLt">Fechas de ' + S1.nombre + "</h2></div>" + (evs.length ? '<ul class="lista-dia">' + evs.map(function (e) {
       var pas = !L.sigue(e, n);
-      return '<li data-subject="' + s + '" class="' + (pas ? "pasada" : "") + '"><span class="t">' + L.may(L.fechaLarga(e.date)) + '</span><span><b>' + esc(e.titulo) + "</b>" + (pas ? '<span class="sr"> (pasada)</span>' : "") + (e.provisional && !pas ? " " + provisional(e) : "") + (e.nota ? '<span class="ev-nota">' + esc(e.nota) + "</span>" : "") + "</span></li>";
+      return '<li data-subject="' + s + '" class="' + (pas ? "pasada" : "") + '"><span class="t">' + L.may(L.fechaLarga(e.date)) + '</span><span><b>' + esc(e.titulo) + "</b>" + (pas ? '<span class="sr"> (pasada)</span>' : "") + (e.provisional && !pas ? " " + provisional(e) : "") + (L.alcanceResumen(e) ? '<span class="ev-nota">' + esc(L.alcanceResumen(e)) + "</span>" : "") + (e.nota ? '<span class="ev-nota">' + esc(e.nota) + "</span>" : "") + "</span></li>";
     }).join("") + "</ul>" : '<p class="vacio-linea">' + ico("calendario") + "<span>Nada apuntado todavía.</span></p>") + "</section>";
     var cuerpo;
     if (u.length) {
@@ -863,9 +863,9 @@
 
   function pUnidad(id) {
     var u = D.unidad(id); if (!u) return pNada();
-    var S1 = A[u.s], n = ahora(), pf = prof(u.s), p = progresoDe(u, true), ev = EVS.filter(function (e) { return e.unidad === u.id; })[0];
+    var S1 = A[u.s], n = ahora(), pf = prof(u.s), p = progresoDe(u, true), ev = EVS.filter(function (e) { return L.enUnidad(e, u.id); })[0];
     /* si el examen dice qué entra (sesiones o diapositivas), se marca bloque a bloque */
-    var exU = ev && (ev.tipo === "examen" || ev.tipo === "oral") && (Array.isArray(ev.sesiones) && ev.sesiones.length || ev.diapositivas) ? ev : null;
+    var exU = ev && ev.unidad === u.id && (ev.tipo === "examen" || ev.tipo === "oral") && (Array.isArray(ev.sesiones) && ev.sesiones.length || ev.diapositivas) ? ev : null;
     var entran = exU && SS && SS.bloquesExamen ? SS.bloquesExamen(exU) : null;
     var marcar = !!(entran && entran.length && entran.length < u.bloques.length);
     var listaBl = '<ol class="bloques' + (marcar ? " con-examen" : "") + '">' + u.bloques.map(function (b, i) {
@@ -888,7 +888,7 @@
       (p ? barra(p, "Repaso dominado") : "") + E.unidadResumen(u) + (SS ? SS.unidadBloque(u.id) : "") +
       '<div class="rejilla rejilla-unidad"><section aria-labelledby="hBl"><div class="sec-cab"><h2 id="hBl">Lo que trae la unidad</h2><span class="sec-nota">' + (u.porEntregas ? "por entregas" : "bloque a bloque") + "</span></div>" + notaBl + listaBl + "</section>" +
       '<section aria-labelledby="hEs"><div class="sec-cab"><h2 id="hEs">Para estudiar</h2><span class="sec-nota">empieza por el repaso</span></div><div class="notas-fila">' + notas + "</div>" +
-      (ev && ev.nota ? '<div class="nota nota-ex"><span class="mano">' + esc(ev.titulo) + ". " + esc(ev.nota) + "</span></div>" : "") +
+      (ev && (ev.nota || L.alcanceUnidad(ev, u.id)) ? '<div class="nota nota-ex"><span class="mano">' + esc(ev.titulo) + ". " + (L.alcanceUnidad(ev, u.id) ? esc(L.may(L.alcanceUnidad(ev, u.id))) + ". " : "") + esc(ev.nota || "") + "</span></div>" : "") +
       (mat.length ? '<h3 class="mat-tit">Material</h3><ul class="material">' + mat.map(function (m) { var pdf = /\.pdf$/i.test(m[1]); return '<li><a href="../' + esc(m[1]) + '">' + ico(pdf ? "descargar" : "abrir-fuera") + esc(m[0]) + (pdf ? ' <span class="tipo">PDF</span>' : "") + "</a></li>"; }).join("") + "</ul>" : "") +
       "</section></div>" + preguntasProfeHTML(u);
     return { sec: "asignaturas", titulo: u.codigo + " · " + u.titulo, subject: u.s, html: html };
