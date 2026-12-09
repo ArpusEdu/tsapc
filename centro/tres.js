@@ -1639,7 +1639,7 @@ function wallClock(parent, x, y, z, r, label, offH = 0) {
 /* unidad → punto de interés */
 function unitSpot(uid, x, react, o = {}) {
   const U = UNITS[uid], S = SUBJ[U.s];
-  const ev = MC.AG.ev.find(e => e.unidad === uid);
+  const ev = MC.evOf(uid);
   return {
     id: uid, x, anchor: o.anchor || V(x, 1.9, 0.5), color: S.c, btn: S.c, label: o.label || U.t,
     kicker: U.code + ' · ' + S.name, title: U.t, go: o.go || 'Abrir la unidad',

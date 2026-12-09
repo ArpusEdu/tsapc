@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-j1es4e8R9HiCYnLJg+jDWQQ5JtvcLiMeq66Cnfz5HWM=' 'sha256-eb0ugpQA8ufBEX99fq3sUWGUl0haRkrCyakku86Mio0=' 'sha256-/D+dryqvKPwn5GHD4s+V0vrWO6m/98qOi6nuXboNYkI=' 'sha256-4zDSC4MPB4zCOVQUBnmyDJaaU38Ved1nHSitEbpmZfA=' 'sha256-zZSW0n73LJURrpdp+FOQRojM69Oc8jnUmr1MgwWJE7w='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://api.open-meteo.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-j1es4e8R9HiCYnLJg+jDWQQ5JtvcLiMeq66Cnfz5HWM=' 'sha256-4TyzuXfUsF7Eil+0C8isPGuJdCkeFeRYTjAEjhYlR8A=' 'sha256-/D+dryqvKPwn5GHD4s+V0vrWO6m/98qOi6nuXboNYkI=' 'sha256-4zDSC4MPB4zCOVQUBnmyDJaaU38Ved1nHSitEbpmZfA=' 'sha256-zZSW0n73LJURrpdp+FOQRojM69Oc8jnUmr1MgwWJE7w='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://api.open-meteo.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Centro · Enfoque</title>
@@ -971,7 +971,7 @@ function pageHoy(){
       '<div class="timer"><div class="timer-dev" role="timer" aria-label="Cuenta atrás hasta el examen"><span class="knob" aria-hidden="true"></span>'+
       '<div class="lcd"><span id="tH">--</span><span class="u">h</span><span id="tM">--</span><span class="u">m</span><span id="tS">--</span><span class="u">s</span></div>'+
       '<div class="caption"><span>LAB TIMER</span><span>'+DOW[ex.date.getDay()].slice(0,3).toUpperCase()+' <svg class="ico" width="14" height="14" style="vertical-align:-.15em" aria-hidden="true" focusable="false"><use href="../assets/corte/iconos.svg#i-siguiente"/></svg> '+ex.claseHora+'</span></div></div><span class="hand" style="font-size:21px">hasta el examen</span></div>'+
-      (ex.unidad?'<button class="cta" type="button" data-unit="'+ex.unidad+'">Preparar '+esc((ex.corto||'').replace(/^Examen de /,''))+'</button>':'')+'</div></section>':'')+
+      (ex.unidad?'<button class="cta" type="button" data-unit="'+(U_APP[ex.unidad]||ex.unidad)+'">Preparar '+esc((ex.corto||'').replace(/^Examen de /,''))+'</button>':'')+'</div></section>':'')+
     '<section class="block span-2" aria-labelledby="hSem"><div class="block-title"><h2 id="hSem">Esta semana</h2><span class="hand">de lunes a viernes</span></div><div class="week">'+week+'</div></section>'+
     '<section class="block" aria-labelledby="hPl"><div class="block-title"><h2 id="hPl">Tu planta</h2><span class="hand">crece contigo</span></div>'+
       '<div class="plant-wrap"><svg class="plant js-draw" id="plant" viewBox="0 0 118 150" role="img" aria-labelledby="plT"><title id="plT">Planta dibujada: una hoja por cada día con algo tachado</title>'+
@@ -1160,8 +1160,9 @@ function pageCal(){
 
 /* --- UNIDAD --- */
 function pageUnit(id){
+  id=U_APP[id]||id;
   var u=UNITS[id], S=SUBJ[u.s];
-  var ev=AG.ev.filter(function(e){return e.unidad===id})[0];
+  var ev=evOf(id);
   var badge=ev?'<span class="badge" style="'+subjStyle(u.s)+'">'+(ev.tipo==='examen'?'Examen':'Entrega')+' · '+whenTxt(ev).replace('en clase','en tu hora de clase')+'</span>':'';
   var rep=BASE+u.path+'repaso/', sim=BASE+(u.sim||u.path+'simulacro/');
   var karyo=id==='bio2'?'<div class="karyo-card"><span class="tape" aria-hidden="true"></span><div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;padding:0 6px 4px"><span class="hand" id="kHand">46,XX</span><small style="font-size:13px;color:var(--ink-soft)">Cariotipo de muestra · por tamaño y centrómero</small></div>'+karyoSvg()+'</div>':'';
@@ -1400,7 +1401,11 @@ function placeFocus(){
 function fromCtx(){ for(var i=stack.length-1;i>=0;i--){ if(stack[i]==='cyto') return 'cyto'; if(stack[i]==='room') return 'sala'; } return 'pasillo'; }
 
 /* ---------- el cuaderno es la app (../app/): cada página de la maqueta va a su pantalla ---------- */
-var A_APP = { ipe5: 'ipe-tema5', ipe10: 'ipe-tema10', ipe11: 'ipe-tema11', ipe1: 'ipe-tema1', ipe02: 'ipe-tema2', ipe13: 'ipe-tema13', ing1: 'ingles1' };
+var A_APP = { ipe4: 'ipe-tema4', ipe5: 'ipe-tema5', ipe10: 'ipe-tema10', ipe11: 'ipe-tema11', ipe1: 'ipe-tema1', ipe02: 'ipe-tema2', ipe13: 'ipe-tema13', ing1: 'ingles1' };
+/* la agenda usa los ids de la app (ipe-tema10); el centro, los suyos (ipe10). Un examen puede abarcar varias unidades (unidades:[...]) */
+var U_APP = {}; Object.keys(A_APP).forEach(function (k) { U_APP[A_APP[k]] = k; });
+function evUnits(e){ return (e.unidades || (e.unidad ? [e.unidad] : [])).map(function (u) { return U_APP[u] || u; }); }
+function evOf(id){ id = U_APP[id] || id; return AG.ev.filter(function (e) { return evUnits(e).indexOf(id) >= 0; })[0]; }
 function rutaApp(kind, arg) {
   if (kind === 'hoy') return '#/hoy';
   if (kind === 'horario') return '#/agenda';
@@ -1593,7 +1598,7 @@ addEventListener('pageshow', function (e) { if (e.persisted && stack[stack.lengt
 })();
 window.MC = {
   SUBJ:SUBJ, UNITS:UNITS, ROOMS:ROOMS, AG:AG, now:now, pending:pending, whenTxt:whenTxt, countdown:countdown, relDay:relDay, nextExam:nextExam, DOW:DOW, MON:MON,
-  stickerSVG:stickerSVG, photo51SVG:photo51SVG, franklinSVG:franklinSVG, vinylSVG:vinylSVG, roomHead:roomHead, profsOf:profsOf, sticker:sticker, openNb:openNb, showNb:showNb, push:push, back:back, goHome:goHome, toast:toast, goFlat:goFlat, stGet:stGet, stSet:stSet,
+  evOf:evOf, stickerSVG:stickerSVG, photo51SVG:photo51SVG, franklinSVG:franklinSVG, vinylSVG:vinylSVG, roomHead:roomHead, profsOf:profsOf, sticker:sticker, openNb:openNb, showNb:showNb, push:push, back:back, goHome:goHome, toast:toast, goFlat:goFlat, stGet:stGet, stSet:stSet,
   nav:{ forward:forward, push:push, cancelled:cancelled, refresh:refresh, settle:settle, placeFocus:placeFocus,
     get trans(){ return trans; }, get state(){ return navState(); }, get want(){ return want; }, get hdepth(){ return hdepth; },
     set room(v){ curRoom=v; }, get room(){ return curRoom; },
