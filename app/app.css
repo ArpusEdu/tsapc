@@ -635,7 +635,8 @@ html.ss-foco{scroll-padding-bottom:16px}
 .aviso-hoy{display:grid;gap:var(--e-3);padding:var(--e-4);border-radius:var(--r-2);background:var(--c-tarjeta);border:1.5px solid var(--c-linea-suave)}
 .aviso-hoy.nivel-hoy{border-color:var(--c-error);background:color-mix(in srgb,var(--c-error-suave) 55%,var(--c-tarjeta))}
 .av-k{display:flex;flex-wrap:wrap;align-items:center;gap:var(--e-2)}
-.av-cod{display:inline-block;padding:3px 8px;border-radius:4px;background:var(--s-tinte);color:var(--e-hema-900);font:700 var(--t-min)/1.3 var(--f-mono);letter-spacing:.03em;text-transform:uppercase}
+/* la asignatura y qué toca, en la insignia del sistema (componentes.css); sin antetítulo mono en mayúsculas */
+.av-cod.insignia{min-height:28px;padding:3px 10px;font-size:var(--t-xs);transform:none;box-shadow:none}
 .av-nivel{display:inline-flex;align-items:center;gap:5px;padding:2px 8px;border-radius:var(--r-pildora);border:1px solid var(--c-linea-suave);font-size:var(--t-xs);font-weight:700;color:var(--c-tinta)}
 .av-nivel .ico{width:15px;height:15px}
 .nivel-hoy .av-nivel{border-color:var(--c-error);color:var(--c-error)}
