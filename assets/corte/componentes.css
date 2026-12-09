@@ -435,3 +435,6 @@ input[type="number"]::-webkit-inner-spin-button,input[type="number"]::-webkit-ou
 /* fecha del examen en el portaobjetos (assets/repaso.js y assets/practica.js): discreta, en letra normal; solo si aún no ha pasado */
 .porta-muestra .porta-fecha{display:flex;align-items:center;gap:6px}
 .porta-fecha .ico{flex:none;width:1.1em;height:1.1em}
+/* la línea de la fecha va reservada en el HTML del repaso: llega después del primer pintado y no empuja nada */
+.porta-fecha-hueco::before{content:"\00a0"}
+.porta-muestra:has(.porta-fecha) .porta-fecha-hueco{display:none}
