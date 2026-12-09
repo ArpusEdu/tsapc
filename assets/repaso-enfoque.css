@@ -241,6 +241,15 @@ body.test .cpt:not(.reveal) .c-body{gap:0}
 .amplia-b>:last-child{margin-bottom:0}
 .amplia-b strong{color:var(--c-tinta)}
 
+/* «Indicación de la profe» (contenido.json → indica): lo que la profe escribió en la diapositiva sobre qué entra.
+   Discreto pero claro: filete de aviso a la izquierda, fondo suave, icono de información y el texto tal cual. */
+.indica{display:flex;gap:var(--e-2);align-items:flex-start;padding:10px var(--e-3);border-left:3px solid var(--c-aviso);border-radius:var(--r-2);
+  background:var(--c-aviso-suave);color:var(--c-tinta);font-size:var(--t-sm);line-height:1.45}
+.indica>.ico{flex:none;width:18px;height:18px;margin-top:2px;color:var(--c-aviso)}
+.indica-t>p{margin:0}
+.indica-t>p+p{margin-top:4px}
+.indica-l{font-weight:700}
+
 /* tapar las definiciones */
 body.hidedefs .fd.easy,body.hidedefs .fd.ok{position:relative;cursor:pointer;color:transparent;user-select:none}
 body.hidedefs .fd.easy *,body.hidedefs .fd.ok *{color:transparent!important;border-color:transparent}

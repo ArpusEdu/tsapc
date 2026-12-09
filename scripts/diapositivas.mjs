@@ -129,13 +129,14 @@ function prof(d) {
   return h + (ul ? "</ul>" : "");
 }
 const primera = (d) => { const p = d.items.find((it) => it.tipo !== "tabla"); return p && p.t.length <= 70 ? p.t.replace(/[:.]+$/, "") : "Diapositiva " + d.n; };
-/* los niveles (lv) se ponen a mano tras generar: se conservan si el contenido.json ya existe */
+/* los niveles (lv) y las indicaciones de la profe (indica) se ponen a mano tras generar: se conservan si el contenido.json ya existe */
 const previo = path.join(RAIZ, u, "repaso", "contenido.json");
-const lvAntes = fs.existsSync(previo) ? Object.fromEntries(JSON.parse(fs.readFileSync(previo, "utf8")).bloques.flatMap((b) => b.conceptos).map((c) => [c.fuente, c.lv])) : {};
+const antes = fs.existsSync(previo) ? Object.fromEntries(JSON.parse(fs.readFileSync(previo, "utf8")).bloques.flatMap((b) => b.conceptos).map((c) => [c.fuente, c])) : {};
 const bloques = C.bloques.map(([titulo, a, b]) => ({
   titulo,
   conceptos: diapos.filter((d) => d.n >= a && d.n <= b && !saltar.has(d.n) && (d.items.length || d.jpgs.length)).map((d) => {
-    const c = { titulo: primera(d), lv: lvAntes["Diapositiva " + d.n] || 2, fuente: "Diapositiva " + d.n, prof: prof(d) };
+    const a = antes["Diapositiva " + d.n] || {};
+    const c = { titulo: primera(d), lv: a.lv || 2, ...(a.indica ? { indica: a.indica } : {}), fuente: "Diapositiva " + d.n, prof: prof(d) };
     if (d.jpgs.length) c.imgs = d.jpgs.map((j) => ({ src: "img/" + path.basename(j), alt: "Imagen de la diapositiva " + d.n }));
     c.q = "Sin mirar: ¿qué dice la diapositiva " + d.n + " (" + primera(d) + ")?";
     return c;
