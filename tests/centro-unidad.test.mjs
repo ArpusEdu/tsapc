@@ -1,10 +1,11 @@
 /* Centro · la página de unidad (pageUnit de centro/index.html).
    1) La agenda usa los ids de la app (ipe-tema10) y el centro los suyos (ipe10): pageUnit acepta los dos.
       Se simula el 15 de diciembre: el examen de ese día se abre desde «Preparar…» sin lanzar ningún error.
-   2) Un examen con varias unidades (unidades:[...]) sale en todas ellas (Bio, 14 de diciembre: temas 4 y 5). */
+   2) Un examen con varias unidades (unidades:[...]) sale en todas ellas (Bio, 14 de diciembre: temas 4 y 5).
+   3) El botón «Simulacro» solo sale si la carpeta existe: nada de enlaces a un 404. */
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readFileSync, existsSync } from "node:fs";
 import vm from "node:vm";
 
 const ROOT = new URL("../", import.meta.url);
@@ -45,3 +46,13 @@ test("el examen de Bio del 14 de diciembre sale en Bio 3 y en Bio 4", () => {
   }
 });
 
+test("el botón «Simulacro» solo aparece si su carpeta existe", () => {
+  const C = centro();
+  for (const id of Object.keys(C.UNITS)) {
+    const u = C.UNITS[id], h = C.pageUnit(id), lleva = />Simulacro</.test(h);
+    if (u.sim === false) { assert.ok(!lleva, id + " no debe llevar Simulacro"); continue; }
+    const dir = u.sim || u.path + "simulacro/";
+    assert.ok(existsSync(new URL(dir + "index.html", ROOT)), `${id}: ${dir} no existe (pon sim:false en UNITS)`);
+    assert.ok(lleva, id + " debe llevar Simulacro");
+  }
+});
