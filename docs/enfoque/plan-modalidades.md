@@ -55,6 +55,21 @@ Se mantiene la regla: lo de la profe es literal; lo generado usa solo hechos del
 3. Cuaderno digital (Cornell, dibujo y etiquetado).
 4. Clase narrada y vídeo.
 5. Recomendaciones.
+6. Agenda y avisos rescatados de Corte (ver abajo).
+
+## Rescatado de Corte (2026-12-02)
+Ideas de los encargos viejos que no existen aún y encajan con las reglas. Detalle y origen en `docs/enfoque/rescate-corte.md`.
+
+| Idea | Dónde iría | Tamaño |
+|---|---|---|
+| Exportar a mi calendario (.ics): exámenes y entregas, generado en el navegador, UID estable para no duplicar, `Europe/Madrid`; clases opcionales | Agenda y Mi mesa | M |
+| Correcciones personales: fecha u hora propias que ganan sobre lo compartido sin tocarlo, con «La clase dice ahora…» si cambia | `tsapc:v2` › `personal`, Agenda, Unidad | M |
+| Recordatorios propios (texto, fecha, hora, asignatura) | Agenda, Hoy | S |
+| «En clase: Bio · termina en 25 min» en Hoy y en el horario | `app/app.js` (horario) | S |
+| Lupa con pulsación larga, solo con definiciones de la profe | repasos y práctica (`docs/enfoque/interacciones.md` §5) | M |
+| Sonido opcional apagado por defecto + interruptor de háptica | Mi mesa, `app/mov.js` | S |
+| «¿Qué temas entran?» cuando un examen no trae unidades: la estudiante elige y se guarda como corrección suya | Hoy, Unidad | S |
+| Mapa del temario entre asignaturas (conceptos compartidos), sin librerías de pago | encaja con el paso 2 (mapa) | L |
 
 ## Hecho en el paso 2
 - 2026-11-19 · Escuchar el repaso en voz alta (`assets/repaso.js`).

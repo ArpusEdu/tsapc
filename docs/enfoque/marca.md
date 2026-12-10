@@ -147,6 +147,10 @@ Habla como una técnica de laboratorio veterana que te enseña en prácticas: **
 | Fecha por confirmar. | ¡Quedan 3 días! ¡Corre! |
 | Nítido: 18 de 20. | ¡+50 puntos! Subes al nivel Plata. |
 | Esto aún está borroso. Repásalo mañana. | ¡Ups! Has suspendido. |
+| Sin contestar. No resta; la verás en el repaso. (rescatado de Corte v2) | ¡Te has dejado preguntas! |
+| No se ha podido guardar. Tus respuestas siguen en este móvil. (rescatado de Corte v2) | Error 500. Algo salió mal. |
+| Cerrada a las 23:59. ¿La entregaste? Márcala. (rescatado de Corte v2) | ¡Plazo vencido! |
+| Semana tranquila. Buen momento para adelantar. (rescatado de Corte v2) | ¡No tienes nada que hacer! |
 
 - **Las palabras de la marca**, con medida: *enfocar*, *nítido*, *borroso*, *campo*, *teñido*, *muestra*, *portaobjetos*. Una por pantalla como mucho; si suena a juego de palabras, se quita.
 - **Verbos de acción** en los botones: «Empezar por Hoy», «Repasar», «Ver fallos». Nunca «OK» ni «Continuar» a secas.
@@ -155,6 +159,9 @@ Habla como una técnica de laboratorio veterana que te enseña en prácticas: **
 - **Nada inventado:** ni cifras, ni testimonios, ni fechas. «Fecha por confirmar» si no se sabe.
 - **El contenido de la profe va literal.** La voz de Enfoque está alrededor, nunca dentro.
 - Tú, no usted. Español de España. Sin emojis.
+- **Palabras prohibidas** además de las anteriores: «nivel», «puntos», «desbloquear», «¡Genial!», «¡Vaya!» y diminutivos. (rescatado de Corte v2)
+- **Una fecha pasada se apaga sin dramas:** sin rojo ni icono de alarma; sigue en su sitio con texto secundario. Lo pendiente se pregunta una vez («¿La entregaste?») y deja de preguntarse a los 7 días. (rescatado de Corte v2)
+- **Toda imagen histológica que añada Enfoque** (no las de la profe, que van tal cual con su diapositiva) indica tinción, aumento y fuente, p. ej. «H-E · 40x · Wikimedia, CC BY-SA». Si no se sabe alguno de los tres, no se pone la imagen. (rescatado de Corte v2)
 
 ## Cómo convive con lo que ya existe
 
@@ -193,6 +200,7 @@ Todo lo que dice es cierto hoy: 15 unidades, sin cuentas, funciona sin conexión
 - **El nombre.** «Enfoque» es una palabra común. Para un proyecto de clase, sin ánimo de lucro y sin publicar en tiendas de apps, no hace falta registrarlo. Si algún día se publicara fuera del grupo, habría que buscar antes en la OEPM y en la EUIPO (clases 9 y 41), que es gratis.
 - **Una sola fuente de verdad.** Los SVG salen de una geometría única (anillo, campo, tejido, célula). Si se retoca, se retoca allí y se regeneran todos los archivos y los PNG a la vez; nunca a mano en uno solo.
 - **Antes de dar una pantalla por buena:** ¿el logo es uno de los archivos de `assets/enfoque/`, sin deformar? ¿Los colores salen de `--c-*`? ¿La marca solo aparece donde es de la app y no de una asignatura? ¿Hay como mucho una palabra de la marca en el texto?
+- **El color nunca va solo, tampoco en el progreso.** Los tres estados de una unidad o bloque (sin tocar · repasado · dominado) se distinguen también por forma (contorno vacío · mitad rellena · lleno con marca) y por texto accesible («Tema 3: repasado»), y se siguen leyendo en escala de grises. (rescatado de Corte v2)
 
 ## Lo que falta decidir (para el usuario)
 

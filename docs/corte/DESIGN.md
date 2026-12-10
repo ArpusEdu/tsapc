@@ -160,6 +160,10 @@ Lo que se mueve con ella:
 - el mes del calendario, que llega desde un lado y también se cambia deslizando;
 - el cierre de la bienvenida.
 
+**Desenfoque sin tirones** (rescatado de Corte v2). `blur()` animado solo en piezas pequeñas (≈ 400 × 300 px como mucho, radio ≤ 12 px). En una pantalla completa se usa una copia con desenfoque fijo encima de la nítida y se funde su opacidad.
+
+**Estados, háptica, sonido opcional, lupa y la lista de comprobación de cada interacción:** `docs/enfoque/interacciones.md`.
+
 **Colección (Mi mesa).** Cada unidad dominada al 100 % en su repaso gana su pegatina en `personal.coleccion` y nunca se borra. Practicar o repasar tarjetas de esa unidad le devuelve el color. Si no se repasa, palidece: un poco a los 7 días, más a los 14 y mucho a los 30. Lo dice también en texto («hace N días»).
 
 ## Texturas (`texturas.css`)
