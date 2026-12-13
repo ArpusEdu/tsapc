@@ -24,7 +24,12 @@
       "corto": "Laboratorio",
       "horas": 6,
       "canal": "lab",
-      "profesor": "Rosalía"
+      "profesor": "Amaia y Raquel",
+      "reparto": "Prácticas: Amaia (martes y jueves) · Teoría: Raquel (viernes)",
+      "notas": [
+        "Tomar apuntes cuenta para nota.",
+        "El tema 3 lo termina Amaia y lo evalúa ella."
+      ]
     },
     {
       "id": "bio",
@@ -162,7 +167,8 @@
       "asig": "lab",
       "inicio": "18:55",
       "fin": "20:45",
-      "lab": true
+      "lab": true,
+      "profesor": "Amaia"
     },
     {
       "dia": 3,
@@ -212,7 +218,8 @@
       "asig": "lab",
       "inicio": "18:55",
       "fin": "20:45",
-      "lab": true
+      "lab": true,
+      "profesor": "Amaia"
     },
     {
       "dia": 5,
@@ -224,13 +231,15 @@
       "dia": 5,
       "asig": "lab",
       "inicio": "16:35",
-      "fin": "17:30"
+      "fin": "17:30",
+      "profesor": "Raquel"
     },
     {
       "dia": 5,
       "asig": "lab",
       "inicio": "18:00",
-      "fin": "18:55"
+      "fin": "18:55",
+      "profesor": "Raquel"
     },
     {
       "dia": 5,
@@ -488,6 +497,33 @@
       "nota": "En horario de clase."
     },
     {
+      "id": "bio-recuperacion-diciembre",
+      "tipo": "examen",
+      "asig": "bio",
+      "titulo": "Recuperación",
+      "fecha": "2026-12-21",
+      "hora": "18:00",
+      "nota": "Qué entra, por confirmar."
+    },
+    {
+      "id": "sost-trabajo-individual",
+      "tipo": "entrega",
+      "asig": "sost",
+      "titulo": "Trabajo individual · 3 ejercicios",
+      "fecha": "2027-01-14",
+      "hora": null,
+      "nota": "Hay que entregarlo. Hora por confirmar."
+    },
+    {
+      "id": "sost-examen-enero",
+      "tipo": "examen",
+      "asig": "sost",
+      "titulo": "Examen · Sostenibilidad",
+      "fecha": "2027-01-21",
+      "hora": null,
+      "nota": "En horario de clase (jueves, 18:00)."
+    },
+    {
       "id": "ipe-examen-seguridad-social",
       "tipo": "examen",
       "asig": "ipe",
@@ -496,6 +532,34 @@
       "hora": null,
       "provisional": true,
       "nota": "Fecha provisional, puede cambiar. Si tampoco entraron el 15 de diciembre, los puntos pendientes van aquí."
+    },
+    {
+      "id": "lab-examen-tema4",
+      "tipo": "examen",
+      "asig": "lab",
+      "titulo": "Examen · Tema 4 de Laboratorio",
+      "profesor": "Raquel",
+      "fecha": "2027-02-05",
+      "hora": null,
+      "nota": "En horario de clase, con Raquel. Es el primer examen de la evaluación."
+    },
+    {
+      "id": "lab-examen-tema5",
+      "tipo": "examen",
+      "asig": "lab",
+      "titulo": "Examen · Tema 5 de Laboratorio",
+      "fecha": "2027-03-05",
+      "hora": null,
+      "nota": "En horario de clase. Es el día de fin de la evaluación."
+    },
+    {
+      "id": "lab-examen-tema6",
+      "tipo": "examen",
+      "asig": "lab",
+      "titulo": "Examen · Tema 6 de Laboratorio",
+      "fecha": "2027-05-28",
+      "hora": null,
+      "nota": "En horario de clase."
     }
   ],
   "notas_eventos": "Los eventos con \"provisional\": true tienen fecha por confirmar: se muestran como «Fecha provisional · puede cambiar»."

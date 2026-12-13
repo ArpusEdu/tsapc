@@ -1300,7 +1300,7 @@ async function buildHall() {
       if (hh[4]) { g.save(); rr(g, x, y, cw - 8, hgt, 10); g.clip(); g.strokeStyle = 'rgba(255,255,255,.65)'; g.lineWidth = 8; for (let k = -hgt; k < cw; k += 22) { g.beginPath(); g.moveTo(x + k, y + hgt); g.lineTo(x + k + hgt, y); g.stroke(); } g.restore(); }
       g.strokeStyle = '#221d2e'; g.lineWidth = 2.5; rr(g, x, y, cw - 8, hgt, 10); g.stroke();
       g.fillStyle = '#221d2e'; g.textAlign = 'left'; g.font = '700 30px "Atkinson Hyperlegible"'; g.fillText(S.ab, x + 12, y + 36);
-      g.font = '700 24px Caveat'; g.fillStyle = '#4f485c'; g.fillText(S.prof.split(' ')[0], x + 12, y + 60);
+      g.font = '700 24px Caveat'; g.fillStyle = '#4f485c'; g.fillText(hh[6] || S.prof.split(' ')[0], x + 12, y + 60);
       if (hh[4]) { g.fillStyle = '#221d2e'; g.font = '700 18px "Atkinson Hyperlegible"'; g.fillText('LAB', x + cw - 58, y + 28); }
     });
     rows.forEach((f, i) => { if (f[2]) { g.fillStyle = 'rgba(255,214,64,.5)'; g.fillRect(x0, ry[i] + 4, cw * 5, ry[i + 1] - ry[i] - 8); g.fillStyle = '#4f485c'; g.textAlign = 'center'; g.font = '700 30px Caveat'; g.fillText('recreo 17:30–18:00', x0 + cw * 2.5, ry[i] + (ry[i + 1] - ry[i]) / 2 + 9); } });
@@ -2003,7 +2003,9 @@ async function buildLabRoom() {
     spots2: [[4.4, 2.6, 2.0, 'rgba(255,150,70,.8)'], [-2.8, 1.6, 1.1, 'rgba(255,214,160,.4)']], exposure: 1.0, on: { hemi: 0.45, key: 1.0, fill: 2.4 } });
   const S = sh.scene, top = bench(S, -1.3, 1.4, { cabC: '#b08a60', topC: 0x3a2a1c, rough: 0.45 });
   const mm = new THREE.Matrix4(), q0 = new THREE.Quaternion();
-  examBoard(S, 0.2, 2.32, 1.6, 0.66, 'lab-examen-u2', 'examen de Lab 2 · Seguridad', '#0d6b4c', (g) => { g.fillStyle = '#ad3326'; g.font = '700 26px Caveat'; g.fillText('gafas · guantes · lavaojos', 24, 140); });
+  /* la pizarra apunta al próximo examen de Laboratorio (si ya no queda ninguno, al último) */
+  const labEx = MC.AG.ev.filter(e => e.s === 'lab' && e.tipo === 'examen').sort((a, b) => a.due - b.due), labNx = labEx.find(e => e.due > MC.now()) || labEx[labEx.length - 1];
+  examBoard(S, 0.2, 2.32, 1.6, 0.66, labNx ? labNx.id : '', labNx ? 'examen · ' + labNx.titulo.replace(/^Examen · /, '').replace(/ de Laboratorio$/, '') : 'examen', '#0d6b4c', (g, w) => { g.fillStyle = '#ad3326'; fitFont(g, SUBJ.lab.reparto || 'gafas · guantes · lavaojos', '700', 'Caveat', 26, w - 48); g.fillText(SUBJ.lab.reparto || 'gafas · guantes · lavaojos', 24, 140); });
 
   /* ventana alta con la luz de la tarde y su haz */
   const CH = cieloHex();   // la ventana alta enseña el cielo de ahora

@@ -72,6 +72,15 @@
     var a = (AG.asignaturas || []).filter(function (x) { return L.sid(x.id) === s; })[0];
     return a && a.profesor ? a.profesor : "";
   }
+  /* lo que la agenda cuenta de la asignatura: quién da qué y cuándo (reparto) y avisos (notas). Si no hay nada, no sale. */
+  function infoAsig(s) {
+    var a = AG && (AG.asignaturas || []).filter(function (x) { return L.sid(x.id) === s; })[0];
+    if (!a) return "";
+    var ls = (typeof a.reparto === "string" && a.reparto ? [["calendario", a.reparto]] : [])
+      .concat((Array.isArray(a.notas) ? a.notas : []).filter(function (x) { return typeof x === "string" && x; }).map(function (x) { return ["info", x]; }));
+    return ls.length ? '<section class="asig-info" aria-labelledby="hAi"><div class="sec-cab"><h2 id="hAi">Las clases</h2></div>' +
+      ls.map(function (l) { return '<p class="bl-nota">' + ico(l[0]) + "<span>" + esc(l[1]) + "</span></p>"; }).join("") + "</section>" : "";
+  }
 
   /* ---------- piezas ---------- */
   var A = D.ASIGNATURAS;
@@ -227,7 +236,7 @@
       bloqueEx = '<div class="recuadro ex-tarjeta" data-subject="' + esc(ex.s) + '">' +
         '<div class="cuando">' + SE.nombre + " · " + cual + " · " + L.diaRelativo(ex.date, n).toLowerCase() + "</div>" +
         '<h3 class="ex-nombre">' + esc(nom) + "</h3>" + (L.alcanceResumen(ex) ? '<p class="ex-alcance">' + esc(SE.nombre + " · " + L.alcanceResumen(ex)) + "</p>" : "") + (ex.provisional ? '<p class="ex-prov">' + provisional(ex) + "</p>" : "") +
-        '<p class="ex-det">' + L.may(L.fechaLarga(ex.date)) + (ex.claseHora ? ", en tu hora de clase: " + L.hora(ex.claseHora, fmtHora()) : "") + "." + (prof(ex.s) ? " Con " + esc(prof(ex.s)) + "." : "") + "</p>" + (ex.nota && ex.provisional ? '<p class="ex-nota">' + ico("info") + "<span>" + esc(ex.nota) + "</span>" + "</p>" : "") +
+        '<p class="ex-det">' + L.may(L.fechaLarga(ex.date)) + (ex.claseHora ? ", en tu hora de clase: " + L.hora(ex.claseHora, fmtHora()) : "") + "." + (ex.profesor || prof(ex.s) ? " Con " + esc(ex.profesor || prof(ex.s)) + "." : "") + "</p>" + (ex.nota && ex.provisional ? '<p class="ex-nota">' + ico("info") + "<span>" + esc(ex.nota) + "</span>" + "</p>" : "") +
         '<div class="ex-fila"><div class="lcd" role="timer" aria-label="Cuenta atrás hasta el ' + cual + '" data-lcd-cual="' + cual + '"><div class="lcd-pantalla"><span data-lcd="0">--</span><span class="u" data-lcdu="0"></span><span data-lcd="1"></span><span class="u" data-lcdu="1"></span></div><div class="lcd-pie"><span>LAB TIMER</span><span>' + L.DIAS[ex.date.getDay()].slice(0, 3).toUpperCase() + ' <svg class="ico" aria-hidden="true" focusable="false"><use href="' + SPR + 'i-siguiente"/></svg> ' + (ex.claseHora || "") + (ex.provisional ? " · PROV." : "") + '</span></div></div><span class="lapiz">hasta el ' + cual + "</span></div>" +
         planHTML(ex, n) +
         '<div class="acciones"><a class="boton" href="#/examen/' + encodeURIComponent(ex.id) + '">Estudiar para el examen' + ico("siguiente") + "</a>" +
@@ -307,7 +316,7 @@
     if (!lista.length) return "";
     return '<div class="avisos-hoy" role="group" aria-label="Avisos que insisten hasta que lo hagas"><ul>' + lista.map(function (a) {
       var S1 = A[a.evento.s] || {}, ir = a.tipo === "estudio" ? "#/examen/" + encodeURIComponent(a.evento.id) : null;
-      return '<li class="aviso-hoy nivel-' + a.nivel + '" data-subject="' + esc(a.evento.s) + '"><div><p class="av-k"><span class="insignia av-cod">' + esc((a.tipo === "entrega" ? "Entrega" : "Examen") + (S1.nombre ? " · " + S1.nombre : "")) + '</span><span class="av-nivel">' + (a.nivel === "hoy" ? ico("alerta") : ico("reloj")) + (a.dias <= 0 ? "Hoy" : a.dias === 1 ? "Mañana" : "En " + a.dias + " días") + '</span></p><p class="av-t"><b>' + esc(a.titulo) + "</b></p>" + (a.tipo !== "entrega" && L.alcanceResumen(a.evento) ? '<p class="ex-alcance">' + esc((S1.nombre ? S1.nombre + " · " : "") + L.alcanceResumen(a.evento)) + "</p>" : "") + "<p>" + esc(a.texto) + "</p></div>" +
+      return '<li class="aviso-hoy nivel-' + a.nivel + '" data-subject="' + esc(a.evento.s) + '"><div><p class="av-k"><span class="insignia av-cod">' + esc((a.tipo === "entrega" ? "Entrega" : "Examen") + (S1.nombre ? " · " + S1.nombre : "")) + '</span><span class="av-nivel">' + (a.nivel === "hoy" ? ico("alerta") : ico("reloj")) + (a.dias <= 0 ? "Hoy" : a.dias === 1 ? "Mañana" : "En " + a.dias + " días") + '</span></p><p class="av-t"><b>' + esc(a.titulo) + "</b></p>" + (a.tipo !== "entrega" && a.evento.profesor ? '<p class="ex-alcance">Con ' + esc(a.evento.profesor) + ".</p>" : "") + (a.tipo !== "entrega" && L.alcanceResumen(a.evento) ? '<p class="ex-alcance">' + esc((S1.nombre ? S1.nombre + " · " : "") + L.alcanceResumen(a.evento)) + "</p>" : "") + "<p>" + esc(a.texto) + "</p></div>" +
         /* una acción principal; «Ya lo hice» y «Hoy no puedo», discretas en una línea (misma lógica: data-aviso y data-aviso-no) */
         '<div class="av-acc">' + (ir ? '<a class="boton" href="' + esc(ir) + '">Estudiar ahora</a>' : "") + '<div class="av-sec"><button type="button" class="boton ' + (ir ? "fantasma" : "secundario") + '" data-aviso="' + esc(a.id) + '">' + esc(a.accion) + "</button>" + (a.otra ? '<button type="button" class="boton fantasma" data-aviso-no="' + esc(a.id) + '">' + esc(a.otra) + "</button>" : "") + "</div></div></li>";
     }).join("") + "</ul></div>";
@@ -601,7 +610,7 @@
     var fi = function (t, fin) { for (var i = 0; i < F.length; i++) if ((fin ? F[i].fin : F[i].inicio) === t) return i; return 0; };
     AG.horario.forEach(function (h) {
       var s = L.sid(h.asig), S1 = A[s], a = L.hm(h.inicio), b = L.hm(h.fin), ya = h.dia === dow && nm >= a[0] * 60 + a[1] && nm < b[0] * 60 + b[1];
-      var pf = prof(s);
+      var pf = h.profesor || prof(s);
       out += '<div class="celda' + (h.lab ? " es-lab" : "") + (ya ? " es-ahora" : "") + '" data-subject="' + esc(s) + '" style="grid-row:' + (fi(h.inicio) + 2) + "/" + (fi(h.fin, true) + 3) + ";grid-column:" + (h.dia + 1) + '">' +
         '<span class="ab" aria-hidden="true">' + S1.ab + '</span><span class="completo">' + S1.nombre + "</span>" + (pf ? '<small class="completo">' + esc(pf) + "</small>" : "") + (h.nota ? "<small>" + esc(h.nota) + "</small>" : "") +
         '<small class="completo">' + esc(L.rango(h.inicio, h.fin, f === "ambas" ? "24" : f)) + "</small>" +
@@ -610,7 +619,7 @@
     out += lineaAhora(n);
     var hoyL = AG.horario.filter(function (h) { return h.dia === dow; }).map(function (h) {
       var s = L.sid(h.asig);
-      return '<li data-subject="' + esc(s) + '"><span class="t num">' + (f === "ambas" ? esc(h.inicio + "–" + h.fin) + "<small>" + esc(L.h12r(h.inicio, h.fin)) + "</small>" : esc(L.rango(h.inicio, h.fin, f))) + "</span><span><b>" + A[s].nombre + "</b>" + (prof(s) ? " · " + esc(prof(s)) : "") + (h.lab ? " · práctica en el laboratorio" : "") + (h.nota ? " · " + esc(h.nota) : "") + "</span></li>";
+      return '<li data-subject="' + esc(s) + '"><span class="t num">' + (f === "ambas" ? esc(h.inicio + "–" + h.fin) + "<small>" + esc(L.h12r(h.inicio, h.fin)) + "</small>" : esc(L.rango(h.inicio, h.fin, f))) + "</span><span><b>" + A[s].nombre + "</b>" + (h.profesor || prof(s) ? " · " + esc(h.profesor || prof(s)) : "") + (h.lab ? " · práctica en el laboratorio" : "") + (h.nota ? " · " + esc(h.nota) : "") + "</span></li>";
     }).join("");
     var orden = D.ORDEN_ASIG;
     return '<header class="cab">' + titulo("Horario <em>de la semana</em>") +
@@ -787,7 +796,7 @@
     if (!tiene(A, s)) return pNada();
     var S1 = A[s], u = unidadesDe(s), n = ahora(), pf = prof(s);
     var cab = ruta([["Asignaturas", "#/asignaturas"], [S1.nombre]]) + '<header class="cab cab-porta">' +
-      porta(s, S1.ab.toUpperCase(), u.length ? u.length + (u.length === 1 ? " unidad" : " unidades") + " · 1.º" : "pronto · 1.º", titulo(S1.nombre) + '<p class="sub">' + S1.completo + (pf ? " · " + esc(pf) : "") + "</p>") + "</header>";
+      porta(s, S1.ab.toUpperCase(), u.length ? u.length + (u.length === 1 ? " unidad" : " unidades") + " · 1.º" : "pronto · 1.º", titulo(S1.nombre) + '<p class="sub">' + S1.completo + (pf ? " · " + esc(pf) : "") + "</p>") + "</header>" + infoAsig(s);
     var evs = EVS.filter(function (e) { return e.s === s; });
     var fechas = '<section aria-labelledby="hLt"><div class="sec-cab"><h2 id="hLt">Fechas de ' + S1.nombre + "</h2></div>" + (evs.length ? '<ul class="lista-dia">' + evs.map(function (e) {
       var pas = !L.sigue(e, n);

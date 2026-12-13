@@ -66,7 +66,7 @@
 .pregunta .q{margin:0}
 .pregunta .tag{margin:0;font-size:var(--t-xs);color:var(--c-tinta-2)}
 .ops{display:grid;gap:2px}
-.op{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:var(--e-3);align-items:center;width:100%;min-height:48px;padding:6px var(--e-2);
+.op{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:var(--e-3);align-items:center;width:100%;min-height:48px;padding:var(--e-2) var(--e-3);
   font:inherit;line-height:1.4;text-align:left;color:var(--c-tinta);background:transparent;border:1px solid transparent;border-radius:var(--r-2);cursor:pointer;
   transition:background-color var(--d-rapida) ease}
 .op:disabled{cursor:default;color:var(--c-tinta);opacity:1}
@@ -80,7 +80,7 @@
 .op.bad{background:var(--c-error-suave);border-color:var(--c-error)}
 .op.bad .bub{background:var(--c-error);border-color:var(--c-error);color:var(--c-hoja)}
 .op.good>.ico{color:var(--c-ok)} .op.bad>.ico{color:var(--c-error)}
-.exp{padding:var(--e-2) var(--e-3);font-size:var(--t-sm);line-height:1.5;background:var(--c-hoja-2);border-radius:var(--r-2)}
+.exp{padding:var(--e-3) var(--e-4);font-size:var(--t-sm);line-height:1.5;background:var(--c-hoja-2);border-radius:var(--r-2)}
 .exp b{font-weight:700}
 .exp .diap{color:var(--c-tinta-2);font-style:normal;white-space:nowrap}
 

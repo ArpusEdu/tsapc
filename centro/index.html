@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-j1es4e8R9HiCYnLJg+jDWQQ5JtvcLiMeq66Cnfz5HWM=' 'sha256-zU6eNseGjBuB2MLOj6Z4Xl2KYD+VSa2vPkXnWB8IlHY=' 'sha256-/D+dryqvKPwn5GHD4s+V0vrWO6m/98qOi6nuXboNYkI=' 'sha256-4zDSC4MPB4zCOVQUBnmyDJaaU38Ved1nHSitEbpmZfA=' 'sha256-zZSW0n73LJURrpdp+FOQRojM69Oc8jnUmr1MgwWJE7w='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://api.open-meteo.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-j1es4e8R9HiCYnLJg+jDWQQ5JtvcLiMeq66Cnfz5HWM=' 'sha256-yU9D6U+F3hY/JhD614tQLjiebK30opphtYeqMfZ3+ac=' 'sha256-/D+dryqvKPwn5GHD4s+V0vrWO6m/98qOi6nuXboNYkI=' 'sha256-4zDSC4MPB4zCOVQUBnmyDJaaU38Ved1nHSitEbpmZfA=' 'sha256-zZSW0n73LJURrpdp+FOQRojM69Oc8jnUmr1MgwWJE7w='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://api.open-meteo.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Centro · Enfoque</title>
@@ -688,7 +688,7 @@ var BASE = '../';
 
 /* ---------- asignaturas ---------- */
 var SUBJ = {
-  lab:  {name:'Laboratorio',prof:'Rosalía',        full:'Técnicas generales de laboratorio', ab:'Lab',   c:'#2fc796', t:'#86e4c3', d:'#0d6b4c', st:'flask'},
+  lab:  {name:'Laboratorio',prof:'Amaia y Raquel', reparto:'Prácticas: Amaia (martes y jueves) · Teoría: Raquel (viernes)', notas:['Tomar apuntes cuenta para nota.','El tema 3 lo termina Amaia y lo evalúa ella.'], full:'Técnicas generales de laboratorio', ab:'Lab',   c:'#2fc796', t:'#86e4c3', d:'#0d6b4c', st:'flask'},
   bio:  {name:'Biología Molecular',prof:'Maider', full:'Biología molecular y citogenética', ab:'Bio',   c:'#8b5cf6', t:'#c3adff', d:'#5a2ec0', st:'dna'},
   fisio:{name:'Fisiopatología',prof:'Ander',     full:'Fisiopatología general',           ab:'Fisio', c:'#ff6b5b', t:'#ffa197', d:'#ad3326', st:'heart'},
   gest: {name:'Gestión de Muestras',prof:'Begoña',full:'Gestión de muestras biológicas',   ab:'Gest',  c:'#f5ad1b', t:'#ffd166', d:'#7a4f00', st:'tubes'},
@@ -746,10 +746,10 @@ var AG = agendaReal(AGJ) || {
   franjas:[['14:45','15:40'],['15:40','16:35'],['16:35','17:30'],['17:30','18:00',1],['18:00','18:55'],['18:55','19:50'],['19:50','20:45']],
   horario:[
     [1,'fisio','14:45','16:35'],[1,'ipe','16:35','17:30'],[1,'bio','18:00','18:55'],[1,'bio','18:55','20:45',1],
-    [2,'ipe','14:45','16:35'],[2,'fisio','16:35','17:30'],[2,'digi','18:00','18:55'],[2,'lab','18:55','20:45',1],
+    [2,'ipe','14:45','16:35'],[2,'fisio','16:35','17:30'],[2,'digi','18:00','18:55'],[2,'lab','18:55','20:45',1,'','Amaia'],
     [3,'fisio','14:45','16:35'],[3,'bio','16:35','17:30'],[3,'bio','18:00','18:55'],[3,'gest','18:55','19:50',0,'Tutoría'],[3,'gest','19:50','20:45'],
-    [4,'gest','14:45','17:30'],[4,'sost','18:00','18:55'],[4,'lab','18:55','20:45',1],
-    [5,'ing','14:45','16:35'],[5,'lab','16:35','17:30'],[5,'lab','18:00','18:55'],[5,'bio','18:55','20:45',1]
+    [4,'gest','14:45','17:30'],[4,'sost','18:00','18:55'],[4,'lab','18:55','20:45',1,'','Amaia'],
+    [5,'ing','14:45','16:35'],[5,'lab','16:35','17:30',0,'','Raquel'],[5,'lab','18:00','18:55',0,'','Raquel'],[5,'bio','18:55','20:45',1]
   ],
   cal:[
     {desde:'2026-09-01',hasta:'2026-09-15',tipo:'sin-clases'},{fecha:'2026-09-16',tipo:'inicio'},{fecha:'2026-10-12',tipo:'festivo'},{fecha:'2026-11-02',tipo:'festivo'},
@@ -760,30 +760,36 @@ var AG = agendaReal(AGJ) || {
     {desde:'2027-06-14',hasta:'2027-06-30',tipo:'sin-clases'},{fecha:'2027-06-15',tipo:'notas',nota:'Entrega de notas'},{fecha:'2027-06-16',tipo:'festivo'},{fecha:'2027-06-17',tipo:'reclamaciones'}
   ],
   ev:[
-    {id:'ipe-ejercicios-finales',tipo:'entrega',asig:'ipe',titulo:'Ejercicios finales',nota:'Permiso de Marina',fecha:'2026-11-03',hora:'21:00'},
     {id:'fisio-infografia',tipo:'entrega',asig:'fisio',titulo:'Infografía de enfermedad',fecha:'2026-11-03',hora:'23:59',cierre:'2026-11-04T00:00'},
+    {id:'ipe-ejercicios-finales',tipo:'entrega',asig:'ipe',titulo:'Ejercicios finales',nota:'Permiso de Marina',fecha:'2026-11-03',hora:'21:00'},
     {id:'bio-examen-citogenetica',tipo:'examen',asig:'bio',unidad:'bio2',titulo:'Examen · Citogenética y análisis cromosómico',corto:'Examen de Citogenética',fecha:'2026-11-04',hora:null,nota:'En horario de clase'},
+    {id:'ingles-project-1',tipo:'entrega',asig:'ingles',titulo:'Project 1',fecha:'2026-11-05',hora:'23:59',cierre:'2026-11-06T00:00'},
     {id:'lab-examen-u2',tipo:'examen',asig:'lab',unidad:'lab2',titulo:'Examen · Unidad 2 · Seguridad y prevención de riesgos',corto:'Examen de Seguridad',fecha:'2026-11-05',hora:null,nota:'En horario de clase'},
     {id:'sost-tarea',tipo:'entrega',asig:'sost',titulo:'Tarea',nota:'Último día de clase con Raúl (sustituto de Marina)',fecha:'2026-11-05',hora:'21:00'},
-    {id:'ingles-project-1',tipo:'entrega',asig:'ingles',titulo:'Project 1',fecha:'2026-11-05',hora:'23:59',cierre:'2026-11-06T00:00'},
+    {id:'ingles-speaking',tipo:'oral',asig:'ingles',titulo:'Speaking',fecha:'2026-11-06',hora:null,nota:'En horario de clase'},
     {id:'ipe-entrega-trabajo',tipo:'entrega',asig:'ipe',titulo:'Entrega del trabajo',fecha:'2026-11-16',hora:null,nota:'Hora por confirmar'},
-    {id:'ipe-examen-u1',tipo:'examen',asig:'ipe',titulo:'Examen · Unidad 1',corto:'Examen de Unidad 1',fecha:'2026-11-17',hora:null,provisional:true,nota:'Fecha provisional, puede cambiar. Si da tiempo, entran también los puntos 2 y 3'},
-    {id:'fisio-examen-diciembre',tipo:'examen',asig:'fisio',unidad:'fisio4',titulo:'Examen · Unidad 4 de Fisiopatología',corto:'Examen de Unidad 4 de Fisiopatología',fecha:'2026-12-01',hora:null,nota:'En horario de clase (martes, 16:35). Entra solo la unidad 4.'},
-    {id:'gest-examen-tema3',tipo:'examen',asig:'gest',unidad:'gest3',titulo:'Examen · Tema 3 de Gestión de muestras: la documentación en el laboratorio',corto:'Examen de Tema 3 de Gestión de muestras: la documentación en el laboratorio',fecha:'2026-12-10',hora:null,nota:'En horario de clase. Entra el tema 3.'},
-    {id:'bio-examen-diciembre',tipo:'examen',asig:'bio',unidad:'bio3',unidades:['bio3','bio4'],alcance:{bio3:{tema:4,entra:'completo'},bio4:{tema:5,entra:'parte',hasta:null}},titulo:'Examen · Temas 4 y 5 de Biología molecular: ácidos nucleicos y su extracción y purificación',corto:'Examen de Temas 4 y 5 de Biología molecular: ácidos nucleicos y su extracción y purificación',fecha:'2026-12-14',hora:null,nota:'En horario de clase (lunes, 18:00).'},
-    {id:'ipe-examen-nomina',tipo:'examen',asig:'ipe',unidad:'ipe-tema10',unidades:['ipe-tema10','ipe-tema11'],alcance:{'ipe-tema10':{tema:10,entra:'completo'},'ipe-tema11':{tema:11,entra:'completo'}},titulo:'Examen · Temas 10 y 11: la relación laboral y el contrato de trabajo',corto:'Examen de Temas 10 y 11: la relación laboral y el contrato de trabajo',fecha:'2026-12-15',hora:null,nota:'En horario de clase.'},
-    {id:'ipe-examen-seguridad-social',tipo:'examen',asig:'ipe',titulo:'Examen · Seguridad Social',corto:'Examen de Seguridad Social',fecha:'2027-02-02',hora:null,provisional:true,nota:'Fecha provisional, puede cambiar. Si tampoco entraron el 15 de diciembre, los puntos pendientes van aquí'},
-    {id:'ingles-speaking',tipo:'oral',asig:'ingles',titulo:'Speaking',fecha:'2026-11-06',hora:null,nota:'En horario de clase'}
+    {id:'ipe-examen-u1',tipo:'examen',asig:'ipe',titulo:'Examen · Tema 4: riesgos ergonómicos y psicosociales',unidad:'ipe-tema4',diapositivas:'11-17',sesiones:['ipe-tema4-ergonomia','ipe-tema4-cargas','ipe-tema4-psicosociales'],fecha:'2026-11-17',hora:null,provisional:true,nota:'Fecha provisional, puede cambiar. Entra el tema 4 de la diapositiva 11 al final (puntos 2 y 3: riesgos ergonómicos y psicosociales).'},
+    {id:'fisio-examen-diciembre',tipo:'examen',asig:'fisio',titulo:'Examen · Unidad 4 de Fisiopatología',corto:'Examen de Unidad 4 de Fisiopatología',fecha:'2026-12-01',hora:null,nota:'En horario de clase (martes, 16:35). Entra solo la unidad 4.',unidad:'fisio4',diapositivas:'2-106'},
+    {id:'gest-examen-tema3',tipo:'examen',asig:'gest',titulo:'Examen · Tema 3 de Gestión de muestras: la documentación en el laboratorio',corto:'Examen de Tema 3 de Gestión de muestras: la documentación en el laboratorio',unidad:'gest3',fecha:'2026-12-10',hora:null,nota:'En horario de clase. Entra el tema 3.'},
+    {id:'bio-examen-diciembre',tipo:'examen',asig:'bio',titulo:'Examen · Temas 4 y 5 de Biología molecular: ácidos nucleicos y su extracción y purificación',corto:'Examen de Temas 4 y 5 de Biología molecular: ácidos nucleicos y su extracción y purificación',unidad:'bio3',unidades:['bio3','bio4'],alcance:{bio3:{tema:4,entra:'completo'},bio4:{tema:5,entra:'parte',hasta:null}},diapositivas:'6-110',fecha:'2026-12-14',hora:null,nota:'En horario de clase (lunes, 18:00).'},
+    {id:'ipe-examen-nomina',tipo:'examen',asig:'ipe',titulo:'Examen · Temas 10 y 11: la relación laboral y el contrato de trabajo',corto:'Examen de Temas 10 y 11: la relación laboral y el contrato de trabajo',unidad:'ipe-tema10',unidades:['ipe-tema10','ipe-tema11'],alcance:{'ipe-tema10':{tema:10,entra:'completo'},'ipe-tema11':{tema:11,entra:'completo'}},fecha:'2026-12-15',hora:null,nota:'En horario de clase.'},
+    {id:'bio-recuperacion-diciembre',tipo:'examen',asig:'bio',titulo:'Recuperación',fecha:'2026-12-21',hora:'18:00',nota:'Qué entra, por confirmar.'},
+    {id:'sost-trabajo-individual',tipo:'entrega',asig:'sost',titulo:'Trabajo individual · 3 ejercicios',fecha:'2027-01-14',hora:null,nota:'Hay que entregarlo. Hora por confirmar.'},
+    {id:'sost-examen-enero',tipo:'examen',asig:'sost',titulo:'Examen · Sostenibilidad',fecha:'2027-01-21',hora:null,nota:'En horario de clase (jueves, 18:00).'},
+    {id:'ipe-examen-seguridad-social',tipo:'examen',asig:'ipe',titulo:'Examen · Seguridad Social',corto:'Examen de Seguridad Social',fecha:'2027-02-02',hora:null,provisional:true,nota:'Fecha provisional, puede cambiar. Si tampoco entraron el 15 de diciembre, los puntos pendientes van aquí.'},
+    {id:'lab-examen-tema4',tipo:'examen',asig:'lab',titulo:'Examen · Tema 4 de Laboratorio',profesor:'Raquel',fecha:'2027-02-05',hora:null,nota:'En horario de clase, con Raquel. Es el primer examen de la evaluación.'},
+    {id:'lab-examen-tema5',tipo:'examen',asig:'lab',titulo:'Examen · Tema 5 de Laboratorio',fecha:'2027-03-05',hora:null,nota:'En horario de clase. Es el día de fin de la evaluación.'},
+    {id:'lab-examen-tema6',tipo:'examen',asig:'lab',titulo:'Examen · Tema 6 de Laboratorio',fecha:'2027-05-28',hora:null,nota:'En horario de clase.'}
   ]
 };
 /* la agenda de la app (docs/corte/agenda-2026-27.json) al formato de la maqueta; los profesores también salen de ahí */
 function agendaReal(j) {
   try {
     if (!j || !Array.isArray(j.franjas) || !Array.isArray(j.horario)) return null;
-    (j.asignaturas || []).forEach(function (a) { var k = sid(a.id); if (SUBJ[k] && a.profesor) SUBJ[k].prof = a.profesor; });
+    (j.asignaturas || []).forEach(function (a) { var k = sid(a.id); if (!SUBJ[k]) return; if (a.profesor) SUBJ[k].prof = a.profesor; SUBJ[k].reparto = typeof a.reparto === 'string' ? a.reparto : ''; SUBJ[k].notas = Array.isArray(a.notas) ? a.notas.filter(function (x) { return typeof x === 'string' && x; }) : []; });
     return {
       franjas: j.franjas.map(function (f) { return f.recreo ? [f.inicio, f.fin, 1] : [f.inicio, f.fin]; }),
-      horario: j.horario.map(function (x) { return [x.dia, sid(x.asig), x.inicio, x.fin, x.lab ? 1 : 0].concat(x.nota ? [x.nota] : []); }),
+      horario: j.horario.map(function (x) { return [x.dia, sid(x.asig), x.inicio, x.fin, x.lab ? 1 : 0, x.nota || '', x.profesor || '']; }),
       cal: (j.calendario || []).slice(),
       ev: (j.eventos || []).map(function (e) {
         var o = {}; for (var k in e) o[k] = e[k];
@@ -1074,11 +1080,11 @@ function pageHorario(){
     var S=SUBJ[h[1]], r0=fi(h[2])+2, r1=fi(h[3],true)+3;
     var a=hm(h[2]), b=hm(h[3]), isNow=h[0]===dow && nm>=a[0]*60+a[1] && nm<b[0]*60+b[1];
     cells+='<div class="cell'+(h[4]?' lab':'')+(isNow?' now':'')+'" style="grid-row:'+r0+'/'+r1+';grid-column:'+(h[0]+1)+';'+subjStyle(h[1])+'" title="'+S.full+'">'+
-      '<span class="ab">'+S.ab+'</span><span class="full">'+S.name+'</span><small>'+S.prof.split(' ')[0]+'</small>'+(h[5]?'<small>'+h[5]+'</small>':'')+'<small class="full ctime">'+hRange(h[2],h[3])+'</small>'+
+      '<span class="ab">'+S.ab+'</span><span class="full">'+S.name+'</span><small>'+esc(h[6]||S.prof.split(' ')[0])+'</small>'+(h[5]?'<small>'+h[5]+'</small>':'')+'<small class="full ctime">'+hRange(h[2],h[3])+'</small>'+
       '<span class="sr">, '+DAYN[h[0]]+' de '+hTxt(h[2],h[3]).replace('–',' a ')+(h[4]?', práctica en el laboratorio':'')+(isNow?', ahora':'')+'</span></div>';
   });
   var todayList=AG.horario.filter(function(h){return h[0]===dow}).map(function(h){var S=SUBJ[h[1]];
-    return '<li style="'+subjStyle(h[1])+'"><span class="t">'+hRange(h[2],h[3])+'</span><span><b>'+S.name+'</b> · '+S.prof+(h[4]?' · práctica en el laboratorio':'')+(h[5]?' · '+h[5]:'')+'</span></li>';}).join('');
+    return '<li style="'+subjStyle(h[1])+'"><span class="t">'+hRange(h[2],h[3])+'</span><span><b>'+S.name+'</b> · '+esc(h[6]||S.prof)+(h[4]?' · práctica en el laboratorio':'')+(h[5]?' · '+h[5]:'')+'</span></li>';}).join('');
   var legend=Object.keys(SUBJ).map(function(k){return '<span style="'+subjStyle(k)+'"><i></i>'+SUBJ[k].name+' · '+SUBJ[k].prof+'</span>'}).join('');
   var seg=function(v,l){ return '<button type="button" data-hf="'+v+'" aria-pressed="'+(hFmt===v)+'">'+l+'</button>'; };
   return bar()+
@@ -1548,7 +1554,8 @@ function flatEnter(id){
   $('#froomStage').style.setProperty('--c',S.c);
   $('#froomK').textContent=R.subs.map(function(s){return SUBJ[s].name+' · '+SUBJ[s].prof}).join('  ·  ');
   $('#froomT').textContent=R.place;
-  $('#froomS').textContent=R.units.length?'Toca una unidad para abrir su página del cuaderno.':'Esta sala todavía está vacía: las unidades llegarán pronto.';
+  var info=[S.reparto?S.reparto+'.':''].concat(S.notas||[]).filter(Boolean).join(' ');
+  $('#froomS').textContent=(info?info+' ':'')+(R.units.length?'Toca una unidad para abrir su página del cuaderno.':'Esta sala todavía está vacía: las unidades llegarán pronto.');
   $('#froomUnits').innerHTML=R.units.length?R.units.map(function(u){var U=UNITS[u], ev=evOf(u), ex=ev&&ev.tipo==='examen'&&sigue(ev,now())?'Examen '+whenTxt(ev).replace(/ · en clase$/,'').toLowerCase()+(alcU(ev,u)?' · '+alcU(ev,u):''):''; return '<button class="funit" type="button" data-u="'+u+'">'+sticker(U.st,U.s,'')+'<b>'+esc(U.t)+'</b><small>'+U.code+' · '+U.blocks.length+' '+(U.bl==='Entrega'?'entregas':'bloques')+'</small>'+(ex?'<small class="funit-ex">'+esc(ex)+'</small>':'')+'</button>'}).join('')
     +(id==='bio'?'<button class="funit" type="button" data-lectura="franklin">'+sticker('dna','bio','')+'<b>La historia de Rosalind Franklin</b><small>Bio 3 · lectura</small></button>':'')
     :'<button class="funit" type="button" data-pronto="'+id+'">'+sticker(S.st,id,'')+'<b>Pronto</b><small>'+S.name+'</small></button>';
