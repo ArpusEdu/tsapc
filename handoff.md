@@ -3,14 +3,20 @@
 - Después: rediseño integral del cuaderno según `docs/enfoque/rediseno-cuaderno.md`. Es el documento FUNDAMENTAL y rige todo el diseño a partir de ahora.
 
 ## 2) Estado en que terminó
-- Publicado: `origin/main` = `51eb04f`. Pages y «Pruebas» en success (comprobado).
-- `main` local, 6 commits sin publicar (publicación en curso al cerrar; sin verificar si terminó):
+- Estado al 2026-12-14: `main` publicado con la agenda de enero a mayo (ver abajo). Antes: `origin/main` = `cf9f884`, que incluía estos commits:
   - `27d735d`: alcance de exámenes. Bio el 14-dic: tema 4 completo y parte del tema 5, límite «por confirmar» en `alcance.bio4.hasta`. IPE el 15-dic: temas 10 y 11 completos.
   - `552ff54`, `a10b9ef`, `4b09edd`: pulido de letra mono y de saltos de maquetación (CLS).
   - `3268366`, `4bbd6dd`: cabecera de repasos sin saltos; «unos 13 min».
 - Tests: 962 de 962 en verde. `csp.mjs --comprobar` al día. Barrido en navegador (408 visitas): 0 errores.
-- Checkout principal en rama `tanda2-restos` (ancestro de `main`). Rama `pulido` ya integrada en `main`.
-- Hecho en esta etapa (publicado salvo lo indicado arriba):
+- Checkout principal en `main`. Ramas `pulido`, `tanda2-restos` y `agenda-ene` ya integradas.
+- Hecho el 2026-12-10/14:
+  - Codespace borrado (2026-12-10). El rescate está en la rama local `respaldo-codespace` y en un archivo local fuera del repo.
+  - Rutas `v2-codespace` corregidas en `docs/enfoque/` (ya no aparecen).
+  - Agenda de enero a mayo: recuperación de Bio el 21-dic a las 18:00; Sostenibilidad, entrega el 14-ene y examen el 21-ene; Laboratorio, temas 4, 5 y 6 el 5-feb, 5-mar y 28-may.
+  - Profesoras de Laboratorio: Amaia en prácticas (martes y jueves) y Raquel en teoría (viernes). El tema 3 lo evalúa Amaia. Los apuntes cuentan para nota.
+  - Centro 3D sincronizado con todo lo anterior.
+  - Arreglos de diseño en `.indica` y en el simulacro de gest3.
+- Hecho en etapas anteriores (publicado):
   - Agenda: exámenes pasados ocultos; recordatorios y exportación .ics.
   - 8 unidades nuevas: gest3, bio4, fisio5, ipe-tema1, ipe-tema2, ipe-tema10, ipe-tema11, ipe-tema13.
   - Seguridad: CSP con hashes y fuentes locales.
@@ -45,16 +51,14 @@
 - `gh codespace cp` tardó más de 3 min, pero terminó bien.
 
 ## 5) Próximos pasos exactos, en orden
-1. Confirmar que el push de `main` (6 commits) terminó y que Pages sigue en success. Sin verificar. Cada push requiere OK del usuario.
-2. Guardar en git los documentos de diseño, tras revisar su privacidad.
-3. Usuario: borrar el Codespace desde GitHub (Claude no puede). Sin verificar si ya está borrado.
-4. Hacer el resumen final al 100 %.
-5. Usuario: cambiar el dato `alcance.bio4.hasta` cuando confirme el límite del tema 5 de Bio.
-6. Probar en iPhone/Safari real (en espera del usuario).
-7. Rediseño integral del cuaderno según `docs/enfoque/rediseno-cuaderno.md`: dirección artística por asignatura y por unidad o tema; ilustraciones didácticas en lugar de las imágenes de diapositivas; referencias exactas a diapositivas.
-8. Corregir las rutas `docs/corte/v2-codespace/` en `docs/enfoque/rescate-corte.md` (línea 3) e `docs/enfoque/interacciones.md` (línea 3). La carpeta ya no está en el repo. Sin verificar si siguen igual.
-9. Pendiente de material: bio1, fisio1, gest1 y gest2 sin número de diapositiva (faltan los PowerPoint de la profe en `files/`). Sin verificar si sigue así.
-10. Preguntar en clase las posibles erratas de fisio5: diapositiva 27 («nervio auditivo par VII», es el VIII) y diapositiva 64 («aldosterona reabsorbe K+»). El texto se mantiene literal.
-11. No publicar nada nuevo sin OK del usuario. Cada vez que haya material nuevo en la carpeta del curso (local), ingerirlo.
+1. Usuario: decir qué examen recupera la recuperación de Bio del 21-dic.
+2. Usuario: decir qué profesora pone los exámenes de los temas 5 y 6 de Laboratorio.
+3. Hacer el resumen final al 100 %.
+4. Usuario: cambiar el dato `alcance.bio4.hasta` cuando confirme el límite del tema 5 de Bio.
+5. Probar en iPhone/Safari real (en espera del usuario).
+6. Rediseño integral del cuaderno según `docs/enfoque/rediseno-cuaderno.md`: dirección artística por asignatura y por unidad o tema; ilustraciones didácticas en lugar de las imágenes de diapositivas; referencias exactas a diapositivas.
+7. Pendiente de material: bio1, fisio1, gest1 y gest2 sin número de diapositiva (faltan los PowerPoint de la profe en `files/`). Sin verificar si sigue así.
+8. Preguntar en clase las posibles erratas de fisio5: diapositiva 27 («nervio auditivo par VII», es el VIII) y diapositiva 64 («aldosterona reabsorbe K+»). El texto se mantiene literal.
+9. No publicar nada nuevo sin OK del usuario. Cada vez que haya material nuevo en la carpeta del curso (local), ingerirlo.
 
-Reglas vigentes: contenido de la profe copiado literal; sin emojis; nada que parezca básico; ejecutar `node scripts/sw-version.mjs`, `node scripts/csp.mjs` y `node --test tests/` antes del commit; finales de línea LF; no usar `git stash`; no hacer push sin OK.
+Reglas vigentes: contenido de la profe copiado literal; sin emojis; nada que parezca básico; ejecutar `node scripts/sw-version.mjs`, `node scripts/csp.mjs` y `node --test tests/` antes del commit; finales de línea LF; no usar `git stash`; no hacer push sin OK; toda información nueva de la libreta se actualiza también en el centro 3D.
