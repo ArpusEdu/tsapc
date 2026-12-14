@@ -206,7 +206,7 @@ lam({ id: "fosfodiester", c: 6, titulo: "El enlace fosfodiéster", diapos: "Diap
   s += extremo(xs - 58, 14, "5'") + extremo(xs - 58, 300, "3'");
   s += flecha(30, 30, 30, 286, "u", 1.6) + t(22, 160, "5' → 3'", { c: "tm tu", s: 12, a: "middle", rot: -90 });
   s += t(232, 120, "Enlace", { s: 12.5, c: "tx tu tb" }) + t(232, 136, "fosfodiéster", { s: 12.5, c: "tx tu tb" });
-  s += llamada(1, 98, 14, 70, 22) + llamada(2, 166, 86, 130, 72) + llamada(3, 226, 34, 204, 48) + llamada(4, 218, 112, 72, 124) + llamada(5, 136, 296, 104, 286);
+  s += llamada(1, 110, 12, 70, 22) + llamada(2, 166, 86, 130, 72) + llamada(3, 226, 34, 204, 48) + llamada(4, 218, 112, 79, 97) + llamada(5, 136, 296, 104, 286);
   return svg(W, 310, "El enlace fosfodiéster", "Fragmento de ácido nucleico con tres nucleótidos en vertical. Cada fosfato une el carbono 3' de una pentosa con el carbono 5' de la siguiente: es el enlace fosfodiéster. La cadena tiene un extremo 5' con el fosfato libre y un extremo 3' con el OH libre, y se lee de 5' a 3'.", s);
 });
 
@@ -224,7 +224,7 @@ lam({ id: "desnaturalizacion", c: 7, titulo: "Desnaturalización y renaturalizac
   s += flecha(192, 86, 150, 86, "u", 2.2) + t(171, 104, "− T / pH", { a: "middle", s: 11.5, c: "tx" });
   s += t(76, 136, "Doble hélice", { a: "middle", s: 12.5, c: "tx tb" }) + t(264, 160, "Cadenas separadas", { a: "middle", s: 12.5, c: "tx tb" });
   s += t(171, 176, "desnaturalización ⇄ renaturalización", { a: "middle", s: 12, c: "tx tu" });
-  s += llamada(1, 30, 116, 46, 90) + llamada(2, 171, 22, 171, 42) + llamada(3, 322, 66, 290, 70) + llamada(4, 140, 120, 166, 92);
+  s += llamada(1, 30, 116, 46, 90) + llamada(2, 171, 22, 171, 42) + llamada(3, 322, 66, 290, 70) + llamada(4, 130, 114, 156, 87);
   return svg(W, 186, "Desnaturalización y renaturalización", "Al elevar la temperatura o el pH se rompen los puentes de hidrógeno entre las bases complementarias y las dos cadenas de la doble hélice se separan: desnaturalización. Si se bajan de nuevo, las cadenas vuelven a unirse: renaturalización. El proceso es reversible.", s);
 });
 
