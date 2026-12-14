@@ -12,7 +12,8 @@ export function svg(w, h, titulo, desc, cuerpo) {
 }
 /* texto: o = { c: clases, a: "start"|"middle"|"end", s: tamaño, rot } */
 export function t(x, y, txt, o = {}) {
-  const c = o.c || "tx", a = o.a ? ' text-anchor="' + o.a + '"' : "", s = ' font-size="' + (o.s || 13) + '"';
+  /* mínimo 11,6: a 360 px la lámina va a borde (escala ≈ 1,03) y ninguna etiqueta baja de 12 px */
+  const c = o.c || "tx", a = o.a ? ' text-anchor="' + o.a + '"' : "", s = ' font-size="' + Math.max(11.6, o.s || 13) + '"';
   const rot = o.rot ? ' transform="rotate(' + r1(o.rot) + " " + r1(x) + " " + r1(y) + ')"' : "";
   return '<text class="' + c + '" x="' + r1(x) + '" y="' + r1(y) + '"' + a + s + rot + ">" + escX(txt) + "</text>";
 }

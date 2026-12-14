@@ -1,0 +1,720 @@
+{
+  "nota": "Ficha: docs/enfoque/direccion-artistica.md §3.1 bio3 «El cromatograma». La lista ilus la escribe scripts/ilus/bio3.mjs.",
+  "paleta": {
+    "tinta": [
+      "#066d90",
+      "#3398c2"
+    ],
+    "acento": [
+      "#4e82e5",
+      "#3a6cce"
+    ],
+    "contra": [
+      "#e5554c",
+      "#ca3c36"
+    ],
+    "lamina": [
+      "#e9f6fc",
+      "#0d2129"
+    ],
+    "extra": {
+      "A": [
+        "#3b9844",
+        "#1f812d"
+      ],
+      "C": [
+        "#4e82e5",
+        "#3a6cce"
+      ],
+      "G": [
+        "#868686",
+        "#707070"
+      ],
+      "T": [
+        "#e5554c",
+        "#ca3c36"
+      ]
+    }
+  },
+  "composicion": "molecular",
+  "separador": "ilus/separador.svg",
+  "emblema": "ilus/portada.svg",
+  "voz": {
+    "titulo": "\"opsz\" 96",
+    "peso": 560
+  },
+  "bloques": [
+    {
+      "composicion": "molecular"
+    },
+    {
+      "composicion": "molecular"
+    },
+    {
+      "composicion": "molecular"
+    },
+    {
+      "composicion": "comparativa"
+    },
+    {
+      "composicion": "molecular"
+    },
+    {
+      "composicion": "secuencia"
+    },
+    {
+      "composicion": "secuencia"
+    },
+    {
+      "composicion": "secuencia"
+    },
+    {
+      "composicion": "secuencia"
+    },
+    {
+      "composicion": "matriz"
+    },
+    {
+      "composicion": "secuencia"
+    },
+    {
+      "composicion": "comparativa"
+    }
+  ],
+  "ilus": {
+    "c1": [
+      {
+        "id": "funciones",
+        "titulo": "Funciones del ADN y del ARN",
+        "diapos": "Diapositiva 7",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d007.jpg"
+        ],
+        "leyenda": [
+          "ADN: almacena y transmite la información genética a la descendencia",
+          "Replicación: el ADN se copia para la mitosis y la meiosis",
+          "Transcripción: la información del ADN pasa a ARN",
+          "ARN: expresa esa información",
+          "Traducción: el ARN dirige la síntesis de PROTEÍNAS"
+        ]
+      }
+    ],
+    "c2": [
+      {
+        "id": "nucleotido",
+        "titulo": "Cómo se forma un nucleótido",
+        "diapos": "Diapositivas 8 y 13",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d013.jpg"
+        ],
+        "leyenda": [
+          "Base nitrogenada (adenina)",
+          "Pentosa (ribosa) con sus carbonos 1' a 5'",
+          "Enlace N-glucosídico: base unida al carbono 1' (sale H₂O)",
+          "Nucleósido (adenosina) = base + pentosa",
+          "Ion fosfato",
+          "Enlace éster: fosfato unido al carbono 5' (sale H₂O)",
+          "Nucleótido (adenosín 5' monofosfato)"
+        ]
+      }
+    ],
+    "c5": [
+      {
+        "id": "bases",
+        "titulo": "Las 5 bases nitrogenadas",
+        "diapos": "Diapositiva 11",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d011.jpg"
+        ],
+        "leyenda": [
+          "Púricas: adenina y guanina, dos anillos; en ADN y ARN",
+          "Pirimidínicas: un anillo",
+          "Citosina: en ADN y ARN",
+          "Timina: solo en ADN",
+          "Uracilo: solo en ARN"
+        ]
+      }
+    ],
+    "c6": [
+      {
+        "id": "fosfodiester",
+        "titulo": "El enlace fosfodiéster",
+        "diapos": "Diapositiva 14",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d014.jpg"
+        ],
+        "leyenda": [
+          "Extremo 5': fosfato libre",
+          "Pentosa",
+          "Base nitrogenada",
+          "Enlace fosfodiéster: el fosfato une el carbono 3' de un nucleótido con el 5' del siguiente",
+          "Extremo 3': OH libre de la pentosa"
+        ]
+      }
+    ],
+    "c7": [
+      {
+        "id": "desnaturalizacion",
+        "titulo": "Desnaturalización y renaturalización",
+        "diapos": "Diapositiva 21",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d021.jpg"
+        ],
+        "leyenda": [
+          "Doble hélice: dos cadenas unidas por puentes de H",
+          "Se eleva la temperatura o el pH",
+          "Desnaturalización: se rompen los puentes de H y las cadenas se separan",
+          "Renaturalización: es reversible si se bajan la temperatura o el pH"
+        ]
+      }
+    ],
+    "c10": [
+      {
+        "id": "complementariedad",
+        "titulo": "Bases complementarias y puentes de hidrógeno",
+        "diapos": "Diapositiva 17",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d017.jpg"
+        ],
+        "leyenda": [
+          "Cadena 5' → 3': A C T G",
+          "Cadena complementaria 3' → 5': T G A C",
+          "A y T: 2 puentes de H",
+          "C y G: 3 puentes de H",
+          "Fosfatos en posiciones opuestas: cadenas antiparalelas"
+        ]
+      }
+    ],
+    "c12": [
+      {
+        "id": "doble-helice",
+        "titulo": "La doble hélice",
+        "diapos": "Diapositivas 23 y 24",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d024.jpg"
+        ],
+        "leyenda": [
+          "Eje central",
+          "Esqueleto azúcar-fosfato, en el exterior",
+          "Bases nitrogenadas, en el interior, unidas por puentes de H",
+          "Surco mayor",
+          "Surco menor",
+          "Una vuelta (360°) = 10 nucleótidos",
+          "Cadenas antiparalelas: 5'→3' y 3'→5'"
+        ]
+      }
+    ],
+    "c14": [
+      {
+        "id": "empaquetamiento",
+        "titulo": "Del ADN al cromosoma metafásico",
+        "diapos": "Diapositivas 27 a 33",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d027.jpg",
+          "img/d033.jpg"
+        ],
+        "leyenda": [
+          "ADN, doble hélice (estructura secundaria)",
+          "Nucleosoma: octámero de histonas (8) con el ADN enrollado",
+          "Fibra de cromatina: «collar de perlas»",
+          "Solenoide: 6 nucleosomas por vuelta, con 6 histonas H1",
+          "Cromatina extendida: los solenoides se pliegan en asas",
+          "Cromatina condensada: las asas se empaquetan y enrollan",
+          "Cromosoma metafásico (mitosis)"
+        ]
+      }
+    ],
+    "c16": [
+      {
+        "id": "cromatina",
+        "titulo": "Eucromatina y heterocromatina en el núcleo",
+        "diapos": "Diapositiva 34",
+        "tipo": "Representación de una micrografía electrónica",
+        "sustituye": [
+          "img/d034.jpg"
+        ],
+        "leyenda": [
+          "Envoltura nuclear",
+          "Eucromatina: poco compactada, rica en genes, en transcripción activa; se replica al inicio de la fase S",
+          "Heterocromatina: compacta y condensada, sin transcripción; se replica al final de la fase S",
+          "Nucléolo"
+        ]
+      }
+    ],
+    "c18": [
+      {
+        "id": "procariota",
+        "titulo": "ADN de procariotas: cromosoma y plásmidos",
+        "diapos": "Diapositiva 38",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d038.jpg"
+        ],
+        "leyenda": [
+          "Cromosoma bacteriano: un solo ADN bicatenario y circular, libre en el citoplasma",
+          "Sin histonas: no forma cromatina",
+          "Plásmidos: pequeños ADN circulares con pocos genes no esenciales (resistencia a antibióticos o toxicidad)",
+          "Membrana y pared de la bacteria"
+        ]
+      }
+    ],
+    "c20": [
+      {
+        "id": "arn-estructuras",
+        "titulo": "Las tres estructuras del ARN",
+        "diapos": "Diapositivas 40 a 43",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d043.jpg"
+        ],
+        "leyenda": [
+          "Estructura primaria: cadena simple leída de 5' a 3' (ARNm)",
+          "Estructura secundaria: la cadena se pliega y aparea bases (ARNt)",
+          "Pareja G-U: las bases no siempre son complementarias",
+          "Extremos 5' y 3' libres",
+          "Estructura terciaria: plegamiento de la secundaria (ARNr)"
+        ]
+      }
+    ],
+    "c22": [
+      {
+        "id": "arnt",
+        "titulo": "El ARN transferente",
+        "diapos": "Diapositivas 45 y 46",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d046.jpg"
+        ],
+        "leyenda": [
+          "Aminoácido unido al extremo 3'",
+          "Brazo aceptor: sitio de unión del aminoácido (CCA-3')",
+          "Estructura secundaria en hoja de trébol",
+          "Brazo anticodón con el anticodón (3' C U C 5')",
+          "Codón del ARNm que reconoce (5' G A G 3')"
+        ]
+      }
+    ],
+    "c23": [
+      {
+        "id": "ribosoma-subunidades",
+        "titulo": "El ribosoma y sus subunidades",
+        "diapos": "Diapositivas 47 y 48",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d048.jpg"
+        ],
+        "leyenda": [
+          "Ribosoma: ARNr + proteínas; orgánulo de la síntesis de proteínas",
+          "Subunidad 60: 3 moléculas de ARNr y 49 proteínas",
+          "Subunidad 40: 1 molécula de ARNr y 33 proteínas"
+        ]
+      }
+    ],
+    "c27": [
+      {
+        "id": "horquilla",
+        "titulo": "Replicación bidireccional y semidiscontinua",
+        "diapos": "Diapositivas 55 a 57",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d057.jpg"
+        ],
+        "leyenda": [
+          "Origen de replicación",
+          "Horquillas de replicación: avanzan hacia los dos lados",
+          "Hebra continua (líder o conductora): un solo tramo hacia la horquilla",
+          "Hebra retardada: se sintetiza a trozos",
+          "Fragmentos de Okazaki",
+          "Cebadores (primers) de ARN",
+          "Hebras molde: las originales"
+        ]
+      }
+    ],
+    "c29": [
+      {
+        "id": "replicacion-iniciacion",
+        "titulo": "Iniciación: helicasas, SSBP, girasa y topoisomerasa",
+        "diapos": "Diapositiva 63",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d063.jpg"
+        ],
+        "leyenda": [
+          "Origen de replicación",
+          "Helicasa: rompe los puentes de H y separa las dos cadenas",
+          "SSBP: se unen a las cadenas desenrolladas para que no vuelvan a unirse",
+          "Girasa y topoisomerasa: relajan la tensión del desenrollamiento",
+          "Horquillas de replicación"
+        ]
+      }
+    ],
+    "c30": [
+      {
+        "id": "replicacion-primasa",
+        "titulo": "Elongación 1: la primasa pone los cebadores",
+        "diapos": "Diapositiva 64",
+        "tipo": "Esquema · horquilla ampliada",
+        "sustituye": [
+          "img/d064.jpg"
+        ],
+        "leyenda": [
+          "Primasa (ARN polimerasa): sintetiza cebadores de ARN de unos 10 nucleótidos, en dirección 5'→3'",
+          "Hebra conductora: un único cebador, en el origen",
+          "Hebra retardada: un cebador para cada fragmento de Okazaki",
+          "Helicasa abriendo la horquilla",
+          "SSBP"
+        ]
+      }
+    ],
+    "c31": [
+      {
+        "id": "replicacion-pol3",
+        "titulo": "Elongación 2: la ADN polimerasa III",
+        "diapos": "Diapositiva 65",
+        "tipo": "Esquema · horquilla ampliada",
+        "sustituye": [
+          "img/d065.jpg"
+        ],
+        "leyenda": [
+          "ADN polimerasa III: añade nucleótidos al extremo 3'-OH, siempre 5'→3'",
+          "Hebra conductora: elongación continua hacia la horquilla",
+          "Hebra retardada: fragmentos de Okazaki hasta alcanzar el cebador siguiente",
+          "Cebadores de ARN",
+          "Hebra molde: la nueva es complementaria"
+        ]
+      }
+    ],
+    "c32": [
+      {
+        "id": "replicacion-pol1-ligasa",
+        "titulo": "Elongación 3: ADN polimerasa I y ligasa",
+        "diapos": "Diapositiva 66",
+        "tipo": "Esquema · horquilla ampliada",
+        "sustituye": [
+          "img/d066.jpg"
+        ],
+        "leyenda": [
+          "ADN polimerasa I: retira el cebador (exonucleasa) y lo sustituye por ADN (polimerasa)",
+          "Ligasa: une los fragmentos de ADN de la hebra que se acaba de copiar",
+          "Fragmento de Okazaki que llega al cebador del anterior",
+          "Hebra conductora, ya continua de ADN"
+        ]
+      }
+    ],
+    "c33": [
+      {
+        "id": "replicacion-enzimas",
+        "titulo": "Las enzimas de la replicación, juntas",
+        "diapos": "Diapositiva 68",
+        "tipo": "Esquema · resumen",
+        "sustituye": [
+          "img/d068.jpg"
+        ],
+        "leyenda": [
+          "Helicasa: desenrolla y separa las cadenas en ambos sentidos",
+          "Topoisomerasa y girasa: relajan el superenrollamiento",
+          "SSB: mantienen separadas las cadenas",
+          "Primasa: cebadores de ARN",
+          "ADN polimerasa III: síntesis 5'→3'",
+          "ADN polimerasa I: cambia el ARN de los cebadores por ADN",
+          "Ligasa: une los fragmentos de Okazaki",
+          "Hebras continuas (van como la helicasa) y retardadas (al revés)"
+        ]
+      }
+    ],
+    "c34": [
+      {
+        "id": "telomeros",
+        "titulo": "El acortamiento de los telómeros",
+        "diapos": "Diapositivas 76 y 77",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d077.jpg"
+        ],
+        "leyenda": [
+          "Telómeros: los extremos de cada cromosoma",
+          "Con cada división celular, menor longitud de los telómeros",
+          "Final del telómero: secuencia que se repite (TTAGGG)",
+          "Último cebador: al retirarlo, ese fragmento no se puede copiar y se pierde"
+        ]
+      }
+    ],
+    "c35": [
+      {
+        "id": "transcripcion",
+        "titulo": "La transcripción: del ADN al ARN",
+        "diapos": "Diapositiva 78",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d078.jpg"
+        ],
+        "leyenda": [
+          "Cadena molde del ADN, leída 3'→5'",
+          "Cadena codificante",
+          "Transcripción: se sintetiza ARN usando el molde",
+          "ARN 5'→3', complementario al molde, con U en lugar de T",
+          "Codones: tripletes de bases del ARN"
+        ]
+      }
+    ],
+    "c37": [
+      {
+        "id": "promotor",
+        "titulo": "Iniciación: la ARN polimerasa y el promotor",
+        "diapos": "Diapositivas 79 y 80",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d079.jpg",
+          "img/d080.jpg"
+        ],
+        "leyenda": [
+          "Promotor: secuencia al inicio del gen que reconoce la ARN polimerasa",
+          "Gen: región que se transcribe",
+          "La ARN polimerasa se une al promotor",
+          "Las dos hebras de ADN se separan",
+          "Empieza la síntesis de ARN, 5'→3', sobre la cadena molde"
+        ]
+      }
+    ],
+    "c38": [
+      {
+        "id": "molde-codificante",
+        "titulo": "Elongación: cadena molde y cadena codificante",
+        "diapos": "Diapositivas 81 y 82",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d081.jpg"
+        ],
+        "leyenda": [
+          "Cadena codificante (5'→3'): misma secuencia que el ARN, con T",
+          "Cadena molde (3'→5'): la que se copia",
+          "ARN polimerasa: añade ribonucleótidos 5'→3'",
+          "Transcrito de ARN: misma información que la codificante, con U en lugar de T"
+        ]
+      }
+    ],
+    "c39": [
+      {
+        "id": "procariotas-acopladas",
+        "titulo": "Terminación y transcripción con traducción a la vez en procariotas",
+        "diapos": "Diapositiva 83",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d083.jpg"
+        ],
+        "leyenda": [
+          "ADN libre en el citoplasma: no hay núcleo",
+          "ARN polimerasa transcribiendo cada gen",
+          "ARNm, que crece mientras se transcribe",
+          "Ribosomas que ya lo traducen: polirribosoma",
+          "Terminador: se separan el ARN, el ADN y la ARN polimerasa"
+        ]
+      }
+    ],
+    "c41": [
+      {
+        "id": "cap-polia",
+        "titulo": "Cap 5' y cola poli-A",
+        "diapos": "Diapositiva 85",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d085.jpg"
+        ],
+        "leyenda": [
+          "Cap 5': caperuza de metilguanosina, un nucleótido de guanina modificado en el extremo 5'",
+          "El cap evita que el ARN se degrade y ayuda al ribosoma a unirse al ARNm y empezar a leerlo",
+          "Cola poli-A: entre 100 y 200 adeninas en el extremo 3'",
+          "La cola permite al ARN maduro salir al citoplasma"
+        ]
+      }
+    ],
+    "c42": [
+      {
+        "id": "splicing",
+        "titulo": "Splicing: se quitan los intrones",
+        "diapos": "Diapositivas 86 y 87",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d087.jpg"
+        ],
+        "leyenda": [
+          "Exones: se quedan",
+          "Intrones: se eliminan",
+          "PreARNm, ya con cap 5' y cola poli-A",
+          "Spliceosoma: sus proteínas se unen a los extremos del intrón",
+          "El intrón forma un bucle; se corta en su base y se empalman los exones",
+          "ARNm maduro: solo exones"
+        ]
+      }
+    ],
+    "c43": [
+      {
+        "id": "splicing-alternativo",
+        "titulo": "Splicing alternativo: un gen, varias proteínas",
+        "diapos": "Diapositiva 88",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d088.jpg"
+        ],
+        "leyenda": [
+          "Un mismo preARNm, con sus 5 exones",
+          "Splicing alternativo: además de los intrones, se pueden quitar algunos exones",
+          "ARNm distintos",
+          "Proteínas distintas a partir del mismo gen"
+        ]
+      }
+    ],
+    "c44": [
+      {
+        "id": "gen-proteina",
+        "titulo": "Del gen a la proteína",
+        "diapos": "Diapositiva 90",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d090.jpg"
+        ],
+        "leyenda": [
+          "Gen que codifica una proteína (ADN, en el núcleo)",
+          "ARNm leído en codones",
+          "Proteína: cadena de aminoácidos (los ARNt los llevan al ribosoma)",
+          "Grupo amino (básico)",
+          "Carbono α",
+          "Grupo carboxilo (ácido)",
+          "R: cadena variable y específica de cada aminoácido"
+        ]
+      }
+    ],
+    "c45": [
+      {
+        "id": "codigo-genetico",
+        "titulo": "El código genético: los 64 codones",
+        "diapos": "Diapositivas 92 y 93",
+        "tipo": "Tabla redibujada",
+        "sustituye": [
+          "img/d093.jpg"
+        ],
+        "leyenda": [
+          "Primera base del codón (filas)",
+          "Segunda base (columnas)",
+          "Tercera base: cada línea del bloque",
+          "AUG: metionina (Met), codón de inicio",
+          "UAA, UAG y UGA: codones de terminación (STOP)",
+          "Codones sinónimos: varios codones, un mismo aminoácido"
+        ]
+      }
+    ],
+    "c46": [
+      {
+        "id": "codigo-caracteristicas",
+        "titulo": "Las características del código genético",
+        "diapos": "Diapositiva 94",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d094.jpg"
+        ],
+        "leyenda": [
+          "Universal: el mismo en todos los organismos",
+          "No ambiguo: cada codón codifica un único aminoácido",
+          "Degenerado: casi todos los aminoácidos tienen varios codones (sinónimos)",
+          "Continuo y no solapado: los codones van uno tras otro, sin huecos ni letras compartidas"
+        ]
+      }
+    ],
+    "c48": [
+      {
+        "id": "ribosoma-sitios",
+        "titulo": "El ribosoma: sitios E, P y A",
+        "diapos": "Diapositiva 96",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d096.jpg"
+        ],
+        "leyenda": [
+          "Subunidad mayor: 3 sitios de unión al ARNt",
+          "Sitio E (exit): sale el ARNt que ya cedió su cadena",
+          "Sitio P (peptidil): el ARNt con la cadena proteica en crecimiento",
+          "Sitio A (aminoacil): el ARNt con el siguiente aminoácido",
+          "Subunidad menor: 1 sitio de unión al ARNm",
+          "ARNm, leído de 5' a 3'"
+        ]
+      }
+    ],
+    "c50": [
+      {
+        "id": "traduccion-elongacion",
+        "titulo": "Elongación de la traducción",
+        "diapos": "Diapositivas 101 y 102",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d101.jpg"
+        ],
+        "leyenda": [
+          "ARNt iniciador con Met en el sitio P (anticodón UAC frente a AUG)",
+          "Aminoacil-ARNt en el sitio A, con anticodón complementario al segundo codón",
+          "Peptidil transferasa: forma el enlace peptídico entre Met y el segundo aminoácido",
+          "El ribosoma avanza un codón, de 5' a 3'",
+          "Codón de inicio AUG"
+        ]
+      }
+    ],
+    "c51": [
+      {
+        "id": "traduccion-terminacion",
+        "titulo": "Terminación de la traducción",
+        "diapos": "Diapositivas 103 y 104",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d104.jpg"
+        ],
+        "leyenda": [
+          "Codón STOP (UAA) en el sitio A: no hay ARNt que lo reconozca",
+          "Factor de liberación: se sitúa en el sitio A",
+          "La peptidil transferasa corta la unión: la proteína se libera",
+          "El complejo de traducción se disocia"
+        ]
+      }
+    ],
+    "c54": [
+      {
+        "id": "marco-lectura",
+        "titulo": "Inserción y deleción: el marco de lectura",
+        "diapos": "Diapositiva 108",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d108.jpg"
+        ],
+        "leyenda": [
+          "Secuencia silvestre, sin mutación",
+          "Inserción de un nucleótido: cambia el marco de lectura",
+          "Deleción de un nucleótido: cambia el marco de lectura",
+          "Con 3 nucleótidos o un múltiplo de 3 no cambia el marco: se añade o se pierde un aminoácido"
+        ]
+      }
+    ],
+    "c55": [
+      {
+        "id": "sustituciones",
+        "titulo": "Sustituciones: silenciosa, errónea y sin sentido",
+        "diapos": "Diapositiva 109",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d109.jpg"
+        ],
+        "leyenda": [
+          "Secuencia silvestre",
+          "Silenciosa: G por A, AAG pasa a AAA y sigue siendo Lys; la proteína NO cambia",
+          "Errónea: U por A, UUU pasa a UUA, Leu en lugar de Phe; la proteína SÍ cambia",
+          "Sin sentido: A por U, AAG pasa a UAG, un STOP; la proteína se acorta"
+        ]
+      }
+    ]
+  }
+}
