@@ -1,0 +1,27 @@
+/* Enfoque · identidad de cada asignatura dentro del cuaderno (docs/enfoque/direccion-artistica.md §2).
+   --a-firma (títulos de colección, filetes), --a-motivo (dibujo de la disciplina, solo gráfico), --a-papel (fondo de
+   colección) y la voz de Fraunces (--a-voz, --a-peso). La unidad pone encima su propia paleta (--u-*).
+   No toca el anillo de navegación de la app (--bio-base…, §1.6). Solo lo cargan los repasos con identidad.json. */
+[data-subject="bio"]{--a-firma-p:#532e85;--a-firma-n:#c9acff;--a-motivo-p:#07957c;--a-motivo-n:#007e68;--a-papel-p:#f5f1fe;--a-papel-n:#201b2a;--a-voz:"opsz" 96;--a-peso:560}   /* Bancada molecular */
+[data-subject="lab"]{--a-firma-p:#004c46;--a-firma-n:#79c8be;--a-motivo-p:#bc7433;--a-motivo-n:#a55f19;--a-papel-p:#e9f7f5;--a-papel-n:#0f2220;--a-voz:"opsz" 48;--a-peso:500}   /* Catálogo técnico */
+[data-subject="fisio"]{--a-firma-p:#850e2c;--a-firma-n:#fe9fa6;--a-motivo-p:#448bb9;--a-motivo-n:#2c74a1;--a-papel-p:#feefef;--a-papel-n:#291919;--a-voz:"opsz" 96;--a-peso:600}   /* Atlas clínico */
+[data-subject="gest"]{--a-firma-p:#2d4933;--a-firma-n:#a3c3a8;--a-motivo-p:#ae7c3f;--a-motivo-n:#966626;--a-papel-p:#eef6ef;--a-papel-n:#172119;--a-voz:"opsz" 48;--a-peso:500}   /* Registro y archivo */
+[data-subject="ipe"]{--a-firma-p:#45423b;--a-firma-n:#bdbab2;--a-motivo-p:#a68003;--a-motivo-n:#8b6b05;--a-papel-p:#fbf3dd;--a-papel-n:#231e10;--a-voz:"opsz" 72;--a-peso:650}   /* Señal y norma */
+[data-subject="ing"]{--a-firma-p:#194082;--a-firma-n:#93bcff;--a-motivo-p:#cc6859;--a-motivo-n:#b25143;--a-papel-p:#eef4fe;--a-papel-n:#171e2a;--a-voz:"opsz" 72;--a-peso:560}   /* Gramática en el tiempo */
+[data-subject="digi"]{--a-firma-p:#3b434d;--a-firma-n:#b1bcc7;--a-motivo-p:#c960aa;--a-motivo-n:#b04993;--a-papel-p:#f0f4f9;--a-papel-n:#171f27;--a-voz:"opsz" 48;--a-peso:500}   /* Pantalla y dato */
+[data-subject="sost"]{--a-firma-p:#2f4b01;--a-firma-n:#a2c580;--a-motivo-p:#c47048;--a-motivo-n:#ab5931;--a-papel-p:#f1f6e4;--a-papel-n:#1c2012;--a-voz:"opsz" 36;--a-peso:450}   /* Ciclo y huella */
+@supports (color:light-dark(#000,#fff)){
+  [data-subject="bio"]{--a-firma:light-dark(var(--a-firma-p),var(--a-firma-n));--a-motivo:light-dark(var(--a-motivo-p),var(--a-motivo-n));--a-papel:light-dark(var(--a-papel-p),var(--a-papel-n))}
+  [data-subject="lab"]{--a-firma:light-dark(var(--a-firma-p),var(--a-firma-n));--a-motivo:light-dark(var(--a-motivo-p),var(--a-motivo-n));--a-papel:light-dark(var(--a-papel-p),var(--a-papel-n))}
+  [data-subject="fisio"]{--a-firma:light-dark(var(--a-firma-p),var(--a-firma-n));--a-motivo:light-dark(var(--a-motivo-p),var(--a-motivo-n));--a-papel:light-dark(var(--a-papel-p),var(--a-papel-n))}
+  [data-subject="gest"]{--a-firma:light-dark(var(--a-firma-p),var(--a-firma-n));--a-motivo:light-dark(var(--a-motivo-p),var(--a-motivo-n));--a-papel:light-dark(var(--a-papel-p),var(--a-papel-n))}
+  [data-subject="ipe"]{--a-firma:light-dark(var(--a-firma-p),var(--a-firma-n));--a-motivo:light-dark(var(--a-motivo-p),var(--a-motivo-n));--a-papel:light-dark(var(--a-papel-p),var(--a-papel-n))}
+  [data-subject="ing"]{--a-firma:light-dark(var(--a-firma-p),var(--a-firma-n));--a-motivo:light-dark(var(--a-motivo-p),var(--a-motivo-n));--a-papel:light-dark(var(--a-papel-p),var(--a-papel-n))}
+  [data-subject="digi"]{--a-firma:light-dark(var(--a-firma-p),var(--a-firma-n));--a-motivo:light-dark(var(--a-motivo-p),var(--a-motivo-n));--a-papel:light-dark(var(--a-papel-p),var(--a-papel-n))}
+  [data-subject="sost"]{--a-firma:light-dark(var(--a-firma-p),var(--a-firma-n));--a-motivo:light-dark(var(--a-motivo-p),var(--a-motivo-n));--a-papel:light-dark(var(--a-papel-p),var(--a-papel-n))}
+}
+@supports not (color:light-dark(#000,#fff)){
+  :is([data-subject="bio"],[data-subject="lab"],[data-subject="fisio"],[data-subject="gest"],[data-subject="ipe"],[data-subject="ing"],[data-subject="digi"],[data-subject="sost"]){--a-firma:var(--a-firma-p);--a-motivo:var(--a-motivo-p);--a-papel:var(--a-papel-p)}
+  [data-theme="noche"]:is([data-subject="bio"],[data-subject="lab"],[data-subject="fisio"],[data-subject="gest"],[data-subject="ipe"],[data-subject="ing"],[data-subject="digi"],[data-subject="sost"]),[data-theme="noche"] :is([data-subject="bio"],[data-subject="lab"],[data-subject="fisio"],[data-subject="gest"],[data-subject="ipe"],[data-subject="ing"],[data-subject="digi"],[data-subject="sost"]){--a-firma:var(--a-firma-n);--a-motivo:var(--a-motivo-n);--a-papel:var(--a-papel-n)}
+  @media (prefers-color-scheme:dark){:root:not([data-theme="papel"]):is([data-subject="bio"],[data-subject="lab"],[data-subject="fisio"],[data-subject="gest"],[data-subject="ipe"],[data-subject="ing"],[data-subject="digi"],[data-subject="sost"]),:root:not([data-theme="papel"]) :is([data-subject="bio"],[data-subject="lab"],[data-subject="fisio"],[data-subject="gest"],[data-subject="ipe"],[data-subject="ing"],[data-subject="digi"],[data-subject="sost"]){--a-firma:var(--a-firma-n);--a-motivo:var(--a-motivo-n);--a-papel:var(--a-papel-n)}}
+}

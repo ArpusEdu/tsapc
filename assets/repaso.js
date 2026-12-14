@@ -210,3 +210,14 @@ const ICO=n=>'<svg class="ico" aria-hidden="true" focusable="false"><use href=".
     ".voz-vivo{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}@media print{.voz-b,.voz-bar{display:none}}";
   document.head.appendChild(s);
 })();
+
+/* láminas del cuaderno (scripts/cuaderno.mjs): al pasar el puntero o enfocar un elemento de la leyenda se resalta su
+   llamada numerada en la ilustración (contorno grueso y número invertido: no solo color). Solo clases; nada se mueve. */
+(function(){
+  const marca=(li,on)=>{const f=li.closest(".lamina");if(!f)return;li.classList.toggle("activa",on);
+    f.querySelectorAll('.llamada[data-n="'+li.dataset.n+'"]').forEach(g=>g.classList.toggle("activa",on))};
+  document.addEventListener("pointerover",e=>{const li=e.target.closest&&e.target.closest(".leyenda li");if(li)marca(li,true)});
+  document.addEventListener("pointerout",e=>{const li=e.target.closest&&e.target.closest(".leyenda li");if(li&&!li.contains(e.relatedTarget))marca(li,false)});
+  document.addEventListener("focusin",e=>{const li=e.target.closest&&e.target.closest(".leyenda li");if(li)marca(li,true)});
+  document.addEventListener("focusout",e=>{const li=e.target.closest&&e.target.closest(".leyenda li");if(li)marca(li,false)});
+})();

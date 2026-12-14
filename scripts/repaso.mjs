@@ -36,6 +36,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { createRequire } from "node:module";
 import { conSeguridad } from "./csp.mjs";
+import { leeIdentidad, estiloUnidad, refBloque, lamina, leeSvg } from "./cuaderno.mjs";
 import { esc, pintaConcepto, pintaSeccion, pintaCajon, pintaToc, extrasPorDefecto, etiquetas, medidaJpeg } from "./html-a-contenido.mjs";
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -47,6 +48,9 @@ const D = JSON.parse(fs.readFileSync(path.join(RAIZ, u, "repaso", "contenido.jso
 const DATOS = createRequire(import.meta.url)("../app/datos.js");
 const APP = DATOS.UNIDADES.find((x) => x.id === u);
 if (!APP) throw new Error("La unidad " + u + " no está en app/datos.js");
+/* rediseño del cuaderno (docs/enfoque/direccion-artistica.md): solo si la unidad tiene repaso/identidad.json */
+const DIR = path.join(RAIZ, u, "repaso");
+const ID = leeIdentidad(DIR);
 const plantilla = fs.readFileSync(opcion("--plantilla") || path.join(RAIZ, "scripts", "plantilla-repaso.html"), "utf8");
 
 const TAG = { 1: "Imprescindible", 2: "Importante", 3: "Leer una vez" };
@@ -83,14 +87,35 @@ const bloques = D.bloques.map((b, i) => ({ ...b, i, conceptos: b.conceptos.map((
 const todos = bloques.flatMap((b) => b.conceptos);
 todos.forEach((c, i) => { if (c.n !== i + 1) throw new Error("Numeración rota en " + c.titulo); });
 const E = etiquetas(D);
+
+/* láminas: las imágenes de diapositiva que una lámina sustituye ya no se pintan; su información pasa a la lámina */
+const ILUS = (ID && ID.ilus) || {};
+const SUST = new Set(Object.values(ILUS).flat().flatMap((il) => il.sustituye || []));
+if (ID) {
+  const pintables = new Set(todos.flatMap((c) => (c.imgs || []).map((f) => f.src)));
+  for (const s of SUST) if (!pintables.has(s)) throw new Error("identidad.json sustituye una imagen que no está en el repaso: " + s);
+  for (const k of Object.keys(ILUS)) if (!todos.some((c) => "c" + c.n === k)) throw new Error("identidad.json: lámina en un concepto que no existe: " + k);
+}
+const nLam = {};
+function conLaminas(c, b) {
+  if (!ID) return c;
+  const html = (ILUS["c" + c.n] || []).map((il) => lamina(DIR, il, "c" + c.n, b.i + 1 + "." + (nLam[b.i] = (nLam[b.i] || 0) + 1))).join("");
+  const imgs = (c.imgs || []).filter((f) => !SUST.has(f.src));
+  if (!html && imgs.length === (c.imgs || []).length) return c;
+  return { ...c, imgs, extra: [...(c.extra || []), ...(html ? [{ tras: "imgs", html: html.replace(/\n$/, "") }] : [])] };
+}
 const cuenta = (lv) => todos.filter((c) => c.lv === lv).length;
 
 function bloque(b) {
   const cs = b.conceptos, min = b.min != null ? b.min : cs.reduce((s, c) => s + MIN[c.lv], 0) + 4;
   const r = cs.filter((c) => c.lv === 1).length;
   const bc = b.bc != null ? b.bc : "⏱ " + min + " min · Conceptos " + cs[0].n + "–" + cs[cs.length - 1].n + " · " + r + ' 🔴 · <b class="bd">0</b>/' + cs.length + " dominados";
-  return '<section class="blk" id="b' + b.i + '" data-min="' + min + '"><h2 class="blk-h"><span class="bn">' + (b.bn != null ? esc(b.bn) : "BLOQUE " + (b.i + 1)) + '</span><span class="bt">' + H(b, "titulo") +
-    '</span><span class="bc">' + bc + "</span></h2>" + (b.antes ? b.antes + "\n" : "") + cs.map((c) => conAmplia(c, conIndica(c, pintaConcepto(c, medida, E)))).join("") + (b.despues ? b.despues + "\n" : "") + "</section>";
+  const IB = ID ? (ID.bloques || [])[b.i] || {} : null;
+  const comp = IB ? ' data-composicion="' + (IB.composicion || ID.composicion || "molecular") + '"' : "";
+  const sep = IB && ID.separador ? '<div class="sep-u" aria-hidden="true">' + leeSvg(DIR, ID.separador) + "</div>" : "";
+  const rp = IB ? '<span class="rp">' + esc(IB.diapos ? "Repaso " + String(b.i + 1).padStart(2, "0") + " · " + IB.diapos : refBloque(b, b.i)) + "</span>" : "";
+  return '<section class="blk" id="b' + b.i + '" data-min="' + min + '"' + comp + ">" + sep + '<h2 class="blk-h">' + rp + '<span class="bn">' + (b.bn != null ? esc(b.bn) : "BLOQUE " + (b.i + 1)) + '</span><span class="bt">' + H(b, "titulo") +
+    '</span><span class="bc">' + bc + "</span></h2>" + (b.antes ? b.antes + "\n" : "") + cs.map((c) => conLaminas(c, b)).map((c) => conAmplia(c, conIndica(c, pintaConcepto(c, medida, E)))).join("") + (b.despues ? b.despues + "\n" : "") + "</section>";
 }
 
 /* ---------- montaje sobre la plantilla ---------- */
@@ -143,6 +168,13 @@ const P = D.plan || {};
 if (P.repaso) cambia(/const REVIEW=(\[[\s\S]*?\}\s*\]);/, () => "const REVIEW=" + P.repaso + ";", "REVIEW");
 if (P.unDia) cambia(/(else if\(N===1\)msg\.innerHTML=`<p class="note warn">)[\s\S]*?(<\/p>`)/, (m, a, b) => a + P.unDia + b, "aviso de 1 día");
 if (P.ultimoDia) cambia(/\(rng\?rng\+"[^"]*":"[^"]*"\):rng/, () => '(rng?rng+"' + P.ultimoDia[0] + '":"' + P.ultimoDia[1] + '"):rng', "último día");
+
+/* identidad de la unidad: hojas del cuaderno, variables --u-*, composición y emblema de portada */
+if (ID) {
+  cambia(/<link rel="stylesheet" href="\.\.\/\.\.\/assets\/repaso-enfoque\.css">/, (m) => m + '\n<link rel="stylesheet" href="../../assets/cuaderno.css">\n<link rel="stylesheet" href="../../assets/cuaderno/asignaturas.css">\n<style>' + estiloUnidad(u, ID) + "</style>", "hoja de repaso");
+  cambia(/<main class="wrap" id="principal">/, '<main class="wrap" id="principal" data-composicion="' + (ID.composicion || "molecular") + '">', "main");
+  if (ID.emblema) cambia(/(<p class="porta-fecha-hueco" aria-hidden="true"><\/p><\/div>)(<\/div>)/, (m, a, b) => a + '<div class="porta-emblema">' + leeSvg(DIR, ID.emblema) + "</div>" + b, "portaobjetos");
+}
 
 /* lupa de término: lee ./lupa.json (scripts/glosario.mjs); va al final para no tocar lo que leen las tarjetas al cargar */
 cambia(/<script src="\.\.\/\.\.\/assets\/repaso\.js"><\/script>/, (m) => m + '\n<script src="../../assets/lupa.js"></script>', "repaso.js");

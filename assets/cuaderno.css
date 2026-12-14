@@ -1,0 +1,124 @@
+/* Enfoque · sistema común del cuaderno rediseñado (docs/enfoque/direccion-artistica.md §1).
+   Solo lo cargan los repasos con <u>/repaso/identidad.json (scripts/repaso.mjs), después de repaso-enfoque.css.
+   Se escribe solo con las variables de la unidad (--u-*, en un <style> de la propia página) y de la asignatura
+   (--a-*, assets/cuaderno/asignaturas.css). Ninguna regla cambia lo que leen los scripts: es piel, no estructura.
+   Papeles funcionales (§1.2): mismo color, icono y etiqueta en todo el cuaderno, con los tokens comunes, nunca con la
+   paleta de la unidad. La paleta de la unidad es solo identidad: portada, encabezados, separadores, láminas y llamadas. */
+
+[data-unit]{--u-tinta:var(--c-tinta);--u-acento:var(--c-tinta-2);--u-contra:var(--c-tinta-2);--u-lamina:var(--c-hoja-2)}
+
+/* ---------- voz de títulos de la unidad (ejes de Fraunces que tiene el subconjunto: opsz y wght) ---------- */
+[data-composicion] .porta-muestra h1,[data-composicion] .blk-h .bt,[data-composicion] .c-h h3,.lam-t{
+  font-variation-settings:var(--u-voz,var(--a-voz,normal));font-weight:var(--u-peso,var(--a-peso,600));letter-spacing:-.015em}
+
+/* ---------- portada: el portaobjetos crece; emblema de la unidad sobre su lámina ---------- */
+[data-composicion] .portaobjetos{grid-template-columns:minmax(92px,22%) minmax(0,1fr) minmax(0,38%);background:var(--u-lamina);border-top:3px solid var(--a-firma,var(--u-tinta))}
+[data-composicion] .porta-muestra{align-content:center}
+.porta-emblema{display:grid;align-items:center;min-width:0;padding:var(--e-3) var(--e-4) var(--e-3) 0}
+.porta-emblema .ilus{width:100%;height:auto;max-height:220px}
+@media (max-width:719px){
+  [data-composicion] .portaobjetos{grid-template-columns:minmax(0,1fr)}
+  /* en móvil la ilustración va debajo del título: lo primero que se lee es el nombre del tema */
+  .porta-emblema{padding:0 var(--e-4) var(--e-4)}
+}
+
+/* ---------- encabezado de repaso: «Repaso NN · Diapositivas X–Y», título y separador de la unidad ---------- */
+[data-composicion] .blk{position:relative}
+.sep-u{margin:var(--e-5) 0 0;line-height:0;color:var(--u-tinta)}
+.sep-u .ilus{width:100%;height:24px}
+[data-composicion] .blk-h{border-top:0;padding-top:var(--e-2);margin-top:0}
+[data-composicion] .blk-h .bn{display:none}   /* «BLOQUE N» sigue en el HTML para los scripts */
+.blk-h .rp{display:block;margin:0 52px 6px 0;font:600 var(--t-xs)/1.35 var(--f-mono);letter-spacing:.03em;color:var(--u-tinta);overflow-wrap:anywhere}
+[data-composicion] .blk-h .bt{display:block;margin-right:52px;font-size:clamp(1.45rem,1.15rem + 1.3vw,2rem);line-height:1.1}
+[data-composicion] .blk-h .bc{display:block;margin:8px 52px 0 0}
+
+/* ---------- concepto: número grande en la tinta de la unidad, referencia junto al título ---------- */
+[data-composicion] .cpt .c-n{min-width:2.3em;height:2.3em;font:600 1.15rem/1 var(--f-titulo);font-variation-settings:"opsz" 72;color:var(--u-tinta);border:1.5px solid var(--u-tinta);background:var(--c-hoja)}
+[data-composicion] .cpt.done .c-n{background:var(--c-ok-suave);border-color:transparent;color:var(--c-ok)}
+[data-composicion] .srcl{font:500 var(--t-xs)/1.35 var(--f-mono);letter-spacing:.02em;color:var(--u-tinta)}
+[data-composicion] .cpt{border-top:1px solid var(--c-linea-suave)}
+/* concepto clave (lv1): rombo y «Imprescindible» ya están en la etiqueta; el número lleva además el rombo */
+[data-composicion] .cpt.lv1 .c-n{border-radius:var(--r-2);box-shadow:inset 0 -3px 0 var(--c-eosina)}
+
+/* ---------- papeles funcionales comunes ---------- */
+/* término: versalitas con tracking y raya fina debajo en la tinta de la unidad */
+[data-composicion] .defs .term{font-variant-caps:all-small-caps;letter-spacing:.04em;font-size:1.18em;border-bottom:1px solid var(--u-tinta);align-self:flex-start;padding-bottom:1px}
+/* advertencia: borde superior doble, icono de alerta y «Atención» */
+[data-composicion] #trampas{border-top:4px double var(--c-aviso)}
+[data-composicion] #trampas .xs-h .ico{color:var(--c-aviso)}
+.papel{display:inline-flex;align-items:center;gap:6px;width:max-content;margin:0 0 6px;padding:3px 10px 3px 8px;border-radius:var(--r-pildora);font:700 var(--t-xs)/1.3 var(--f-texto)}
+.papel .ico{width:1.1em;height:1.1em}
+.papel-aviso{color:var(--c-aviso);background:var(--c-aviso-suave)}
+.papel-aplicacion{color:var(--c-ok);background:var(--c-ok-suave)}
+.papel-resumen{color:var(--c-sobre-tinta);background:var(--c-relleno)}
+/* resumen: banda invertida con su título */
+[data-composicion] :is(#impres,#chequeo,#numeros)>.xs-h{background:var(--c-relleno);color:var(--c-sobre-tinta);padding:10px 14px;border-radius:var(--r-2)}
+[data-composicion] :is(#impres,#chequeo,#numeros)>.xs-h .ico{color:inherit}
+
+/* ---------- lámina: ilustración en línea, pie con su referencia y leyenda numerada ---------- */
+.lamina{margin:var(--e-2) 0;min-width:0;text-align:left}
+.lam-lienzo{background:var(--u-lamina);border-radius:var(--r-2);border-top:3px solid var(--u-tinta);padding:var(--e-3) var(--e-2) var(--e-2);color:var(--c-tinta)}
+.lam-lienzo .ilus{display:block;width:100%;height:auto;max-width:560px;margin:0 auto;overflow:visible}
+.lamina figcaption{padding:var(--e-2) 0 0}
+.lam-pie{display:flex;flex-wrap:wrap;gap:2px 12px;margin:0;font:600 var(--t-xs)/1.4 var(--f-mono);letter-spacing:.02em;color:var(--u-tinta)}
+.lam-pie .lam-tipo{color:var(--c-tinta-2);font-weight:500}
+.lam-t{margin:4px 0 6px;font-family:var(--f-titulo);font-size:1.12rem;line-height:1.25;color:var(--c-tinta)}
+.leyenda{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:0 var(--e-4);font-size:var(--t-sm);line-height:1.35}
+.leyenda li{display:flex;align-items:center;gap:10px;min-height:var(--toque);padding:4px 6px;border-radius:var(--r-2);color:var(--c-tinta);cursor:default}
+.leyenda li:focus-visible{outline:3px solid var(--c-foco);outline-offset:1px}
+.leyenda li.activa{background:var(--u-lamina);box-shadow:inset 3px 0 0 var(--u-tinta)}
+.ley-n{flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--u-tinta);color:var(--u-tinta);font:700 12px/1 var(--f-mono)}
+.leyenda li.activa .ley-n{background:var(--u-tinta);color:var(--c-hoja)}
+@media (min-width:560px){.leyenda{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ---------- clases del dibujo (scripts/ilus/lib.mjs): solo variables, claro y oscuro sin dos archivos ---------- */
+.ilus{font-family:var(--f-texto)}
+.ilus path,.ilus line,.ilus polyline{fill:none}
+.ilus text{font-family:var(--f-texto);font-weight:600;fill:var(--c-tinta)}
+.ilus .tx2{font-weight:400;fill:var(--c-tinta-2)}
+.ilus .tu{fill:var(--u-tinta)}
+.ilus .tm{font-family:var(--f-mono);font-weight:500}
+.ilus .tb{font-weight:700}
+.ilus .ti{font-style:italic;font-weight:400}
+.ilus .f-k{fill:var(--c-tinta)} .ilus .f-k2{fill:var(--c-tinta-2)} .ilus .f-k3{fill:var(--c-tinta-3)}
+.ilus .f-h{fill:var(--c-hoja)} .ilus .f-l{fill:var(--u-lamina)} .ilus .f-u{fill:var(--u-tinta)}
+.ilus .f-a{fill:var(--u-acento)} .ilus .f-c{fill:var(--u-contra)}
+.ilus .f-x-A{fill:var(--u-x-A,var(--u-acento))} .ilus .f-x-C{fill:var(--u-x-C,var(--u-acento))} .ilus .f-x-G{fill:var(--u-x-G,var(--u-acento))} .ilus .f-x-T{fill:var(--u-x-T,var(--u-contra))}
+.ilus .s-k{stroke:var(--c-tinta)} .ilus .s-k2{stroke:var(--c-tinta-2)} .ilus .s-k3{stroke:var(--c-tinta-3)}
+.ilus .s-h{stroke:var(--c-hoja)} .ilus .s-l{stroke:var(--u-lamina)} .ilus .s-u{stroke:var(--u-tinta)}
+.ilus .s-a{stroke:var(--u-acento)} .ilus .s-c{stroke:var(--u-contra)}
+.ilus .s-x-A{stroke:var(--u-x-A,var(--u-acento))} .ilus .s-x-C{stroke:var(--u-x-C,var(--u-acento))} .ilus .s-x-G{stroke:var(--u-x-G,var(--u-acento))} .ilus .s-x-T{stroke:var(--u-x-T,var(--u-contra))}
+.ilus .sin{fill:none}
+.ilus .redondo{stroke-linecap:round;stroke-linejoin:round}
+.ilus .tenue{opacity:.45}
+.ilus .ll-c{fill:var(--c-hoja);stroke:var(--u-tinta);stroke-width:1.5}
+.ilus .ll-t{font-family:var(--f-mono);font-weight:700;fill:var(--u-tinta)}
+.ilus .llamada.activa .ll-c{fill:var(--u-tinta);stroke:var(--c-tinta);stroke-width:3}
+.ilus .llamada.activa .ll-t{fill:var(--c-hoja)}
+.ilus .llamada.activa .ll-g{stroke-width:2.4}
+.sep-u .ilus,.porta-emblema .ilus{overflow:visible}
+
+/* ---------- composiciones (§1.7): CSS sobre el mismo HTML; no cambian el orden de lectura ---------- */
+/* molecular: lámina ancha; en escritorio, la leyenda al margen */
+@media (min-width:1100px){
+  .blk[data-composicion="molecular"] .lamina,.blk[data-composicion="matriz"] .lamina{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(220px,1fr);gap:var(--e-4);align-items:start}
+  .blk[data-composicion="molecular"] .lamina figcaption,.blk[data-composicion="matriz"] .lamina figcaption{padding-top:0;position:sticky;top:12px}
+  .blk[data-composicion="molecular"] .leyenda,.blk[data-composicion="matriz"] .leyenda{grid-template-columns:minmax(0,1fr)}
+}
+/* secuencia: los conceptos son pasos sobre una banda vertical en la tinta de la unidad */
+.blk[data-composicion="secuencia"]{counter-reset:paso}
+.blk[data-composicion="secuencia"] .cpt{counter-increment:paso;position:relative;padding-left:22px;border-top:0}
+.blk[data-composicion="secuencia"] .cpt::before{content:"";position:absolute;left:5px;top:0;bottom:0;width:2px;background:repeating-linear-gradient(var(--u-tinta) 0 6px,transparent 6px 10px)}
+.blk[data-composicion="secuencia"] .cpt::after{content:"Paso " counter(paso);position:absolute;left:0;top:var(--e-5);transform:translateX(-50%) rotate(-90deg) translateX(-50%);transform-origin:center;
+  font:600 11px/1 var(--f-mono);letter-spacing:.06em;color:var(--u-tinta);background:var(--c-fondo);padding:2px 4px;white-space:nowrap;display:none}
+.blk[data-composicion="secuencia"] .cpt .c-n{position:relative;z-index:1;margin-left:-28px}
+.blk[data-composicion="secuencia"] .cpt:first-of-type::before{top:var(--e-5)}
+.blk[data-composicion="secuencia"] .lam-lienzo{border-top-style:dashed}
+/* comparativa: en escritorio, columnas enfrentadas con la misma estructura */
+@media (min-width:1100px){
+  .blk.open[data-composicion="comparativa"]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--e-6);align-items:start}
+  .blk[data-composicion="comparativa"]>:not(.cpt){grid-column:1/-1}
+}
+.blk[data-composicion="comparativa"] .cpt{border-top:2px solid var(--u-tinta)}
+/* matriz: la lámina es una tabla de doble entrada; la leyenda, en filas */
+.blk[data-composicion="matriz"] .lam-lienzo{border-top-width:6px}
