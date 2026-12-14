@@ -62,10 +62,25 @@ function helice(x0, x1, cy, A, P, seq, o = {}) {
     out += linea(x, y1, x, ym, "s-" + (b === "U" ? "x-T" : "x-" + b), 5) + linea(x, ym, x, y2, "s-x-" + COMP[b], 5);
     if (o.letras && Math.abs(y2 - y1) > 34) out += t(x + 6, y1 + (y2 > y1 ? 12 : -5), b, { c: "tm tb", s: 10.5 }) + t(x + 6, y2 + (y2 > y1 ? -5 : 12), COMP[b], { c: "tm tb", s: 10.5 });
   });
-  const pts = (f) => { let d = ""; for (let x = x0; x <= x1 + .1; x += 2) d += (d ? " L" : "M") + r1(x) + " " + r1(f(x)); return d; };
-  out += camino(pts(yb), "s-u tenue redondo", 3.2) + camino(pts(ya), "s-u redondo", 3.6);
+  /* eje a lo largo de +x, z hacia el lector = A·cos(fase): delante cuando cos > 0 → hélice dextrógira */
+  const fa = (x) => Math.cos(2 * Math.PI * (x - x0) / P) > 0, fb = (x) => Math.cos(2 * Math.PI * (x - x0) / P + fase) > 0;
+  const B = tramos((x) => [x, yb(x)], x0, x1, fb), A2 = tramos((x) => [x, ya(x)], x0, x1, fa);
+  out += dibujaTramos(B, A2, "s-u tenue redondo", 3.2, "s-u redondo", 3.6);
   return { out, ya, yb };
 }
+/* parte una hebra en tramos delante/detrás de la otra (los cortes caen en los bordes de la hélice, no en los cruces) */
+function tramos(pt, u0, u1, delante) {
+  const fr = [], at = []; let d = "", cur = null;
+  for (let u = u0; u <= u1 + .1; u += 2) {
+    const f = delante(u), [x, y] = pt(u), p = r1(x) + " " + r1(y);
+    if (cur !== null && f !== cur) { (cur ? fr : at).push(d + " L" + p); d = "M" + p; } else d += (d ? " L" : "M") + p;
+    cur = f;
+  }
+  (cur ? fr : at).push(d); return { fr, at };
+}
+/* primero lo que va detrás de las dos hebras y luego lo de delante: en cada cruce pasa por delante la que toca */
+const dibujaTramos = (B, A, cb, wb, ca, wa) => B.at.map((d) => camino(d, cb, wb)).join("") + A.at.map((d) => camino(d, ca, wa)).join("") +
+  B.fr.map((d) => camino(d, cb, wb)).join("") + A.fr.map((d) => camino(d, ca, wa)).join("");
 lam({ id: "portada", emblema: true }, () => {
   const seq = "ATGCGTACCTAGGCATTCGA";
   const h = helice(24, 316, 62, 34, 146, seq, { letras: false });
@@ -119,8 +134,11 @@ function pentosa(x, y, o = {}) {
   let s = poli(P, "f-h s-u") ;
   s = s.replace("/>", ' stroke-width="2.2"/>');
   s += t(x, y - 24, "O", { a: "middle", s: 11, c: "tx tb" });
-  if (o.carbonos !== false) s += t(x + 26, y - 2, "1'", { c: "tm", s: 10.5 }) + t(x + 16, y + 32, "2'", { c: "tm", s: 10.5, a: "middle" }) + t(x - 16, y + 32, "3'", { c: "tm", s: 10.5, a: "middle" }) + t(x - 27, y - 2, "4'", { c: "tm", s: 10.5, a: "end" });
-  return { s, c1: P[1], c2: P[2], c3: P[3], c4: P[4] };
+  /* C5': carbono exocíclico, brazo que sale del C4' hacia arriba a la izquierda (ahí se une el fosfato) */
+  const c5 = [x - 33, y - 20];
+  if (o.c5 !== false) s += linea(P[4][0], P[4][1], c5[0], c5[1], "s-k", 2.2);
+  if (o.carbonos !== false) s += t(x + 26, y - 2, "1'", { c: "tm", s: 10.5 }) + t(x + 16, y + 32, "2'", { c: "tm", s: 10.5, a: "middle" }) + t(x - 16, y + 32, "3'", { c: "tm", s: 10.5, a: "middle" }) + t(x - 27, y - 2, "4'", { c: "tm", s: 10.5, a: "end" }) + t(c5[0] + 5, c5[1] - 2, "5'", { c: "tm", s: 10.5 });
+  return { s, c1: P[1], c2: P[2], c3: P[3], c4: P[4], c5 };
 }
 /* purina: hexágono (de vértice arriba) con el pentágono adosado a su lado izquierdo; el vértice libre del pentágono
    es el N9, por donde se une al carbono 1' de la pentosa. purinaN9 da ese punto. */
@@ -149,9 +167,9 @@ lam({ id: "nucleotido", c: 2, titulo: "Cómo se forma un nucleótido", diapos: "
   s += fosfato(52, 214) + t(52, 240, "Ion fosfato", { a: "middle", s: 12, c: "tx2" });
   s += flecha(82, 214, 126, 214, "u", 2) + t(104, 206, "H₂O", { a: "middle", s: 11, c: "tm" });
   const n2 = nuc(204, 234); s += n2.s;
-  s += linea(n2.p.c4[0], n2.p.c4[1], 168, 210, "s-k", 2.2) + t(164, 204, "5'", { c: "tm", s: 10.5, a: "end" }) + linea(168, 210, 152, 196, "s-k", 2.2) + fosfato(144, 188);
+  s += linea(n2.p.c5[0], n2.p.c5[1], 152, 196, "s-k", 2.2) + fosfato(144, 188);
   s += t(220, 290, "Nucleótido", { a: "middle", s: 12.5, c: "tx tb" });
-  s += llamada(1, 112, 30, 86, 36) + llamada(2, 18, 92, 38, 106) + llamada(3, 252, 54, 240, 86) + llamada(4, 312, 164, 272, 160) + llamada(5, 18, 186, 44, 204) + llamada(6, 122, 248, 160, 204) + llamada(7, 312, 280, 262, 280);
+  s += llamada(1, 112, 30, 86, 36) + llamada(2, 18, 150, 40, 126) + llamada(3, 252, 54, 240, 86) + llamada(4, 312, 164, 272, 160) + llamada(5, 18, 186, 44, 204) + llamada(6, 122, 248, 160, 204) + llamada(7, 312, 280, 262, 280);
   return svg(W, 300, "Cómo se forma un nucleótido", "Esquema: la base nitrogenada (adenina) se une al carbono 1' de la pentosa (ribosa) por un enlace N-glucosídico y se libera agua: es el nucleósido (adenosina). El ion fosfato se une al carbono 5' por un enlace éster, se libera otra molécula de agua y queda el nucleótido (adenosín 5' monofosfato).", s);
 });
 
@@ -178,9 +196,10 @@ lam({ id: "fosfodiester", c: 6, titulo: "El enlace fosfodiéster", diapos: "Diap
     const y = 58 + i * 92;
     s += fosfato(xs - 58, y - 30);
     const p = pentosa(xs, y, { carbonos: false }); s += p.s;
-    s += linea(xs - 47, y - 25, p.c4[0], p.c4[1], "s-k", 2.2) + t(p.c4[0] - 6, p.c4[1] + 14, "5'", { c: "tm", s: 10.5, a: "end" });
+    /* fosfato → C5' (brazo exocíclico de la pentosa) → C4' */
+    s += linea(xs - 47, y - 25, p.c5[0], p.c5[1], "s-k", 2.2) + t(p.c5[0] + 4, p.c5[1] - 4, "5'", { c: "tm", s: 10.5 });
     s += linea(p.c1[0], p.c1[1], xs + 48, y - 6, "s-k", 2.2) + (b === "A" ? purina(xs + 74, y - 6, b) : pirimidina(xs + 62, y - 6, b));
-    s += t(p.c3[0] - 2, p.c3[1] + 15, "3'", { c: "tm", s: 10.5, a: "end" });
+    s += t(p.c3[0] + 6, p.c3[1] + 13, "3'", { c: "tm", s: 10.5 });
     if (i < 2) s += camino(`M${p.c3[0]} ${p.c3[1]} C ${p.c3[0] - 10} ${p.c3[1] + 26}, ${xs - 58} ${y + 38}, ${xs - 58} ${y + 51}`, "s-u", 3) ;
     else s += linea(p.c3[0], p.c3[1], p.c3[0] - 12, p.c3[1] + 18, "s-k", 2.2) + t(p.c3[0] - 14, p.c3[1] + 32, "OH", { s: 12, c: "tx tb", a: "middle" });
   });
@@ -221,9 +240,10 @@ lam({ id: "complementariedad", c: 10, titulo: "Bases complementarias y puentes d
   let s = "", x = 12, seq = "ACTG";
   s += linea(x + 26, 34, x + 26, 236, "s-u", 4.5) + linea(x + 274, 34, x + 274, 236, "s-u", 4.5);
   [...seq].forEach((b, i) => { const y = 58 + i * 52; s += par(x, y, b, COMP[b]); s += fosfato(x + 26, y - 26) + fosfato(x + 274, y + 26); });
-  s += extremo(x + 26, 26, "5'") + extremo(x + 26, 252, "3'") + extremo(x + 274, 26, "3'") + extremo(x + 274, 252, "5'");
+  /* extremos fuera de los fosfatos de punta (el de arriba-izq. y el de abajo-der. los tapaban) */
+  s += extremo(x + 26, 15, "5'") + extremo(x + 26, 266, "3'") + extremo(x + 274, 15, "3'") + extremo(x + 274, 266, "5'");
   s += flecha(x + 6, 50, x + 6, 226, "u", 1.6) + flecha(x + 294, 226, x + 294, 50, "u", 1.6);
-  s += llamada(1, 66, 22, x + 30, 44) + llamada(2, 234, 22, x + 270, 44) + llamada(3, 150, 74, x + 150, 58) + llamada(4, 186, 176, x + 150, 162) + llamada(5, 60, 262, x + 26, 214);
+  s += llamada(1, 66, 22, x + 30, 44) + llamada(2, 234, 22, x + 270, 44) + llamada(3, 150, 74, x + 150, 58) + llamada(4, 186, 188, x + 150, 214) + llamada(5, 60, 262, x + 26, 214);
   return svg(W, 270, "Bases complementarias y puentes de hidrógeno", "Dos cadenas antiparalelas: a la izquierda 5' A C T G 3', a la derecha la complementaria 3' T G A C 5'. A se une con T por 2 puentes de hidrógeno y C con G por 3. Los fosfatos de cada par quedan en posiciones opuestas.", s);
 });
 
@@ -236,15 +256,17 @@ lam({ id: "doble-helice", c: 12, titulo: "La doble hélice", diapos: "Diapositiv
   [...seq].forEach((b, i) => { const y = y0 + P / 20 + i * P / 10; if (y > y1) return; const a = xa(y), bb = xb(y), m = (a + bb) / 2;
     s += linea(a, y, m, y, "s-x-" + b, 5) + linea(m, y, bb, y, "s-x-" + COMP[b], 5);
     if (Math.abs(bb - a) > 52) s += t(a + (bb > a ? 9 : -9), y - 4, b, { c: "tm tb", s: 10.5, a: "middle" }) + t(bb + (bb > a ? -9 : 9), y - 4, COMP[b], { c: "tm tb", s: 10.5, a: "middle" }); });
-  const pts = (f) => { let d = ""; for (let y = y0; y <= y1 + .1; y += 2) d += (d ? " L" : "M") + r1(f(y)) + " " + y; return d; };
-  s += camino(pts(xb), "s-u tenue redondo", 4) + camino(pts(xa), "s-u redondo", 4.5);
+  /* eje vertical (y hacia abajo): delante cuando cos < 0 → dextrógira, las hebras de delante suben hacia la derecha */
+  const fa = (y) => Math.cos(2 * Math.PI * (y - y0) / P) < 0, fb = (y) => Math.cos(2 * Math.PI * (y - y0) / P + fase) < 0;
+  s += dibujaTramos(tramos((y) => [xb(y), y], y0, y1, fb), tramos((y) => [xa(y), y], y0, y1, fa), "s-u tenue redondo", 4, "s-u redondo", 4.5);
   s += extremo(xa(y0), y0 - 8, "5'") + extremo(xb(y0) , y0 - 8, "3'") + extremo(xa(y1), y1 + 18, "3'") + extremo(xb(y1), y1 + 18, "5'");
   /* una vuelta */
   s += linea(232, y0 + 8, 232, y0 + 8 + P, "s-k2", 1.2) + linea(227, y0 + 8, 237, y0 + 8, "s-k2", 1.2) + linea(227, y0 + 8 + P, 237, y0 + 8 + P, "s-k2", 1.2);
   s += t(242, y0 + 8 + P / 2 - 4, "1 vuelta", { s: 12, c: "tx" }) + t(242, y0 + 8 + P / 2 + 12, "10 nucleótidos", { s: 12, c: "tx2" });
   /* surcos */
-  s += t(28, 128, "surco", { s: 11.5, c: "tx2" }) + t(28, 142, "mayor", { s: 11.5, c: "tx tb" }) + t(28, 214, "surco", { s: 11.5, c: "tx2" }) + t(28, 228, "menor", { s: 11.5, c: "tx tb" });
-  s += llamada(1, 112, 334, cx - 1, y1 + 4) + llamada(2, 222, 260, xa(258) + 3, 258) + llamada(3, 252, 212, 168, 206) + llamada(4, 72, 112, 118, 120) + llamada(5, 72, 246, 116, 236) + llamada(6, 302, 56, 236, 70) + llamada(7, 300, 300, xb(y1) + 6, y1 + 12);
+  /* por la izquierda: hebra b en y≈80, a en 133, b en 228, a en 281 → huecos de 53 (menor), 95 (mayor), 53 (menor) */
+  s += t(28, 184, "surco", { s: 11.5, c: "tx2" }) + t(28, 198, "mayor", { s: 11.5, c: "tx tb" }) + t(28, 244, "surco", { s: 11.5, c: "tx2" }) + t(28, 258, "menor", { s: 11.5, c: "tx tb" });
+  s += llamada(1, 112, 334, cx - 1, y1 + 4) + llamada(2, 222, 260, xa(258) + 3, 258) + llamada(3, 252, 212, 168, 206) + llamada(4, 72, 160, 118, 180) + llamada(5, 72, 276, 112, 256) + llamada(6, 302, 56, 236, 70) + llamada(7, 300, 300, xb(y1) + 6, y1 + 12);
   return svg(W, 346, "La doble hélice del ADN", "Esquema de la doble hélice dextrógira alrededor de un eje central. El esqueleto azúcar-fosfato de las dos cadenas va por fuera y los pares de bases (A con T, G con C) por dentro. Entre las dos cadenas quedan el surco mayor y el surco menor. Una vuelta completa son 10 nucleótidos. Las cadenas son antiparalelas: una va de 5' a 3' y la otra de 3' a 5'.", s);
 });
 
@@ -317,7 +339,7 @@ lam({ id: "procariota", c: 18, titulo: "ADN de procariotas: cromosoma y plásmid
 });
 
 lam({ id: "arn-estructuras", c: 20, titulo: "Las tres estructuras del ARN", diapos: "Diapositivas 40 a 43", tipo: "Esquema", sustituye: ["img/d043.jpg"],
-  leyenda: ["Estructura primaria: cadena simple leída de 5' a 3' (ARNm)", "Estructura secundaria: la cadena se pliega y aparea bases (ARNt)", "Pareja G-U: las bases no siempre son complementarias", "Extremos 5' y 3' libres", "Estructura terciaria: plegamiento de la secundaria (ARNr)"] }, () => {
+  leyenda: ["Estructura primaria: cadena simple leída de 5' a 3'", "Estructura secundaria: la cadena se pliega y aparea bases (ARNt)", "Pareja G-U: las bases no siempre son complementarias", "Extremos 5' y 3' libres", "Estructura terciaria: plegamiento de la secundaria"] }, () => {
   let s = "";
   /* primaria */
   s += t(16, 20, "Primaria", { s: 12.5, c: "tx tu tb" }) + extremo(16, 48, "5'", "start") + secuencia(36, 33, "AUGGCUACG", { w: 22, h: 22, gap: 2 }) + extremo(256, 48, "3'", "start");
@@ -325,13 +347,13 @@ lam({ id: "arn-estructuras", c: 20, titulo: "Las tres estructuras del ARN", diap
   s += t(16, 92, "Secundaria", { s: 12.5, c: "tx tu tb" });
   const pares2 = [["G", "C"], ["A", "U"], ["G", "U"], ["C", "G"]];
   pares2.forEach(([a, b], i) => { const x = 40 + i * 30; s += casilla(x, 104, a, { w: 22, h: 22 }) + casilla(x, 146, b, { w: 22, h: 22 }) + linea(x + 11, 127, x + 11, 145, "s-k", 1.5, ' stroke-dasharray="3 2"'); });
-  s += camino("M172 115 C 206 112, 210 156, 172 158", "s-c", 3, ' stroke-dasharray="5 3"') + extremo(26, 120, "5'", "end") + extremo(26, 162, "3'", "end");
+  s += camino("M152 115 C 200 110, 204 160, 152 157", "s-c", 3, ' stroke-dasharray="5 3"') + extremo(26, 120, "5'", "end") + extremo(26, 162, "3'", "end");
   s += t(110, 190, "G-U", { a: "middle", s: 11.5, c: "tx tb" });
   /* terciaria: masa plegada */
   s += t(236, 92, "Terciaria", { s: 12.5, c: "tx tu tb" });
   let d = ""; for (let i = 0; i <= 160; i++) { const a = i / 160 * Math.PI * 6, r = 10 + i * .22; d += (i ? " L" : "M") + r1(276 + r * Math.cos(a) + 6 * Math.sin(i / 7)) + " " + r1(146 + r * .8 * Math.sin(a)); }
   s += camino(d, "s-c redondo", 2.2, ' stroke-dasharray="5 3"');
-  s += llamada(1, 300, 74, 262, 50) + llamada(2, 222, 136, 196, 136) + llamada(3, 76, 192, 98, 186) + llamada(4, 12, 137, 20, 126) + llamada(5, 320, 92, 300, 126);
+  s += llamada(1, 300, 74, 262, 50) + llamada(2, 222, 136, 190, 136) + llamada(3, 76, 192, 98, 186) + llamada(4, 12, 137, 20, 126) + llamada(5, 320, 92, 300, 126);
   return svg(W, 204, "Las tres estructuras del ARN", "Primaria: una cadena simple de nucleótidos, de 5' a 3'. Secundaria: la cadena se pliega y aparea bases en algunas zonas (A-U, G-C y también G-U), con los extremos 5' y 3' libres. Terciaria: un plegamiento de la estructura secundaria.", s);
 });
 
@@ -341,13 +363,13 @@ lam({ id: "arnt", c: 22, titulo: "El ARN transferente", diapos: "Diapositivas 45
   const cx = 150;
   /* tallo aceptor: dos hebras con pares, extremo 3' con CCA más largo */
   for (let i = 0; i < 5; i++) { const y = 70 + i * 12; s += linea(cx - 9, y, cx + 9, y, "s-k2", 1.4); }
-  s += linea(cx - 9, 64, cx - 9, 130, "s-c", 3.4) + linea(cx + 9, 40, cx + 9, 130, "s-c", 3.4);
-  s += t(cx + 18, 36, "CCA-3'", { s: 11.5, c: "tm tb" }) + extremo(cx - 9, 58, "5'") + extremo(cx + 24, 15, "3'", "start");
+  s += linea(cx - 9, 40, cx - 9, 130, "s-c", 3.4) + linea(cx + 9, 64, cx + 9, 130, "s-c", 3.4);   /* 5' a la derecha, CCA-3' a la izquierda: así el anticodón queda 3'…5' de izquierda a derecha */
+  s += t(cx - 18, 36, "CCA-3'", { s: 11.5, c: "tm tb", a: "end" }) + extremo(cx + 9, 58, "5'") + extremo(cx - 24, 15, "3'", "end");
   /* aminoácido */
-  s += linea(cx + 9, 14, cx + 9, 6, "s-k", 1.4) + circ(cx - 28, 14, 12, "f-x-G s-k") + t(cx - 28, 18, "AA", { a: "middle", s: 10.5, c: "tx tb" }) + linea(cx - 16, 14, cx + 5, 10, "s-k", 1.4);
-  /* brazos D y T (bucles) */
-  s += camino(`M${cx - 9} 130 C ${cx - 40} 128, ${cx - 52} 124, ${cx - 70} 124`, "s-c", 3.4) + circ(cx - 88, 126, 18, "sin s-c", ' stroke-width="3.4"') + t(cx - 88, 162, "brazo D", { a: "middle", s: 11, c: "tx2" });
-  s += camino(`M${cx + 9} 130 C ${cx + 40} 128, ${cx + 52} 124, ${cx + 70} 124`, "s-c", 3.4) + circ(cx + 88, 126, 18, "sin s-c", ' stroke-width="3.4"') + t(cx + 88, 162, "brazo T", { a: "middle", s: 11, c: "tx2" });
+  s += linea(cx - 9, 14, cx - 9, 6, "s-k", 1.4) + circ(cx + 28, 14, 12, "f-x-G s-k") + t(cx + 28, 18, "AA", { a: "middle", s: 10.5, c: "tx tb" }) + linea(cx + 16, 14, cx - 5, 10, "s-k", 1.4);
+  /* brazos D (junto al 5', a la derecha) y T (bucles) */
+  s += camino(`M${cx - 9} 130 C ${cx - 40} 128, ${cx - 52} 124, ${cx - 70} 124`, "s-c", 3.4) + circ(cx - 88, 126, 18, "sin s-c", ' stroke-width="3.4"') + t(cx - 88, 162, "brazo T", { a: "middle", s: 11, c: "tx2" });
+  s += camino(`M${cx + 9} 130 C ${cx + 40} 128, ${cx + 52} 124, ${cx + 70} 124`, "s-c", 3.4) + circ(cx + 88, 126, 18, "sin s-c", ' stroke-width="3.4"') + t(cx + 88, 162, "brazo D", { a: "middle", s: 11, c: "tx2" });
   /* brazo anticodón */
   for (let i = 0; i < 4; i++) { const y = 146 + i * 11; s += linea(cx - 9, y, cx + 9, y, "s-k2", 1.4); }
   s += linea(cx - 9, 136, cx - 9, 186, "s-c", 3.4) + linea(cx + 9, 136, cx + 9, 186, "s-c", 3.4);
@@ -358,7 +380,7 @@ lam({ id: "arnt", c: 22, titulo: "El ARN transferente", diapos: "Diapositivas 45
   /* ARNm */
   s += linea(40, 268, 260, 268, "s-c", 3.4, ' stroke-dasharray="5 3"') + extremo(30, 272, "5'", "end") + extremo(270, 272, "3'", "start");
   s += secuencia(cx - 25, 257, "GAG", { w: 16, h: 20 }) + t(cx, 300, "codón", { a: "middle", s: 11.5, c: "tx" }) + t(60, 300, "ARNm", { a: "middle", s: 11.5, c: "tx tb" });
-  s += llamada(1, 24, 28, cx - 40, 16) + llamada(2, 304, 60, cx + 14, 60) + llamada(3, 300, 196, cx + 100, 140) + llamada(4, 64, 220, cx - 28, 236) + llamada(5, 236, 300, cx + 24, 276);
+  s += llamada(1, 304, 28, cx + 40, 16) + llamada(2, 24, 60, cx - 14, 60) + llamada(3, 300, 196, cx + 100, 140) + llamada(4, 64, 220, cx - 28, 236) + llamada(5, 236, 300, cx + 24, 276);
   return svg(W, 310, "El ARN transferente", "Esquema del ARNt en hoja de trébol: arriba el brazo aceptor, con el extremo 3' terminado en CCA, donde se une el aminoácido; a los lados los brazos D y T; abajo el brazo anticodón. Su anticodón, 3' C U C 5', reconoce en el ARNm el codón 5' G A G 3', que indica el aminoácido que hay que añadir.", s);
 });
 
@@ -532,7 +554,7 @@ lam({ id: "promotor", c: 37, titulo: "Iniciación: la ARN polimerasa y el promot
   s += camino("M118 30 v-6 H322 v6", "s-k2", 1.2) + t(220, 18, "Gen (región transcrita)", { a: "middle", s: 11.5, c: "tx" });
   /* 2 · la polimerasa sobre el promotor */
   s += flecha(170, 92, 170, 108, "k2", 1.4);
-  s += arnPol(84, 138, 52, 24) + duplex(130, false) + rect(40, 124, 70, 28, "f-x-G", 3, ' fill-opacity=".45"') + t(84, 160 + 4, "ARN pol.", { a: "middle", s: 11.5, c: "tx tb" });
+  s += arnPol(84, 138, 52, 24) + duplex(130, false) + rect(40, 124, 70, 28, "f-x-G", 3, ' fill-opacity=".45"') + t(84, 178, "ARN pol.", { a: "middle", s: 11.5, c: "tx tb" });
   /* 3 · se abren las hebras y empieza el ARN */
   s += flecha(170, 176, 170, 192, "k2", 1.4);
   s += arnPol(190, 234, 62, 32) + duplex(226, true) + camino("M168 248 C 150 262, 138 272, 122 282", "s-c", 3.5, ' stroke-dasharray="5 3"') + t(116, 296, "ARN 5'", { a: "middle", s: 11.5, c: "tx tb" });
@@ -571,7 +593,7 @@ lam({ id: "procariotas-acopladas", c: 39, titulo: "Terminación y transcripción
   s += gen(96, 30, 3) + gen(196, 38, 4) + gen(268, 18, 2);
   s += rect(300, 28, 6, 22, "f-k2", 1) + t(303, 68, "terminador", { a: "middle", s: 11, c: "tx" });
   s += t(60, 176, "Ribosomas", { a: "middle", s: 11.5, c: "tx" }) + t(196, 176, "ARNm", { a: "middle", s: 11.5, c: "tx" });
-  s += llamada(1, 24, 22, 30, 38) + llamada(2, 150, 18, 192, 34) + llamada(3, 232, 150, 174, 134) + llamada(4, 112, 172, 128, 132) + llamada(5, 318, 96, 304, 54);
+  s += llamada(1, 24, 22, 30, 38) + llamada(2, 150, 18, 192, 34) + llamada(3, 232, 150, 151.2, 82.6) + llamada(4, 112, 172, 75, 144) + llamada(5, 318, 96, 304, 54);
   return svg(W, 190, "Transcripción y traducción acopladas en procariotas", "En procariotas el ADN está en el citoplasma: mientras la ARN polimerasa transcribe cada gen, los ribosomas se unen al ARNm que va saliendo y lo traducen a la vez (polirribosoma). Al llegar al terminador se separan el ARN, el ADN y la ARN polimerasa.", s);
 });
 
@@ -687,7 +709,7 @@ lam({ id: "codigo-genetico", c: 45, titulo: "El código genético: los 64 codone
     });
   });
   s += t(170, 374, "4³ = 64 codones · 61 codifican aminoácidos · 3 son STOP", { a: "middle", s: 11.5, c: "tx" });
-  s += llamada(1, 15, 22, 15, 46) + llamada(2, 326, 31, 309, 31) + llamada(3, 326, 66, 308, 64) + llamada(4, 326, 266, 98, 260) + llamada(5, 326, 100, 308, 94) + llamada(6, 326, 146, 308, 150);
+  s += llamada(1, 15, 22, 15, 46) + llamada(2, 326, 31, 309, 31) + llamada(3, 326, 66, 308, 64) + llamada(4, 326, 273.5, 66, 273.5) + llamada(5, 326, 100, 308, 94) + llamada(6, 326, 146, 308, 150);
   return svg(W, 384, "El código genético", "Tabla de los 64 codones del ARNm: la primera base marca la fila, la segunda la columna y la tercera la línea dentro de cada casilla, con el aminoácido que codifica. AUG codifica metionina y es el codón de inicio; UAA, UAG y UGA son codones de terminación. 61 codones codifican los 20 aminoácidos, así que casi todos tienen varios codones sinónimos.", s);
 });
 
@@ -716,11 +738,11 @@ lam({ id: "codigo-caracteristicas", c: 46, titulo: "Las características del có
 });
 
 /* ribosoma con sus tres sitios E, P y A sobre el ARNm; los codones quedan bajo los sitios */
-function riboSitios(cx, y, cods) {
+function riboSitios(cx, y, cods, o = {}) {
   /* sitios E, P y A centrados en cx − 52, cx y cx + 52; cods[k] queda centrado en cx + (k − 2)·52 (cods[2] bajo el sitio P) */
   let s = camino("M" + (cx - 100) + " " + (y - 8) + " q -4 -92 46 -104 q 54 -14 108 0 q 50 12 46 104 z", "f-k3 s-k", 1.5, ' fill-opacity=".28"');
   s += camino("M" + (cx - 96) + " " + (y + 22) + " q 2 40 52 42 q 44 6 92 -2 q 48 -8 48 -40 z", "f-k3 s-k", 1.5, ' fill-opacity=".45"');
-  ["E", "P", "A"].forEach((L, i) => { const x = cx + (i - 1) * 52; s += rect(x - 24, y - 86, 48, 76, "f-h s-k2", 6, ' stroke-width="1" fill-opacity=".55"') + t(x, y - 92, L, { a: "middle", s: 13, c: "tx tb" }); });
+  ["E", "P", "A"].forEach((L, i) => { const x = cx + (i - 1) * 52; s += rect(x - 24, y - 86, 48, 76, "f-h s-k2", 6, ' stroke-width="1" fill-opacity=".55"') + (o.esquina ? t(x - 17, y - 74, L, { a: "middle", s: 13, c: "tx tb" }) : t(x, y - 92, L, { a: "middle", s: 13, c: "tx tb" })); });
   s += linea(cx - 150, y + 10, cx + 150, y + 10, "s-c", 3, ' stroke-dasharray="5 3"') + extremo(cx - 150, y + 38, "5'", "start") + extremo(cx + 150, y + 38, "3'", "end");
   cods.forEach((c, k) => { if (c) s += secuencia(cx + (k - 2) * 52 - 23, y, c, { w: 15, h: 20, gap: .5, s: 11 }); });
   return s;
@@ -728,14 +750,14 @@ function riboSitios(cx, y, cods) {
 lam({ id: "ribosoma-sitios", c: 48, titulo: "El ribosoma: sitios E, P y A", diapos: "Diapositiva 96", tipo: "Esquema", sustituye: ["img/d096.jpg"],
   leyenda: ["Subunidad mayor: 3 sitios de unión al ARNt", "Sitio E (exit): sale el ARNt que ya cedió su cadena", "Sitio P (peptidil): el ARNt con la cadena proteica en crecimiento", "Sitio A (aminoacil): el ARNt con el siguiente aminoácido", "Subunidad menor: 1 sitio de unión al ARNm", "ARNm, leído de 5' a 3'"] }, () => {
   let s = riboSitios(170, 168, [null, "GCA", "AUG", "AAG", "UUU", null]);
-  s += llamada(1, 30, 70, 72, 84) + llamada(2, 64, 18, 92, 70) + llamada(3, 170, 18, 144, 70) + llamada(4, 276, 18, 196, 70) + llamada(5, 300, 224, 268, 212) + llamada(6, 44, 232, 44, 182);
+  s += llamada(1, 30, 70, 72, 84) + llamada(2, 64, 18, 118, 104) + llamada(3, 144, 18, 170, 104) + llamada(4, 276, 18, 222, 104) + llamada(5, 300, 224, 268, 212) + llamada(6, 44, 232, 44, 182);
   return svg(W, 246, "El ribosoma y sus sitios", "Ribosoma sobre el ARNm. La subunidad mayor tiene tres sitios de unión al ARNt, de izquierda a derecha E (salida), P (peptidil) y A (aminoacil); la subunidad menor tiene el sitio de unión al ARNm, que se lee de 5' a 3'.", s);
 });
 
 lam({ id: "traduccion-elongacion", c: 50, titulo: "Elongación de la traducción", diapos: "Diapositivas 101 y 102", tipo: "Esquema", sustituye: ["img/d101.jpg"],
-  leyenda: ["ARNt iniciador con Met en el sitio P (anticodón UAC frente a AUG)", "Aminoacil-ARNt en el sitio A, con anticodón complementario al segundo codón", "Peptidil transferasa: forma el enlace peptídico entre Met y el segundo aminoácido", "El ribosoma avanza un codón, de 5' a 3'", "Codón de inicio AUG"] }, () => {
+  leyenda: ["ARNt iniciador con Met en el sitio P (anticodón 3'-UAC-5' frente a AUG)", "Aminoacil-ARNt en el sitio A, con anticodón complementario al segundo codón", "Peptidil transferasa: forma el enlace peptídico entre Met y el segundo aminoácido", "El ribosoma avanza un codón, de 5' a 3'", "Codón de inicio AUG"] }, () => {
   const cx = 170, y = 196;
-  let s = riboSitios(cx, y, [null, "GCA", "AUG", "AAG", "UUU", null]);
+  let s = riboSitios(cx, y, [null, "GCA", "AUG", "AAG", "UUU", null], { esquina: true });
   s += arnt(cx, y - 10, "UAC", "Met") + arnt(cx + 52, y - 10, "UUC", "Lys");
   s += linea(cx + 12, y - 96, cx + 40, y - 96, "s-k", 2, ' stroke-dasharray="3 2"') + t(cx + 26, y - 122, "enlace peptídico", { a: "middle", s: 11.6, c: "tx tb" });
   s += flecha(cx + 70, 248, cx + 130, 248, "u", 2) + t(cx + 100, 238, "avanza", { a: "middle", s: 11, c: "tx tu" });
@@ -746,12 +768,12 @@ lam({ id: "traduccion-elongacion", c: 50, titulo: "Elongación de la traducción
 lam({ id: "traduccion-terminacion", c: 51, titulo: "Terminación de la traducción", diapos: "Diapositivas 103 y 104", tipo: "Esquema", sustituye: ["img/d104.jpg"],
   leyenda: ["Codón STOP (UAA) en el sitio A: no hay ARNt que lo reconozca", "Factor de liberación: se sitúa en el sitio A", "La peptidil transferasa corta la unión: la proteína se libera", "El complejo de traducción se disocia"] }, () => {
   const cx = 150, y = 196;
-  let s = riboSitios(cx, y, [null, "UUU", "GGC", "UAA", "G", null]);
+  let s = riboSitios(cx, y, [null, "UUU", "GGC", "UAA", "G", null], { esquina: true });
   s += arnt(cx, y - 10, "CCG", "Gly");
   /* factor de liberación: bloque sin anticodón */
   s += rect(cx + 30, y - 70, 44, 62, "f-k2 s-k", 6, ' stroke-width="1.2"') + rect(cx + 36, y - 62, 32, 18, "f-h", 3) + t(cx + 52, y - 49, "FL", { a: "middle", s: 11, c: "tx tb" });
   /* cadena que se suelta */
-  ["Met", "Lys", "Phe"].forEach((a, k) => { const x = cx - 36 - k * 30, yy = y - 116 - k * 8; s += circ(x, yy, 15, "f-x-G s-k") + circ(x, yy, 11, "f-h") + t(x, yy + 4, a, { a: "middle", s: 11, c: "tx tb" }); });
+  ["Phe", "Lys", "Met"].forEach((a, k) => { const x = cx - 36 - k * 30, yy = y - 116 - k * 8; s += circ(x, yy, 15, "f-x-G s-k") + circ(x, yy, 11, "f-h") + t(x, yy + 4, a, { a: "middle", s: 11, c: "tx tb" }); });
   s += linea(cx - 12, y - 98, cx - 24, y - 112, "s-k", 1.6, ' stroke-dasharray="3 2"');
   /* subunidades separadas */
   s += flecha(292, 120, 292, 150, "k2", 1.4) + elipse(300, 60, 26, 18, "f-k3 s-k", ' stroke-width="1.2" fill-opacity=".3"') + elipse(300, 96, 22, 11, "f-k3 s-k", ' stroke-width="1.2" fill-opacity=".45"');
@@ -760,7 +782,7 @@ lam({ id: "traduccion-terminacion", c: 51, titulo: "Terminación de la traducci�
 });
 
 lam({ id: "marco-lectura", c: 54, titulo: "Inserción y deleción: el marco de lectura", diapos: "Diapositiva 108", tipo: "Esquema", sustituye: ["img/d108.jpg"],
-  leyenda: ["Secuencia silvestre, sin mutación", "Inserción de un nucleótido: cambia el marco de lectura", "Deleción de un nucleótido: cambia el marco de lectura", "Con 3 nucleótidos o un múltiplo de 3 no cambia el marco: se añade o se pierde un aminoácido"] }, () => {
+  leyenda: ["Secuencia silvestre, sin mutación", "Inserción de un nucleótido: cambia el marco de lectura", "Deleción de un nucleótido: cambia el marco de lectura", "Con 3 nucleótidos o un múltiplo de 3 no cambia el marco: se añaden o se pierden aminoácidos"] }, () => {
   let s = "";
   s += t(40, 18, "Silvestre", { s: 12, c: "tx tb" }) + filaCodones(40, 26, ["AUG", "AAG", "UUU", "GGC", "UAA"], ["Met", "Lys", "Phe", "Gly", "STOP"]);
   s += t(40, 110, "Inserción de una U", { s: 12, c: "tx tb" }) + filaCodones(40, 118, ["AUG", "UAA", "GUU", "UGG", "CUA", "A"], ["Met", "STOP"], { marca: [3], aaMarca: [1] });

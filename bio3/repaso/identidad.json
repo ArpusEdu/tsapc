@@ -276,11 +276,11 @@
           "img/d043.jpg"
         ],
         "leyenda": [
-          "Estructura primaria: cadena simple leída de 5' a 3' (ARNm)",
+          "Estructura primaria: cadena simple leída de 5' a 3'",
           "Estructura secundaria: la cadena se pliega y aparea bases (ARNt)",
           "Pareja G-U: las bases no siempre son complementarias",
           "Extremos 5' y 3' libres",
-          "Estructura terciaria: plegamiento de la secundaria (ARNr)"
+          "Estructura terciaria: plegamiento de la secundaria"
         ]
       }
     ],
@@ -657,7 +657,7 @@
           "img/d101.jpg"
         ],
         "leyenda": [
-          "ARNt iniciador con Met en el sitio P (anticodón UAC frente a AUG)",
+          "ARNt iniciador con Met en el sitio P (anticodón 3'-UAC-5' frente a AUG)",
           "Aminoacil-ARNt en el sitio A, con anticodón complementario al segundo codón",
           "Peptidil transferasa: forma el enlace peptídico entre Met y el segundo aminoácido",
           "El ribosoma avanza un codón, de 5' a 3'",
@@ -695,7 +695,7 @@
           "Secuencia silvestre, sin mutación",
           "Inserción de un nucleótido: cambia el marco de lectura",
           "Deleción de un nucleótido: cambia el marco de lectura",
-          "Con 3 nucleótidos o un múltiplo de 3 no cambia el marco: se añade o se pierde un aminoácido"
+          "Con 3 nucleótidos o un múltiplo de 3 no cambia el marco: se añaden o se pierden aminoácidos"
         ]
       }
     ],
