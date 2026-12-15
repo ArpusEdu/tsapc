@@ -150,6 +150,99 @@
           "Se consideran familiares, siempre que convivan con el titular de la empresa: cónyuge, descendientes, ascendientes y demás familiares por consanguinidad o afinidad, hasta el segundo grado, inclusive."
         ]
       }
+    ],
+    "c4": [
+      {
+        "id": "fuentes",
+        "titulo": "Fuentes del derecho del trabajo",
+        "diapos": "Diapositiva 5",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d005-1.jpg",
+          "img/d005-2.jpg"
+        ],
+        "leyenda": [
+          "Intervención normativa del Estado y de organizaciones internacionales.",
+          "Normativa internacional: tratados internacionales (TI) + OIT + derecho de la Unión Europea (UE).",
+          "Normativa nacional: Constitución española, leyes orgánicas, leyes ordinarias y reglamentos.",
+          "Autonomía colectiva: convenio colectivo y costumbre laboral.",
+          "Autonomía individual: contrato de trabajo.",
+          "El principio de jerarquía normativa significa que las normas de mayor rango prevalecen sobre las de rango inferior, y que, a su vez, estas últimas no pueden contradecir lo dispuesto en las normas de rango superior."
+        ]
+      }
+    ],
+    "c5": [
+      {
+        "id": "piramide",
+        "titulo": "El orden jerárquico de las normas laborales",
+        "diapos": "Diapositiva 6",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d006-1.jpg",
+          "img/d006-2.jpg",
+          "img/d006-3.jpg"
+        ],
+        "leyenda": [
+          "Normas de la Unión Europea. Entre las normas de la Unión Europea destacan las siguientes: Reglamentos. Normas directamente aplicables y obligatorias en todos los Estados miembros, una vez publicadas en el Diario Oficial de la Unión Europea (DOUE). Directivas. Normas que marcan unos objetivos a los países destinatarios. Es necesario trasponerlas al derecho nacional. Decisiones. Normas obligatorias, pero de alcance particular porque solo van destinadas a uno o varios Estados, o a una o varias empresas, o personas. Entre los derechos más importantes reconocidos a las personas trabajadoras en la Unión Europea están: la libre circulación (supone el derecho a residir y circular con libertad en todo el territorio de la UE sin autorización) y la equiparación de los derechos laborales y sindicales con los de las personas trabajadoras del país de acogida.",
+          "Constitución. La Constitución es nuestra norma suprema y contiene los derechos fundamentales y la organización del Estado. Fue aprobada en el año 1978. Establece los siguientes derechos laborales: derechos fundamentales (el derecho a la no discriminación, el derecho de huelga y el derecho a la libertad sindical) y derechos de la ciudadanía (el derecho al trabajo, al salario suficiente y a la libre elección de profesión u oficio).",
+          "Normas de la OIT. La Organización Internacional del Trabajo es un organismo de la ONU cuya finalidad consiste en promover acciones internacionales que mejoren las condiciones de trabajo y el nivel de vida de las personas trabajadoras. Un ejemplo de las normas de la OIT es el Convenio 171 sobre el trabajo nocturno.",
+          "Normas con rango de ley. Leyes provenientes de las Cortes Generales (Congreso y Senado): leyes orgánicas (regulan los derechos fundamentales y se aprueban por mayoría absoluta) y leyes ordinarias (regulan el resto de las materias y se aprueban por mayoría simple). Normas con rango de ley procedentes del Gobierno: real decreto ley (es aprobado en caso de extraordinaria y urgente necesidad) y real decreto legislativo (refunde en un solo texto varias normas legales vigentes por mandato de las Cortes Generales). Las leyes más importantes en el derecho laboral son: el Texto refundido de la Ley del Estatuto de los Trabajadores, que regula la relación laboral individual y las relaciones colectivas; la Ley de Prevención de Riesgos Laborales, que establece los derechos y las obligaciones en materia de prevención de riesgos laborales; el Texto refundido de la Ley General de la Seguridad Social, que regula las obligaciones y la acción protectora de la Seguridad Social, y la Ley Orgánica de Libertad Sindical, que regula el derecho fundamental de libre sindicación.",
+          "Reglamentos. Son normas que desarrollan las leyes y provienen del Gobierno o de los ministerios. Un ejemplo de reglamento es el real decreto que cada año establece el salario mínimo interprofesional (SMI).",
+          "Convenios colectivos. El convenio colectivo es un acuerdo escrito negociado entre los representantes de las personas trabajadoras y de las empresas. Cada empresa aplica un convenio colectivo a las relaciones laborales que establece con su plantilla. Por ejemplo, el de Servicios e Instalaciones del Metal.",
+          "Contrato de trabajo. El contrato de trabajo es el acuerdo libremente celebrado entre una persona trabajadora y una empresa. En el contrato de trabajo se establecen las condiciones particulares de cada relación laboral: grupo profesional, jornada, horario, funciones, salario, vacaciones, etc.",
+          "Costumbres locales y profesionales. Una costumbre jurídica es una norma de conducta que se repite y que es considerada obligatoria por la comunidad donde se desarrolla, aunque no esté recogida en una norma escrita. Los usos y costumbres deben ser locales y profesionales. Solo se aplican cuando no existe una ley, un convenio o un contrato, o cuando la propia ley se refiera a ellos.",
+          "Importante: la ONU aprobó la Agenda 2030 sobre el Desarrollo Sostenible; la rueda reúne sus 17 objetivos."
+        ]
+      }
+    ],
+    "c6": [
+      {
+        "id": "principios",
+        "titulo": "Principios para la aplicación de las normas laborales",
+        "diapos": "Diapositiva 7",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d007-1.jpg"
+        ],
+        "leyenda": [
+          "Principio de norma mínima: las normas de rango superior establecen el contenido mínimo de las normas de rango inferior, las cuales no pueden empeorar las condiciones de trabajo establecidas en las de mayor rango, pero sí mejorarlas. Ejemplo: el Estatuto de los Trabajadores es una ley que establece que las vacaciones serán como mínimo de treinta días naturales. Un convenio colectivo podrá establecer más días de vacaciones, pero nunca menos de treinta.",
+          "Principio de norma más favorable: cuando existan dos o más normas aplicables a un caso, se aplicará aquella que, con independencia de su rango y apreciada en su conjunto, establezca las condiciones de trabajo más favorables para la persona trabajadora. Ejemplo: en una empresa descansan veinticinco minutos por cada cinco horas, según su convenio. Al ser adquirida por otra empresa que aplica un convenio nacional, el descanso se fija en quince minutos. En este caso se deberá aplicar el convenio que sea más favorable.",
+          "Principio de irrenunciabilidad de derechos: las personas trabajadoras no pueden renunciar a los derechos que tengan reconocidos en las disposiciones legales y en los convenios colectivos. Ejemplo: la plantilla no puede rechazar su derecho a vacaciones retribuidas, al salario mínimo pactado en convenio ni a los periodos de descanso.",
+          "Principio de condición más beneficiosa: el personal tiene derecho a conservar las mejores condiciones de trabajo (jornada, salario, etc.) otorgadas por la empresa con una voluntad clara y con continuidad en el tiempo, ya que mantienen su vigencia mientras las partes no acuerden otra cosa o mientras estas ventajas no sean compensadas en virtud de una norma posterior, legal o pactada colectivamente, más favorable. Ejemplo: disfrutar durante dos años del descanso para el bocadillo o el café sin tener que recuperar tales periodos mediante la prolongación de la jornada por voluntad de la empresa. Si posteriormente el convenio estableciese otra cosa, este tiempo de descanso computable como de trabajo se considera un derecho adquirido que no puede ser suprimido unilateralmente.",
+          "Principio in dubio pro operario: este principio significa que los tribunales, en caso de duda, interpretarán la norma laboral de la forma que resulte más beneficiosa para la persona trabajadora. Ejemplo: si una cláusula de un contrato de trabajo admite más de una interpretación, habrá que escoger aquella que perjudique menos al trabajador o trabajadora, salvo que se pruebe que la cláusula fue negociada."
+        ]
+      }
+    ],
+    "c7": [
+      {
+        "id": "derechos-obligaciones",
+        "titulo": "Derechos y obligaciones individuales de las personas trabajadoras",
+        "diapos": "Diapositiva 8",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d008-1.jpg",
+          "img/d008-2.jpg"
+        ],
+        "leyenda": [
+          "Ocupación efectiva del puesto de trabajo: la empresa está obligada a no obstaculizar las obligaciones de la persona trabajadora, a darle funciones propias de su grupo profesional y los medios para desarrollar su actividad.",
+          "Libre elección de profesión u oficio: las personas pueden desarrollar el trabajo que consideren, siempre dentro de sus posibilidades y los requisitos legales que existen para poder ejercerlos.",
+          "Promoción y formación profesional en el trabajo: es el derecho al ascenso y a la adaptación de la jornada con el fin de asistir a cursos y obtener permisos para la realización de exámenes.",
+          "Integridad física y adecuada política de protección y seguridad: la empresa velará por la salud e integridad de las personas trabajadoras adoptando las oportunas medidas de seguridad y salud en el trabajo.",
+          "Derecho a la desconexión digital: las personas tienen derecho a la desconexión digital cuando termina su jornada laboral.",
+          "Respeto a la intimidad y protección frente a las ofensas verbales, físicas o sexuales: no se permiten intromisiones de la empresa en la vida privada de los empleados y empleadas. Este derecho se extiende al uso de los dispositivos digitales puestos a su disposición por el empleador y comprende también la protección frente a ofensas verbales y sexuales por parte de la empresa.",
+          "Percepción puntual del salario: el salario pactado se percibirá con la periodicidad acordada, nunca superior a un mes.",
+          "Ejercicio individual de las acciones derivadas del contrato de trabajo: el personal podrá reclamar judicialmente el respeto a los derechos derivados de su contrato de trabajo.",
+          "Igualdad y no discriminación: las personas trabajadoras no pueden ser discriminadas por razón de edad, sexo, estado civil, raza, condición social, ideas religiosas y políticas o afiliación a un sindicato.",
+          "Derecho de resistencia: sus principales manifestaciones se encuentran en las órdenes ilegales de la empresa y aquellas que ponen en peligro la vida y la integridad física de la persona.",
+          "Otros que se deriven del contrato de trabajo: toda persona tiene derecho al descanso diario, semanal y anual, a la jornada de trabajo y retribución pactada, etc.",
+          "Obligación: cumplir las obligaciones del puesto de trabajo. El personal deberá desempeñar las tareas del puesto para el que ha sido contratado con la diligencia exigida a cualquier profesional.",
+          "Obligación: observar las medidas de prevención de riesgos laborales. Cada persona trabajadora debe velar por su seguridad y salud en el trabajo mediante el cumplimiento de las medidas de prevención y protección.",
+          "Obligación: cumplir las órdenes e instrucciones de la empresa. Se deben acatar las órdenes de la empresa, ya que se trata de un trabajo subordinado, salvo en los casos en que se reconozca el derecho a la resistencia.",
+          "Obligación: contribuir a la mejora de la productividad en la empresa. El personal está obligado a colaborar con la empresa, para que su trabajo sea lo más productivo posible.",
+          "Obligación: no competir con la actividad de la empresa. Se prohíbe la competencia desleal con la empresa, la aceptación de sobornos y la divulgación de secretos.",
+          "Obligación: las que se deriven del contrato. Se deben cumplir los pactos establecidos (permanencia, confidencialidad, etc.)."
+        ]
+      }
     ]
   }
 }
