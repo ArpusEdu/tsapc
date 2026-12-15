@@ -94,7 +94,7 @@ lam({ id: "contrato", c: 6, titulo: "Lee el contrato antes de firmar", diapos: "
     "La firma: el contrato es el acuerdo entre la persona trabajadora y la empresa."] }, () => {
   let s;
   const C = [["Partes y puesto", "Clínica Arga · Técnica superior en Higiene Bucodental"], ["Inicio y duración", "15 de enero de 2027 · Por tiempo indefinido"], ["Jornada y horario", "20 h semanales · Lunes a viernes, de 9:00 a 13:00"], ["Salario y convenio", "850 € brutos al mes"], ["Periodo de prueba", "Un mes. Antes tuviste un contrato aquí para las mismas funciones."]];
-  let y = 70, cuerpo = "";
+  let y = 76, cuerpo = "";
   C.forEach(([l, v], i) => {
     cuerpo += t(36, y, l.toUpperCase(), { s: 11.6, c: "tm tu" });
     const p = parrafo(36, y + 17, v, 250, { s: 12.5, c: "tx tb" });
@@ -105,7 +105,7 @@ lam({ id: "contrato", c: 6, titulo: "Lee el contrato antes de firmar", diapos: "
   cuerpo += firma(46, y + 14) + firma(176, y + 16, 64) + linea(36, y + 22, 140, y + 22, "s-k2", 1) + linea(166, y + 22, 286, y + 22, "s-k2", 1);
   cuerpo += t(36, y + 38, "La empresa", { s: 11.6, c: "tx2" }) + t(166, y + 38, "La persona trabajadora", { s: 11.6, c: "tx2" }) + llamada(6, 318, y + 16);
   y += 50;
-  s = camino(`M24 8 h248 l22 22 V${y} H24 z`, "f-h s-u", 1.6) + camino("M272 8 v22 h22", "sin s-u", 1.2) + t(36, 30, "Contrato de trabajo", { s: 14, c: "tx tu tb" }) + t(36, 44, "Extracto · ejemplo didáctico", { s: 11.6, c: "tx2" }) + cuerpo;
+  s = camino(`M24 8 h248 l22 22 V${y} H24 z`, "f-h s-u", 1.6) + camino("M272 8 v22 h22", "sin s-u", 1.2) + t(36, 30, "Contrato de trabajo", { s: 14, c: "tx tu tb" }) + t(36, 50, "Extracto · ejemplo didáctico", { s: 11.6, c: "tx2" }) + cuerpo;
   return svg(W, y + 8, "Extracto de un contrato", "Una hoja de contrato con cinco apartados: partes y puesto (Clínica Arga, técnica superior en Higiene Bucodental), inicio y duración (15 de enero de 2027, por tiempo indefinido), jornada y horario (20 horas semanales, de lunes a viernes de 9:00 a 13:00), salario y convenio (850 euros brutos al mes) y periodo de prueba (un mes; antes hubo un contrato allí para las mismas funciones). Al pie, las firmas de la empresa y de la persona trabajadora.", s);
 });
 

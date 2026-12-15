@@ -89,6 +89,68 @@
           "La firma: el contrato es el acuerdo entre la persona trabajadora y la empresa."
         ]
       }
+    ],
+    "c7": [
+      {
+        "id": "modalidades",
+        "titulo": "Las modalidades de un vistazo",
+        "diapos": "Diapositiva 7",
+        "tipo": "Esquema",
+        "sustituye": [],
+        "leyenda": [
+          "Indefinido ordinario: la empresa cubre una necesidad estable y continuada. El contrato no fija una fecha de fin.",
+          "Fijo-discontinuo: también es indefinido. Se utiliza, entre otros supuestos, para trabajos estacionales o intermitentes.",
+          "Duración determinada: permite cubrir una causa temporal concreta: circunstancias de la producción o sustitución.",
+          "Formativos: la finalidad es combinar trabajo y formación, o adquirir práctica profesional después de titularse."
+        ]
+      }
+    ],
+    "c9": [
+      {
+        "id": "temporales",
+        "titulo": "Los contratos temporales: causas y plazos",
+        "diapos": "Diapositiva 9",
+        "tipo": "Esquema",
+        "sustituye": [],
+        "leyenda": [
+          "Producción ocasional e imprevisible: pico imprevisto u oscilación temporal de plantilla, incluidas las vacaciones. Hasta 6 meses, ampliables por convenio sectorial hasta 1 año.",
+          "Producción ocasional y previsible: necesidad puntual, breve y delimitada. Regla general: hasta 90 días no continuados por empresa y año natural. En el sector agrario y agroalimentario, 120 días.",
+          "Sustitución: reserva de puesto, cobertura de una reducción de jornada o de una vacante durante la selección para un puesto fijo. En selección, máximo general de 3 meses o plazo inferior del convenio.",
+          "Causa y duración: el contrato debe identificar la causa concreta y su relación con la duración prevista. Si se sustituye a una persona, se identifica a quién y por qué."
+        ]
+      }
+    ],
+    "c10": [
+      {
+        "id": "formativos",
+        "titulo": "Los contratos formativos",
+        "diapos": "Diapositiva 10",
+        "tipo": "Esquema",
+        "sustituye": [],
+        "leyenda": [
+          "Formación en alternancia: combina trabajo remunerado y formación. Regla general: de 3 meses a 2 años. Sin periodo de prueba.",
+          "El trabajo efectivo ocupa como máximo el 65 % de la jornada de referencia el primer año y el 85 % el segundo.",
+          "Obtención de práctica profesional: para quien ya tiene la titulación exigida. Dentro de los 3 años posteriores a terminar los estudios (5 si tiene discapacidad).",
+          "Práctica profesional, regla general: de 6 meses a 1 año. Prueba máxima de 1 mes, salvo que el convenio fije menos.",
+          "En ambos: contrato por escrito, plan formativo individual y tutorización. En práctica profesional, el puesto permite aplicar la formación adquirida."
+        ]
+      }
+    ],
+    "c12": [
+      {
+        "id": "decision",
+        "titulo": "Cómo decidir qué contrato encaja",
+        "diapos": "Diapositiva 12",
+        "tipo": "Esquema",
+        "sustituye": [],
+        "leyenda": [
+          "¿Combina trabajo remunerado y formación, o busca práctica profesional tras titularse? Contrato formativo (formación en alternancia u obtención de práctica profesional).",
+          "¿Hay que sustituir a alguien: reserva de puesto, reducción de jornada o vacante durante la selección? Duración determinada por sustitución.",
+          "¿Hay una causa temporal de la producción: pico imprevisto u oscilación, o necesidad puntual, breve y delimitada? Duración determinada por circunstancias de la producción (ocasional e imprevisible, u ocasional y previsible).",
+          "Si la necesidad es estable y continuada: ¿es estacional o se repite de forma intermitente? Sí, fijo-discontinuo (también indefinido). No, indefinido ordinario.",
+          "¿Se trabajan menos horas que en un puesto comparable a tiempo completo? Jornada a tiempo parcial, que puede combinarse con la modalidad (por ejemplo, con un indefinido ordinario)."
+        ]
+      }
     ]
   }
 }

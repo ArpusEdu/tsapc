@@ -50,6 +50,27 @@
   ],
   "entradas": [
     {
+      "id": "cuaderno-ipe-tema11",
+      "titulo": "IPE tema 11, con cuaderno nuevo: «El documento firmado»",
+      "resumen": "El repaso de El contrato de trabajo estrena el cuaderno nuevo: identidad propia y 7 láminas dibujadas, del contrato como documento a las modalidades en una línea de tiempo.",
+      "fecha": "2026-12-15",
+      "categoria": "diseno",
+      "importancia": "relevante",
+      "estado": "publicado",
+      "detalle": "Las láminas cubren las partes del contrato, el periodo de prueba a escala, un extracto de contrato para leer antes de firmar, las modalidades de un vistazo, los contratos temporales y formativos con sus plazos, y un árbol para decidir qué contrato encaja.\n\nEl texto de la profe, los niveles, las referencias a diapositivas, el simulacro y tu progreso («Lo domino») siguen intactos.",
+      "asignaturas": [
+        "ipe"
+      ],
+      "unidades": [
+        "ipe-tema11"
+      ],
+      "enlace": {
+        "href": "ipe-tema11/repaso/",
+        "texto": "Abrir el repaso"
+      },
+      "caduca": "2026-12-29"
+    },
+    {
       "id": "cuaderno-ipe-tema10",
       "titulo": "IPE tema 10, con cuaderno nuevo: «La pirámide normativa»",
       "resumen": "El repaso de La relación laboral estrena el cuaderno nuevo: identidad propia y 22 láminas dibujadas en lugar de las imágenes de diapositiva.",
