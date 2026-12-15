@@ -55,8 +55,11 @@ export default function (lam) {
     for (const d of [0, 10, 20, 60]) s += linea(x0 + d * k, y - 2, x0 + d * k, y + 6, "s-k2", 1.2) + t(x0 + d * k, y + 20, d === 60 ? "60 días" : String(d), { s: 12, c: "tm", a: d === 60 ? "end" : "middle" });
     y += 46;
     s += parrafo(x0, y, "Prescripción, desde que se cometió", 280, { s: 12.5, c: "tx tu tb" }).s; y += 12;
-    s += rect(x0, y, 276, 22, "f-h s-a", 3, ' stroke-width="1.8"' + disc) + t(x0 + 138, y + 15.5, "6 meses · cualquier falta", { s: 12.5, c: "tx tb", a: "middle" }) + llamada(4, 22, y + 11);
-    y += 50;
+    /* escala cortada: 6 meses no cabe en la escala de días de arriba; la barra va partida para que no parezca igual a la de 60 días */
+    s += rect(x0, y, 120, 22, "f-h s-a", 3, ' stroke-width="1.8"' + disc) + rect(x0 + 146, y, 130, 22, "f-h s-a", 3, ' stroke-width="1.8"' + disc);
+    s += linea(x0 + 124, y + 26, x0 + 132, y - 4, "s-k", 1.8) + linea(x0 + 134, y + 26, x0 + 142, y - 4, "s-k", 1.8) + llamada(4, 22, y + 11);
+    s += t(x0, y + 40, "6 meses · cualquier falta · escala cortada", { s: 12.5, c: "tx tb" });
+    y += 64;
     /* comunicación: verbal o por escrito */
     s += camino(`M${x0} ${y} h44 a6 6 0 0 1 6 6 v18 a6 6 0 0 1 -6 6 h-26 l-10 8 v-8 h-8 a6 6 0 0 1 -6 -6 v-18 a6 6 0 0 1 6 -6 z`, "f-h s-u", 1.4) + t(x0 + 60, y + 19, "Leves: de palabra", { s: 12.5, c: "tx" });
     s += llamada(5, 22, y + 30);

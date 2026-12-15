@@ -46,9 +46,9 @@ lam({ id: "partes", c: 1, titulo: "Quién firma y qué se acuerda", diapos: "Dia
     "Elementos básicos: consentimiento de las partes, objeto lícito y determinado, y causa del acuerdo."] }, () => {
   let s = persona(62, 62, 1.6) + t(62, 104, "Persona", { s: 12.5, c: "tx tb", a: "middle" }) + t(62, 119, "trabajadora", { s: 12.5, c: "tx tb", a: "middle" });
   s += rect(258, 36, 42, 52, "f-l s-u", 2, ' stroke-width="1.6"') + [0, 1, 2].map((f) => rect(265, 44 + f * 14, 9, 8, "f-u") + rect(284, 44 + f * 14, 9, 8, "f-u")).join("") + t(279, 108, "Empresa", { s: 12.5, c: "tx tb", a: "middle" });
-  s += flecha(96, 44, 244, 44, "u", 2, 9) + t(170, 30, "servicios, bajo su dirección", { s: 12, c: "tx", a: "middle" });
+  s += flecha(96, 44, 244, 44, "u", 2, 9) + t(170, 16, "servicios, bajo su dirección", { s: 12, c: "tx", a: "middle" });
   s += flecha(244, 82, 96, 82, "c", 2, 9) + t(170, 100, "retribución", { s: 12, c: "tx", a: "middle" });
-  s += llamada(1, 22, 52) + llamada(2, 318, 52) + llamada(3, 136, 60) + llamada(4, 204, 66);
+  s += llamada(1, 22, 52) + llamada(2, 318, 52) + llamada(3, 136, 30) + llamada(4, 204, 66);
   let y = 134;
   const cap = tarjeta(44, y, 284, "Capacidad: desde los 18 años; con 16 o 17, emancipación o consentimiento o autorización", { caja: "f-h s-u", s: 12.5 });
   s += cap.s + llamada(5, 22, y + cap.h / 2); y += cap.h + 14;

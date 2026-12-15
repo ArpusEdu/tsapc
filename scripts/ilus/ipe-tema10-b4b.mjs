@@ -37,7 +37,7 @@ export default function (lam) {
   });
 
   /* ---------- c10 · Fig. 10.5: representación en la empresa + la asamblea ---------- */
-  lam({ id: "representacion", c: 10, titulo: "Representación de las personas trabajadoras en la empresa", diapos: "Diapositiva 11", tipo: "Esquema", sustituye: ["img/d011-2.jpg"],
+  lam({ id: "representacion", c: 10, titulo: "Representación de las personas trabajadoras en la empresa", diapos: "Diapositivas 10 y 11", tipo: "Esquema", sustituye: ["img/d011-2.jpg"],
     leyenda: ["Representación unitaria: representa a todas las personas trabajadoras de la empresa, con independencia de si están afiliadas a un sindicato o no.",
       "Delegados de personal.",
       "Comités de empresa.",
@@ -119,7 +119,7 @@ export default function (lam) {
         /* eje de días antes de la huelga */
         const ya = y + r.h + 30;
         s += linea(60, ya, 316, ya, "s-k2", 1.4);
-        for (const [x, l, c] of [[76, "10 días antes", "a"], [196, "5 días antes", "u"], [304, "Huelga", "u"]]) s += linea(x, ya - 6, x, ya + 6, "s-" + c, 2.4) + t(x, ya + 22, l, { s: 12, c: x === 306 ? "tx tb" : "tm", a: "middle" });
+        for (const [x, l, c] of [[76, "10 días antes", "a"], [196, "5 días antes", "u"], [304, "Huelga", "u"]]) s += linea(x, ya - 6, x, ya + 6, "s-" + c, 2.4) + t(x, ya + 22, l, { s: 12, c: x === 304 ? "tx tb" : "tm", a: "middle" });
         s += t(76, ya - 12, "servicios esenciales", { s: 12, c: "tx2", a: "middle" }) + t(196, ya - 12, "regla general", { s: 12, c: "tx2", a: "middle" });
         y = ya + 34;
       } else y += r.h;

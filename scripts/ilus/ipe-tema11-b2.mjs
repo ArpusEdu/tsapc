@@ -58,7 +58,8 @@ export default function (lam) {
     const x0 = 44, a = 136;
     let s = t(x0, 22, "Formación en alternancia", { s: 13.5, c: "tx tu tb" }), y = 32;
     s += t(x0, y + 12, "de 3 meses a 2 años", { s: 12, c: "tx2" }) + llamada(1, 22, y + 8); y += 20;
-    s += rect(x0 + a / 4, y, a * 2 - a / 4, 10, "f-h s-c", 3, ' stroke-width="1.4"') + linea(x0, y + 5, x0 + a / 4, y + 5, "s-k3", 1, disc); y += 24;
+    s += rect(x0 + a / 4, y, a * 2 - a / 4, 10, "f-h s-c", 3, ' stroke-width="1.4"') + linea(x0, y + 5, x0 + a / 4, y + 5, "s-k3", 1, disc);
+    s += t(x0 + a / 4, y + 26, "sin periodo de prueba", { s: 12, c: "tx tb" }); y += 40;
     s += t(x0, y + 12, "trabajo efectivo, máximo de la jornada", { s: 12, c: "tx2" }) + llamada(2, 22, y + 22); y += 20;
     for (const [i, p] of [[0, 65], [1, 85]]) {
       const x = x0 + i * a;
