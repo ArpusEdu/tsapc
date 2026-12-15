@@ -1,0 +1,155 @@
+{
+  "nota": "Ficha: docs/enfoque/direccion-artistica.md §3.5 ipe-tema10 «La pirámide normativa». La lista ilus la escribe scripts/ilus/ipe-tema10.mjs.",
+  "paleta": {
+    "tinta": [
+      "#811736",
+      "#fe9ead"
+    ],
+    "acento": [
+      "#a77f19",
+      "#8d6a06"
+    ],
+    "contra": [
+      "#6988a8",
+      "#547291"
+    ],
+    "lamina": [
+      "#feefef",
+      "#271a1a"
+    ]
+  },
+  "composicion": "expediente",
+  "separador": "ilus/separador.svg",
+  "emblema": "ilus/portada.svg",
+  "voz": {
+    "titulo": "\"opsz\" 72",
+    "peso": 650
+  },
+  "bloques": [
+    {
+      "composicion": "esquema"
+    },
+    {
+      "composicion": "esquema"
+    },
+    {
+      "composicion": "matriz"
+    },
+    {
+      "composicion": "matriz"
+    },
+    {
+      "composicion": "linea"
+    },
+    {
+      "composicion": "esquema"
+    }
+  ],
+  "ilus": {
+    "c1": [
+      {
+        "id": "evolucion",
+        "titulo": "Evolución del trabajo a lo largo de la historia",
+        "diapos": "Diapositiva 2",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d002-1.jpg"
+        ],
+        "leyenda": [
+          "Esclavitud (Roma): significaba el derecho de propiedad de una persona sobre otra.",
+          "Servidumbre (Edad Media): consistía en el sometimiento del campesinado al señor a cambio de protección.",
+          "Trabajo gremial: los aprendices aprendían un oficio de un maestro a cambio de alojamiento y manutención, hasta llegar a la categoría de oficial y, posteriormente, a la de maestro.",
+          "Trabajo asalariado, libre, dependiente y por cuenta ajena."
+        ]
+      },
+      {
+        "id": "derecho-laboral",
+        "titulo": "El derecho laboral y sus instrumentos de protección",
+        "diapos": "Diapositiva 2",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d002-2.jpg",
+          "img/d002-3.jpg"
+        ],
+        "leyenda": [
+          "El derecho del trabajo o derecho laboral es el conjunto de normas que regulan el trabajo prestado de forma personal, voluntaria, por cuenta ajena, retribuida y en relación de dependencia con la empresa.",
+          "Establecer las condiciones mínimas de trabajo.",
+          "Constituir vías de defensa como el proceso judicial.",
+          "Crear organismos para la vigilancia de la normativa, como la Inspección de Trabajo o los tribunales."
+        ]
+      }
+    ],
+    "c2": [
+      {
+        "id": "requisitos",
+        "titulo": "Requisitos de una actividad regulada por el derecho laboral",
+        "diapos": "Diapositiva 3",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d003-1.jpg"
+        ],
+        "leyenda": [
+          "Personal: la persona contratada debe desarrollar el trabajo personalmente.",
+          "Voluntario: la persona trabajadora decide ofrecer sus servicios de manera libre y voluntaria (no forzosa). También goza de esta libertad para ponerle fin.",
+          "Por cuenta ajena: el resultado del trabajo y los medios de producción utilizados pertenecen a la empresa, por tanto la plantilla no soporta las pérdidas, pero tampoco percibe las ganancias del empresario. Su salario es independiente de los resultados positivos o negativos de esta.",
+          "Retribuido: no existe relación laboral si quien realiza el trabajo no percibe una contraprestación o retribución por la actividad realizada, tenga o no la empresa ánimo de lucro.",
+          "Dependiente: la empresa organiza la actividad y decide cuándo, dónde y cómo ha de realizarse."
+        ]
+      },
+      {
+        "id": "excluidas",
+        "titulo": "Relaciones de servicios excluidas del Estatuto de los Trabajadores",
+        "diapos": "Diapositiva 3",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d003-2.jpg"
+        ],
+        "leyenda": [
+          "La relación de servicio de los funcionarios públicos: su actividad se rige por el Estatuto Básico del Empleado Público.",
+          "Las prestaciones personales obligatorias: por ejemplo, formar parte de un jurado o de una mesa electoral, que son actividades obligatorias.",
+          "Los trabajos de amistad, benevolencia o buena vecindad: por ejemplo, trabajos de voluntariado en una ONG, deporte aficionado, intercambio en labores agrícolas, matanzas domésticas o colaboración en festejos populares. Estas actividades no conllevan remuneración.",
+          "Los trabajos familiares, salvo que se demuestre la condición de asalariados de quienes los lleven a cabo: afecta a parientes hasta segundo grado de consanguinidad o afinidad que vivan con el empresario o empresaria, excepto los descendientes menores de treinta o mayores de treinta años con dificultad de inserción social, los cuales cotizarán en el Régimen General de la Seguridad Social, salvo para la prestación por desempleo.",
+          "El trabajo de personas intermediarias o agentes comerciales: cuando presten sus servicios en virtud de un contrato mercantil, siempre que asuman el riesgo de la actividad.",
+          "Los servicios de los miembros del consejo de administración de una sociedad (anónima, limitada, etc.): cuando no desempeñen otras funciones en la empresa.",
+          "Las labores de transportistas por cuenta propia: siempre que sean titulares de una autorización administrativa para efectuar, por un precio, servicios públicos con vehículo propio.",
+          "Trabajadores por cuenta propia: su actividad se rige por el Régimen Especial de Trabajadores Autónomos (RETA)."
+        ]
+      }
+    ],
+    "c3": [
+      {
+        "id": "especiales",
+        "titulo": "Relaciones laborales especiales",
+        "diapos": "Diapositiva 4",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d004-1.jpg"
+        ],
+        "leyenda": [
+          "Personal de alta dirección (funciones de dirección y la gerencia de la empresa).",
+          "Personal al servicio del hogar familiar (personas que prestan servicios para particulares en su domicilio).",
+          "Personas recluidas en instituciones penitenciarias.",
+          "Deportistas profesionales.",
+          "Artistas en espectáculos públicos.",
+          "Agentes comerciales cuya retribución consista en comisiones sobre las ventas.",
+          "Personas con discapacidad en centros especiales de empleo (que solo contratan a estas personas).",
+          "Personal médico interno residente (MIR) y otros que establezca la ley."
+        ]
+      },
+      {
+        "id": "parentesco",
+        "titulo": "Los grados de parentesco: quién cuenta como familiar",
+        "diapos": "Diapositiva 4",
+        "tipo": "Esquema",
+        "sustituye": [],
+        "leyenda": [
+          "Primer grado: padre y madre; suegro y suegra; hijos e hijas, y yernos y nueras.",
+          "Segundo grado: abuelo y abuela; hermanos y hermanas; cuñados y cuñadas, y nietos y nietas.",
+          "Tercer grado: bisabuelo y bisabuela; tíos y tías; sobrinos y sobrinas, bisnietos y bisnietas.",
+          "Cuarto grado: primos y primas.",
+          "Se consideran familiares, siempre que convivan con el titular de la empresa: cónyuge, descendientes, ascendientes y demás familiares por consanguinidad o afinidad, hasta el segundo grado, inclusive."
+        ]
+      }
+    ]
+  }
+}
