@@ -243,6 +243,85 @@
           "Obligación: las que se deriven del contrato. Se deben cumplir los pactos establecidos (permanencia, confidencialidad, etc.)."
         ]
       }
+    ],
+    "c8": [
+      {
+        "id": "colectivos",
+        "titulo": "Derechos colectivos de las personas trabajadoras",
+        "diapos": "Diapositiva 9",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d009-1.jpg",
+          "img/d009-3.jpg"
+        ],
+        "leyenda": [
+          "Libertad sindical: la persona trabajadora tiene la libertad de afiliarse o no a un sindicato.",
+          "Información, participación y consulta en la empresa: se ejerce a través de los representantes de la plantilla (comité de empresa y delegado o delegada de personal); por ejemplo, en los despidos colectivos.",
+          "Negociación colectiva: la representación de las personas trabajadoras y de las empresas establecerá, a través de la negociación colectiva, las condiciones de trabajo.",
+          "Adopción de medidas de conflicto colectivo: para defender sus intereses, el personal puede adoptar medidas de conflicto colectivo (manifestaciones, encierros, ejercicio del derecho de huelga o cierre patronal, entre otros).",
+          "Reunión: el personal de la empresa puede reunirse en asamblea.",
+          "Huelga: es una forma de protesta cuyos participantes se abstienen de realizar el trabajo habitual para presionar a la empresa con el fin de que acepte sus reivindicaciones laborales."
+        ]
+      },
+      {
+        "id": "libertad-sindical",
+        "titulo": "La libertad sindical: contenido y quién puede ejercerla",
+        "diapos": "Diapositiva 9",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d009-2.jpg"
+        ],
+        "leyenda": [
+          "Contenido de la libertad sindical: la persona trabajadora tiene derecho a afiliarse al sindicato que elija.",
+          "Nadie puede ser obligado a afiliarse a un sindicato, ni a que se desafilie.",
+          "Existe el derecho a fundar sindicatos.",
+          "Pueden ejercer el derecho a libre sindicación: personas trabajadoras por cuenta ajena (asalariadas y funcionariado).",
+          "Personas trabajadoras desempleadas y jubiladas.",
+          "Personas trabajadoras por cuenta propia que no tengan personal a su cargo.",
+          "La policía nacional, autonómica y municipal, de acuerdo con su normativa específica.",
+          "No tienen derecho a sindicarse: miembros de la judicatura y la fiscalía, mientras estén en activo.",
+          "Los integrantes de las Fuerzas y Cuerpos de seguridad sometidos a disciplina militar (Guardia Civil y Fuerzas Armadas)."
+        ]
+      }
+    ],
+    "c9": [
+      {
+        "id": "sindicatos",
+        "titulo": "Funcionamiento y organización de los sindicatos",
+        "diapos": "Diapositiva 10",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d010-1.jpg"
+        ],
+        "leyenda": [
+          "Negocian los convenios colectivos.",
+          "Promueven elecciones para delegados de personal y comités de empresa.",
+          "Representan a los trabajadores ante las Administraciones públicas aquellos que son más representativos.",
+          "Organización por actividades o ramas de producción; por ejemplo, enseñanza, metal, transportes, sanidad, comercio, entre otros.",
+          "Organización por ámbitos territoriales: estatal, autonómico, provincial, interprovincial, regional, local, de empresa y de centro de trabajo."
+        ]
+      },
+      {
+        "id": "representantes",
+        "titulo": "Características de los representantes de las personas trabajadoras",
+        "diapos": "Diapositiva 10",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d010-2.jpg"
+        ],
+        "leyenda": [
+          "Delegados de personal: son los representantes de las personas trabajadoras en aquellas empresas o centros de trabajo cuyo número de personas sea superior a diez e inferior a cincuenta. En las empresas con plantillas de entre seis y diez personas trabajadoras se puede elegir un delegado de personal. Para ello es necesario que la plantilla de la empresa, reunida en asamblea, lo decida por mayoría. Se eligen por votación personal, directa, libre y secreta. Su mandato dura cuatro años.",
+          "Comité de empresa: es el órgano de representación colegiado de la plantilla en las empresas o centros de trabajo cuyo número de personas sea de cincuenta o más. El número de miembros del comité de empresa dependerá del número de personas trabajadoras, según figura en la Tabla 10.12.",
+          "Funciones: vigilar el cumplimiento de las normas laborales y de las condiciones de seguridad y salud.",
+          "Recibir información sobre la situación económica y de empleo, el absentismo laboral, la seguridad y salud en el trabajo, la igualdad entre hombres y mujeres, y las reglas de los algoritmos y sistemas de inteligencia artificial que se usan para la toma de decisiones.",
+          "Emitir informes en caso de expedientes de regulación de empleo, reducciones de jornada, planes de formación, etc.",
+          "Garantías: tienen prioridad de permanencia en la empresa respecto de los demás trabajadores, en los supuestos de suspensión o extinción por causas tecnológicas o económicas (despido colectivo).",
+          "No pueden ser despedidos ni sancionados por acciones realizadas en el ejercicio de su representación durante el periodo de desarrollo de sus funciones ni durante el año siguiente.",
+          "Pueden expresar libremente sus opiniones en materias concernientes a su representación.",
+          "Tienen derecho a la apertura de expediente contradictorio previo a cualquier sanción por faltas graves o muy graves.",
+          "Disponen de un número de horas semanales retribuidas para el ejercicio de sus funciones (Tabla 10.10)."
+        ]
+      }
     ]
   }
 }
