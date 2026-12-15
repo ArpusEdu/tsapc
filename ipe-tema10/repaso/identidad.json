@@ -322,6 +322,78 @@
           "Disponen de un número de horas semanales retribuidas para el ejercicio de sus funciones (Tabla 10.10)."
         ]
       }
+    ],
+    "c10": [
+      {
+        "id": "num-representantes",
+        "titulo": "Número de representantes según el número de personas trabajadoras",
+        "diapos": "Diapositiva 11",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d011-1.jpg"
+        ],
+        "leyenda": [
+          "Delegados y delegadas de personal: de 6 a 10 personas trabajadoras, 1 (opcional); de 11 a 30, 1; de 31 a 49, 3.",
+          "Comité de empresa: de 50 a 100 personas trabajadoras, 5 integrantes; de 101 a 250, 9; de 251 a 500, 13; de 501 a 750, 17; de 751 a 1000, 21.",
+          "De 6 a 10 personas el delegado es opcional: lo decide la plantilla reunida en asamblea, por mayoría.",
+          "De 1001 en adelante: 2 por cada 1000 o fracción, con un máximo de 75."
+        ]
+      },
+      {
+        "id": "representacion",
+        "titulo": "Representación de las personas trabajadoras en la empresa",
+        "diapos": "Diapositiva 11",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d011-2.jpg"
+        ],
+        "leyenda": [
+          "Representación unitaria: representa a todas las personas trabajadoras de la empresa, con independencia de si están afiliadas a un sindicato o no.",
+          "Delegados de personal.",
+          "Comités de empresa.",
+          "Representación sindical.",
+          "Secciones sindicales: el conjunto de personas trabajadoras afiliadas a un sindicato, que pueden constituir dentro de su empresa o centro de trabajo.",
+          "Delegados sindicales: las secciones sindicales podrán elegirlos siempre que la empresa tenga más de 250 trabajadores y que el sindicato al que pertenezca dicha sección cuente con representación en el comité de empresa.",
+          "La asamblea debe celebrarse fuera del horario laboral (salvo acuerdo con la empresa). La convocatoria se comunicará a la empresa, como mínimo, con cuarenta y ocho horas de antelación. Podrá ser convocada por: el comité de empresa o los delegados de personal; un número de personas trabajadoras no inferior al 33 % de la plantilla."
+        ]
+      }
+    ],
+    "c11": [
+      {
+        "id": "convenio",
+        "titulo": "Características de los convenios",
+        "diapos": "Diapositiva 12",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d012-1.jpg"
+        ],
+        "leyenda": [
+          "Contenido de un convenio colectivo: el ámbito del convenio (a quién se aplica); las materias económicas, como las tablas salariales; las materias laborales, como las modalidades de contratación y su duración, la jornada de trabajo y el descanso, el periodo de prueba, la clasificación profesional, el régimen disciplinario, etc.; las materias asistenciales, como las mejoras voluntarias de la Seguridad Social, y las medidas que favorezcan la igualdad de trato entre las mujeres y los hombres.",
+          "Ámbito geográfico: define el territorio de aplicación (provincial, autonómico, nacional, etc.).",
+          "Ámbito funcional: marca las actividades empresariales a las que se aplica (hostelería, metal, etc.).",
+          "Ámbito temporal: indica el periodo de tiempo durante el cual se aplica o está vigente el convenio. Salvo pacto en contrario, el convenio se prorroga de año en año, si no media una denuncia expresa de las partes. Si durante las negociaciones para la renovación de un convenio no se llega a un acuerdo, se mantiene la vigencia de este.",
+          "Ámbito personal: se aplica a las empresas y a las personas trabajadoras.",
+          "¿Qué convenio se aplica? En primer lugar, se aplica el convenio colectivo de empresa; si este no existe se aplica, por este orden, el de ámbito provincial, autonómico o nacional correspondiente a la actividad de esa empresa. El convenio colectivo de empresa tendrá prioridad aplicativa en abono de horas extras y trabajo a turnos, horario y distribución del tiempo de trabajo, régimen de trabajo a turnos y planificación de las vacaciones; clasificación profesional; adaptación de las modalidades de contratación a la empresa; medidas para favorecer la conciliación de la vida laboral y familiar.",
+          "Denuncia del convenio: la denuncia es la comunicación que una de las partes realiza a la otra para comunicarle, antes de que termine el periodo establecido, que no tiene intención de prorrogar la vigencia del convenio y que quiere negociar uno nuevo. Esta denuncia debe notificarse por escrito y con copia a la autoridad laboral correspondiente. El nuevo convenio derogará en su integridad al anterior, salvo los aspectos que expresamente se mantengan."
+        ]
+      }
+    ],
+    "c12": [
+      {
+        "id": "huelga",
+        "titulo": "La huelga: procedimiento y efectos",
+        "diapos": "Diapositiva 13",
+        "tipo": "Esquema",
+        "sustituye": [],
+        "leyenda": [
+          "Declaración de la huelga: ha de ser declarada por los delegados de personal, el comité de empresa, las personas trabajadoras de una empresa (mayoría absoluta) o los sindicatos.",
+          "Comunicación de la huelga: debe comunicarse a la Eª y autoridad laboral con 5 días de antelación, y 10 si se trata de una huelga en servicios esenciales para la comunidad.",
+          "Comité de huelga: desarrollan las negociaciones para poner fin a la huelga (obligatorio negociar de buena fe).",
+          "Suspensión del contrato de trabajo. No se percibe salario. Por cada día de huelga se descuenta el salario de la jornada y la parte proporcional de las pagas extra y de la retribución correspondiente al descanso semanal y a los días festivos.",
+          "Situación de alta especial en la SS. No se cotiza y no se tiene derecho a la prestación por IT ni por desempleo durante la huelga. Se mantiene el derecho a la asistencia sanitaria.",
+          "Huelga ilegal: políticas, solidarias, novatorias (cuando pretenden modificar el convenio vigente) y no siguen el procedimiento legal."
+        ]
+      }
     ]
   }
 }
