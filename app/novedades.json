@@ -90,6 +90,29 @@
       "estado": "publicado"
     },
     {
+      "id": "cuaderno-bio3",
+      "titulo": "Biología 3, con cuaderno nuevo: «El cromatograma»",
+      "resumen": "El repaso de Ácidos nucleicos estrena el rediseño del cuaderno: identidad propia y 35 láminas dibujadas en lugar de las imágenes de diapositiva.",
+      "detalle": "Las láminas cubren el nucleótido, las bases, la doble hélice, el ARNt, la replicación, la transcripción, el código genético, el ribosoma y las mutaciones, entre otras.\n\nEl texto de la profe, los niveles, las referencias a diapositivas y tu progreso («Lo domino») siguen intactos. Es la primera unidad con el cuaderno nuevo.",
+      "fecha": "2026-12-15",
+      "categoria": "diseno",
+      "asignaturas": [
+        "bio"
+      ],
+      "unidades": [
+        "bio3"
+      ],
+      "importancia": "relevante",
+      "marca": "actualizado",
+      "enlace": {
+        "href": "bio3/repaso/",
+        "texto": "Abrir el repaso"
+      },
+      "caduca": "2026-12-29",
+      "estado": "publicado",
+      "commit": "3668306"
+    },
+    {
       "id": "agenda-enero-mayo",
       "titulo": "Agenda de enero a mayo y recuperación de Biología",
       "resumen": "Recuperación de Biología el 21 de diciembre a las 18:00, Sostenibilidad en enero y los temas 4, 5 y 6 de Laboratorio.",
