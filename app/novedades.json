@@ -50,6 +50,27 @@
   ],
   "entradas": [
     {
+      "id": "cuaderno-ipe-tema10",
+      "titulo": "IPE tema 10, con cuaderno nuevo: «La pirámide normativa»",
+      "resumen": "El repaso de La relación laboral estrena el cuaderno nuevo: identidad propia y 22 láminas dibujadas en lugar de las imágenes de diapositiva.",
+      "fecha": "2026-12-15",
+      "categoria": "diseno",
+      "importancia": "relevante",
+      "estado": "publicado",
+      "detalle": "Las láminas cubren los requisitos de la relación laboral, las relaciones excluidas y especiales, la pirámide normativa, los principios de aplicación, derechos y obligaciones, los representantes (con el número según la plantilla), el convenio, la huelga, las faltas y los tribunales. Las tablas del libro van enteras en la leyenda de cada lámina.\n\nEl texto de la profe, sus indicaciones, los niveles, las referencias a diapositivas, el simulacro y tu progreso («Lo domino») siguen intactos.",
+      "asignaturas": [
+        "ipe"
+      ],
+      "unidades": [
+        "ipe-tema10"
+      ],
+      "enlace": {
+        "href": "ipe-tema10/repaso/",
+        "texto": "Abrir el repaso"
+      },
+      "caduca": "2026-12-29"
+    },
+    {
       "id": "simulacro-ipe-temas-10-11",
       "titulo": "Simulacro de IPE I: temas 10 y 11",
       "resumen": "Ya puedes hacer el simulacro de la relación laboral y el contrato de trabajo: el examen completo, con práctica, repaso de fallos y autocorrección.",

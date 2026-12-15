@@ -394,6 +394,78 @@
           "Huelga ilegal: políticas, solidarias, novatorias (cuando pretenden modificar el convenio vigente) y no siguen el procedimiento legal."
         ]
       }
+    ],
+    "c13": [
+      {
+        "id": "poderes",
+        "titulo": "Los poderes de la empresa",
+        "diapos": "Diapositiva 14",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d014-1.jpg"
+        ],
+        "leyenda": [
+          "Poder de dirección: facultad para dar órdenes e instrucciones.",
+          "Poder de control: capacidad de controlar el cumplimiento de órdenes e instrucciones.",
+          "Poder disciplinario: potestad para sancionar incumplimientos.",
+          "Derecho de resistencia: quien trabaja solo puede desobedecer de manera justificada cuando las tareas son peligrosas y suponen un riesgo grave para su vida o salud; las actividades suponen un atentado contra su dignidad personal; las órdenes que tiene que ejecutar son irregulares o ilegales, o las órdenes afectan a la vida privada de la persona trabajadora.",
+          "Sanciones: no se pueden imponer sanciones de reducción de vacaciones o periodos de descanso. Tampoco pagar una multa. Sí suspender empleo y sueldo. Y la máxima sanción, el despido."
+        ]
+      },
+      {
+        "id": "faltas",
+        "titulo": "Clases de faltas: plazos para sancionar",
+        "diapos": "Diapositiva 14",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d014-2.jpg"
+        ],
+        "leyenda": [
+          "Faltas leves: 10 días para sancionar.",
+          "Faltas graves: 20 días para sancionar.",
+          "Faltas muy graves: 60 días para sancionar. Estos plazos computan desde que la empresa tuvo conocimiento del hecho.",
+          "Cualquier falta (leve, grave o muy grave) prescribe a los seis meses desde que se cometió. Antes de imponer una sanción hay que comprobar que la falta no ha prescrito, ateniéndose al convenio colectivo.",
+          "Las faltas leves se pueden comunicar verbalmente, y las graves y muy graves, obligatoriamente por escrito."
+        ]
+      }
+    ],
+    "c14": [
+      {
+        "id": "vigilancia",
+        "titulo": "El poder de vigilancia de la empresa y el derecho a la intimidad",
+        "diapos": "Diapositiva 15",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d015-1.jpg"
+        ],
+        "leyenda": [
+          "Videovigilancia: consiste en la instalación de cámaras de vigilancia en las empresas para el control del personal (control de la producción, seguridad y salud, horarios de entrada y salida, control de calidad, desempeño de sus funciones, etc.). Cómo debe hacerse: la empresa no necesita el consentimiento expreso de la persona trabajadora para la instalación de cámaras, ya que se trata de una medida dirigida a controlar el cumplimiento de la relación laboral, y su conformidad se deduce del contrato. Es necesario que la medida sea necesaria, proporcional y oportuna para la protección del patrimonio empresarial o la protección de las personas. El personal debe ser informado de que está siendo grabado. Se considera suficiente la señalización de la existencia de las cámaras de vigilancia y la finalidad de su instalación. No se permite videovigilancia en vestuarios, servicios, comedores, zonas de descanso, etc. No está autorizada la instalación de un sistema de audio o de micrófonos en zonas de trabajo, al entenderse que resulta una medida desproporcionada.",
+          "Registros: la empresa puede efectuar registros sobre la persona trabajadora, sus taquillas o sus efectos particulares (bolsos, mochilas, vehículo, mesa de trabajo, etc.). Cómo debe hacerse: cuando sean necesarios para la protección del patrimonio empresarial y de la plantilla; con el máximo respeto a la intimidad y dignidad de la persona; con la presencia de la empleada o el empleado y de un representante legal de estos, o de otros compañeros o compañeras; en el centro de trabajo y en horario laboral.",
+          "Herramientas informáticas: la empresa está legitimada para controlar las herramientas informáticas de su propiedad puestas a disposición del personal. Cómo debe hacerse: la empresa debe advertir a las personas trabajadoras de la existencia de controles para comprobar que se hace un uso correcto de las herramientas informáticas. Si el convenio colectivo lo especifica, se podrá realizar una inspección sin aviso previo. La compañía debe establecer unas reglas de uso de los medios informáticos y ponerlas a disposición de la plantilla.",
+          "Revisiones médicas: la empresa tiene la potestad de verificar, mediante reconocimiento a cargo de personal médico, el estado de enfermedad o accidente alegado por la persona trabajadora. Cómo debe hacerse: los datos médicos de la persona trabajadora serán confidenciales y estarán sujetos a secreto profesional, y no se podrán comunicar al empresario en ningún caso. El personal debe dar su conformidad al reconocimiento. La negativa de la persona a ser reconocida puede conllevar la suspensión de derechos económicos a cargo de la empresa y su comunicación a la Inspección Médica. El uso de detectives y de las redes sociales para comprobar situaciones de incapacidad temporal es legal siempre que no se rebase el derecho a la intimidad.",
+          "La empresa puede adoptar las medidas que estime oportunas para vigilar y controlar el cumplimiento de las obligaciones de los empleados y empleadas, pero siempre respetando su dignidad e intimidad."
+        ]
+      }
+    ],
+    "c15": [
+      {
+        "id": "tribunales",
+        "titulo": "Estructura de los tribunales laborales",
+        "diapos": "Diapositiva 16",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d016-1.jpg",
+          "img/d016-2.jpg"
+        ],
+        "leyenda": [
+          "Conciliación previa: antes de acudir a los tribunales, en los casos en los que sea obligatoria, ante un organismo administrativo (Servicio de Mediación, Arbitraje y Conciliación).",
+          "Juzgados de lo Social: resuelven los conflictos de trabajo individuales y colectivos, dentro del ámbito provincial.",
+          "Tribunales Superiores de Justicia de las comunidades autónomas: resuelven los recursos de suplicación contra las resoluciones de los Juzgados de lo Social.",
+          "Audiencia Nacional: resuelve los procesos en materia sindical y colectiva cuando su ámbito excede el de una comunidad autónoma.",
+          "Tribunal Supremo: resuelve los recursos de casación contra las sentencias de las Salas de lo Social de los Tribunales Superiores de Justicia de las comunidades autónomas y de la Sala de lo Social de la Audiencia Nacional, y unifica doctrina.",
+          "La Inspección de Trabajo es un órgano de la Administración del Estado cuya finalidad consiste en vigilar y controlar el cumplimiento de la legislación laboral. Los inspectores o inspectoras pueden entrar libremente en los centros de trabajo; investigar, revisar los libros y la documentación relativa a la Seguridad Social; suspender las actividades que se realicen sin cumplir las normas de seguridad e higiene, y si procede, levantar actas de infracción."
+        ]
+      }
     ]
   }
 }

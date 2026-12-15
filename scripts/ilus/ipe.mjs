@@ -35,7 +35,8 @@ export function escribe(dirRepaso, L, separador) {
   const idp = path.join(dirRepaso, "identidad.json"), I = JSON.parse(fs.readFileSync(idp, "utf8"));
   const ilus = {};
   for (const l of L) {
-    const out = l.dibujo();
+    /* el viewBox va en enteros (lo pide tests/ilus.test.mjs): el alto calculado se redondea hacia arriba */
+    const out = l.dibujo().replace(/viewBox="0 0 (\d+) ([\d.]+)"/, (m, w, h) => 'viewBox="0 0 ' + w + " " + Math.ceil(+h) + '"');
     const n = (out.match(/class="llamada"/g) || []).length;
     if (!l.emblema && n !== l.leyenda.length) throw new Error(l.id + ": " + n + " llamadas y " + l.leyenda.length + " elementos en la leyenda");
     for (const m of out.matchAll(/<g class="llamada" data-n="\d+">(?:<line[^>]*>)?(?:<circle[^>]*>)?<circle class="ll-c" cx="([\d.]+)"/g)) if (+m[1] < 20) throw new Error(l.id + ": llamada pegada al borde (x=" + m[1] + ")");
