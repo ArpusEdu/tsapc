@@ -1056,7 +1056,7 @@ html.ss-foco .pomo-mini{bottom:max(16px,env(safe-area-inset-bottom))}
 .bol-pie a{display:inline-flex;align-items:center;gap:var(--e-2);min-height:var(--toque);font-weight:700;color:var(--c-boli)}
 .bol-pie a .ico{width:20px;height:20px}
 /* el aviso al entrar: una tarjeta bajo la cabecera, nunca encima del contenido */
-.bol-aviso{flex:1 0 100%;margin:var(--e-2) 0 var(--e-3);padding:var(--e-3) var(--e-4) var(--e-4);border:1.5px solid var(--c-linea-suave);border-left:4px solid var(--c-eosina);border-radius:var(--r-2);background:var(--c-tarjeta)}
+.bol-aviso{flex:1 0 100%;margin:var(--e-2) 0 var(--e-3);padding:var(--e-3) var(--e-4) var(--e-4);border:1px solid color-mix(in oklab,var(--c-eosina) 45%,transparent);border-radius:var(--r-2);background:var(--c-tarjeta)}
 .bol-aviso-cab{display:flex;align-items:center;justify-content:space-between;gap:var(--e-3)}
 .bol-aviso-cab h2{display:flex;align-items:center;gap:var(--e-2);font-size:var(--t-lg)}
 .bol-aviso-cab h2 .ico{flex:none;width:22px;height:22px;color:var(--c-eosina)}
