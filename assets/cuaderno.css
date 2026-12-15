@@ -12,7 +12,7 @@
   font-variation-settings:var(--u-voz,var(--a-voz,normal));font-weight:var(--u-peso,var(--a-peso,600));letter-spacing:-.015em}
 
 /* ---------- portada: el portaobjetos crece; emblema de la unidad sobre su lámina ---------- */
-[data-composicion] .portaobjetos{grid-template-columns:minmax(92px,22%) minmax(0,1fr) minmax(0,38%);background:var(--u-lamina);border-top:3px solid var(--a-firma,var(--u-tinta))}
+[data-composicion] .portaobjetos{grid-template-columns:minmax(92px,22%) minmax(0,1fr) minmax(0,38%);background:var(--u-lamina);border:1px solid color-mix(in oklab,var(--a-firma,var(--u-tinta)) 45%,transparent)}
 [data-composicion] .porta-muestra{align-content:center}
 .porta-emblema{display:grid;align-items:center;min-width:0;padding:var(--e-3) var(--e-4) var(--e-3) 0}
 .porta-emblema .ilus{width:100%;height:auto;max-height:220px}
@@ -57,11 +57,11 @@
 
 /* ---------- lámina: ilustración en línea, pie con su referencia y leyenda numerada ---------- */
 .lamina{margin:var(--e-2) 0;min-width:0;text-align:left}
-.lam-lienzo{position:relative;z-index:1;background:var(--u-lamina);border-radius:var(--r-2);border-top:3px solid var(--u-tinta);padding:var(--e-3) var(--e-2) var(--e-2);color:var(--c-tinta)}
+.lam-lienzo{position:relative;z-index:1;background:var(--u-lamina);border-radius:var(--r-2);border:1px solid color-mix(in oklab,var(--u-tinta) 45%,transparent);padding:var(--e-3) var(--e-2) var(--e-2);color:var(--c-tinta)}
 .lam-lienzo .ilus{display:block;width:100%;height:auto;max-width:480px;margin:0 auto;overflow:visible}
 /* en móvil la lámina va de borde a borde de la pantalla: las etiquetas no bajan de 12 px a 360 px */
 @media (max-width:599px){
-  .lam-lienzo{margin-inline:calc(-1 * var(--canal));padding-inline:4px;border-radius:0}
+  .lam-lienzo{margin-inline:calc(-1 * var(--canal));padding-inline:4px;border-radius:0;border-inline:0}
   .blk[data-composicion="secuencia"] .lam-lienzo{margin-left:calc(-1 * (var(--canal) + 22px))}
 }
 .lamina figcaption{padding:var(--e-2) 0 0}
@@ -71,7 +71,7 @@
 .leyenda{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:0 var(--e-4);font-size:var(--t-sm);line-height:1.35}
 .leyenda li{display:flex;align-items:center;gap:10px;min-height:var(--toque);padding:4px 6px;border-radius:var(--r-2);color:var(--c-tinta);cursor:default}
 .leyenda li:focus-visible{outline:3px solid var(--c-foco);outline-offset:1px}
-.leyenda li.activa{background:var(--u-lamina);box-shadow:inset 3px 0 0 var(--u-tinta)}
+.leyenda li.activa{background:var(--u-lamina);box-shadow:inset 0 0 0 1px color-mix(in oklab,var(--u-tinta) 45%,transparent)}
 .ley-n{flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--u-tinta);color:var(--u-tinta);font:700 12px/1 var(--f-mono)}
 .leyenda li.activa .ley-n{background:var(--u-tinta);color:var(--c-hoja)}
 @media (min-width:560px){.leyenda{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -115,7 +115,7 @@
 .blk[data-composicion="secuencia"] .cpt::before{content:"";position:absolute;left:5px;top:0;bottom:0;width:2px;background:repeating-linear-gradient(var(--u-tinta) 0 6px,transparent 6px 10px)}
 .blk[data-composicion="secuencia"] .cpt .c-n{position:relative;z-index:1;margin-left:-28px}
 .blk[data-composicion="secuencia"] .cpt:first-of-type::before{top:var(--e-5)}
-.blk[data-composicion="secuencia"] .lam-lienzo{border-top-style:dashed}
+.blk[data-composicion="secuencia"] .lam-lienzo{border-style:dashed}
 /* comparativa: en escritorio, columnas enfrentadas con la misma estructura */
 @media (min-width:1100px){
   .blk.open[data-composicion="comparativa"]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--e-6);align-items:start}
@@ -123,4 +123,4 @@
 }
 .blk[data-composicion="comparativa"] .cpt{border-top:2px solid var(--u-tinta)}
 /* matriz: la lámina es una tabla de doble entrada; la leyenda, en filas */
-.blk[data-composicion="matriz"] .lam-lienzo{border-top-width:6px}
+.blk[data-composicion="matriz"] .lam-lienzo{border-style:double;border-width:3px}
