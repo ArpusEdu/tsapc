@@ -30,6 +30,7 @@ Contexto de producto: `PRODUCT.md`. Marca: `docs/enfoque/marca.md` (aprobada; ma
 - Niveles (`lv`) de los conceptos: 1 imprescindible, 2 importante, 3 leer una vez. Se ponen a mano en `contenido.json` según los colores de las diapositivas de la profe (gest3: rojo y azul celeste → 1; rosa y las tablas clave → 2; el resto → 3). `scripts/diapositivas.mjs` conserva el `lv` de un `contenido.json` existente; si se borra ese archivo antes de regenerar, todo vuelve a `lv:2`.
 - `extraer-preguntas.mjs` también genera en cada unidad el banco «Práctica de Enfoque» (`scripts/practica-enfoque.mjs`): huecos, relacionar y verdadero/falso hechos solo con frases literales de `prof`; `tests/preguntas.test.mjs` comprueba que cada trozo está tal cual.
 - Sesión de estudio: escribir `app/sesiones/<id>.json` con `profe.dice` vacío → `node scripts/copiar-profe.mjs <u> <id>` → `node scripts/registrar-sesiones.mjs <ids…>`.
+- **Cada cambio que note quien estudia se registra como novedad del Boletín** en el mismo commit: `node scripts/novedad.mjs nueva|publicar`, procedimiento y versiones (SemVer) en `docs/enfoque/boletin.md`. Lo no publicado en `main` va como borrador.
 - Tras tocar archivos del SHELL: `node scripts/sw-version.mjs`.
 - Tras editar cualquier `<script>` en línea de una página: `node scripts/csp.mjs` para rehacer los hashes de la CSP (`--comprobar` solo comprueba); si no, falla `tests/seguridad.test.mjs`.
 - Siempre antes de dar algo por hecho: `node --test tests/` (todo en verde). GitHub las repite en cada push (`.github/workflows/pruebas.yml`).

@@ -1,0 +1,326 @@
+{
+  "v": 1,
+  "versiones": [
+    {
+      "version": "1.4.0",
+      "nombre": "Boletín",
+      "fecha": "2026-12-15",
+      "resumen": "Las novedades de Enfoque tienen sitio propio: aviso al entrar solo para lo importante, un contador en la cabecera, indicadores en asignaturas y unidades, y este historial."
+    },
+    {
+      "version": "1.3.1",
+      "nombre": "Sin saltos",
+      "fecha": "2026-12-10",
+      "resumen": "Repasos, páginas de examen y Hoy cargan sin que el texto salte de sitio. La letra mono queda solo para las cifras.",
+      "retroactiva": true,
+      "commit": "4bbd6dd"
+    },
+    {
+      "version": "1.3.0",
+      "nombre": "Agenda propia",
+      "fecha": "2026-12-08",
+      "resumen": "Fechas corregidas por ti, recordatorios propios y descarga para el calendario del móvil. Además: lupa de términos, controles propios, página sin conexión y ningún emoji a la vista.",
+      "retroactiva": true,
+      "commit": "cca4efe"
+    },
+    {
+      "version": "1.2.0",
+      "nombre": "Mapa del tema",
+      "fecha": "2026-11-29",
+      "resumen": "Cada tema, de un vistazo: bloques y conceptos sacados de su repaso.",
+      "retroactiva": true,
+      "commit": "e3edb30"
+    },
+    {
+      "version": "1.1.0",
+      "nombre": "Método en ratos",
+      "fecha": "2026-11-17",
+      "resumen": "El estudio en ratos cortos, el repaso con tope diario, el Pomodoro y un Hoy más claro.",
+      "retroactiva": true,
+      "commit": "79e2022"
+    },
+    {
+      "version": "1.0.0",
+      "nombre": "Enfoque",
+      "fecha": "2026-11-15",
+      "resumen": "Nace Enfoque: la marca, la llegada, Hoy ordenado y el cielo real sobre el centro 3D.",
+      "retroactiva": true,
+      "commit": "30930ed"
+    }
+  ],
+  "entradas": [
+    {
+      "id": "simulacro-ipe-temas-10-11",
+      "titulo": "Simulacro de IPE I: temas 10 y 11",
+      "resumen": "Ya puedes hacer el simulacro de la relación laboral y el contrato de trabajo: el examen completo, con práctica, repaso de fallos y autocorrección.",
+      "detalle": "El examen completo lleva test de 20, definiciones, teoría, ejercicio y caso, sin soluciones hasta que entregas. En práctica, cada opción del test explica su porqué; además, repaso de fallos, casos extra, autocorrección por criterios y tus fortalezas y puntos débiles por bloque.\n\nEl reparto de puntos y la penalización (+0,15 / −0,10) son probables, sin confirmar; la penalización se puede quitar. El intento se guarda en este dispositivo.",
+      "fecha": "2026-12-15",
+      "categoria": "simulacros",
+      "asignaturas": [
+        "ipe"
+      ],
+      "unidades": [
+        "ipe-tema10",
+        "ipe-tema11"
+      ],
+      "importancia": "importante",
+      "marca": "simulacro",
+      "enlace": {
+        "href": "ipe-tema10/simulacro/",
+        "texto": "Abrir el simulacro"
+      },
+      "caduca": "2026-12-29",
+      "estado": "publicado",
+      "commit": "dbc8ead"
+    },
+    {
+      "id": "boletin",
+      "titulo": "El Boletín: las novedades, en un solo sitio",
+      "resumen": "Lo nuevo de Enfoque se apunta aquí. Solo lo importante te avisa al entrar; lo demás espera en el Boletín.",
+      "detalle": "El contador de la cabecera dice cuántas novedades te quedan por leer. Al entrar solo aparece un aviso si hay algo importante o reciente, todo junto y una sola vez.\n\nLas asignaturas y unidades con algo nuevo llevan una marca («Nuevo», «Actualizado» o «Simulacro disponible») durante 14 días o hasta que entras en ellas.\n\nLo que llevas leído se guarda en este dispositivo y viaja en tu copia de seguridad. La versión de la app está al pie del Boletín y en Mi mesa.",
+      "fecha": "2026-12-15",
+      "categoria": "funciones",
+      "version": "1.4.0",
+      "importancia": "relevante",
+      "enlace": {
+        "href": "app/#/boletin",
+        "texto": "Abrir el Boletín"
+      },
+      "caduca": "2026-12-29",
+      "estado": "publicado"
+    },
+    {
+      "id": "agenda-enero-mayo",
+      "titulo": "Agenda de enero a mayo y recuperación de Biología",
+      "resumen": "Recuperación de Biología el 21 de diciembre a las 18:00, Sostenibilidad en enero y los temas 4, 5 y 6 de Laboratorio.",
+      "detalle": "Sostenibilidad: entrega del trabajo individual el 14 de enero y examen el 21 de enero.\n\nLaboratorio: examen del tema 4 el 5 de febrero, del tema 5 el 5 de marzo y del tema 6 el 28 de mayo.\n\nTodo está en la agenda y en el centro 3D.",
+      "fecha": "2026-12-14",
+      "categoria": "agenda",
+      "asignaturas": [
+        "bio",
+        "sost",
+        "lab"
+      ],
+      "importancia": "importante",
+      "enlace": {
+        "href": "app/#/agenda/calendario",
+        "texto": "Ver el calendario"
+      },
+      "caduca": "2026-12-21",
+      "estado": "publicado",
+      "commit": "33734e9"
+    },
+    {
+      "id": "sin-saltos-al-cargar",
+      "titulo": "Las páginas ya no saltan al cargar",
+      "resumen": "Repasos, páginas de examen y Hoy reservan su sitio y precargan la letra: el texto no se mueve mientras lees.",
+      "fecha": "2026-12-10",
+      "categoria": "rendimiento",
+      "version": "1.3.1",
+      "importancia": "informativa",
+      "estado": "publicado",
+      "commit": "3268366"
+    },
+    {
+      "id": "alcance-examenes-diciembre",
+      "titulo": "Qué entra en los exámenes de Biología e IPE",
+      "resumen": "Biología (14 de diciembre): tema 4 completo y parte del tema 5. IPE (15 de diciembre): temas 10 y 11 completos.",
+      "detalle": "El límite del tema 5 de Biología sigue por confirmar. Lo verás en la cabecera de cada repaso y simulacro, en Hoy y en la agenda.",
+      "fecha": "2026-12-09",
+      "categoria": "agenda",
+      "asignaturas": [
+        "bio",
+        "ipe"
+      ],
+      "importancia": "relevante",
+      "enlace": {
+        "href": "app/#/agenda",
+        "texto": "Ver la agenda"
+      },
+      "caduca": "2026-12-15",
+      "estado": "publicado",
+      "commit": "27d735d"
+    },
+    {
+      "id": "simulacro-gest3",
+      "titulo": "Simulacro del tema 3 de Gestión de muestras",
+      "resumen": "291 preguntas tipo test sobre la documentación en el laboratorio, con simulacro de 50, banco completo, estudio por apartados y repaso de fallos.",
+      "detalle": "Corrige con la regla de −0,33, da la nota sobre 10 y lleva cronómetro de 60 minutos. Tu progreso se guarda en este dispositivo y entra en la copia de seguridad.",
+      "fecha": "2026-12-09",
+      "categoria": "simulacros",
+      "asignaturas": [
+        "gest"
+      ],
+      "unidades": [
+        "gest3"
+      ],
+      "importancia": "relevante",
+      "marca": "simulacro",
+      "enlace": {
+        "href": "gest3/simulacro/",
+        "texto": "Abrir el simulacro"
+      },
+      "caduca": "2026-12-10",
+      "estado": "publicado",
+      "commit": "f8ea37f"
+    },
+    {
+      "id": "preguntas-clase-unidades-nuevas",
+      "titulo": "Preguntas para clase en las ocho unidades nuevas",
+      "resumen": "274 preguntas para sacar más de cada clase, revisadas contra las diapositivas.",
+      "fecha": "2026-12-09",
+      "categoria": "materiales",
+      "unidades": [
+        "bio4",
+        "gest3",
+        "ipe-tema10",
+        "ipe-tema11",
+        "ipe-tema1",
+        "ipe-tema2",
+        "ipe-tema13",
+        "fisio5"
+      ],
+      "importancia": "informativa",
+      "estado": "publicado",
+      "commit": "b6414ac"
+    },
+    {
+      "id": "niveles-gestion",
+      "titulo": "Niveles de Gestión según los colores de las diapositivas",
+      "resumen": "En los temas 1, 2 y 3 de Gestión, cada concepto lleva su nivel: lo rojo y azul celeste, imprescindible; lo rosa y las tablas clave, importante.",
+      "fecha": "2026-12-08",
+      "categoria": "contenido",
+      "asignaturas": [
+        "gest"
+      ],
+      "importancia": "informativa",
+      "version": "1.3.0",
+      "estado": "publicado",
+      "commit": "9057cf3"
+    },
+    {
+      "id": "agenda-fechas-recordatorios",
+      "titulo": "Tus fechas, tus recordatorios y el calendario del móvil",
+      "resumen": "Corrige una fecha de la agenda solo para ti, apunta recordatorios propios y descarga lo que viene en un archivo .ics.",
+      "fecha": "2026-12-08",
+      "categoria": "funciones",
+      "version": "1.3.0",
+      "importancia": "informativa",
+      "enlace": {
+        "href": "app/#/agenda/calendario",
+        "texto": "Ir a la agenda"
+      },
+      "estado": "publicado",
+      "commit": "cca4efe"
+    },
+    {
+      "id": "lupa-terminos",
+      "titulo": "Lupa de términos en los repasos",
+      "resumen": "163 términos con la definición literal de la profe: tócalos en el repaso y la lupa te la enseña sin salir de la página.",
+      "fecha": "2026-12-08",
+      "categoria": "herramientas",
+      "version": "1.3.0",
+      "importancia": "informativa",
+      "estado": "publicado",
+      "commit": "37a7701"
+    },
+    {
+      "id": "sin-emojis-controles",
+      "titulo": "Iconos dibujados y controles propios",
+      "resumen": "Ningún emoji a la vista: todos los iconos salen del mismo dibujo. Casillas, campos, fechas y desplegables siguen el sistema de Enfoque.",
+      "fecha": "2026-12-08",
+      "categoria": "diseno",
+      "version": "1.3.0",
+      "importancia": "informativa",
+      "estado": "publicado",
+      "commit": "0d46f21"
+    },
+    {
+      "id": "sin-conexion-y-404",
+      "titulo": "Página sin conexión y página «no está»",
+      "resumen": "Sin red, Enfoque te dice qué sigue funcionando. Un enlace roto lleva a una página propia con el camino de vuelta.",
+      "fecha": "2026-12-08",
+      "categoria": "correcciones",
+      "version": "1.3.0",
+      "importancia": "informativa",
+      "estado": "publicado",
+      "commit": "0280076"
+    },
+    {
+      "id": "unidades-nuevas-diciembre",
+      "titulo": "Ocho unidades nuevas",
+      "resumen": "Biología 4, Gestión 3, Fisiopatología 5 y los temas 1, 2, 10, 11 y 13 de IPE, con las diapositivas de la profe tal cual.",
+      "detalle": "Cada una con su repaso, su banco de preguntas y su sala en el centro 3D.",
+      "fecha": "2026-12-07",
+      "categoria": "contenido",
+      "unidades": [
+        "bio4",
+        "gest3",
+        "fisio5",
+        "ipe-tema1",
+        "ipe-tema2",
+        "ipe-tema10",
+        "ipe-tema11",
+        "ipe-tema13"
+      ],
+      "importancia": "informativa",
+      "enlace": {
+        "href": "app/#/asignaturas",
+        "texto": "Ver las asignaturas"
+      },
+      "estado": "publicado",
+      "commit": "5e445fd"
+    },
+    {
+      "id": "mapa-del-tema",
+      "titulo": "Mapa visual de cada tema",
+      "resumen": "Los bloques y conceptos de un tema en una sola pantalla, sacados de su repaso. Está en cada unidad.",
+      "fecha": "2026-11-29",
+      "categoria": "funciones",
+      "version": "1.2.0",
+      "importancia": "informativa",
+      "estado": "publicado",
+      "commit": "e3edb30"
+    },
+    {
+      "id": "metodo-en-ratos",
+      "titulo": "Estudio en ratos y Pomodoro",
+      "resumen": "Hoy reparte lo que toca en ratos cortos, el repaso tiene tope diario y puedes estudiar con Pomodoro.",
+      "fecha": "2026-11-17",
+      "categoria": "funciones",
+      "version": "1.1.0",
+      "importancia": "informativa",
+      "enlace": {
+        "href": "app/#/pomodoro",
+        "texto": "Abrir el Pomodoro"
+      },
+      "estado": "publicado",
+      "commit": "79e2022"
+    },
+    {
+      "id": "nace-enfoque",
+      "titulo": "Nace Enfoque",
+      "resumen": "Nuevo nombre, logo y pantalla de llegada. Hoy, ordenado: lo siguiente, tu examen y lo pendiente.",
+      "fecha": "2026-11-15",
+      "categoria": "diseno",
+      "version": "1.0.0",
+      "importancia": "informativa",
+      "estado": "publicado",
+      "commit": "30930ed"
+    },
+    {
+      "id": "centro-3d",
+      "titulo": "El centro en 3D",
+      "resumen": "Un pasillo con una sala por asignatura. Entra por la puerta de cada una o míralo sin 3D.",
+      "fecha": "2026-11-11",
+      "categoria": "funciones",
+      "importancia": "informativa",
+      "enlace": {
+        "href": "centro/",
+        "texto": "Entrar al centro"
+      },
+      "estado": "publicado",
+      "commit": "4abf0b4"
+    }
+  ]
+}

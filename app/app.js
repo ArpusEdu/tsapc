@@ -787,7 +787,7 @@
       return '<li><a class="portaobjetos lateral asig-tarjeta" data-subject="' + s + '" href="#/asignatura/' + s + '">' +
         '<span class="porta-etq" aria-hidden="true"><span class="porta-cod">' + esc(S1.ab.toUpperCase()) + "</span></span>" +
         '<span class="porta-muestra asig-txt"><span class="asig-nombre-g">' + S1.nombre + "</span>" + (pf ? '<span class="asig-prof">' + esc(pf) + "</span>" : "") +
-        (u.length ? '<span class="asig-cuenta"><b class="num">' + u.length + "</b> " + (u.length === 1 ? "unidad" : "unidades") + "</span>" : '<span class="asig-cuenta pronto-txt">Pronto: aún sin unidades</span>') + "</span></a></li>";
+        (u.length ? '<span class="asig-cuenta"><b class="num">' + u.length + "</b> " + (u.length === 1 ? "unidad" : "unidades") + "</span>" : '<span class="asig-cuenta pronto-txt">Pronto: aún sin unidades</span>') + (BOL ? BOL.indicador("asignatura", s) : "") + "</span></a></li>";
     }).join("");
     return { sec: "asignaturas", titulo: "Asignaturas", html: '<header class="cab">' + titulo("Asig<em>naturas</em>") + '<p class="sub">Ocho asignaturas, un color cada una. Toca una para ver sus unidades.</p>' +
       '<p class="centro-entrar"><a class="boton secundario" href="../centro/">' + ico("abrir-fuera") + "Entrar al centro en 3D</a><span class=\"mano\">cada puerta, una asignatura</span></p></header><ul class=\"asignaturas\">" + li + "</ul>" };
@@ -806,13 +806,13 @@
     if (u.length) {
       cuerpo = '<ol class="unidades">' + u.map(function (x) {
         var p = progresoDe(x, true);
-        return '<li><a class="unidad-fila" href="#/unidad/' + x.id + '"><span class="u-cod">' + esc(x.codigo) + '</span><span class="u-txt"><span class="u-tit">' + esc(x.titulo) + '</span><span class="u-tema">' + esc(x.tema) + "</span>" +
+        return '<li><a class="unidad-fila" href="#/unidad/' + x.id + '"><span class="u-cod">' + esc(x.codigo) + '</span><span class="u-txt"><span class="u-tit">' + esc(x.titulo) + '</span><span class="u-tema">' + esc(x.tema) + "</span>" + (BOL ? BOL.indicador("unidad", x.id) : "") +
           (p ? '<span class="mini-barra" aria-hidden="true"><i style="width:' + p.pct + '%"></i></span><span class="sr">Repaso: ' + p.hechos + " de " + p.total + "</span>" : "") + "</span>" + insigniaExamen(x, n) + ico("siguiente", "u-flecha") + "</a></li>";
       }).join("") + "</ol>" + (AG ? fechas : "");
     } else {
       cuerpo = '<p class="pronto"><span class="sello">Pronto</span></p><p>Todavía no hay unidades subidas de ' + S1.nombre + ". Cuando lleguen, aparecerán aquí con su repaso y su simulacro.</p>" + (AG ? fechas : "");
     }
-    return { sec: "asignaturas", titulo: S1.nombre, subject: s, html: cab + cuerpo };
+    return { sec: "asignaturas", titulo: S1.nombre, subject: s, html: cab + cuerpo, montar: function () { if (BOL) BOL.visitar("asignatura", s); } };
   }
 
   /* ================= UNIDAD ================= */
@@ -893,14 +893,14 @@
     if (u.simulacro && u.simulacro.pdf) mat.push(["Simulacro en PDF", u.simulacro.pdf]);
     u.extra.forEach(function (x) { mat.push(x); });
     var html = ruta([["Asignaturas", "#/asignaturas"], [S1.nombre, "#/asignatura/" + u.s], [u.codigo]]) +
-      '<header class="cab cab-porta">' + porta(u.s, u.codigo.toUpperCase(), diapDe(u), titulo(esc(u.titulo)) + '<p class="sub">' + esc(u.tema) + (pf ? " · " + esc(pf) : "") + "</p>") + insigniaExamen(u, n) + "</header>" +
+      '<header class="cab cab-porta">' + porta(u.s, u.codigo.toUpperCase(), diapDe(u), titulo(esc(u.titulo)) + '<p class="sub">' + esc(u.tema) + (pf ? " · " + esc(pf) : "") + "</p>") + insigniaExamen(u, n) + (BOL ? BOL.indicador("unidad", u.id) : "") + "</header>" +
       (p ? barra(p, "Repaso dominado") : "") + E.unidadResumen(u) + (SS ? SS.unidadBloque(u.id) : "") +
       '<div class="rejilla rejilla-unidad"><section aria-labelledby="hBl"><div class="sec-cab"><h2 id="hBl">Lo que trae la unidad</h2><span class="sec-nota">' + (u.porEntregas ? "por entregas" : "bloque a bloque") + "</span></div>" + notaBl + listaBl + "</section>" +
       '<section aria-labelledby="hEs"><div class="sec-cab"><h2 id="hEs">Para estudiar</h2><span class="sec-nota">empieza por el repaso</span></div><div class="notas-fila">' + notas + "</div>" +
       (ev && (ev.nota || L.alcanceUnidad(ev, u.id)) ? '<div class="nota nota-ex"><span class="mano">' + esc(ev.titulo) + ". " + (L.alcanceUnidad(ev, u.id) ? esc(L.may(L.alcanceUnidad(ev, u.id))) + ". " : "") + esc(ev.nota || "") + "</span></div>" : "") +
       (mat.length ? '<h3 class="mat-tit">Material</h3><ul class="material">' + mat.map(function (m) { var pdf = /\.pdf$/i.test(m[1]); return '<li><a href="../' + esc(m[1]) + '">' + ico(pdf ? "descargar" : "abrir-fuera") + esc(m[0]) + (pdf ? ' <span class="tipo">PDF</span>' : "") + "</a></li>"; }).join("") + "</ul>" : "") +
       "</section></div>" + preguntasProfeHTML(u);
-    return { sec: "asignaturas", titulo: u.codigo + " · " + u.titulo, subject: u.s, html: html };
+    return { sec: "asignaturas", titulo: u.codigo + " · " + u.titulo, subject: u.s, html: html, montar: function () { if (BOL) BOL.visitar("unidad", u.id); } };
   }
 
   /* ---------- lectura de Bio 3 (texto y dibujos de la maqueta, tal cual) ---------- */
@@ -1017,6 +1017,7 @@
       '<div><h3>Ordenador (Chrome o Edge)</h3><ol><li>En la barra de direcciones, pulsa el icono de instalar.</li><li>Confirma con <b>Instalar</b>.</li></ol></div></div>' +
       '<p class="sub">Después de la primera visita funciona sin conexión.</p></section>' +
       (G ? '<section aria-labelledby="hGu"><h2 id="hGu">La guía</h2><p class="sub">Tres pasos en Hoy: lo siguiente, tu examen y lo pendiente. Las demás pantallas traen una pista la primera vez que entras.</p><p><a class="boton secundario" href="#/guia">' + ico("info") + "Ver la guía otra vez</a></p></section>" : "") +
+      (BOL ? BOL.version() : "") +
       '<section aria-labelledby="hCr"><h2 id="hCr">Letras</h2><ul class="creditos"><li><b class="f-fraunces">Fraunces</b> · The Fraunces Project Authors (Undercase Type)</li><li><b>Atkinson Hyperlegible</b> · Braille Institute of America</li><li><b class="num">Atkinson Hyperlegible Mono</b> · The Atkinson Hyperlegible Mono Project Authors</li><li><b class="mano">Caveat</b> · The Caveat Project Authors</li></ul><p class="sub">Todas con licencia SIL Open Font License 1.1. <a href="../assets/corte/fuentes/OFL.txt">Leer la licencia</a>.</p></section>' +
       "</div>";
     return {
@@ -1118,8 +1119,14 @@
   function pPractica(id, a2) { return E.practica(id, a2) || pNada(); }
   function pTarjetas(id) { return E.tarjetas(id) || pNada(); }
 
+  /* el Boletín (app/boletin.js): novedades, aviso al entrar, indicadores e historial en #/boletin */
+  var BOL = window.EnfoqueBoletin && window.EnfoqueNovedades ? window.EnfoqueBoletin.crear({ D: D, A: A, esc: esc, ico: ico, SPR: SPR, MESES: L.MESES, ahora: ahora, leer: leer, guardar: guardar, titulo: titulo, cargando: cargando,
+    aviso: aviso, decir: decir, M: M, hayProgreso: hayProgreso, pintar: function (q) { pintar(q); },
+    alCargar: function () { if (/^#\/(asignaturas|asignatura\/|unidad\/|mesa|boletin)/.test(location.hash)) pintar(true); } }) : null;
+  function pBoletin(arg) { return BOL ? BOL.pantalla(arg) : pNada(); }
+
   /* ================= rutas y pintado ================= */
-  var PANT = { hoy: pHoy, agenda: pAgenda, asignaturas: pAsignaturas, asignatura: pAsignatura, unidad: pUnidad, lectura: pLectura, errores: pErrores, mesa: pMesa, practica: pPractica, tarjetas: pTarjetas, sesion: pSesionE, guia: pGuia, llegada: pLlegada, examen: pExamen, pomodoro: pPomodoro, mapa: pMapa };
+  var PANT = { hoy: pHoy, agenda: pAgenda, asignaturas: pAsignaturas, asignatura: pAsignatura, unidad: pUnidad, lectura: pLectura, errores: pErrores, mesa: pMesa, practica: pPractica, tarjetas: pTarjetas, sesion: pSesionE, guia: pGuia, llegada: pLlegada, examen: pExamen, pomodoro: pPomodoro, mapa: pMapa, boletin: pBoletin };
   function leerRuta() {
     var h = location.hash.replace(/^#\/?/, ""), p = h.split("/");
     var arg = null, arg2 = null; try { arg = p[1] ? decodeURIComponent(p[1]) : null; arg2 = p[2] ? decodeURIComponent(p[2]) : null; } catch (_) {}
@@ -1303,5 +1310,6 @@
   pintar(true);
   medirInicio();
   cargarAgenda();
+  if (BOL) BOL.cargar();
   try { if (S.persistir) S.persistir(); } catch (_) {}
 })();

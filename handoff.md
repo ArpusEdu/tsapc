@@ -61,4 +61,4 @@
 8. Preguntar en clase las posibles erratas de fisio5: diapositiva 27 («nervio auditivo par VII», es el VIII) y diapositiva 64 («aldosterona reabsorbe K+»). El texto se mantiene literal.
 9. No publicar nada nuevo sin OK del usuario. Cada vez que haya material nuevo en la carpeta del curso (local), ingerirlo.
 
-Reglas vigentes: contenido de la profe copiado literal; sin emojis; nada que parezca básico; ejecutar `node scripts/sw-version.mjs`, `node scripts/csp.mjs` y `node --test tests/` antes del commit; finales de línea LF; no usar `git stash`; no hacer push sin OK; toda información nueva de la libreta se actualiza también en el centro 3D.
+Reglas vigentes: cada cambio relevante se registra como novedad del Boletín (`node scripts/novedad.mjs`, procedimiento en `docs/enfoque/boletin.md`); contenido de la profe copiado literal; sin emojis; nada que parezca básico; ejecutar `node scripts/sw-version.mjs`, `node scripts/csp.mjs` y `node --test tests/` antes del commit; finales de línea LF; no usar `git stash`; no hacer push sin OK; toda información nueva de la libreta se actualiza también en el centro 3D.
