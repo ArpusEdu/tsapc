@@ -1,0 +1,94 @@
+{
+  "nota": "Ficha: docs/enfoque/direccion-artistica.md §3.5 ipe-tema11 «El documento firmado». La lista ilus la escribe scripts/ilus/ipe-tema11.mjs.",
+  "paleta": {
+    "tinta": [
+      "#633060",
+      "#e3a6dd"
+    ],
+    "acento": [
+      "#558e91",
+      "#3f787b"
+    ],
+    "contra": [
+      "#bc751e",
+      "#a16004"
+    ],
+    "lamina": [
+      "#faf3e5",
+      "#221d13"
+    ]
+  },
+  "composicion": "expediente",
+  "separador": "ilus/separador.svg",
+  "emblema": "ilus/portada.svg",
+  "voz": {
+    "titulo": "\"opsz\" 48",
+    "peso": 560
+  },
+  "bloques": [
+    {
+      "composicion": "expediente"
+    },
+    {
+      "composicion": "matriz"
+    },
+    {
+      "composicion": "esquema"
+    }
+  ],
+  "ilus": {
+    "c1": [
+      {
+        "id": "partes",
+        "titulo": "Quién firma y qué se acuerda",
+        "diapos": "Diapositivas 1 y 2",
+        "tipo": "Esquema",
+        "sustituye": [
+          "img/d001-1.jpg"
+        ],
+        "leyenda": [
+          "Persona trabajadora: presta servicios voluntariamente, bajo la organización de la empresa, a cambio de un salario.",
+          "Empresa: organiza el trabajo y paga la retribución. Puede ser una persona física o jurídica, entre otras formas.",
+          "El contrato es el acuerdo entre dos partes por el que una de ellas, la persona trabajadora, se compromete a prestar determinados servicios por cuenta ajena bajo la dirección de la empresa…",
+          "…y recibe a cambio una retribución.",
+          "Capacidad: desde los 18 años. Entre 16 y 17 años, con emancipación o con el consentimiento o autorización que corresponda.",
+          "Elementos básicos: consentimiento de las partes, objeto lícito y determinado, y causa del acuerdo."
+        ]
+      }
+    ],
+    "c5": [
+      {
+        "id": "prueba",
+        "titulo": "El periodo de prueba: límites",
+        "diapos": "Diapositiva 5",
+        "tipo": "Esquema",
+        "sustituye": [],
+        "leyenda": [
+          "Límites generales: hasta 6 meses para técnicos titulados…",
+          "…y 2 para el resto…",
+          "…(3 en empresas con menos de 25 personas para quienes no sean técnicos titulados).",
+          "Duración determinada: hasta 1 mes si el contrato dura 6 meses o más. Si dura menos, el tope se reduce proporcionalmente.",
+          "Pacto escrito: es opcional y debe constar por escrito. Es nulo si ya se hicieron las mismas funciones en esa empresa bajo cualquier modalidad contractual.",
+          "Durante la prueba: hay salario y alta en Seguridad Social desde el inicio. Cualquiera de las partes puede dar por terminada la relación, con las garantías legales."
+        ]
+      }
+    ],
+    "c6": [
+      {
+        "id": "contrato",
+        "titulo": "Lee el contrato antes de firmar",
+        "diapos": "Diapositiva 6",
+        "tipo": "Ejemplo didáctico",
+        "sustituye": [],
+        "leyenda": [
+          "Partes y puesto: Clínica Arga · Técnica superior en Higiene Bucodental. Revisa empresa, grupo profesional, funciones y lugar donde se trabaja.",
+          "Inicio y duración: 15 de enero de 2027 · por tiempo indefinido. Revisa fecha de inicio, modalidad y causa si es temporal.",
+          "Jornada y horario: 20 h semanales · lunes a viernes, de 9:00 a 13:00. Compárala con la jornada del convenio (máximo estatal general: 40 horas semanales de media anual).",
+          "Salario y convenio: 850 € brutos al mes. Revisa salario bruto, vacaciones y convenio aplicable.",
+          "Periodo de prueba: un mes. Antes tuviste un contrato aquí para las mismas funciones.",
+          "La firma: el contrato es el acuerdo entre la persona trabajadora y la empresa."
+        ]
+      }
+    ]
+  }
+}
