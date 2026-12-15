@@ -789,6 +789,10 @@ var UNIDADES = [
   "repaso": {
    "web": "ipe-tema10/repaso/"
   },
+  "simulacro": {
+   "web": "ipe-tema10/simulacro/",
+   "webt": "temas 10 y 11, como el examen"
+  },
   "extra": [],
   "progreso": {
    "clave": "ipe10-repaso-v1",
@@ -814,6 +818,10 @@ var UNIDADES = [
   "pegatina": "botiquin",
   "repaso": {
    "web": "ipe-tema11/repaso/"
+  },
+  "simulacro": {
+   "web": "ipe-tema10/simulacro/",
+   "webt": "temas 10 y 11, como el examen"
   },
   "extra": [],
   "progreso": {

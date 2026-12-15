@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="es" data-unit="ipe-tema10" data-subject="ipe">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-2TyOqxysb/MKy4ny+9Wj98c2WmX3wd8IGGhwsy8arn0='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script src="../../assets/tema.js"></script>
+<link rel="preload" href="../../assets/corte/fuentes/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/corte/fuentes/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/corte/tokens.css">
+<link rel="stylesheet" href="../../assets/corte/base.css">
+<link rel="stylesheet" href="../../assets/corte/componentes.css">
+<link rel="stylesheet" href="../../assets/simulacro-enfoque.css">
+<script src="../../assets/volver-simulacro.js"></script>
+<title>IPE · Simulacro de los temas 10 y 11</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="icon" href="../../assets/enfoque/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/enfoque/apple-touch-icon-180.png">
+<meta name="theme-color" content="#fbf8f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14132a" media="(prefers-color-scheme: dark)">
+<style>
+/* IPE · simulacro del examen de los temas 10 y 11 (test + desarrollo + caso). Base: la hoja de respuestas del simulacro de gest3.
+   Identidad de IPE, «Señal y norma» (docs/enfoque/direccion-artistica.md 2.5): cada parte del examen lleva la forma de una señal
+   (círculo = test, rectángulo = desarrollo, triángulo de advertencia = caso práctico), dibujada aquí, nunca como adorno de fondo. */
+.h2{font-size:clamp(1.25rem,1.05rem + 1vw,1.6rem);line-height:1.2}
+.regla{display:flex;flex-wrap:wrap;gap:2px 0;margin:0;padding:0;list-style:none;font-size:var(--t-sm);color:var(--c-tinta);font-variant-numeric:tabular-nums}
+.regla li+li::before{content:"·";margin:0 .55em;color:var(--c-tinta-3)}
+.panel{display:grid;gap:var(--e-3);padding:var(--e-4);background:var(--c-hoja-2);border:1px solid var(--c-linea-suave);border-radius:var(--r-3)}
+.panel p{margin:0}
+.panel .lee{font-size:var(--t-sm);line-height:1.55}
+.panel .pie{font-size:var(--t-sm);color:var(--c-tinta-2)}
+[tabindex="-1"]:focus{outline:none}
+
+/* modos */
+.modos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:var(--e-2)}
+.modo{display:grid;align-content:start;gap:4px;min-height:var(--toque);padding:var(--e-3) var(--e-4);font:inherit;text-align:left;cursor:pointer;color:var(--c-tinta);
+  background:var(--c-hoja);border:1.5px solid var(--c-linea-suave);border-radius:var(--r-3);transition:transform var(--d-rapida) var(--ease-salida),border-color var(--d-rapida) ease}
+.modo-t{font:500 1.15rem/1.2 var(--f-titulo)}
+.modo-d{font-size:var(--t-sm);line-height:1.4;color:var(--c-tinta-2)}
+.modo.principal{border-color:var(--asig-borde);background:var(--asig-suave)}
+.modo.principal .modo-d{color:var(--c-tinta)}
+@media (hover:hover){.modo:hover{border-color:var(--asig-borde)}}
+.modo:active{transform:scale(.98)}
+
+/* cronómetro: la casilla del sistema */
+.cronometro{display:inline-flex;align-items:center;gap:var(--e-2);justify-self:start;min-height:48px;padding:0 var(--e-3) 0 0;font:inherit;color:var(--c-tinta);background:none;border:0;border-radius:var(--r-2);cursor:pointer;text-align:left}
+.cronometro .casilla{flex:none}
+.cronometro[aria-checked="true"] .tic{stroke-dashoffset:0}
+@media (hover:hover){.cronometro:hover .caja{fill:var(--c-hoja)}}
+.consejo{display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--e-2);align-items:start;padding:var(--e-3);font-size:var(--t-sm);line-height:1.5;background:var(--c-hoja);border:1px solid var(--c-linea-suave);border-radius:var(--r-2)}
+.consejo .ico{color:var(--asig-texto);margin-top:1px}
+.historial{font-size:var(--t-sm);color:var(--c-tinta-2);font-variant-numeric:tabular-nums}
+.historial:empty{display:none}
+.aviso-fallos{font-size:var(--t-sm);color:var(--c-tinta);margin:0}
+.aviso-fallos:empty{display:none}
+
+/* elegir apartado */
+.elige{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:6px}
+.volver-ini{justify-self:start}
+
+/* preguntas: una fila por pregunta, burbujas que se rellenan */
+.cab-quiz{display:grid;gap:var(--e-2)}
+.cab-quiz p{margin:0;font-size:var(--t-sm);color:var(--c-tinta-2)}
+.lista{display:flex;flex-direction:column;gap:var(--e-3)}
+.pregunta{scroll-margin-top:72px}
+.pregunta .q{margin:0}
+.pregunta .tag{margin:0;font-size:var(--t-xs);color:var(--c-tinta-2)}
+.ops{display:grid;gap:2px}
+.op{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:var(--e-3);align-items:center;width:100%;min-height:48px;padding:var(--e-2) var(--e-3);
+  font:inherit;line-height:1.4;text-align:left;color:var(--c-tinta);background:transparent;border:1px solid transparent;border-radius:var(--r-2);cursor:pointer;
+  transition:background-color var(--d-rapida) ease}
+.op:disabled{cursor:default;color:var(--c-tinta);opacity:1}
+@media (hover:hover){.op:not(:disabled):hover{background:var(--c-hoja-2)}}
+.bub{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;border:2px solid var(--c-tinta);background:var(--c-hoja);color:var(--c-tinta);
+  font:700 var(--t-xs)/1 var(--f-mono);transition:background-color var(--d-rapida) ease,color var(--d-rapida) ease,transform var(--d-rapida) var(--ease-salida)}
+.op:not(:disabled):active .bub{transform:scale(.9)}
+.op[aria-pressed="true"] .bub{background:var(--c-tinta);color:var(--c-hoja)}
+.op.good{background:var(--c-ok-suave);border-color:var(--c-ok)}
+.op.good .bub{background:var(--c-ok);border-color:var(--c-ok);color:var(--c-hoja)}
+.op.bad{background:var(--c-error-suave);border-color:var(--c-error)}
+.op.bad .bub{background:var(--c-error);border-color:var(--c-error);color:var(--c-hoja)}
+.op.good>.ico{color:var(--c-ok)} .op.bad>.ico{color:var(--c-error)}
+.exp{padding:var(--e-3) var(--e-4);font-size:var(--t-sm);line-height:1.5;background:var(--c-hoja-2);border-radius:var(--r-2)}
+.exp b{font-weight:700}
+.exp .diap{color:var(--c-tinta-2);font-style:normal;white-space:nowrap}
+
+/* barra de abajo: progreso, reloj, salir y corregir */
+.barra{position:sticky;bottom:max(8px,env(safe-area-inset-bottom,0px));z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:var(--e-2) var(--e-3);
+  padding:var(--e-2) var(--e-3);background:var(--c-hoja);border:1px solid var(--c-linea);border-radius:var(--r-3);box-shadow:var(--sombra-flota)}
+.prog{flex:1 1 160px;font-size:var(--t-sm);font-variant-numeric:tabular-nums}
+.track{height:6px;margin-top:6px;border-radius:var(--r-pildora);background:var(--c-linea-suave);overflow:hidden}
+.fill{height:100%;background:var(--asig-texto);transform:scaleX(0);transform-origin:0 50%;transition:transform var(--d-media) var(--ease-salida)}
+.reloj{display:inline-flex;align-items:center;gap:6px;font:700 var(--t-base)/1 var(--f-mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+.reloj.poco{color:var(--c-error)}
+.barra .acc{display:flex;gap:var(--e-2);margin-left:auto}
+@media (max-width:480px){.prog{flex-basis:100%}.barra .acc{flex:1}.barra .acc .boton{flex:1;padding:0 var(--e-3)}}
+
+/* resultado */
+.resultado{display:grid;gap:var(--e-2)}
+.resultado .h2{margin-top:var(--e-1)}
+.nota-fila{display:flex;align-items:baseline;gap:var(--e-2);flex-wrap:wrap}
+.nota-fila .big{font-size:clamp(3rem,2rem + 6vw,4.5rem);color:var(--asig-texto)}
+.nota-fila .de{font:500 var(--t-sm)/1 var(--f-mono);color:var(--c-tinta-2)}
+.kpis{display:flex;flex-wrap:wrap;gap:var(--e-1) var(--e-4);margin:0;padding:0;list-style:none;font-weight:700;font-variant-numeric:tabular-nums}
+.kpis li{display:inline-flex;align-items:center;gap:6px}
+.kpis .k-ok .ico{color:var(--c-ok)} .kpis .k-mal .ico{color:var(--c-error)} .kpis .k-bl{color:var(--c-tinta-2)}
+.formula{margin:0;font:400 var(--t-xs)/1.5 var(--f-mono);color:var(--c-tinta-2);overflow-wrap:anywhere}
+.por-apartado{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.por-apartado li{display:grid;grid-template-columns:minmax(0,1fr) 110px 3.4em;gap:var(--e-2);align-items:center;font-size:var(--t-sm)}
+.por-apartado .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mini{height:8px;border-radius:var(--r-pildora);background:var(--c-linea-suave);overflow:hidden}
+.mini i{display:block;height:100%;background:var(--c-ok)}
+.mini i.bajo{background:var(--c-error)}
+@media (max-width:600px){.por-apartado li{grid-template-columns:minmax(0,1fr) 64px 3.2em}}
+.vacio{margin:0;padding:var(--e-4);text-align:center;color:var(--c-tinta-2);background:var(--c-hoja-2);border-radius:var(--r-3)}
+
+/* diálogo */
+dialog{width:min(420px,calc(100vw - 32px));padding:var(--e-5);color:var(--c-tinta);background:var(--c-hoja);border:1px solid var(--c-linea);border-radius:var(--r-3);box-shadow:var(--sombra-flota)}
+dialog::backdrop{background:rgb(10 14 30 / .55)}
+dialog[open]{animation:dlg-in var(--d-media) var(--ease-salida)}
+dialog p{margin:var(--e-2) 0 var(--e-4);color:var(--c-tinta-2)}
+@keyframes dlg-in{from{opacity:0;transform:translateY(8px) scale(.98)}}
+@media (prefers-reduced-motion:reduce){dialog[open]{animation:none}.modo,.op,.bub,.fill{transition:none}}
+
+/* señales de las partes */
+.senal{flex:none;width:22px;height:22px;vertical-align:-4px;margin-right:8px;color:var(--c-tinta)}
+.senal .f{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linejoin:round}
+.senal .amarillo{fill:#f5c400;stroke:#1b1840}
+.senal .tinta{fill:#1b1840}
+.partes{display:grid;gap:6px;margin:0;padding:0;list-style:none;font-size:var(--t-sm);font-variant-numeric:tabular-nums}
+.partes li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:0 var(--e-2);padding:6px 0;border-bottom:1px dashed var(--c-linea-suave)}
+.partes li:last-child{border-bottom:0}
+.partes b{font:700 var(--t-sm)/1 var(--f-mono);white-space:nowrap}
+.partes .senal{margin:0}
+.parte-cab{display:flex;align-items:center;gap:0;margin:var(--e-5) 0 var(--e-2);font-size:clamp(1.15rem,1rem + .8vw,1.4rem)}
+.parte-cab:first-child{margin-top:0}
+.parte-cab .pts{margin-left:auto;padding-left:var(--e-3);font:700 var(--t-sm)/1 var(--f-mono);color:var(--c-tinta-2);white-space:nowrap}
+.cab-insignias{display:flex;flex-wrap:wrap;gap:var(--e-2)}
+
+/* continuar */
+.seguir{display:grid;gap:var(--e-3);padding:var(--e-4);border:1.5px solid var(--asig-borde);border-radius:var(--r-3);background:var(--asig-suave)}
+.seguir p{margin:0}
+.seguir .row{display:flex;flex-wrap:wrap;gap:var(--e-2)}
+
+/* por qué de cada opción */
+.porque{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.porque li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:var(--e-2);align-items:start}
+.porque .l{font:700 var(--t-xs)/1.6 var(--f-mono);color:var(--c-tinta-2)}
+.porque li.es .l{color:var(--c-ok)}
+.porque li.mia:not(.es) .l{color:var(--c-error)}
+.exp .lead{margin:0 0 var(--e-2)}
+
+/* desarrollo */
+.des .tag{margin:0;font-size:var(--t-xs);color:var(--c-tinta-2)}
+.des .enun{margin:0;font-weight:700;line-height:1.45}
+.des .sub{margin:0;font-size:var(--t-sm);color:var(--c-tinta-2)}
+.des label{font-size:var(--t-sm);color:var(--c-tinta-2)}
+.des textarea{font-size:max(16px,var(--t-base))}
+.des .tuya{margin:0;padding:var(--e-2) var(--e-3);font-size:var(--t-sm);white-space:pre-wrap;overflow-wrap:anywhere;background:var(--c-hoja-2);border-left:3px solid var(--c-tinta-3);border-radius:var(--r-1,4px)}
+.des .tuya.vacia{color:var(--c-tinta-2);font-style:italic}
+.sol{display:grid;gap:var(--e-2);padding:var(--e-3) var(--e-4);font-size:var(--t-sm);line-height:1.55;background:var(--c-hoja-2);border-radius:var(--r-2)}
+.sol p{margin:0}
+.sol .fuente{color:var(--c-tinta-2)}
+.rub{display:grid;gap:var(--e-2);margin:0;padding:0;list-style:none}
+.rub li{display:grid;gap:6px}
+.rub .crit{font-size:var(--t-sm);line-height:1.4}
+.rub .crit b{font-family:var(--f-mono);font-size:var(--t-xs);color:var(--c-tinta-2);margin-left:4px;white-space:nowrap}
+.rub .segmentado{justify-self:start}
+.rub .segmentado button{min-width:44px}
+.subtotal{margin:0;font:700 var(--t-sm)/1.3 var(--f-mono);font-variant-numeric:tabular-nums;color:var(--asig-texto)}
+.ver{justify-self:start}
+
+/* resultados */
+.reparto{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:var(--e-2);margin:0;padding:0;list-style:none}
+.reparto li{display:grid;gap:2px;padding:var(--e-2) var(--e-3);background:var(--c-hoja);border:1px solid var(--c-linea-suave);border-radius:var(--r-2)}
+.reparto .k{font-size:var(--t-xs);color:var(--c-tinta-2)}
+.reparto .v{font:700 var(--t-base)/1.2 var(--f-mono);font-variant-numeric:tabular-nums}
+.por-apartado .est{font-size:var(--t-xs);color:var(--c-tinta-2)}
+.por-apartado .est.flojo{color:var(--c-error);font-weight:700}
+.por-apartado .est.fuerte{color:var(--c-ok);font-weight:700}
+.pendiente{font-size:var(--t-sm);color:var(--c-tinta-2)}
+
+/* chuleta */
+details.chuleta{border:1px solid var(--c-linea-suave);border-radius:var(--r-3);background:var(--c-hoja)}
+details.chuleta>summary{display:flex;align-items:center;min-height:var(--toque);padding:var(--e-2) var(--e-4);font:500 1.1rem/1.3 var(--f-titulo);cursor:pointer;list-style:none}
+details.chuleta>summary::-webkit-details-marker{display:none}
+details.chuleta>summary::after{content:"+";margin-left:auto;font:700 1.2rem/1 var(--f-mono);color:var(--c-tinta-2)}
+details.chuleta[open]>summary::after{content:"−"}
+.chuleta .dentro{display:grid;gap:var(--e-3);padding:0 var(--e-4) var(--e-4);font-size:var(--t-sm);line-height:1.55}
+.chuleta dl{margin:0;display:grid;gap:var(--e-2)}
+.chuleta dt{font-weight:700}
+.chuleta dd{margin:0}
+.tabla{width:100%;border-collapse:collapse;font-size:var(--t-sm)}
+.tabla th,.tabla td{padding:6px 8px;text-align:left;vertical-align:top;border-bottom:1px solid var(--c-linea-suave)}
+.tabla th{font-weight:700}
+.tabla td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.nota-al-pie{font-size:var(--t-xs);color:var(--c-tinta-2);margin:0}
+@media (prefers-reduced-motion:reduce){.rub .segmentado button{transition:none}}
+</style>
+</head>
+<body>
+
+<main class="wrap" id="principal">
+  <header>
+    <span class="eyebrow">IPE · Examen · Temas 10 y 11</span>
+    <h1>Simulacro de los temas 10 y 11</h1>
+    <p class="meta">La relación laboral y el contrato de trabajo · 20 preguntas tipo test, desarrollo y caso práctico</p>
+    <div class="cab-insignias"><span class="insignia por-confirmar">Estructura probable, sin confirmar</span></div>
+  </header>
+  <a class="replink" href="../../ipe-tema10/repaso/"><span><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-asignaturas"/></svg><span>Repaso del <b>Tema 10</b> · la relación laboral</span></span><span aria-hidden="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-siguiente"/></svg></span></a>
+  <a class="replink" href="../../ipe-tema11/repaso/"><span><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-asignaturas"/></svg><span>Repaso del <b>Tema 11</b> · el contrato de trabajo</span></span><span aria-hidden="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-siguiente"/></svg></span></a>
+
+  <section id="home" aria-labelledby="hHome">
+    <div class="panel">
+      <h2 class="h2" id="hHome" tabindex="-1">¿Cómo quieres practicar?</h2>
+      <div class="seguir" id="seguir" hidden>
+        <p id="seguirTxt"></p>
+        <div class="row"><button type="button" class="boton" id="bSeguir">Continuar</button><button type="button" class="boton secundario" id="bDescartar">Empezar de cero</button></div>
+      </div>
+      <div class="modos">
+        <button type="button" class="modo principal" id="bExam"><span class="modo-t">Examen completo</span><span class="modo-d">Las 20 preguntas y todo el desarrollo, sin soluciones. Al entregar se corrige el test y tú autocorriges el desarrollo con los criterios.</span></button>
+        <button type="button" class="modo" id="bTest"><span class="modo-t">Test en práctica</span><span class="modo-d">Corrección al momento y por qué es buena o mala cada opción.</span></button>
+        <button type="button" class="modo" id="bDes"><span class="modo-t">Desarrollo en práctica</span><span class="modo-d">Definiciones, teoría, ejercicio y caso: escribe, abre la solución y puntúate.</span></button>
+        <button type="button" class="modo" id="bFails"><span class="modo-t">Repasar mis fallos</span><span class="modo-d" id="failCount">Las preguntas del test que has fallado.</span></button>
+        <button type="button" class="modo" id="bExtra"><span class="modo-t">Casos extra</span><span class="modo-d">Seis situaciones más para decidir el contrato o la representación.</span></button>
+      </div>
+      <p class="aviso-fallos" id="failMsg" role="status"></p>
+      <button type="button" class="cronometro" id="pen" role="checkbox" aria-checked="true"><span class="casilla"><svg viewBox="0 0 38 38" aria-hidden="true"><path class="caja" d="M5 6 Q19 3 33 5 Q35 19 33 33 Q19 35 5 33 Q3 19 5 6 Z"/><path class="tic" pathLength="1" d="M9 19 L16 27 L34 4"/></svg></span><span>Los fallos del test restan 0,10</span></button>
+      <p class="historial" id="hist"></p>
+    </div>
+
+    <div class="panel" style="margin-top:var(--e-4)">
+      <h2 class="h2">Cómo sería el examen</h2>
+      <ul class="partes" aria-label="Partes del examen y su peso">
+        <li><svg class="senal" viewBox="0 0 24 24" aria-hidden="true"><circle class="f" cx="12" cy="12" r="9.5"/></svg><span>1. Test de 20 preguntas · acierto +0,15, fallo −0,10, en blanco 0</span><b>3 p</b></li>
+        <li><svg class="senal" viewBox="0 0 24 24" aria-hidden="true"><rect class="f" x="2.5" y="5" width="19" height="14" rx="1"/></svg><span>2. Cuatro definiciones · 0,25 cada una</span><b>1 p</b></li>
+        <li><svg class="senal" viewBox="0 0 24 24" aria-hidden="true"><rect class="f" x="2.5" y="5" width="19" height="14" rx="1"/></svg><span>3. Teoría del tema 10</span><b>1,5 p</b></li>
+        <li><svg class="senal" viewBox="0 0 24 24" aria-hidden="true"><rect class="f" x="2.5" y="5" width="19" height="14" rx="1"/></svg><span>4. Ejercicio del tema 10</span><b>1,5 p</b></li>
+        <li><svg class="senal" viewBox="0 0 24 24" aria-hidden="true"><path class="f amarillo" d="M12 2.8 L22 20.5 H2 Z"/><rect class="tinta" x="11" y="9" width="2" height="6.5" rx="1"/><circle class="tinta" cx="12" cy="17.8" r="1.1"/></svg><span>5. Caso práctico del tema 11 · apartados A, B y C</span><b>3 p</b></li>
+      </ul>
+      <div class="consejo"><svg class="ico" aria-hidden="true" focusable="false"><use href="../../assets/corte/iconos.svg#i-info"/></svg><p><b>Ojo:</b> este reparto y la penalización del test se dedujeron de tus apuntes; la profe no los ha confirmado. Si te dice otra cosa, quita la casilla de «restan» y cuenta como ella diga. Lo que dijo que entra: en el tema 10, de la diapositiva 8 solo lo que va en negrita; de la 11, <b>esquemas y tablas sí</b> (la asamblea, no); definiciones de la hoja de vocabulario. En el tema 11, los tipos de contrato y los casos de la diapositiva 12.</p></div>
+    </div>
+
+    <details class="chuleta" style="margin-top:var(--e-4)" id="chuleta">
+      <summary>Chuleta de teoría antes de empezar</summary>
+      <div class="dentro" id="chuletaIn"></div>
+    </details>
+  </section>
+
+  <section id="quiz" aria-labelledby="hQuiz" hidden>
+    <div class="cab-quiz"><h2 class="h2" id="hQuiz" tabindex="-1"></h2><p id="qhow"></p></div>
+    <div id="qs" style="margin-top:var(--e-4)"></div>
+  </section>
+
+  <section id="result" aria-labelledby="verd" hidden>
+    <div class="recuadro resultado" id="res" role="status" tabindex="-1">
+      <div class="nota-fila"><span class="big" id="nota">0</span><span class="de">sobre 10</span></div>
+      <h2 class="h2" id="verd"></h2>
+      <ul class="kpis" id="kpis"></ul>
+      <p class="formula" id="formula"></p>
+    </div>
+    <ul class="reparto" id="reparto" style="margin-top:var(--e-4)" aria-label="Nota por partes"></ul>
+    <div class="panel" style="margin-top:var(--e-4)">
+      <h3 class="h2" style="font-size:1.15rem">Fortalezas y puntos débiles</h3>
+      <p class="pendiente" id="pendDes"></p>
+      <ul class="por-apartado" id="topics"></ul>
+    </div>
+    <div class="row" style="margin-top:var(--e-4)"><button type="button" class="boton" id="again">Repetir el examen</button><button type="button" class="boton secundario" id="toFails">Repasar fallos</button><button type="button" class="boton secundario" id="toHome">Inicio</button></div>
+    <h3 class="parte-cab" style="margin-top:var(--e-6)"><svg class="senal" viewBox="0 0 24 24" aria-hidden="true"><rect class="f" x="2.5" y="5" width="19" height="14" rx="1"/></svg>Autocorrige el desarrollo</h3>
+    <p class="pendiente">Compara lo que escribiste con la solución y marca cada criterio. La nota de arriba se actualiza sola y se guarda.</p>
+    <div class="lista" id="revDes"></div>
+    <h3 class="parte-cab" style="margin-top:var(--e-6)"><svg class="senal" viewBox="0 0 24 24" aria-hidden="true"><circle class="f" cx="12" cy="12" r="9.5"/></svg>Revisa el test</h3>
+    <div class="row"><div class="segmentado compacto" role="group" aria-label="Qué preguntas ver"><button type="button" aria-pressed="true" data-f="all">Todas</button><button type="button" aria-pressed="false" data-f="bad">Solo fallos</button><button type="button" aria-pressed="false" data-f="blank">Solo en blanco</button></div></div>
+    <div class="lista" id="review" style="margin-top:var(--e-3)"></div>
+  </section>
+
+  <div class="barra" id="bar" hidden>
+    <div class="prog"><span id="cnt">0 / 20 contestadas</span><div class="track" aria-hidden="true"><div class="fill" id="fill"></div></div></div>
+    <div class="acc"><button type="button" class="boton secundario" id="next">Siguiente</button><button type="button" class="boton secundario" id="exit">Salir</button><button type="button" class="boton" id="fin">Entregar</button></div>
+  </div>
+
+  <dialog id="dlg" aria-labelledby="dT" aria-describedby="dP"><h2 class="h2" id="dT"></h2><p id="dP"></p><div class="row"><button type="button" class="boton" id="dOk">Sí</button><button type="button" class="boton secundario" id="dNo">Volver</button></div></dialog>
+</main>
+<script>
+const D = {
+"BLOQ":{
+ "rel":"Tema 10 · Relación laboral y fuentes",
+ "pri":"Tema 10 · Principios de aplicación",
+ "der":"Tema 10 · Derechos, obligaciones y poderes de la empresa",
+ "col":"Tema 10 · Derechos colectivos y representación",
+ "con":"Tema 11 · Contrato, forma y periodo de prueba",
+ "mod":"Tema 11 · Modalidades de contrato"},
+"REGLA":{"acierto":0.15,"fallo":0.10,"test":3,"desarrollo":7},
+"T":[
+ ["rel","Según la profe, ¿cuál es la norma más importante que regula el trabajo en España?",[
+   ["El contrato de trabajo","Es la fuente de menor rango junto a la costumbre: solo fija las condiciones particulares de cada relación."],
+   ["La Ley del Estatuto de los Trabajadores","Lo dice la diapositiva 2, palabra por palabra. Ojo: la norma de máximo rango es la Constitución, pero la que regula el trabajo es el Estatuto."],
+   ["La costumbre laboral","Solo se aplica cuando no hay ley, convenio ni contrato, o cuando la ley se remite a ella."],
+   ["El convenio colectivo","Regula las condiciones de un sector o de una empresa, pero está por debajo de las leyes y los reglamentos."]],1,"La norma principal del trabajo es el Estatuto de los Trabajadores.","T10 · 2 y 6"],
+ ["rel","¿Cuál de estas NO es una característica de la relación laboral?",[
+   ["Personal","Sí lo es: el trabajo lo hace personalmente la persona contratada."],
+   ["Voluntaria","Sí lo es: se ofrece de forma libre y también se le puede poner fin."],
+   ["Gratuita","Es al revés: la relación laboral es retribuida. Sin retribución no hay relación laboral; por eso los trabajos de amistad, benevolencia o buena vecindad quedan excluidos."],
+   ["Dependiente","Sí lo es: la empresa organiza el trabajo y decide cuándo, dónde y cómo se hace."]],2,"Las cinco notas son: personal, voluntaria, por cuenta ajena, retribuida y dependiente.","T10 · 3"],
+ ["rel","Una deportista profesional contratada por un club tiene una relación laboral…",[
+   ["Especial","Está en la lista de relaciones laborales especiales, con alta dirección, hogar familiar, artistas en espectáculos públicos, MIR, etc. Es laboral, pero con una regulación singular."],
+   ["Excluida del Estatuto","Las excluidas son, entre otras, los funcionarios, las prestaciones personales obligatorias, los trabajos de amistad o buena vecindad y los familiares que conviven. La deportista profesional no está ahí."],
+   ["Por cuenta propia, como autónoma","Trabaja para un club que organiza su actividad y le paga: es por cuenta ajena y dependiente."],
+   ["Común, sin ninguna regla propia","Reúne las cinco notas, pero el Estatuto la regula aparte porque necesita reglas propias (salarios, jornadas, vacaciones…)."]],0,"Deportistas profesionales: relación laboral especial.","T10 · 4"],
+ ["pri","Una trabajadora firma que renuncia a parte de sus vacaciones mínimas. ¿Qué principio hace que esa renuncia no valga?",[
+   ["Norma mínima","Dice que una norma inferior puede mejorar los mínimos de una superior, pero no habla de renunciar a derechos."],
+   ["Jerarquía normativa","Ordena las normas por rango; no es uno de los cinco principios de aplicación de la tabla."],
+   ["Condición más beneficiosa","Protege mejoras que la empresa concedió de forma clara y continuada; aquí no hay ninguna mejora concedida."],
+   ["Irrenunciabilidad de derechos","No se puede renunciar a derechos reconocidos en las leyes y los convenios. La tabla pone justo este ejemplo: las vacaciones retribuidas."]],3,"Firmar una cláusula contraria a derechos indisponibles no la vuelve válida (también lo recuerda el tema 11, diapositiva 3).","T10 · 7"],
+ ["pri","Una cláusula del contrato admite dos interpretaciones. ¿Qué principio se aplica para elegir?",[
+   ["Poder de dirección","Es un poder de la empresa para organizar el trabajo, no un criterio para interpretar normas."],
+   ["In dubio pro operario","En caso de duda, se interpreta de la forma más beneficiosa para la persona trabajadora (salvo que se pruebe que la cláusula fue negociada)."],
+   ["Libertad sindical","Es un derecho colectivo fundamental (art. 28 de la Constitución), no una regla de interpretación."],
+   ["Norma mínima","Sirve cuando hay dos normas de distinto rango; aquí hay una sola cláusula con dos lecturas."]],1,"In dubio pro operario: ante la duda, la interpretación más favorable para quien trabaja.","T10 · 7"],
+ ["der","¿Cuál de estas es una obligación de la persona trabajadora?",[
+   ["Cobrar el salario puntualmente","Es un derecho (percepción puntual del salario), no una obligación."],
+   ["Disfrutar de las vacaciones","Es un derecho, y además irrenunciable."],
+   ["Observar las medidas de prevención de riesgos laborales","Está en la tabla de obligaciones: cada persona debe velar por su seguridad y salud cumpliendo las medidas de prevención y protección."],
+   ["Hacer huelga","Es un derecho colectivo fundamental; nadie está obligado a ejercerlo."]],2,"Obligaciones: cumplir las del puesto, la prevención, las órdenes, contribuir a la productividad, no competir y lo pactado en el contrato.","T10 · 8"],
+ ["col","Una empresa tiene 45 personas en plantilla. ¿Qué representación unitaria le corresponde?",[
+   ["3 delegados o delegadas de personal","De 31 a 49 personas: 3 delegados."],
+   ["Un comité de empresa de 5 miembros","El comité aparece a partir de 50 personas: de 50 a 100, 5 miembros."],
+   ["1 delegado o delegada de personal","Es lo que corresponde de 11 a 30 (y de 6 a 10, si la plantilla lo decide por mayoría)."],
+   ["Un comité de empresa de 9 miembros","Es lo que corresponde de 101 a 250 personas."]],0,"Tabla de representantes: delegados hasta 49 personas; comité desde 50.","T10 · 10 y 11"],
+ ["col","Una empresa tiene 150 personas en plantilla. ¿Qué representación unitaria le corresponde?",[
+   ["3 delegados o delegadas de personal","Es para plantillas de 31 a 49; con 150 ya hay comité de empresa."],
+   ["Un comité de empresa de 5 miembros","Es para plantillas de 50 a 100."],
+   ["Un comité de empresa de 13 miembros","Es para plantillas de 251 a 500."],
+   ["Un comité de empresa de 9 miembros","De 101 a 250 personas: comité de 9 miembros."]],3,"Comité: 5 (50-100), 9 (101-250), 13 (251-500), 17 (501-750), 21 (751-1000).","T10 · 11"],
+ ["der","La empresa se entera de que alguien ha cometido una falta grave. ¿Cuántos días tiene para sancionarla desde que lo sabe?",[
+   ["10 días","Es el plazo de las faltas leves."],
+   ["20 días","Faltas graves: 20 días desde que la empresa lo conoce y, en todo caso, 6 meses desde que se cometió."],
+   ["30 días","Ese plazo no aparece en la tabla de faltas."],
+   ["60 días","Es el plazo de las faltas muy graves."]],1,"Leves 10, graves 20 y muy graves 60 días desde que la empresa lo sabe; cualquier falta prescribe a los 6 meses de cometerse.","T10 · 14"],
+ ["der","¿Qué sanción está prohibida?",[
+   ["Suspensión de empleo y sueldo","Está permitida: la diapositiva lo dice expresamente."],
+   ["Despido disciplinario","Está permitido: es la sanción máxima."],
+   ["Reducir los días de vacaciones","No se puede sancionar reduciendo vacaciones o descansos, ni con una multa."],
+   ["Amonestación por escrito","Está permitida; es la sanción habitual de las faltas leves según los convenios."]],2,"Prohibido sancionar con menos vacaciones o descanso, o con multas de haber.","T10 · 14"],
+ ["mod","Un laboratorio necesita cubrir un puesto de forma estable y continuada, sin fecha de fin. ¿Qué contrato encaja?",[
+   ["Indefinido ordinario","Necesidad estable y continuada: el contrato no fija fecha de fin."],
+   ["De sustitución","Sirve para cubrir a una persona con reserva de puesto, una reducción de jornada o una vacante mientras se selecciona: es temporal."],
+   ["Formativo","Sirve para combinar trabajo y formación o adquirir práctica tras titularse; no para cubrir una necesidad estable."],
+   ["Por circunstancias de la producción, ocasional y previsible","Es para una necesidad puntual, breve y delimitada (90 días al año como regla general)."]],0,"Necesidad estable: indefinido ordinario.","T11 · 7"],
+ ["mod","El contrato fijo-discontinuo es…",[
+   ["Temporal","No: aunque se trabaje por temporadas, la relación se mantiene entre un periodo de actividad y otro."],
+   ["Indefinido","La diapositiva lo dice así: «También es indefinido». Se usa para trabajos estacionales o intermitentes, con llamamiento."],
+   ["Formativo","Los formativos combinan trabajo y formación o dan práctica después de titularse."],
+   ["Una relación no laboral","Es un contrato de trabajo como los demás, y además debe ir por escrito."]],1,"Fijo-discontinuo: indefinido, para actividad estacional o intermitente.","T11 · 7 y 8"],
+ ["mod","Llega un aumento imprevisto de muestras que va a durar unas semanas. ¿Qué contrato encaja?",[
+   ["Fijo-discontinuo","Es para una actividad que se repite cada temporada, no para un pico inesperado."],
+   ["De sustitución","No hay ninguna persona ausente a la que cubrir."],
+   ["Formación en alternancia","Es para quien estudia y trabaja a la vez; no responde a un pico de trabajo."],
+   ["Por circunstancias de la producción, ocasional e imprevisible","Pico imprevisto u oscilación temporal de la plantilla: hasta 6 meses."]],3,"Pico inesperado: producción ocasional e imprevisible.","T11 · 9"],
+ ["mod","Sin ampliación por convenio, ¿cuánto puede durar como máximo el contrato por producción ocasional e imprevisible?",[
+   ["3 meses","Es el máximo general de la sustitución mientras se selecciona a alguien para un puesto fijo."],
+   ["12 meses","Solo si un convenio sectorial lo amplía (hasta 1 año)."],
+   ["6 meses","Regla general: hasta 6 meses."],
+   ["2 años","Es el máximo general de la formación en alternancia."]],2,"Producción imprevisible: 6 meses, ampliables a 1 año por convenio sectorial.","T11 · 9"],
+ ["mod","Una técnica está de baja y tiene derecho a que le reserven el puesto. ¿Con qué contrato se la cubre?",[
+   ["De sustitución","Hay una ausencia con reserva de puesto. El contrato debe decir a quién se sustituye y por qué."],
+   ["Indefinido ordinario","La necesidad no es estable: dura lo que dure la ausencia."],
+   ["Formación en alternancia","Es para estudiar y trabajar a la vez, no para cubrir una baja."],
+   ["Fijo-discontinuo","Es para actividades que se repiten por temporadas."]],0,"Reserva de puesto: sustitución, identificando a la persona y la causa.","T11 · 9"],
+ ["mod","Un estudiante de FP combina sus estudios con un trabajo remunerado vinculado al ciclo, con plan formativo y tutoría. ¿Qué contrato encaja?",[
+   ["Para la obtención de práctica profesional","Es para quien ya tiene el título; él todavía está estudiando."],
+   ["Formación en alternancia","Combina trabajo remunerado y formación: de 3 meses a 2 años como regla general."],
+   ["De sustitución","No cubre a nadie ausente."],
+   ["Fijo-discontinuo","No hay actividad por temporadas."]],1,"Estudiar y trabajar a la vez: formación en alternancia.","T11 · 10 y 12"],
+ ["mod","Regla general de duración del contrato para la obtención de práctica profesional:",[
+   ["De 1 a 3 meses","No es ninguna duración de los formativos."],
+   ["De 3 meses a 2 años","Es la duración de la formación en alternancia."],
+   ["De 2 a 3 años","Lo que se mide en años es el plazo para firmarlo: dentro de los 3 años después de acabar los estudios (5 con discapacidad)."],
+   ["De 6 meses a 1 año","Regla general de la práctica profesional."]],3,"Práctica profesional: de 6 meses a 1 año.","T11 · 10"],
+ ["mod","En la formación en alternancia, ¿qué parte de la jornada puede ocupar como máximo el trabajo efectivo el primer año?",[
+   ["El 85 %","Es el máximo del segundo año."],
+   ["El 50 %","No es ninguno de los dos límites."],
+   ["El 65 %","Primer año: como máximo el 65 % de la jornada de referencia."],
+   ["El 100 %","Si fuera el 100 %, no quedaría tiempo para la formación."]],2,"65 % el primer año y 85 % el segundo.","T11 · 10"],
+ ["mod","¿Admite periodo de prueba el contrato de formación en alternancia?",[
+   ["No","La formación en alternancia va sin periodo de prueba."],
+   ["Sí, de 1 mes como máximo","Ese límite es el de la práctica profesional (salvo que el convenio fije menos)."],
+   ["Sí, de hasta 6 meses","Es el límite general para técnicos titulados en los demás contratos."],
+   ["Sí, siempre","El periodo de prueba es opcional en general, y en alternancia no cabe."]],0,"Alternancia: sin periodo de prueba.","T11 · 10"],
+ ["con","Una persona ya hizo las mismas funciones en esta empresa con otro contrato. ¿Se le puede poner un nuevo periodo de prueba?",[
+   ["Sí, si se pacta por escrito","El pacto escrito es necesario, pero no basta: si ya hizo esas funciones allí, el periodo de prueba es nulo."],
+   ["No: sería nulo","Es nulo si ya se hicieron las mismas funciones en esa empresa, con cualquier modalidad de contrato."],
+   ["Solo si el nuevo contrato es indefinido","La modalidad no cambia nada: es nulo igual."],
+   ["Solo si es a tiempo parcial","La jornada no cambia nada: es nulo igual."]],1,"Periodo de prueba: opcional, por escrito y nulo si ya se hicieron las mismas funciones en la empresa.","T11 · 5 y 6"]
+],
+"DES":[
+ {"id":"def","senal":"rect","t":"2. Cuatro definiciones","pts":1,"how":"Define cada término con tus palabras. 0,25 cada una.","items":[
+  {"id":"d1","b":"col","q":"Convenio colectivo","sol":"Acuerdo escrito negociado entre los representantes de las personas trabajadoras y los de las empresas, fruto de la negociación colectiva, que regula las condiciones de trabajo (salario, jornada, vacaciones…) en su ámbito.","fuente":"T10 · diapositivas 6 y 12","rub":[["Acuerdo escrito entre representantes de las personas trabajadoras y de las empresas, que regula las condiciones de trabajo",0.25]]},
+  {"id":"d2","b":"con","q":"Contrato de trabajo","sol":"Acuerdo entre dos partes por el que la persona trabajadora se compromete a prestar determinados servicios por cuenta ajena, bajo la dirección de la empresa, y recibe a cambio una retribución.","fuente":"T11 · diapositiva 2","rub":[["Acuerdo para prestar servicios por cuenta ajena, bajo la dirección de la empresa, a cambio de una retribución",0.25]]},
+  {"id":"d3","b":"rel","q":"Costumbre laboral","sol":"Norma de conducta que se repite y que la comunidad considera obligatoria aunque no esté escrita. En el trabajo, los usos y costumbres deben ser locales y profesionales, y solo se aplican si no hay ley, convenio o contrato, o cuando la propia ley se remite a ellos.","fuente":"T10 · diapositiva 6","rub":[["Práctica repetida, local y profesional, que se aplica solo en defecto de ley, convenio o contrato",0.25]]},
+  {"id":"d4","b":"der","q":"Poder disciplinario","sol":"Facultad de la empresa para sancionar los incumplimientos laborales de su plantilla. Las faltas, las sanciones y el procedimiento se recogen en el convenio colectivo, y antes de sancionar hay que comprobar que la falta no ha prescrito.","fuente":"T10 · diapositiva 14","rub":[["Facultad de la empresa de sancionar incumplimientos, según las faltas y sanciones del convenio",0.25]]}]},
+ {"id":"teo","senal":"rect","t":"3. Teoría del tema 10","pts":1.5,"how":"","items":[
+  {"id":"t1","b":"col","q":"Explica qué es el convenio colectivo, quién lo negocia y sus cuatro ámbitos de aplicación.","sol":"Es el acuerdo escrito, fruto de la negociación colectiva que reconoce la Constitución, entre los representantes de las personas trabajadoras y los de las empresas, que regula las condiciones de trabajo. Ámbitos: geográfico (el territorio: provincial, autonómico, nacional…), funcional (las actividades a las que se aplica: hostelería, metal…), temporal (el tiempo que está vigente; salvo pacto, se prorroga de año en año si nadie lo denuncia) y personal (las empresas y las personas trabajadoras a las que se aplica).","fuente":"T10 · diapositiva 12, tabla de características de los convenios","rub":[["Qué es y quién lo negocia: representantes de las personas trabajadoras y de las empresas",0.5],["Ámbito geográfico: el territorio",0.25],["Ámbito funcional: las actividades",0.25],["Ámbito temporal: la vigencia",0.25],["Ámbito personal: empresas y personas a las que se aplica",0.25]]}]},
+ {"id":"eje","senal":"rect","t":"4. Ejercicio del tema 10","pts":1.5,"how":"","items":[
+  {"id":"e1","b":"pri","q":"El Estatuto fija 30 días naturales de vacaciones, el convenio colectivo 32 y el contrato 35. A) ¿Cuántos días corresponden? B) ¿Qué principio permite esa mejora? C) ¿Sería válida una cláusula por la que la trabajadora renuncia a parte de las vacaciones mínimas?","sol":"A) 35 días: el contrato mejora lo que fijan el convenio y el Estatuto. B) Principio de norma mínima: las normas de rango superior fijan un mínimo que las inferiores no pueden empeorar, pero sí mejorar (es el ejemplo de las vacaciones de la tabla). Aplicar el contrato no rompe la jerarquía, porque es más favorable. C) No: por el principio de irrenunciabilidad de derechos, la trabajadora no puede renunciar a las vacaciones retribuidas que le reconocen la ley y el convenio.","fuente":"T10 · diapositiva 7, tabla de principios","rub":[["A) 35 días",0.5],["B) Norma mínima, explicado (mejorar sí, empeorar no)",0.5],["C) No, por irrenunciabilidad de derechos",0.5]]}]},
+ {"id":"caso","senal":"tri","t":"5. Caso práctico del tema 11","pts":3,"how":"Indica la modalidad exacta y justifícala con el dato decisivo. Cada apartado vale 1 punto: 0,5 la modalidad y 0,5 la justificación.","items":[
+  {"id":"c1","b":"mod","q":"A. Una técnica recién titulada entra al laboratorio con un plan formativo y tutoría para adquirir práctica vinculada a su título.","sol":"Contrato formativo para la obtención de práctica profesional. Dato decisivo: ya tiene el título y busca práctica vinculada a él. Duración general de 6 meses a 1 año, dentro de los 3 años siguientes a terminar los estudios (5 con discapacidad). No es formación en alternancia, porque esa es para quien todavía estudia.","fuente":"T11 · diapositivas 10 y 12 (caso E)","rub":[["Modalidad: formativo para la obtención de práctica profesional",0.5],["Justificación: ya titulada, para adquirir práctica vinculada al título",0.5]]},
+  {"id":"c2","b":"mod","q":"B. El laboratorio necesita cubrir a una técnica que está de baja y tiene reserva del puesto.","sol":"Contrato temporal de sustitución. Dato decisivo: hay una ausencia con reserva de puesto. El contrato debe identificar a la persona sustituida y la causa. No es por circunstancias de la producción, porque no hay más trabajo: falta una persona.","fuente":"T11 · diapositivas 9 y 12 (caso D)","rub":[["Modalidad: sustitución",0.5],["Justificación: ausencia con reserva de puesto (identifica a quién y por qué)",0.5]]},
+  {"id":"c3","b":"mod","q":"C. El laboratorio necesita un técnico todo el año durante 20 horas semanales; la jornada completa comparable es de 40.","sol":"Indefinido ordinario a tiempo parcial. Dato decisivo: la necesidad es estable (todo el año) y la jornada es menor que la completa comparable (20 de 40 horas, el 50 %). Debe ir por escrito, con el número de horas y su distribución.","fuente":"T11 · diapositivas 7, 11 y 12 (caso A)","rub":[["Modalidad: indefinido ordinario a tiempo parcial",0.5],["Justificación: necesidad estable y jornada del 50 % (20 de 40 horas)",0.5]]}]}
+],
+"EXTRA":[
+ ["mod","Una clínica refuerza su plantilla cada verano por una actividad de temporada que se repite todos los años.","Fijo-discontinuo: la actividad es estacional y se repite. Es indefinido: la relación se mantiene entre temporadas y la empresa hace el llamamiento por escrito o por otro medio que deje constancia.","T11 · 8 y 12 (caso B)"],
+ ["mod","Hay un aumento imprevisto de muestras durante dos semanas.","Por circunstancias de la producción, ocasional e imprevisible: es un pico que nadie esperaba. Hasta 6 meses, ampliables a 1 año por convenio sectorial.","T11 · 9 y 12 (caso C)"],
+ ["mod","Un estudiante de FP combina sus estudios con un trabajo remunerado vinculado al ciclo, con plan formativo y tutoría.","Formación en alternancia: todavía estudia. De 3 meses a 2 años; trabajo efectivo máximo del 65 % el primer año y del 85 % el segundo; sin periodo de prueba.","T11 · 10 y 12 (caso F)"],
+ ["mod","Una feria sanitaria puntual de tres días, anunciada con meses de antelación, necesita refuerzo.","Por circunstancias de la producción, ocasional y previsible: necesidad puntual, breve, delimitada y conocida de antemano. Regla general: hasta 90 días no continuados por empresa y año natural.","T11 · 9 y 13"],
+ ["con","El contrato pacta un mes de periodo de prueba, pero la persona ya había hecho esas mismas funciones en la empresa con otro contrato.","El periodo de prueba es nulo: ya hizo las mismas funciones en esa empresa, con cualquier modalidad de contrato.","T11 · 5 y 6"],
+ ["col","Un laboratorio tiene 45 personas en plantilla y otro, 120. ¿Qué representación unitaria tiene cada uno?","45 personas: 3 delegados o delegadas de personal (de 31 a 49). 120 personas: comité de empresa de 9 miembros (de 101 a 250).","T10 · 11"]
+],
+"DEFS":[
+ ["Derecho laboral","Normas que regulan el trabajo personal, voluntario, por cuenta ajena, retribuido y dependiente. Fines: proteger la salud, la vida y la dignidad de quien trabaja y compensar su desigualdad frente a la empresa."],
+ ["Cinco principios de aplicación","Norma mínima (las inferiores mejoran, nunca empeoran, los mínimos de las superiores). Norma más favorable (entre varias normas aplicables, la más favorable en su conjunto). Irrenunciabilidad (no se renuncia a derechos de leyes y convenios). Condición más beneficiosa (se conservan mejores condiciones concedidas de forma clara y continuada). In dubio pro operario (ante la duda, la interpretación más beneficiosa)."],
+ ["Sindicato","Asociación permanente de personas trabajadoras de una actividad para representar y mejorar sus intereses profesionales y sus condiciones de vida."],
+ ["Representación","Unitaria: delegados de personal y comité de empresa, que representan a toda la plantilla. Sindical: secciones sindicales y delegados sindicales (estos, en empresas de más de 250 personas y con sindicato en el comité)."],
+ ["Huelga","Suspensión colectiva y pactada del trabajo por iniciativa de las personas trabajadoras. Se comunica con 5 días de antelación (10 en servicios esenciales). Suspende el contrato: no se cobra ni se cotiza."],
+ ["Poderes de la empresa","Dirección (con derecho de resistencia ante órdenes peligrosas, contra la dignidad, ilegales o sobre la vida privada), disciplinario y vigilancia, respetando la dignidad y la intimidad."],
+ ["Periodo de prueba","Opcional y por escrito. Nulo si ya se hicieron las mismas funciones en la empresa. Límites generales: 6 meses técnicos titulados, 2 el resto (3 en empresas de menos de 25 personas para quien no sea técnico titulado); 1 mes en contratos de 6 meses o más de duración determinada."],
+ ["Forma escrita","Obligatoria cuando la ley lo exige: tiempo parcial, fijo-discontinuo y formativos, entre otros. Si falta, se presume indefinido y a jornada completa, salvo prueba en contrario."],
+ ["Tiempo parcial","Menos horas que un puesto comparable a tiempo completo. Horas complementarias: pacto de al menos 10 horas semanales en cómputo anual y preaviso general de 3 días."]
+],
+"REP":[["De 6 a 10","1 delegado (opcional: lo decide la plantilla por mayoría)"],["De 11 a 30","1 delegado"],["De 31 a 49","3 delegados"],["De 50 a 100","Comité de 5"],["De 101 a 250","Comité de 9"],["De 251 a 500","Comité de 13"],["De 501 a 750","Comité de 17"],["De 751 a 1000","Comité de 21"],["Desde 1001","2 más por cada 1000 o fracción, hasta 75"]],
+"MOD":[["Indefinido ordinario","Necesidad estable y continuada; sin fecha de fin."],["Fijo-discontinuo","Indefinido; actividad estacional o intermitente, con llamamiento."],["Producción imprevisible","Pico inesperado; 6 meses, ampliables a 1 año por convenio sectorial."],["Producción previsible","Necesidad puntual, breve y delimitada; 90 días no continuados por empresa y año."],["Sustitución","Reserva de puesto, reducción de jornada o vacante mientras se selecciona (3 meses como máximo general)."],["Formación en alternancia","Estudia y trabaja; de 3 meses a 2 años; 65 % y 85 % de trabajo efectivo; sin prueba."],["Práctica profesional","Ya titulado (en los 3 años siguientes, 5 con discapacidad); de 6 meses a 1 año; prueba de 1 mes como máximo."]]
+};
+{
+const {BLOQ,REGLA,T,DES,EXTRA,DEFS,REP,MOD}=D;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const L="ABCD";
+const ico=(n,lbl)=>'<svg class="ico" '+(lbl?'role="img" aria-label="'+lbl+'"':'aria-hidden="true"')+' focusable="false"><use href="../../assets/corte/iconos.svg#i-'+n+'"/></svg>';
+const coma=x=>(Math.round(x*100)/100).toFixed(2).replace(".",",");
+const SEN={circ:'<svg class="senal" viewBox="0 0 24 24" aria-hidden="true"><circle class="f" cx="12" cy="12" r="9.5"/></svg>',
+  rect:'<svg class="senal" viewBox="0 0 24 24" aria-hidden="true"><rect class="f" x="2.5" y="5" width="19" height="14" rx="1"/></svg>',
+  tri:'<svg class="senal" viewBox="0 0 24 24" aria-hidden="true"><path class="f amarillo" d="M12 2.8 L22 20.5 H2 Z"/><rect class="tinta" x="11" y="9" width="2" height="6.5" rx="1"/><circle class="tinta" cx="12" cy="17.8" r="1.1"/></svg>'};
+const ITEMS=DES.flatMap(p=>p.items.map(it=>Object.assign({p},it)));
+const maxItem=it=>it.rub.reduce((a,r)=>a+r[1],0);
+
+/* ===== puntuación (la prueban tests/simulacro-ipe10.test.mjs) ===== */
+/*puntua*/
+function puntuaTest(T,sel,pen,R){let A=0,F=0;T.forEach((q,i)=>{const s=sel[i];if(s===undefined||s===null)return;if(s===q[3])A++;else F++});
+  return{A,F,Bl:T.length-A-F,nota:Math.round((A*R.acierto-(pen?F*R.fallo:0))*100)/100}}
+function puntuaDes(items,rub){let total=0;const por={};items.forEach(it=>{let s=0;it.rub.forEach((r,k)=>{const v=rub[it.id+":"+k];if(v===1)s+=r[1]/2;else if(v===2)s+=r[1]});por[it.id]=s;total+=s});
+  return{total:Math.round(total*100)/100,por}}
+/*fin-puntua*/
+
+/* progreso: una sola clave ipe10-simulacro-v1 {hist, fails, cur}; la recogen tsapc:v2 (assets/store.js, alias ipe10 → ipe-tema10) y la copia (assets/copia.js) */
+const KEY="ipe10-simulacro-v1";
+function leer(){let v=null;try{v=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+  if(!v||typeof v!=="object"||Array.isArray(v))v={};
+  if(!Array.isArray(v.hist))v.hist=[];if(!Array.isArray(v.fails))v.fails=[];
+  if(v.cur&&(typeof v.cur!=="object"||Array.isArray(v.cur)))delete v.cur;return v}
+function guardar(f){const v=leer();f(v);try{localStorage.setItem(KEY,JSON.stringify(v))}catch(e){}}
+addEventListener("pagehide",()=>{try{localStorage.removeItem("pos:"+location.pathname)}catch(e){}});
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const obj=o=>o&&typeof o==="object"&&!Array.isArray(o)?o:{};
+
+/* S: el intento en curso. sel y op por número de pregunta del banco; sel guarda la opción ORIGINAL (no la barajada). */
+let S=null;
+function nuevo(m,ids){const op={};ids.forEach(i=>op[i]=shuffle([0,1,2,3]));return{m,id:Date.now(),ids,op,sel:{},txt:{},rub:{},ver:{},done:false,pen:penOn()}}
+function sano(c){c=obj(c);if(!["exam","test","des","fails","extra"].includes(c.m))return null;
+  c.ids=Array.isArray(c.ids)?c.ids.filter(i=>Number.isInteger(i)&&T[i]):[];c.op=obj(c.op);c.ids.forEach(i=>{const p=c.op[i];if(!Array.isArray(p)||p.length!==4||new Set(p).size!==4||p.some(x=>!(x>=0&&x<4)))c.op[i]=[0,1,2,3]});
+  c.sel=obj(c.sel);c.txt=obj(c.txt);c.rub=obj(c.rub);c.ver=obj(c.ver);c.done=!!c.done;c.pen=c.pen!==false;return c}
+function save(){if(!S)return;const c=S;guardar(v=>{v.cur=c})}
+function borrarCur(){S=null;guardar(v=>{delete v.cur})}
+let tmTxt=null;
+const penOn=()=>$("pen").getAttribute("aria-checked")==="true";
+
+const VISTAS=["home","quiz","result"];
+function show(id,foco){VISTAS.forEach(x=>$(x).hidden=x!==id);scrollTo(0,0);if(foco)foco.focus({preventScroll:true})}
+const NOMBRE={exam:"un examen completo",test:"el test en práctica",des:"el desarrollo en práctica",fails:"el repaso de fallos",extra:"los casos extra"};
+function home(foco){$("bar").hidden=true;show("home",foco===false?null:$("hHome"));
+  const v=leer(),h=v.hist.filter(x=>x&&typeof x.n==="number");
+  $("hist").textContent=h.length?"Tus últimas notas del examen completo: "+h.slice(-6).map(x=>coma(x.n)).join(" · "):"";
+  $("failCount").textContent=v.fails.length?`${v.fails.length} ${v.fails.length===1?"pregunta pendiente":"preguntas pendientes"} de dominar.`:"Aún no tienes fallos guardados.";$("failMsg").textContent="";
+  const c=v.cur?sano(v.cur):null;
+  if(c){const n=Object.keys(c.sel).length,w=Object.values(c.txt).filter(t=>String(t).trim()).length;
+    $("seguirTxt").textContent=c.done?"Tienes un examen entregado: puedes seguir autocorrigiendo el desarrollo.":`Tienes ${NOMBRE[c.m]} a medias${c.ids.length?`: ${n} de ${c.ids.length} preguntas del test contestadas`:""}${c.m==="exam"||c.m==="des"?`, ${w} de ${ITEMS.length} respuestas de desarrollo escritas`:""}.`;
+    $("seguir").hidden=false}else $("seguir").hidden=true}
+
+/* ===== pintar ===== */
+function cardT(i,n,rev){const q=T[i],perm=S.op[i],sel=S.sel[i],st=rev||(S.m!=="exam"&&sel!==undefined),pre=rev?"r":"q";
+  const ops=perm.map((o,k)=>{let c="op",m="";if(st){if(o===q[3]){c+=" good";m=ico("check","correcta")}else if(sel===o){c+=" bad";m=ico("cerrar","tu respuesta, incorrecta")}}
+    return`<button type="button" class="${c}" data-i="${i}" data-o="${o}" ${st?"disabled":""} aria-pressed="${sel===o}"><span class="bub">${L[k]}</span><span>${esc(q[2][o][0])}</span>${m}</button>`}).join("");
+  let ex="";if(st){const r=sel===undefined?"<b>En blanco.</b>":sel===q[3]?`<b>Correcta.</b> +${coma(REGLA.acierto)}`:`<b>Incorrecta.</b> La buena es la ${L[perm.indexOf(q[3])]}.${S.pen?" −"+coma(REGLA.fallo):""}`;
+    ex=`<div class="exp" id="${pre}e${i}" tabindex="-1"><p class="lead">${r} ${esc(q[4])} <i class="diap">(Diap. ${esc(q[5])})</i></p><ul class="porque">${perm.map((o,k)=>`<li class="${o===q[3]?"es":""}${sel===o?" mia":""}"><span class="l">${L[k]}</span><span>${o===q[3]?"<b>Correcta.</b> ":""}${esc(q[2][o][1])}</span></li>`).join("")}</ul></div>`}
+  return`<article class="it pregunta" id="${pre}${i}" aria-labelledby="${pre}t${i}"><p class="q" id="${pre}t${i}"><span class="n">${n}</span>${esc(q[1])}</p><p class="tag">${esc(BLOQ[q[0]])}</p><div class="ops" role="group" aria-labelledby="${pre}t${i}">${ops}</div>${ex}</article>`}
+function segm(it,k){const v=S.rub[it.id+":"+k]||0;return`<div class="segmentado compacto" role="group" aria-label="Puntuación del criterio">${["No","A medias","Sí"].map((t,x)=>`<button type="button" data-rub="${it.id}:${k}" data-v="${x}" aria-pressed="${v===x}">${t}</button>`).join("")}</div>`}
+function cardD(it,rev){const txt=S.txt[it.id]||"",abierta=rev||S.done||S.ver[it.id],pre=rev?"r":"q",fija=rev||S.done;
+  let h=`<article class="it des" id="${pre}d-${it.id}" aria-labelledby="${pre}dt-${it.id}"><p class="enun" id="${pre}dt-${it.id}">${esc(it.q)}</p><p class="tag">${esc(BLOQ[it.b])} · ${coma(maxItem(it))} p</p>`;
+  if(fija)h+=`<p class="tuya${txt.trim()?"":" vacia"}">${txt.trim()?esc(txt):"No escribiste nada."}</p>`;
+  else h+=`<label for="tx-${it.id}">Tu respuesta</label><textarea id="tx-${it.id}" data-tx="${it.id}" rows="3">${esc(txt)}</textarea>`;
+  if(abierta){const s=puntuaDes([it],S.rub).total;
+    h+=`<div class="sol" id="${pre}s-${it.id}" tabindex="-1"><p><b>Solución.</b> ${esc(it.sol)}</p><p class="fuente">${esc(it.fuente)}</p></div><ul class="rub" aria-label="Criterios de corrección">${it.rub.map((r,k)=>`<li><span class="crit">${esc(r[0])}<b>${coma(r[1])} p</b></span>${segm(it,k)}</li>`).join("")}</ul><p class="subtotal" id="${pre}st-${it.id}">${coma(s)} de ${coma(maxItem(it))} p</p>`}
+  else if(S.m!=="exam")h+=`<button type="button" class="boton secundario ver" data-ver="${it.id}">Ver la solución</button>`;
+  return h+"</article>"}
+function cardX(x,i){const id="x"+i,txt=S.txt[id]||"",ab=S.ver[id];
+  return`<article class="it des" id="qd-${id}" aria-labelledby="qdt-${id}"><p class="enun" id="qdt-${id}"><span class="n" style="font:700 var(--t-xs)/1 var(--f-mono);color:var(--asig-texto);margin-right:6px">${i+1}</span>${esc(x[1])}</p><p class="tag">${esc(BLOQ[x[0]])}</p>
+  <label for="tx-${id}">Qué contrato o representación, y el dato que lo decide</label><textarea id="tx-${id}" data-tx="${id}" rows="2">${esc(txt)}</textarea>
+  ${ab?`<div class="sol" id="qs-${id}" tabindex="-1"><p><b>Solución.</b> ${esc(x[2])}</p><p class="fuente">Diap. ${esc(x[3])}</p></div>`:`<button type="button" class="boton secundario ver" data-ver="${id}">Ver la solución</button>`}</article>`}
+
+const TITULO={exam:"Examen completo",test:"Test en práctica · 20 preguntas",des:"Desarrollo en práctica",fails:"Repaso de fallos",extra:"Casos extra"};
+const COMO={exam:"Marca una burbuja por pregunta (toca otra vez para dejarla en blanco) y escribe el desarrollo. No verás soluciones hasta entregar.",
+  test:"Al marcar verás al momento si es correcta y por qué es buena o mala cada opción.",des:"Escribe primero; luego abre la solución y puntúate con los criterios.",
+  fails:"Las que fallaste. Si la aciertas, sale de la lista.",extra:"No puntúan: decide y abre la solución."};
+function pintaQuiz(){$("hQuiz").textContent=S.m==="fails"?`Repaso de fallos · ${S.ids.length} ${S.ids.length===1?"pregunta":"preguntas"}`:TITULO[S.m];$("qhow").textContent=COMO[S.m];
+  let h="";
+  if(S.ids.length){if(S.m==="exam")h+=`<h3 class="parte-cab">${SEN.circ}1. Test<span class="pts">${coma(REGLA.test)} p</span></h3>`;
+    h+=`<div class="lista">${S.ids.map((i,n)=>cardT(i,n+1)).join("")}</div>`}
+  if(S.m==="exam"||S.m==="des")DES.forEach(p=>{h+=`<h3 class="parte-cab">${SEN[p.senal]}${esc(p.t)}<span class="pts">${coma(p.pts)} p</span></h3>${p.how?`<p class="pendiente">${esc(p.how)}</p>`:""}<div class="lista">${p.items.map(it=>cardD(it)).join("")}</div>`});
+  if(S.m==="des")h+=`<p class="subtotal" id="desTotal" style="margin-top:var(--e-4)"></p>`;
+  if(S.m==="extra")h+=`<div class="lista">${EXTRA.map(cardX).join("")}</div>`;
+  $("qs").innerHTML=h;$("fin").hidden=S.m!=="exam";$("bar").hidden=false;upd()}
+function start(c){S=c;save();pintaQuiz();show("quiz",$("hQuiz"))}
+
+/* pendientes: test sin contestar y, en examen, desarrollo sin escribir; en práctica, soluciones sin abrir */
+function pendientes(){const p=[];S.ids.forEach(i=>{if(S.sel[i]===undefined)p.push("q"+i)});
+  if(S.m==="exam")ITEMS.forEach(it=>{if(!String(S.txt[it.id]||"").trim())p.push("qd-"+it.id)});
+  if(S.m==="des")ITEMS.forEach(it=>{if(!S.ver[it.id])p.push("qd-"+it.id)});
+  if(S.m==="extra")EXTRA.forEach((x,i)=>{if(!S.ver["x"+i])p.push("qd-x"+i)});return p}
+function upd(){const n=S.ids.filter(i=>S.sel[i]!==undefined).length,t=S.ids.length,pend=pendientes();let txt,fr;
+  if(S.m==="exam"){const w=ITEMS.filter(it=>String(S.txt[it.id]||"").trim()).length;txt=`Test ${n}/${t} · desarrollo ${w}/${ITEMS.length}`;fr=(n+w)/(t+ITEMS.length)}
+  else if(S.m==="des"){const w=ITEMS.filter(it=>S.ver[it.id]).length;txt=`${w}/${ITEMS.length} corregidas`;fr=w/ITEMS.length;
+    const d=puntuaDes(ITEMS,S.rub);const e=$("desTotal");if(e)e.textContent=`Tu desarrollo, según tus criterios: ${coma(d.total)} de ${coma(REGLA.desarrollo)} p`}
+  else if(S.m==="extra"){const w=EXTRA.filter((x,i)=>S.ver["x"+i]).length;txt=`${w}/${EXTRA.length} vistos`;fr=w/EXTRA.length}
+  else{const r=puntuaTest(S.ids.map(i=>T[i]),Object.fromEntries(S.ids.map((i,k)=>[k,S.sel[i]])),S.pen,REGLA);txt=`${n}/${t} contestadas · ${r.A} bien, ${r.F} mal`;fr=t?n/t:0}
+  $("cnt").textContent=txt;$("fill").style.transform=`scaleX(${fr||0})`;
+  $("next").textContent=pend.length?"Siguiente":"Completo";$("next").setAttribute("aria-label",pend.length?`Ir a la siguiente pendiente (quedan ${pend.length})`:"No queda nada pendiente");$("next").disabled=!pend.length;$("cnt").textContent+=pend.length?` · ${pend.length} pendientes`:""}
+$("next").onclick=()=>{const p=pendientes();if(!p.length)return;const y=scrollY+80;const sig=p.map(id=>$(id)).filter(Boolean).find(e=>e.getBoundingClientRect().top+scrollY>y)||$(p[0]);
+  if(!sig)return;sig.scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
+  const f=sig.querySelector("textarea,.op:not(:disabled),[data-ver]");if(f)f.focus({preventScroll:true})};
+
+/* ===== interacción ===== */
+function marcaFallo(i,ok){guardar(v=>{if(ok)v.fails=v.fails.filter(x=>x!==i);else if(!v.fails.includes(i))v.fails.push(i)})}
+document.addEventListener("click",e=>{
+  const b=e.target.closest(".op");if(b&&!b.disabled&&$("quiz").contains(b)){const i=+b.dataset.i,o=+b.dataset.o;
+    if(S.m==="exam"&&S.sel[i]===o)delete S.sel[i];else S.sel[i]=o;
+    if(S.m!=="exam")marcaFallo(i,S.sel[i]===T[i][3]);
+    save();const n=S.ids.indexOf(i)+1;$("q"+i).outerHTML=cardT(i,n);
+    const e2=$("qe"+i);(e2||$("q"+i).querySelector(`[data-o="${o}"]`)).focus({preventScroll:true});upd();return}
+  const v=e.target.closest("[data-ver]");if(v){const id=v.dataset.ver;S.ver[id]=true;save();
+    if(id[0]==="x"){const k=+id.slice(1);$("qd-"+id).outerHTML=cardX(EXTRA[k],k)}else{$("qd-"+id).outerHTML=cardD(ITEMS.find(x=>x.id===id))}
+    const s=$("qs-"+id);if(s)s.focus({preventScroll:true});upd();return}
+  const r=e.target.closest("[data-rub]");if(r){S.rub[r.dataset.rub]=+r.dataset.v;save();
+    r.parentElement.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===r)));
+    const id=r.dataset.rub.split(":")[0],it=ITEMS.find(x=>x.id===id),s=puntuaDes([it],S.rub).total;
+    document.querySelectorAll(`#qst-${id},#rst-${id}`).forEach(x=>x.textContent=`${coma(s)} de ${coma(maxItem(it))} p`);
+    if(S.m==="des")upd();if(S.done)notas();}
+});
+document.addEventListener("input",e=>{const t=e.target.closest("[data-tx]");if(!t)return;S.txt[t.dataset.tx]=t.value;clearTimeout(tmTxt);tmTxt=setTimeout(save,300);upd()});
+addEventListener("pagehide",()=>{if(S){clearTimeout(tmTxt);save()}});
+
+let alOk=null;
+function ask(t,p,ok,salir){$("dT").textContent=t;$("dP").textContent=p;alOk=ok;$("dlg").showModal();(salir?$("dNo"):$("dOk")).focus()}
+$("dOk").onclick=()=>{$("dlg").close();const f=alOk;alOk=null;if(f)f()};
+$("dNo").onclick=()=>$("dlg").close();
+$("fin").onclick=()=>{const b=S.ids.filter(i=>S.sel[i]===undefined).length,w=ITEMS.filter(it=>!String(S.txt[it.id]||"").trim()).length;
+  ask("¿Entregar el examen?",[b?`${b} del test en blanco (cuentan 0).`:"Test completo.",w?`${w} de desarrollo sin escribir.`:"Desarrollo completo.",S.pen?"Los fallos del test restan 0,10.":"Los fallos no restan."].join(" "),grade)};
+$("exit").onclick=()=>{if(S.m==="exam"&&!S.done)ask("¿Salir del examen?","Tus respuestas quedan guardadas en este dispositivo: podrás continuar desde el inicio.",()=>home(),true);else home()};
+
+/* ===== corregir ===== */
+function grade(){S.done=true;S.ids.forEach(i=>{if(S.sel[i]!==undefined)marcaFallo(i,S.sel[i]===T[i][3])});save();
+  $("bar").hidden=true;renderReview("all");$("revDes").innerHTML=ITEMS.map(it=>cardD(it,true)).join("");notas();show("result");$("res").focus({preventScroll:true})}
+function notas(){const tt=puntuaTest(S.ids.map(i=>T[i]),Object.fromEntries(S.ids.map((i,k)=>[k,S.sel[i]])),S.pen,REGLA),dd=puntuaDes(ITEMS,S.rub),total=Math.round((tt.nota+dd.total)*100)/100;
+  const sinCorr=ITEMS.filter(it=>it.rub.every((r,k)=>S.rub[it.id+":"+k]===undefined)).length;
+  $("nota").textContent=coma(total);
+  $("verd").textContent=sinCorr?`Falta autocorregir ${sinCorr} ${sinCorr===1?"respuesta":"respuestas"} del desarrollo: baja y marca los criterios.`:total>=9?"Sobresaliente: así se clava.":total>=7?"Notable: repasa lo flojo y sube.":total>=5?"Aprobado: aún hay margen.":"Todavía no: repasa los apartados en rojo.";
+  $("kpis").innerHTML=`<li class="k-ok">${ico("check")}${tt.A} aciertos</li><li class="k-mal">${ico("cerrar")}${tt.F} fallos</li><li class="k-bl">${tt.Bl} en blanco</li>`;
+  $("formula").textContent=`Test = ${tt.A} × 0,15${S.pen?` − ${tt.F} × 0,10`:""} = ${coma(tt.nota)} · Desarrollo = ${coma(dd.total)} · Total = ${coma(total)}`;
+  const parte=id=>DES.find(p=>p.id===id).items.reduce((a,it)=>a+dd.por[it.id],0);
+  $("reparto").innerHTML=[["Test",tt.nota,REGLA.test],...DES.map(p=>[p.t.replace(/^\d+\.\s*/,""),parte(p.id),p.pts])].map(([k,v,m])=>`<li><span class="k">${esc(k)}</span><span class="v">${coma(v)} / ${coma(m)}</span></li>`).join("");
+  /* por bloque: puntos conseguidos sobre los posibles (en el test, el acierto; el fallo no se resta aquí para no ocultar lo que sí sabes) */
+  const by={};const add=(b,g,m)=>{by[b]=by[b]||{g:0,m:0};by[b].g+=g;by[b].m+=m};
+  S.ids.forEach(i=>add(T[i][0],S.sel[i]===T[i][3]?REGLA.acierto:0,REGLA.acierto));ITEMS.forEach(it=>add(it.b,dd.por[it.id],maxItem(it)));
+  $("topics").innerHTML=Object.entries(by).sort((a,b)=>a[1].g/a[1].m-b[1].g/b[1].m).map(([b,v])=>{const r=v.g/v.m,est=r>=.7?["fuerte","Fortaleza"]:r<.5?["flojo","Repasar"]:["","A medias"];
+    return`<li><span>${esc(BLOQ[b])} <span class="est ${est[0]}">· ${est[1]}</span></span><span class="mini" aria-hidden="true"><i class="${r<.5?"bajo":""}" style="width:${r*100}%"></i></span><span class="n">${Math.round(r*100)} %</span></li>`}).join("");
+  $("pendDes").textContent=sinCorr?"Mientras no autocorrijas el desarrollo, esas respuestas cuentan como 0 y su bloque sale flojo.":"";
+  const id=S.id;guardar(v=>{v.hist=v.hist.filter(x=>x&&typeof x==="object"&&x.id!==id);v.hist.push({id,f:new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10),t:tt.nota,d:dd.total,n:total});v.hist=v.hist.slice(-20)})}
+function renderReview(f){document.querySelectorAll("[data-f]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.f===f)));
+  $("review").innerHTML=S.ids.map((i,n)=>({i,n})).filter(({i})=>f==="all"||(f==="bad"&&S.sel[i]!==undefined&&S.sel[i]!==T[i][3])||(f==="blank"&&S.sel[i]===undefined)).map(({i,n})=>cardT(i,n+1,true)).join("")||'<p class="vacio">Nada que mostrar aquí.</p>'}
+document.querySelectorAll("[data-f]").forEach(b=>b.onclick=()=>renderReview(b.dataset.f));
+
+/* ===== modos ===== */
+const todas=()=>T.map((q,i)=>i);
+function empezar(m){const v=leer();
+  if(m==="fails"){const f=v.fails.filter(i=>Number.isInteger(i)&&T[i]);if(!f.length){$("failMsg").textContent="Aún no tienes fallos guardados: haz el test o el examen primero.";return}
+    return conf(()=>start(nuevo("fails",shuffle(f))))}
+  conf(()=>start(nuevo(m,m==="exam"?shuffle(todas()):m==="test"?todas():[])))}
+/* empezar otra cosa descarta el intento guardado: se avisa */
+function conf(go){const c=leer().cur;if(c&&sano(c)&&!(c.done&&c.m==="exam"))ask("¿Empezar otro?","Se descarta lo que tenías a medias.",go);else go()}
+$("bExam").onclick=()=>empezar("exam");$("bTest").onclick=()=>empezar("test");$("bDes").onclick=()=>empezar("des");$("bFails").onclick=()=>empezar("fails");$("bExtra").onclick=()=>empezar("extra");
+$("again").onclick=()=>start(nuevo("exam",shuffle(todas())));$("toHome").onclick=()=>home();$("toFails").onclick=()=>empezar("fails");
+$("bSeguir").onclick=()=>{const c=sano(leer().cur);if(!c)return home();S=c;if(S.done){$("bar").hidden=true;renderReview("all");$("revDes").innerHTML=ITEMS.map(it=>cardD(it,true)).join("");notas();show("result",$("res"))}else{pintaQuiz();show("quiz",$("hQuiz"))}};
+$("bDescartar").onclick=()=>ask("¿Empezar de cero?","Se borra el intento guardado. Tus notas anteriores y tus fallos se quedan.",()=>{borrarCur();home()},true);
+$("pen").onclick=e=>{const b=e.currentTarget;b.setAttribute("aria-checked",String(b.getAttribute("aria-checked")!=="true"))};
+
+/* chuleta */
+$("chuletaIn").innerHTML=`<dl>${DEFS.map(([t,d])=>`<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join("")}</dl>
+<table class="tabla"><caption class="nota-al-pie" style="text-align:left;caption-side:top;padding-bottom:6px">Representación unitaria según la plantilla (T10 · diap. 11)</caption><thead><tr><th scope="col">Plantilla</th><th scope="col">Representantes</th></tr></thead><tbody>${REP.map(([a,b])=>`<tr><td class="n">${esc(a)}</td><td>${esc(b)}</td></tr>`).join("")}</tbody></table>
+<table class="tabla"><caption class="nota-al-pie" style="text-align:left;caption-side:top;padding-bottom:6px">Modalidades de contrato (T11 · diap. 7 a 10)</caption><thead><tr><th scope="col">Modalidad</th><th scope="col">Cuándo y cuánto</th></tr></thead><tbody>${MOD.map(([a,b])=>`<tr><th scope="row">${esc(a)}</th><td>${esc(b)}</td></tr>`).join("")}</tbody></table>
+<p class="nota-al-pie">Las definiciones de la hoja de vocabulario de la profe no están en Enfoque: estas salen de las diapositivas. Si tu hoja dice otra cosa, manda la hoja.</p>`;
+home(false);
+}
+</script>
+
+<script src="../../assets/especimen.js"></script>
+<script src="../../assets/practica.js"></script>
+<script src="../../assets/simulacro-enfoque.js" defer></script>
+</body>
+</html>
